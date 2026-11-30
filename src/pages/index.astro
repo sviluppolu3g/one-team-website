@@ -175,17 +175,18 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
         <h2 id="hind-h" class="t-h2 hsec-title" data-reveal>{sIndustries.heading}</h2>
         <div class="hind-intro">{P(sIndustries.blocks).map((p) => <p class="t-lead">{p.text}</p>)}</div>
       </div>
-      <ul role="list" class="hind-mosaic" data-reveal="stagger">
+    </div>
+    <!-- Mosaico a tutto schermo, senza spazi tra le immagini (richiesta LU3G, 30/11) -->
+    <ul role="list" class="hind-mosaic" data-reveal="stagger">
         {industryBtns.map((b: any, i: number) => { const a = indImg[b.href] ? asset(indImg[b.href]!) : undefined; return (
           <li class={`hind-tile hind-tile-${i}`}>
             <a href={b.href}>
-              {a && <Img src={a.src} alt="" width={a.width} height={a.height} class="hind-img" sizes="(max-width: 760px) 100vw, 40vw" />}
+              {a && <Img src={a.src} alt="" width={a.width} height={a.height} class="hind-img" sizes="(max-width: 760px) 100vw, 60vw" />}
               <span class="hind-name">{b.text}<Icon name="arrow" size={20} /></span>
             </a>
           </li>
         ); })}
       </ul>
-    </div>
   </section>
 
   <!-- SYSTEM INTEGRATION: sezione distintiva, diagramma interattivo -->
