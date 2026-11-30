@@ -297,11 +297,11 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
       </div>
       <ul role="list" class="case-list" data-reveal="stagger">
         {cases.map((c) => (
-          <li class="case"><a class="case-link" href={c.url} target="_blank" rel="noopener">
-            {c.image && <Img src={c.image} alt="" width={640} height={400} class="case-img" />}
-            <span class="case-meta">{c.category}{c.date && <> · {new Date(c.date).getFullYear()}</>}</span>
-            <span class="case-title">{c.title}</span>
-            <span class="case-go" aria-hidden="true"><Icon name="external" size={16} /></span>
+          <li class="case"><a class="hnews-event hcard" href={c.url} target="_blank" rel="noopener">
+            <span class="hnews-event-k">{c.category}</span>
+            {c.date && <span class="hnews-event-date tnum">{new Date(c.date).getFullYear()}</span>}
+            <span class="hnews-event-title">{c.title}</span>
+            <Icon name="external" size={18} />
           </a></li>
         ))}
       </ul>
@@ -341,11 +341,12 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
       <div class="hnews-grid">
         <ul role="list" class="article-list hnews-list" data-reveal="stagger">
           {latest.map((n) => (
-            <li class="article"><a href={n.url} target="_blank" rel="noopener" class="article-link">
-              {n.image && <Img src={n.image} alt="" width={480} height={300} class="article-img" />}
-              <span class="article-meta"><span class="article-topic">{n.category}</span><time datetime={n.date}>{fmt(n.date)}</time></span>
-              <span class="article-title">{n.title}</span>
-              <span class="article-source">{n.source}<Icon name="external" size={14} /></span>
+            <li class="article"><a href={n.url} target="_blank" rel="noopener" class="hnews-event hcard">
+              <span class="hnews-event-k">{n.category}</span>
+              <time datetime={n.date} class="hnews-event-date tnum">{fmt(n.date)}</time>
+              <span class="hnews-event-title">{n.title}</span>
+              <span class="hnews-event-mode">{n.source}</span>
+              <Icon name="external" size={18} />
             </a></li>
           ))}
         </ul>

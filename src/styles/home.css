@@ -371,3 +371,11 @@ html.hero-logo-docked .hhero-biglogo .bl-globe { animation-play-state: paused; }
 .bl-globe3d { display: none; }
 .hhero.is-pinned .hhero-biglogo .bl-globe { display: none; }
 .hhero.is-pinned .hhero-biglogo .bl-globe3d { display: block; position: absolute; left: 0; top: 0; width: 27%; height: 100%; }
+
+/* Card case study e news: stessa struttura della card "Eventi e webinar" (senza immagini) */
+.hcases .case-list > li, .hnews-list > li { display: flex; }
+.hcard { flex: 1; min-height: 15rem; }
+.hcard, .hnews-event { align-content: start; grid-template-rows: auto auto 1fr auto; }
+.hcard .hnews-event-title { padding-right: 0; }
+.hcard .hnews-event-mode { align-self: end; }
+.hnews-event .hnews-event-title { padding-right: 0; }
