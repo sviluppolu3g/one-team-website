@@ -342,7 +342,7 @@
 .hhero-biglogo { display: none; }
 .hhero.is-pinned { display: block; height: 330vh; min-height: 0; overflow: visible; background: transparent; }
 .hhero.is-pinned .hhero-stage { position: sticky; top: 0; height: 100vh; min-height: 640px; display: grid; grid-template-rows: 1fr auto; overflow: hidden; }
-.hhero.is-pinned .hhero-biglogo { display: block; position: absolute; left: 50%; top: 50%; z-index: 3; width: min(46vw, 760px); height: auto; transform: translate(-50%, -50%); transform-origin: 50% 50%; will-change: transform; pointer-events: none; }
+.hhero.is-pinned .hhero-biglogo { display: block; position: absolute; left: 50%; top: 50%; z-index: 3; width: min(40vw, 600px); height: auto; image-rendering: high-quality; transform: translate(-50%, -50%); transform-origin: 50% 50%; will-change: transform; pointer-events: none; }
 /* il logo dell'header è nascosto finché il logo grande non lo raggiunge (classe su <html> da home.ts) */
 .tpl-home:has(.hhero.is-pinned) .hdr-logo img { opacity: 0; }
 html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { opacity: 1; }

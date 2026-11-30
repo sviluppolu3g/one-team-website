@@ -64,7 +64,7 @@ const newsBefore = groupByH3(sNews.blocks)[0];
 const TECH_LOGO: Record<string, string> = { Autodesk: 'badge.autodeskPlatinum', Esri: 'badge.esriGold', Accruent: 'partner.accruent' };
 const PROD_LOGO: Record<string, string> = { BIP: 'product.bip.logo', Geomaster: 'product.geomaster.logo', 'Forma Reflect': 'product.formaReflect.icon' };
 // loghi con margini ritagliati (tools/trim-logos.mjs) per una lettura uniforme nella fascia a scorrimento
-const brandLogo = asset('brand.logo') ?? { src: '/assets/brand/one-team-logo.png', width: 600, height: 170 };
+const brandLogo = asset('brand.logo2x') ?? asset('brand.logo') ?? { src: '/assets/brand/one-team-logo@2x.png', width: 600, height: 170 }; // versione più grande disponibile (600 px)
 const partners = ['autodeskplatinum', 'esrigold', 'accruent', 'leica', 'hp', 'lenovo', 'unity', 'bluebeam', 'transoft', 'syneto', 'sketchup', 'factorial'].map((k) => 'marquee.' + k).map((k) => asset(k)).filter(Boolean);
 const eu = ['/progetti-innovazione/progetti-europei/ecofact', '/progetti-innovazione/progetti-europei/integrates'].map((r) => byRoute[r]);
 const facts = (p: any) => ((p.blocks.find((b: any) => b.type === 'list')?.items ?? []) as any[]).map((i) => i.text.split(' · ')).filter((x) => x.length === 2 && /Programma|Periodo|Grant/.test(x[0]));
