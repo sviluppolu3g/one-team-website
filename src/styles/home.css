@@ -438,3 +438,13 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 .hvalue { padding-block: clamp(4.5rem, 3rem + 5vw, 8rem); }
 .hvalue-body { margin-top: clamp(1.25rem, 1rem + 1vw, 2rem); }
 [data-theme='dark'] .hvalue { background: #fff; color-scheme: light; --navy-900: #041e42; --ink: #152334; --text: #152334; --text-muted: #44566d; --line: #d5dde8; --blue-600: #005bc4; --blue-400: #368ef5; --link: #005bc4; color: var(--text); }
+
+/* Servizi: titolo su due righe; voci in peso light più grandi; al passaggio del mouse si colorano nome e numero */
+.hservices .hsec-title { max-width: none; text-wrap: balance; }
+.hsvc-link { grid-template-columns: 4.2rem minmax(0, 1fr) auto; padding: 1.5rem 0; }
+.hsvc-name { font-size: clamp(1.8rem, 1.1rem + 2.2vw, 3.2rem); font-weight: 300; font-stretch: 105%; letter-spacing: -0.035em; line-height: 1.05; }
+.hsvc-idx { font-size: 0.95rem; padding-top: 0.9em; transition: color var(--dur-2); }
+.hsvc-link:hover .hsvc-name, .hsvc-link:focus-visible .hsvc-name { color: var(--blue-300, var(--blue-600)); }
+.hsvc-link:hover .hsvc-idx, .hsvc-link:focus-visible .hsvc-idx { color: var(--blue-300, var(--blue-600)); }
+.hsvc.is-active:not(:hover) .hsvc-name { color: var(--navy-900); transform: none; }
+@media (max-width: 760px) { .hsvc-link { grid-template-columns: 2.6rem minmax(0, 1fr) auto; } .hsvc-idx { font-size: 0.8rem; padding-top: 0.6em; } }
