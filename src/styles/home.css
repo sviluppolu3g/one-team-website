@@ -461,3 +461,12 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 [data-theme='dark'] .hprocess .hcar-arrow:hover:not(:disabled) { background: var(--blue-100); border-color: var(--blue-600); }
 [data-theme='dark'] .hprocess .hsec-title { color: var(--navy-900); }
 [data-theme='dark'] .hprocess :focus-visible { outline-color: var(--blue-600); }
+
+/* Sezione Industrie ("Competenze…") su fondo bianco + immagini uniformate:
+   bianco e nero contrastato con viraggio nel blu del brand (duotone), così tutte hanno gli stessi colori e lo stesso stile */
+[data-theme='dark'] .hind { background: #fff; color-scheme: light; --navy-900: #041e42; --ink: #152334; --text: #152334; --text-muted: #44566d; --line: #d5dde8; --blue-600: #005bc4; --link: #005bc4; color: var(--text); }
+[data-theme='dark'] .hind .hsec-title { color: var(--navy-900); }
+.hind-img { isolation: isolate; }
+.hind-img img { filter: grayscale(1) contrast(1.18) brightness(1.04); }
+.hind-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, #0a3a86 0%, #1f6fe0 60%, #4f9cf7 100%); mix-blend-mode: color; pointer-events: none; }
+.hind-img::before { content: ''; position: absolute; inset: 0; z-index: 1; background: #5f9ff0; mix-blend-mode: multiply; opacity: 0.75; pointer-events: none; }
