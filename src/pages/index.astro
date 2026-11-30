@@ -93,6 +93,41 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
       ))}
     </div>
     <canvas class="hhero-scene" aria-hidden="true" data-hero-scene></canvas>
+    {/* Fascio di luce curvo nella parte bassa dell'hero (compare con il testo) */}
+    <svg class="hhero-beam" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="beamGrad" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#4f9cf7" stop-opacity="0" />
+          <stop offset="0.35" stop-color="#4f9cf7" stop-opacity="0.55" />
+          <stop offset="0.62" stop-color="#d8ecff" stop-opacity="1" />
+          <stop offset="0.85" stop-color="#4f9cf7" stop-opacity="0.5" />
+          <stop offset="1" stop-color="#4f9cf7" stop-opacity="0" />
+        </linearGradient>
+        <radialGradient id="beamHot" cx="0.5" cy="0.5" r="0.5">
+          <stop offset="0" stop-color="#bfe0ff" stop-opacity="0.55" />
+          <stop offset="0.4" stop-color="#4f9cf7" stop-opacity="0.22" />
+          <stop offset="1" stop-color="#4f9cf7" stop-opacity="0" />
+        </radialGradient>
+        <filter id="beamBlurL" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="22" /></filter>
+        <filter id="beamBlurS" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="4" /></filter>
+      </defs>
+      <ellipse class="hhero-beam-hot" cx="900" cy="690" rx="520" ry="150" fill="url(#beamHot)" />
+      <g class="hhero-beam-sway" fill="none" stroke="url(#beamGrad)" stroke-linecap="round">
+        <path d="M-80 790 C 360 900, 760 640, 1520 500" stroke-width="46" opacity="0.45" filter="url(#beamBlurL)" />
+        <path d="M-80 790 C 360 900, 760 640, 1520 500" stroke-width="7" opacity="0.8" filter="url(#beamBlurS)" />
+        <path d="M-80 790 C 360 900, 760 640, 1520 500" stroke-width="1.6" opacity="1" />
+        <path d="M-80 720 C 420 650, 860 860, 1520 700" stroke-width="30" opacity="0.28" filter="url(#beamBlurL)" />
+        <path d="M-80 720 C 420 650, 860 860, 1520 700" stroke-width="4" opacity="0.55" filter="url(#beamBlurS)" />
+        <path d="M-80 720 C 420 650, 860 860, 1520 700" stroke-width="1" opacity="0.75" />
+        <path d="M-80 820 C 480 860, 900 700, 1520 610" stroke-width="30" opacity="0.28" filter="url(#beamBlurL)" />
+        <path d="M-80 820 C 480 860, 900 700, 1520 610" stroke-width="4" opacity="0.55" filter="url(#beamBlurS)" />
+        <path d="M-80 820 C 480 860, 900 700, 1520 610" stroke-width="1" opacity="0.75" />
+        <path d="M-80 790 C 360 900, 760 640, 1520 500" class="hhero-beam-spark" stroke="#ffffff" stroke-width="2.2" style="--bd:0s" />
+        <path d="M-80 720 C 420 650, 860 860, 1520 700" class="hhero-beam-spark" stroke="#ffffff" stroke-width="2.2" style="--bd:2.3s" />
+        <path d="M-80 820 C 480 860, 900 700, 1520 610" class="hhero-beam-spark" stroke="#ffffff" stroke-width="2.2" style="--bd:4.6s" />
+      </g>
+    </svg>
+
     <div class="container hhero-grid">
       <h1 id="hhero-h" class="t-display hhero-title">{page.h1}</h1>
       <!-- Introduzione divisa in due paragrafi alla fine della prima frase (testo invariato, richiesta LU3G) -->
