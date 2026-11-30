@@ -472,3 +472,6 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 .hind-img::before { content: ''; position: absolute; inset: 0; z-index: 1; background: #5f9ff0; mix-blend-mode: multiply; opacity: 0.75; pointer-events: none; }
 /* il mosaico chiude la sezione Industrie: nessuna banda bianca sotto, la sezione successiva parte subito */
 .hind { padding-bottom: 0; }
+/* System Integration: bottone solo contorno (non bianco pieno) */
+.hsi .btn-on-dark { --btn-bg: transparent; --btn-fg: #fff; --btn-line: rgba(188, 216, 251, 0.6); }
+.hsi .btn-on-dark:hover { --btn-bg: rgba(188, 216, 251, 0.1); --btn-line: var(--blue-300); }
