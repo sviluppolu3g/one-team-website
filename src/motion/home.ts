@@ -16,9 +16,19 @@ export function initHome() {
     const measure = () => {
       const target = document.querySelector<HTMLElement>('.hdr-logo img');
       big.style.transform = 'translate(-50%, -50%)';
+      // Misure indipendenti dalla posizione di scroll (anche dopo un ricaricamento a metà pagina):
+      // a sezione agganciata il palco è in alto (top 0), il logo grande è al centro del palco,
+      // il logo dell'header è misurato rispetto all'header (che potrebbe essere nascosto in quel momento).
+      const stage = big.offsetParent as HTMLElement | null;
       const b = big.getBoundingClientRect(); const t = target?.getBoundingClientRect();
-      // off: all'inizio il logo è spostato a destra così che il globo (13,9% della larghezza) sia al centro dello schermo
-      if (t && b.width) fly = { dx: t.left + t.width / 2 - (b.left + b.width / 2), dy: t.top + t.height / 2 - (b.top + b.height / 2), k: t.height / b.height, off: b.width * (0.5 - 0.139) };
+      const hr = header?.getBoundingClientRect();
+      if (stage && t && b.width) {
+        const sr = stage.getBoundingClientRect();
+        const bx = sr.left + stage.offsetWidth / 2, by = stage.offsetHeight / 2;
+        const tx = t.left + t.width / 2, ty = t.top - (hr ? hr.top : 0) + t.height / 2;
+        // off: all'inizio il logo è spostato a destra così che il globo (13,9% della larghezza) sia al centro dello schermo
+        fly = { dx: tx - bx, dy: ty - by, k: t.height / b.height, off: b.width * (0.5 - 0.139) };
+      }
       if (header) header.dataset.holdUntil = String(heroSec.offsetTop + heroSec.offsetHeight - innerHeight);
     };
     let ticking = false;
