@@ -1,0 +1,94 @@
+{
+  "slug": "autodesk",
+  "url": "https://www.autodesk.com/",
+  "errors": [],
+  "cookie": "/decline/i",
+  "title": "Autodesk | 3D Design, Engineering &amp; Construction Software",
+  "tech": {
+    "gsap": false,
+    "gsapVersion": null,
+    "scrollTrigger": false,
+    "three": true,
+    "threeRev": "174",
+    "lenis": false,
+    "locomotive": false,
+    "react": true,
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "vue": false,
+    "lottie": false,
+    "rive": false,
+    "barba": false,
+    "swup": false,
+    "pixi": false,
+    "spline": false,
+    "canvases": 1,
+    "canvasSizes": [
+      {
+        "w": 1440,
+        "h": 600
+      }
+    ],
+    "videos": 16,
+    "svgs": 184,
+    "scriptHosts": [
+      "www.autodesk.com",
+      "prd-cfp.autodesk.com",
+      "cdn.speedcurve.com",
+      "app.upsellit.com",
+      "ase-cdn.autodesk.com",
+      "www.mczbf.com",
+      "js.audiohook.com",
+      "cfp-mfe-prd.autodesk.com",
+      "tms.wape.autodesk.com",
+      "js-cdn.dynatrace.com",
+      "swc.autodesk.com",
+      "viewmodels.autodesk.com",
+      "www.upsellit.com",
+      "a1.engage-x.io",
+      "s1.engage-x.io"
+    ],
+    "h1": {
+      "font": "ArtifaktElement",
+      "size": "19.928px",
+      "lh": "29.892px",
+      "weight": "400",
+      "ls": "0.39856px",
+      "text": "AUTODESK FUSION LAUNCH OFFER"
+    },
+    "h2": {
+      "font": "ArtifaktLegend",
+      "size": "67.952px",
+      "lh": "81.5424px",
+      "weight": "700",
+      "ls": "normal",
+      "text": "New Fusion plans: built to scale with you"
+    },
+    "p": {
+      "font": "ArtifaktElement",
+      "size": "16px",
+      "lh": "24px",
+      "weight": "400",
+      "ls": "normal",
+      "text": "Recent searches will appear here"
+    },
+    "nav": null,
+    "body": "ArtifaktElement, Arial, sans-serif",
+    "fonts": [
+      "ArtifaktLegend 800(u)",
+      "ArtifaktElement normal",
+      "ArtifaktElement 600",
+      "ArtifaktElement 700",
+      "ArtifaktElement normal(u)",
+      "ArtifaktElement 600(u)",
+      "ArtifaktElement 700(u)",
+      "ArtifaktLegend 700",
+      "ArtifaktLegend 700(u)",
+      "ArtifaktElement bold"
+    ],
+    "docHeight": 5198
+  }
+}

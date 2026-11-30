@@ -1,0 +1,106 @@
+// Home: scena della hero, indice servizi con anteprima, selettore esigenze (tab accessibili).
+export function initHome() {
+  const canvas = document.querySelector<HTMLCanvasElement>('[data-hero-scene]');
+  if (canvas) {
+    const start = async () => {
+      await document.fonts?.load('500 11px "Mona Sans Mono"').catch(() => {});
+      (await import('./scenes/hero')).default(canvas);
+      canvas.classList.add('is-live');
+    };
+    // dopo il primo paint: il testo della hero (LCP) non aspetta la scena
+    const later = () => ('requestIdleCallback' in window ? (window as any).requestIdleCallback(start, { timeout: 1200 }) : setTimeout(start, 300));
+    document.readyState === 'complete' ? later() : addEventListener('load', later, { once: true });
+  }
+
+  // Indice servizi: hover/focus su una macroarea mostra la sua motion graphic
+  document.querySelectorAll<HTMLElement>('[data-services-index]').forEach((box) => {
+    const items = [...box.querySelectorAll<HTMLElement>('[data-idx]')];
+    const panels = [...box.querySelectorAll<HTMLElement>('[data-panel-idx]')];
+    const show = (i: number) => {
+      items.forEach((it, k) => it.classList.toggle('is-active', k === i));
+      panels.forEach((p, k) => { const was = !p.hidden; p.hidden = k !== i; if (k === i && !was) { p.classList.remove('enter'); void p.offsetWidth; p.classList.add('enter'); } });
+      import('./area-graphics').then((m) => m.mountAreaGraphics());
+    };
+    items.forEach((it, i) => { it.addEventListener('pointerenter', () => show(i)); it.querySelector('a')?.addEventListener('focus', () => show(i)); });
+    show(0);
+  });
+
+}
+
+// CTA finale: le linee si tracciano quando la sezione entra in viewport
+const cta = document.querySelector<HTMLElement>('.hcta');
+if (cta) new IntersectionObserver(([e], o) => { if (e.isIntersecting) { cta.classList.add('is-in'); o.disconnect(); } }, { threshold: 0.3 }).observe(cta);
+
+// Sezione "Trasformiamo…": la linea blu parte dal titolo e si allunga seguendo lo scroll (lo scroll resta nativo).
+// Con prefers-reduced-motion la linea è mostrata intera (--p non impostato = 1).
+const lineSec = document.querySelector<HTMLElement>('[data-scroll-line]');
+if (lineSec && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const grid = lineSec.querySelector<HTMLElement>('.hvalue-grid')!;
+  let ticking = false;
+  const update = () => {
+    ticking = false;
+    const r = grid.getBoundingClientRect(); const vh = innerHeight;
+    // 0 quando il titolo entra nella metà bassa dello schermo, 1 quando la fine del testo arriva a ~60% dell'altezza
+    const p = Math.min(1, Math.max(0, (vh * 0.75 - r.top) / Math.max(1, r.height - vh * 0.15 + vh * 0.0)));
+    grid.style.setProperty('--p', p.toFixed(4));
+  };
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  addEventListener('resize', update); update();
+}
+
+// Banda servizi: pausa affidabile su puntatore e focus (oltre a :hover), e sospensione fuori dal viewport
+const marquee = document.querySelector<HTMLElement>('[data-marquee]');
+if (marquee) {
+  const pause = (v: boolean) => marquee.classList.toggle('is-paused', v);
+  marquee.addEventListener('pointerenter', () => pause(true));
+  marquee.addEventListener('pointerleave', () => pause(false));
+  marquee.addEventListener('focusin', () => pause(true));
+  marquee.addEventListener('focusout', () => pause(false));
+  new IntersectionObserver(([e]) => marquee.classList.toggle('is-offscreen', !e.isIntersecting)).observe(marquee);
+}
+
+// Carosello delle esigenze: frecce, trascinamento col mouse, swipe nativo, tastiera (frecce sulla traccia)
+const car = document.querySelector<HTMLElement>('[data-carousel]');
+if (car) {
+  const track = car.querySelector<HTMLElement>('[data-car-track]')!;
+  const prev = car.querySelector<HTMLButtonElement>('[data-car-prev]')!;
+  const next = car.querySelector<HTMLButtonElement>('[data-car-next]')!;
+  const count = car.querySelector<HTMLElement>('[data-car-count]')!;
+  const cards = [...track.children] as HTMLElement[];
+  const step = () => cards[0].getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || '0');
+  const update = () => {
+    const i = Math.round(track.scrollLeft / step());
+    count.textContent = `${Math.min(i + 1, cards.length)} / ${cards.length}`;
+    prev.disabled = track.scrollLeft <= 2;
+    next.disabled = track.scrollLeft >= track.scrollWidth - track.clientWidth - 2;
+  };
+  prev.addEventListener('click', () => track.scrollBy({ left: -step(), behavior: 'smooth' }));
+  next.addEventListener('click', () => track.scrollBy({ left: step(), behavior: 'smooth' }));
+  track.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+  track.addEventListener('keydown', (e) => {
+    if (e.target !== track) return;
+    if (e.key === 'ArrowRight') { e.preventDefault(); next.click(); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); prev.click(); }
+  });
+  // trascinamento col mouse (su touch lo swipe è nativo)
+  let down = false, startX = 0, startLeft = 0, moved = false;
+  track.addEventListener('pointerdown', (e) => { if (e.pointerType !== 'mouse' || e.button !== 0) return; down = true; moved = false; startX = e.clientX; startLeft = track.scrollLeft; });
+  addEventListener('pointermove', (e) => { if (!down) return; const dx = e.clientX - startX; if (Math.abs(dx) > 4) { moved = true; track.classList.add('is-dragging'); } track.scrollLeft = startLeft - dx; });
+  addEventListener('pointerup', () => { if (!down) return; down = false; if (moved) { track.classList.remove('is-dragging'); const i = Math.round(track.scrollLeft / step()); track.scrollTo({ left: i * step(), behavior: 'smooth' }); } });
+  track.addEventListener('click', (e) => { if (moved) { e.preventDefault(); moved = false; } }, true);
+  addEventListener('resize', update); update();
+}
+
+// Sfondo della sezione ricerca: caricato solo quando entra in viewport (desktop)
+const resBg = document.querySelector<HTMLCanvasElement>('[data-research-bg]');
+if (resBg && matchMedia('(min-width: 961px)').matches) {
+  const io = new IntersectionObserver(async ([e]) => {
+    if (!e.isIntersecting) return; io.disconnect();
+    (await import('./scenes/research')).default(resBg); resBg.classList.add('is-live');
+  }, { rootMargin: '200px' });
+  io.observe(resBg);
+}
+
+// Loghi partner: pausa fuori dal viewport (oltre a :hover nel CSS)
+const logoMarquee = document.querySelector<HTMLElement>('[data-logo-marquee]');
+if (logoMarquee) new IntersectionObserver(([e]) => logoMarquee.classList.toggle('is-offscreen', !e.isIntersecting)).observe(logoMarquee);

@@ -1,0 +1,39 @@
+---
+// Archivio articoli (contenuti reali dai blog One Team). Filtri per argomento con stato vuoto.
+import Icon from './Icon.astro';
+import Img from './Img.astro';
+interface Props { items: any[]; filters?: boolean; limit?: number }
+const { items, filters = false, limit } = Astro.props;
+const list = [...items].sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '')).slice(0, limit ?? items.length);
+const topics = [...new Set(list.map((n) => n.category).filter(Boolean))];
+const fmt = (d: string) => d ? new Date(d).toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+const uid = 'art-' + Math.random().toString(36).slice(2, 7);
+---
+<div class="articles" data-filter-root={uid}>
+  {filters && topics.length > 1 && (
+    <div class="filters" role="group" aria-label="Filtra per argomento">
+      <button type="button" class="chip" aria-pressed="true" data-filter="*">Tutti</button>
+      {topics.map((t) => (<button type="button" class="chip" aria-pressed="false" data-filter={t}>{t}</button>))}
+    </div>
+  )}
+  {list.length ? (
+    <ul class="article-list" role="list" data-reveal="stagger">
+      {list.map((n) => (
+        <li class="article" data-topic={n.category}>
+          <a href={n.url} target="_blank" rel="noopener" class="article-link">
+            {n.image && <Img src={n.image} alt="" width={480} height={300} class="article-img" />}
+            <span class="article-meta"><span class="article-topic">{n.category}</span>{n.date && <time datetime={n.date}>{fmt(n.date)}</time>}</span>
+            <span class="article-title">{n.title}</span>
+            {n.excerpt && <span class="article-excerpt">{n.excerpt}</span>}
+            <span class="article-source">{n.source}<Icon name="external" size={14} /></span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  ) : (<p class="empty">Al momento non sono presenti articoli su questo tema.</p>)}
+  <p class="empty" data-empty hidden>Nessun articolo per l’argomento selezionato.</p>
+</div>
+<script>
+  import { initFilters } from '../motion/filters';
+  initFilters();
+</script>

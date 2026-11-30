@@ -1,0 +1,1839 @@
+{
+ "_meta": {
+  "generated": "2026-11-27",
+  "note": "Solo contenuti reali raccolti da oneteam.it (eventi: sitemap mec-events + pagine evento + API pubblica WP; case study: pagine /storie-successo/*) e dai blog ufficiali One Team collegati dal sito (letitbim.it, gis.oneteam.it, making.oneteam.it) per le news. Estratti copiati testualmente. Date: vedi dateNote/dateSource.",
+  "sources": [
+   "https://www.oneteam.it/eventi-webinar/",
+   "https://www.oneteam.it/storie-successo/",
+   "https://www.oneteam.it/lavora-con-noi/",
+   "https://www.letitbim.it/",
+   "https://gis.oneteam.it/",
+   "https://making.oneteam.it/"
+  ]
+ },
+ "news": [
+  {
+   "title": "Cavidotto elettrico in Autodesk Civil 3D: il nuovo componente parametrico CKITA",
+   "date": "2026-11-16",
+   "category": "BIM",
+   "tags": [
+    "BIM"
+   ],
+   "excerpt": "La progettazione di infrastrutture elettriche lineari richiede strumenti BIM e CAD in grado di automatizzare la modellazione delle opere interrate, riducendo i tempi di progettazione e garantendo uniformità degli elaborati. Per rispondere a questa esigenza, Autodesk Civil 3D può contare su un componente personalizzato (Subassembly) denominato Cavidotto Elettrico, integrabile nei propri modellatori. Il componente consente la generazione automatica della sezione …",
+   "url": "https://www.letitbim.it/2026/11/16/cavidotto-elettrico-civil-3d/",
+   "source": "Let it BIM (blog BIM One Team)",
+   "image": "/assets/editorial/2026-11-16-cavidotto-elettrico-in-autodesk-civil-3d-il-nuovo-componente-parametri.jpg",
+   "imageKey": "editorial.cavidotto-elettrico-in-autodesk-civil"
+  },
+  {
+   "title": "Il digitale e la trasformazione dei processi",
+   "date": "2026-11-05",
+   "category": "BIM",
+   "tags": [
+    "BIM"
+   ],
+   "excerpt": "Vi portiamo nell’intervista al nostro CEO Riccardo Perego, realizzata da Alessandro Gallo e pubblicata sulla testata Rapporto Costruzioni. Dal BIM alla gestione integrata dei dati, fino al Digital Twin e all’intelligenza artificiale. Riccardo Perego, CEO di One Team, analizza la rivoluzione delle ultime tecnologie applicate a progettazione e costruzione degli edifici. Digitalizzazione, BIM, interoperabilità dei dati, Digital Twin e intelligenza …",
+   "url": "https://www.letitbim.it/2026/11/05/digitale-trasformazione_dei_processi/",
+   "source": "Let it BIM (blog BIM One Team)",
+   "image": "/assets/editorial/2026-11-05-il-digitale-e-la-trasformazione-dei-processi.jpg",
+   "imageKey": "editorial.il-digitale-e-la-trasformazione"
+  },
+  {
+   "title": "BIM per la progettazione stradale: la formazione di One Team al Politecnico di Milano",
+   "date": "2026-10-19",
+   "category": "BIM",
+   "tags": [
+    "BIM",
+    "Eventi",
+    "One Team"
+   ],
+   "excerpt": "Si rinnova la collaborazione tra One Team e il Politecnico di Milano per avvicinare i futuri ingegneri civili al BIM applicato alla progettazione delle infrastrutture stradali. Nell’anno accademico appena concluso abbiamo proseguito e ampliato la nostra collaborazione con il Politecnico di Milano, che negli scorsi anni ci aveva già visto protagonisti con seminari sul tema del BIM. La collaborazione con …",
+   "url": "https://www.letitbim.it/2026/10/19/bim-per-la-progettazione-stradale-one-team-e-polimi/",
+   "source": "Let it BIM (blog BIM One Team)",
+   "image": "/assets/editorial/2026-10-19-bim-per-la-progettazione-stradale-la-formazione-di-one-team-al-politec.jpg",
+   "imageKey": "editorial.bim-per-la-progettazione-stradale"
+  },
+  {
+   "title": "One Team BIM Conference Milano 2026, dalla progettazione al cantiere",
+   "date": "2026-10-02",
+   "category": "BIM",
+   "tags": [
+    "BIM",
+    "Eventi",
+    "One Team"
+   ],
+   "excerpt": "Mercoledì 28 ottobre, dalle 9:00, Assimpredil Ance ospiterà la 14ª edizione della storica One Team BIM Conference Milano, l’appuntamento annuale dedicato all’evoluzione del BIM e alle sue applicazioni concrete nel settore delle costruzioni, con 3 CFP per architetti. Quest’anno il confronto si arricchisce con il contributo diretto di alcune imprese di costruzioni associate, che porteranno all’attenzione esperienze, esigenze e problematiche …",
+   "url": "https://www.letitbim.it/2026/10/02/one-team-bim-conference-milano-2026-dalla-progettazione-al-cantiere/",
+   "source": "Let it BIM (blog BIM One Team)",
+   "image": "/assets/editorial/2026-10-02-one-team-bim-conference-milano-2026-dalla-progettazione-al-cantiere.jpg",
+   "imageKey": "editorial.one-team-bim-conference-milano"
+  },
+  {
+   "title": "Il One Team User Meeting torna con la 20ª edizione",
+   "date": "2026-09-07",
+   "category": "BIM",
+   "tags": [
+    "BIM",
+    "Eventi",
+    "One Team"
+   ],
+   "excerpt": "Giovedì 24 settembre, dalle 9:00 alle 16:30, l’Enterprise Hotel di Milano ospiterà la 20ª edizione del One Team User Meeting, l’evento annuale firmato One Team dedicato ai professionisti dei settori AEC e Manufacturing. Attraverso casi d’uso e approfondimenti concreti, l’evento offrirà una panoramica sulle tecnologie e i software che stanno guidando la trasformazione digitale, con 5 CFP per architetti. Vent’anni …",
+   "url": "https://www.letitbim.it/2026/09/07/il-one-team-user-meeting-torna-con-la-20a-edizione/",
+   "source": "Let it BIM (blog BIM One Team)",
+   "image": "/assets/editorial/2026-09-07-il-one-team-user-meeting-torna-con-la-20-edizione.jpg",
+   "imageKey": "editorial.il-one-team-user-meeting"
+  },
+  {
+   "title": "Dal Modello BIM al Digital Twin Idrico: la strategia digitale integrata di CAP e One Team",
+   "date": "2026-08-31",
+   "category": "BIM",
+   "tags": [
+    "BIM"
+   ],
+   "excerpt": "Superare la frammentazione dei dati nel ciclo idrico La gestione delle infrastrutture idriche è oggi chiamata a rispondere a sfide sempre più complesse, legate alla necessità di migliorare l’efficienza operativa delle reti. Uno dei principali ostacoli è rappresentato dalla frammentazione delle informazioni tra le diverse fasi del ciclo di vita delle opere, dalla progettazione alla gestione e manutenzione. Per affrontare …",
+   "url": "https://www.letitbim.it/2026/08/31/digital-twin-idrico/",
+   "source": "Let it BIM (blog BIM One Team)",
+   "image": "/assets/editorial/2026-08-31-dal-modello-bim-al-digital-twin-idrico-la-strategia-digitale-integrata.jpg",
+   "imageKey": "editorial.dal-modello-bim-al-digital"
+  },
+  {
+   "title": "Il Metodo One Team nel progetto per Ingegnerie Toscane",
+   "date": "2026-06-26",
+   "category": "BIM",
+   "tags": [
+    "BIM",
+    "One Team"
+   ],
+   "excerpt": "Ingegnerie Toscane Srl è una società di ingegneria partecipata dai principali gestori del servizio idrico integrato della Toscana. Nata per accorpare le competenze tecniche e ottimizzare gli investimenti sul territorio, si occupa di progettazione, direzione lavori e consulenza specialistica per infrastrutture idriche, reti di distribuzione e impianti di potabilizzazione e depurazione. La società ha avviato il proprio percorso di trasformazione …",
+   "url": "https://www.letitbim.it/2026/06/26/il-metodo-one-team-nel-progetto-per-ingegnerie-toscane/",
+   "source": "Let it BIM (blog BIM One Team)",
+   "image": "/assets/editorial/2026-06-26-il-metodo-one-team-nel-progetto-per-ingegnerie-toscane.jpg",
+   "imageKey": "editorial.il-metodo-one-team-nel"
+  },
+  {
+   "title": "Civil 3D 2026.2: nuove funzioni per la progettazione idraulica",
+   "date": "2026-05-25",
+   "category": "BIM",
+   "tags": [
+    "BIM",
+    "BIM Infrastrutture",
+    "One Team",
+    "Progettazione Infrastrutturale"
+   ],
+   "excerpt": "All’inizio del 2026, Autodesk ha rilasciato una nuova versione di Civil 3D, uno dei software più utilizzati per la progettazione infrastrutturale, sia in ambito stradale che idraulico. Con la release 2026.2 sono stati introdotti nuovi comandi nella ribbon “Inizio”, ampliando le possibilità di modellazione degli elementi collegabili alle reti idrauliche a gravità. I nuovi oggetti disponibili sono: bacino, accumulo sotterraneo …",
+   "url": "https://www.letitbim.it/2026/05/25/civil-3d-2026-2-nuove-funzioni-nuove-funzioni-per-la-progettazione-idraulica/",
+   "source": "Let it BIM (blog BIM One Team)",
+   "image": "/assets/editorial/2026-05-25-civil-3d-2026-2-nuove-funzioni-per-la-progettazione-idraulica.jpg",
+   "imageKey": "editorial.civil-3d-2026-2-nuove"
+  },
+  {
+   "title": "Dati, controllo e collaborazione: il ruolo dell’ACDat nelle commesse",
+   "date": "2026-05-15",
+   "category": "BIM",
+   "tags": [
+    "BIM",
+    "One Team"
+   ],
+   "excerpt": "Nei processi BIM, la gestione delle informazioni è diventata un elemento centrale tanto quanto la progettazione stessa. La crescente quantità di dati, documenti, modelli e revisioni coinvolti in una commessa rende infatti necessario un sistema capace di organizzare i flussi informativi in modo strutturato, controllato e condiviso. In questo contesto, l’ACDat – Ambiente di Condivisione dei Dati – rappresenta l’infrastruttura …",
+   "url": "https://www.letitbim.it/2026/05/15/dati-controllo-e-collaborazione-il-ruolo-dellacdat-nelle-commesse/",
+   "source": "Let it BIM (blog BIM One Team)",
+   "image": "/assets/editorial/2026-05-15-dati-controllo-e-collaborazione-il-ruolo-dell-acdat-nelle-commesse.jpg",
+   "imageKey": "editorial.dati-controllo-e-collaborazione-il"
+  },
+  {
+   "title": "Calcolo delle pavimentazioni in Civil 3D: upgrade per la progettazione stradale",
+   "date": "2026-04-28",
+   "category": "BIM",
+   "tags": [
+    "BIM",
+    "BIM Infrastrutture",
+    "One Team"
+   ],
+   "excerpt": "All’interno della suite AEC di Autodesk, Civil 3D è l’applicativo che permette agli ingegneri civili di affrontare sfide complesse di progettazione infrastrutturale in un ambiente basato su modelli tridimensionali. Si tratta di un prodotto pensato, tra le molteplici attività, per gestire dati di rilievo, elaborare modellatori di strade dinamici e flessibili, progettare intersezioni a raso e a livelli sfalsati e …",
+   "url": "https://www.letitbim.it/2026/04/28/calcolo-delle-pavimentazioni-in-civil-3d-upgrade-per-la-progettazione-stradale/",
+   "source": "Let it BIM (blog BIM One Team)",
+   "image": "/assets/editorial/2026-04-28-calcolo-delle-pavimentazioni-in-civil-3d-upgrade-per-la-progettazione.jpg",
+   "imageKey": "editorial.calcolo-delle-pavimentazioni-in-civil"
+  },
+  {
+   "title": "Export per SINFI: One Team è già pronta per le nuove specifiche 4.0",
+   "date": "2026-11-23",
+   "category": "GIS",
+   "tags": [
+    "SINFI",
+    "Utility Network"
+   ],
+   "excerpt": "Con la determinazione n. 129/2026, AgID ha adottato la nuova versione 4.0 delle specifiche di contenuto per i database delle reti di sottoservizi e per il SINFI. Il Sistema Informativo Nazionale Federato delle Infrastrutture costituisce il catasto di tutte le infrastrutture fisiche presenti nel soprasuolo e sottosuolo del territorio nazionale. Confluiscono nel SINFI tutte le…",
+   "url": "https://gis.oneteam.it/index.php/2026/11/23/export-per-sinfi-one-team-e-gia-pronta-per-le-nuove-specifiche-4-0/",
+   "source": "Blog GIS One Team",
+   "image": "/assets/editorial/2026-11-23-export-per-sinfi-one-team-e-gia-pronta-per-le-nuove-specifiche-4-0.jpg",
+   "imageKey": "editorial.export-per-sinfi-one-team"
+  },
+  {
+   "title": "La digitalizzazione al servizio del territorio: il Consorzio di Bonifica Est Ticino Villoresi con One Team",
+   "date": "2026-11-11",
+   "category": "GIS",
+   "tags": [
+    "Case History",
+    "Geomaster"
+   ],
+   "excerpt": "Il Consorzio di Bonifica Est Ticino Villoresi, tra i maggiori del Paese, è un ente pubblico economico a carattere associativo inserito nel sistema di Regione Lombardia. Per gestire una complessità territoriale di tale portata, la digitalizzazione non rappresenta solo un’opzione, ma una leva strategica. Per una gestione cartografica efficiente il Consorzio ha adottato la suite…",
+   "url": "https://gis.oneteam.it/index.php/2026/11/11/la-digitalizzazione-al-servizio-del-territorio-il-consorzio-di-bonifica-est-ticino-villoresi-con-one-team/",
+   "source": "Blog GIS One Team",
+   "image": "/assets/editorial/2026-11-11-la-digitalizzazione-al-servizio-del-territorio-il-consorzio-di-bonific.jpg",
+   "imageKey": "editorial.la-digitalizzazione-al-servizio-del"
+  },
+  {
+   "title": "I Video del One Team User Meeting 2026!",
+   "date": "2026-10-26",
+   "category": "GIS",
+   "tags": [
+    "AI",
+    "Banche Dati GIS",
+    "BIM-GIS",
+    "Dashboard",
+    "Eventi e Appuntamenti",
+    "Utility Network"
+   ],
+   "excerpt": "Il One Team User Meeting 2026 è stato un appuntamento ricco di spunti su diversi fronti. Si è tenuto all’Enterprise Hotel di Milano il 24 settembre e, dopo una plenaria dedicata alle principali novità e prospettive del mondo AEC, la platea si è potuta suddividere in diversi workshop tematici. In ambito GIS si sono tenuti…",
+   "url": "https://gis.oneteam.it/index.php/2026/10/26/i-video-del-one-team-user-meeting-2026/",
+   "source": "Blog GIS One Team",
+   "image": "/assets/editorial/2026-10-26-i-video-del-one-team-user-meeting-2026.jpg",
+   "imageKey": "editorial.i-video-del-one-team"
+  },
+  {
+   "title": "Formazione GIS per aziende e professionisti con One Team",
+   "date": "2026-10-05",
+   "category": "GIS",
+   "tags": [
+    "Arcade",
+    "ArcGIS Enterprise",
+    "ArcGIS Online",
+    "ArcGIS Pro",
+    "BIM-GIS",
+    "Corsi e Formazione",
+    "Dati GIS",
+    "GeoAI",
+    "GIS",
+    "Notizie e Novità",
+    "Python",
+    "Utility Network"
+   ],
+   "excerpt": "Le piattaforme GIS sono oggi al centro di numerosi processi di digitalizzazione: dalla gestione del territorio alla pianificazione delle infrastrutture, fino all’integrazione tra dati geografici, BIM e intelligenza artificiale. Per sfruttare pienamente il potenziale della piattaforma ArcGIS e delle tecnologie geospaziali, tuttavia, non bastano gli strumenti: servono formazione, metodo e affiancamento da parte di professionisti…",
+   "url": "https://gis.oneteam.it/index.php/2026/10/05/formazione-gis-professionale-con-one-team/",
+   "source": "Blog GIS One Team",
+   "image": "/assets/editorial/2026-10-05-formazione-gis-per-aziende-e-professionisti-con-one-team.png",
+   "imageKey": "editorial.formazione-gis-per-aziende-e"
+  },
+  {
+   "title": "ArcGIS Pro AI Assistant (Beta): Guida e Funzionamento",
+   "date": "2026-09-23",
+   "category": "GIS",
+   "tags": [
+    "AI",
+    "ArcGIS Pro",
+    "Intelligenza Artificiale",
+    "Notizie e Novità"
+   ],
+   "excerpt": "L’ArcGIS Pro Assistant integrato nella versione 3.7 è un agente geospaziale conversazionale che traduce le richieste in linguaggio naturale in comandi cartografici, script di automazione e interrogazioni su database, lavorando a stretto contatto con il progetto cartografico aperto. Download e Installazione A partire da ArcGIS Pro 3.7, la fase Beta è aperta a qualsiasi utente…",
+   "url": "https://gis.oneteam.it/index.php/2026/09/23/arcgis-pro-ai-assistant-beta-guida-e-funzionamento/",
+   "source": "Blog GIS One Team",
+   "image": "/assets/editorial/2026-09-23-arcgis-pro-ai-assistant-beta-guida-e-funzionamento.png",
+   "imageKey": "editorial.arcgis-pro-ai-assistant-beta"
+  },
+  {
+   "title": "Consigli per un porting efficace a Utility Network",
+   "date": "2026-09-09",
+   "category": "GIS",
+   "tags": [
+    "Eventi e Appuntamenti",
+    "GeoAI",
+    "Intelligenza Artificiale",
+    "Utility Network"
+   ],
+   "excerpt": "Vuoi capire come migliorare il porting ad Utility Network o approfondire gli strumenti AI di Esri? Per migrare un database a Utility Network ci sono diverse modalità, ma tutte passano da un elemento fondamentale: il mapping delle informazioni. Il mapping deve essere ben strutturato e completo in modo da non perdere informazioni e sfruttare a…",
+   "url": "https://gis.oneteam.it/index.php/2026/09/09/consigli-per-un-porting-efficace-a-utility-network/",
+   "source": "Blog GIS One Team",
+   "image": "/assets/editorial/2026-09-09-consigli-per-un-porting-efficace-a-utility-network.png",
+   "imageKey": "editorial.consigli-per-un-porting-efficace"
+  },
+  {
+   "title": "Come creare una dashboard BIM-GIS integrando dati GIS open",
+   "date": "2026-09-07",
+   "category": "GIS",
+   "tags": [
+    "Banche Dati GIS",
+    "BIM-GIS",
+    "Dashboard",
+    "Eventi e Appuntamenti"
+   ],
+   "excerpt": "Vuoi vedere come creare una dashboard BIM-GIS per tracciare l’avanzamento di un modello BIM o come integrare dati GIS open? Come ormai sappiamo, la pubblicazione consente di visualizzare e interrogare i modelli BIM in ambiente cartografico web e di intersecarli con numerose informazioni già disponibili o scaricate da banche dati open, come i dati catastali o…",
+   "url": "https://gis.oneteam.it/index.php/2026/09/07/come-creare-una-dashboard-bim-gis-integrando-dati-gis-open/",
+   "source": "Blog GIS One Team",
+   "image": "/assets/editorial/2026-09-07-come-creare-una-dashboard-bim-gis-integrando-dati-gis-open.png",
+   "imageKey": "editorial.come-creare-una-dashboard-bim"
+  },
+  {
+   "title": "One Team x WOWnature",
+   "date": "2026-08-31",
+   "category": "GIS",
+   "tags": [
+    "Notizie e Novità",
+    "Sostenibilità"
+   ],
+   "excerpt": "La nuova iniziativa di One Team per l’ambiente e il territorio Quest’anno One Team ha deciso di sostenere il progetto WOWnature. Il nostro contributo prevede la piantumazione di 150 nuovi alberi nel Parco Lombardo della Valle del Ticino. WOWnature è un’iniziativa di Etifor, Società Benefit spin-off dell’Università di Padova, che con il programma “Cresci un…",
+   "url": "https://gis.oneteam.it/index.php/2026/08/31/one-team-x-wownature/",
+   "source": "Blog GIS One Team",
+   "image": "/assets/editorial/2026-08-31-one-team-x-wownature.png",
+   "imageKey": "editorial.one-team-x-wownature"
+  },
+  {
+   "title": "Scopriamo insieme le novità di ArcGIS Pro 3.7",
+   "date": "2026-07-22",
+   "category": "GIS",
+   "tags": [
+    "ArcGIS Pro",
+    "BIM-GIS",
+    "Notizie e Novità",
+    "Utility Network"
+   ],
+   "excerpt": "Recentemente è uscita la versione 3.7 di ArcGIS Pro. Come al solito abbiamo analizzato le novità presenti e nel seguente articolo vi presentiamo quelle che per noi sono le più interessanti! Mappa più veloci con Analyze Map Quando una mappa diventa lenta, individuare la causa del problema può richiedere molto tempo. Il nuovo strumento Analyze…",
+   "url": "https://gis.oneteam.it/index.php/2026/07/22/scopriamo-insieme-le-novita-di-arcgis-pro-3-7/",
+   "source": "Blog GIS One Team",
+   "image": "/assets/editorial/2026-07-22-scopriamo-insieme-le-novita-di-arcgis-pro-3-7.jpg",
+   "imageKey": "editorial.scopriamo-insieme-le-novita-di"
+  },
+  {
+   "title": "Disponibile on-demand il corso sulla GeoAI in Esri!",
+   "date": "2026-07-14",
+   "category": "GIS",
+   "tags": [
+    "AI",
+    "ArcGIS Online",
+    "ArcGIS Pro",
+    "Corsi e Formazione",
+    "GeoAI"
+   ],
+   "excerpt": "Ne abbiamo parlato tempo fa in un articolo dedicato e anche dopo essere stati alla Conferenza Esri: la GeoAI si sta espandendo in tutta la suite Esri e comprende ormai moltissimi strumenti molto diversi tra di loro e con diversi scopi. Abbiamo quindi ampliato la nostra offerta formativa con un corso di Introduzione alla GeoAI…",
+   "url": "https://gis.oneteam.it/index.php/2026/07/14/disponibile-on-demand-il-corso-sulla-geoai-in-esri/",
+   "source": "Blog GIS One Team",
+   "image": "/assets/editorial/2026-07-14-disponibile-on-demand-il-corso-sulla-geoai-in-esri.jpg",
+   "imageKey": "editorial.disponibile-on-demand-il-corso"
+  },
+  {
+   "title": "Generative Design: il tuo nuovo collega virtuale",
+   "date": "2025-12-12",
+   "category": "Manufacturing",
+   "tags": [
+    "making"
+   ],
+   "excerpt": "Oggi affrontiamo il tema del Generative Design: una tecnologia che sta ridefinendo profondamente il ruolo del progettista, trasformandolo da “esecutore del disegno” a “definitore del problema”. Diciamocelo chiaramente: di fronte…",
+   "url": "https://making.oneteam.it/2025/12/12/generative-design-il-tuo-nuovo-collega-virtuale/",
+   "source": "Making (blog Manufacturing One Team)",
+   "image": "/assets/editorial/2025-12-12-generative-design-il-tuo-nuovo-collega-virtuale.png",
+   "imageKey": "editorial.generative-design-il-tuo-nuovo"
+  },
+  {
+   "title": "FeatureCAM e PowerMill: quale sistema scegliere?",
+   "date": "2025-11-28",
+   "category": "Manufacturing",
+   "tags": [
+    "making"
+   ],
+   "excerpt": "Nel panorama della programmazione CNC, Autodesk propone due soluzioni CAM di riferimento: Autodesk FeatureCAM e Autodesk PowerMill. Sebbene i due software appartengano alla medesima famiglia, seguono logiche e obiettivi differenti:…",
+   "url": "https://making.oneteam.it/2025/11/28/autodesk-featurecam-e-powermill-quale-sistema-scegliere/",
+   "source": "Making (blog Manufacturing One Team)",
+   "image": "/assets/editorial/2025-11-28-featurecam-e-powermill-quale-sistema-scegliere.png",
+   "imageKey": "editorial.featurecam-e-powermill-quale-sistema"
+  },
+  {
+   "title": "Fresatura e tornitura: le basi della produzione moderna",
+   "date": "2025-11-14",
+   "category": "Manufacturing",
+   "tags": [
+    "making"
+   ],
+   "excerpt": "Nel mondo della meccanica di precisione, la fresatura e la tornitura rappresentano due pilastri fondamentali. Entrambe si basano sull’asportazione di materiale, ma con principi diversi: Oggi, questi processi sono gestiti…",
+   "url": "https://making.oneteam.it/2025/11/14/fresatura-e-tornitura-le-basi-della-produzione-moderna/",
+   "source": "Making (blog Manufacturing One Team)",
+   "image": "/assets/editorial/2025-11-14-fresatura-e-tornitura-le-basi-della-produzione-moderna.png",
+   "imageKey": "editorial.fresatura-e-tornitura-le-basi"
+  },
+  {
+   "title": "PDM e PLM: quale sistema di gestione dati scegliere?",
+   "date": "2025-10-17",
+   "category": "Manufacturing",
+   "tags": [
+    "making"
+   ],
+   "excerpt": "Il Product Lifecycle Management è definito come un sistema in grado di estendere la gestione dei dati oltre il reparto tecnico, consentendo l’orchestrazione dell’intero ciclo di vita del prodotto. Il…",
+   "url": "https://making.oneteam.it/2025/10/17/pdm-e-plm-quale-sistema-di-gestione-dati-scegliere/",
+   "source": "Making (blog Manufacturing One Team)",
+   "image": "/assets/editorial/2025-10-17-pdm-e-plm-quale-sistema-di-gestione-dati-scegliere.png",
+   "imageKey": "editorial.pdm-e-plm-quale-sistema"
+  },
+  {
+   "title": "Il CAM nella produzione: dall’industria all’artigianato",
+   "date": "2025-09-12",
+   "category": "Manufacturing",
+   "tags": [
+    "making"
+   ],
+   "excerpt": "Il CAM (Computer-aided manufacturing) è una tecnologia centrale nella transizione digitale dell’industria, in cui il processo produttivo viene automatizzato attraverso software avanzati che generano istruzioni specifiche per macchine utensili a…",
+   "url": "https://making.oneteam.it/2025/09/12/il-cam-nella-produzione-dallindustria-allartigianato/",
+   "source": "Making (blog Manufacturing One Team)",
+   "image": "/assets/editorial/2025-09-12-il-cam-nella-produzione-dall-industria-all-artigianato.png",
+   "imageKey": "editorial.il-cam-nella-produzione-dall"
+  },
+  {
+   "title": "AutoCAD 2026: cosa c’è di nuovo?",
+   "date": "2025-07-25",
+   "category": "Manufacturing",
+   "tags": [
+    "making"
+   ],
+   "excerpt": "AutoCAD 2026 introduce una nuova generazione di funzionalità pensate per rendere la progettazione più fluida, veloce ed intuitiva. Vediamo insieme le principali novità in questo articolo. Quali aspetti vengono ottimizzati…",
+   "url": "https://making.oneteam.it/2025/07/25/autocad-2026-cosa-ce-di-nuovo/",
+   "source": "Making (blog Manufacturing One Team)",
+   "image": "/assets/editorial/2025-07-25-autocad-2026-cosa-c-e-di-nuovo.png",
+   "imageKey": "editorial.autocad-2026-cosa-c-e"
+  },
+  {
+   "title": "Autodesk Fusion: il cloud che cambia il manifatturiero",
+   "date": "2025-07-11",
+   "category": "Manufacturing",
+   "tags": [
+    "making",
+    "produzione"
+   ],
+   "excerpt": "Nel settore manifatturiero, le aziende sono costantemente alla ricerca di soluzioni che gli permettano di progettare, simulare e produrre in modo rapido e integrato, così da rimanere competitive nel settore….",
+   "url": "https://making.oneteam.it/2025/07/11/autodesk-fusion-il-cloud-che-cambia-il-manifatturiero/",
+   "source": "Making (blog Manufacturing One Team)",
+   "image": "/assets/editorial/2025-07-11-autodesk-fusion-il-cloud-che-cambia-il-manifatturiero.png",
+   "imageKey": "editorial.autodesk-fusion-il-cloud-che"
+  },
+  {
+   "title": "Autodesk Vault 2026, tutte le novità della nuova release",
+   "date": "2025-07-03",
+   "category": "Manufacturing",
+   "tags": [
+    "making"
+   ],
+   "excerpt": "La nuova release Autodesk Vault 2026 si presenta ricca di novità concrete, pensate per rispondere alle esigenze di chi lavora quotidianamente con dati tecnici e documentazione di progetto. Le nuove…",
+   "url": "https://making.oneteam.it/2025/07/03/autodesk-vault-2026-tutte-le-novita-della-nuova-release/",
+   "source": "Making (blog Manufacturing One Team)",
+   "image": "/assets/editorial/2025-07-03-autodesk-vault-2026-tutte-le-novita-della-nuova-release.png",
+   "imageKey": "editorial.autodesk-vault-2026-tutte-le"
+  },
+  {
+   "title": "Autodesk AI per il manufacturing",
+   "date": "2025-06-13",
+   "category": "Manufacturing",
+   "tags": [
+    "making"
+   ],
+   "excerpt": "L’integrazione dell’intelligenza artificiale nei software Autodesk sta ridefinendo i processi produttivi delle aziende, grazie all’offerta di soluzioni innovative per la progettazione e l’automazione. Dalla generazione di geometrie complesse alla programmazione…",
+   "url": "https://making.oneteam.it/2025/06/13/autodesk-ai-per-il-manufacturing/",
+   "source": "Making (blog Manufacturing One Team)",
+   "image": "/assets/editorial/2025-06-13-autodesk-ai-per-il-manufacturing.png",
+   "imageKey": "editorial.autodesk-ai-per-il-manufacturing"
+  },
+  {
+   "title": "Autodesk Inventor 2026: le novità per il manifatturiero",
+   "date": "2025-05-30",
+   "category": "Manufacturing",
+   "tags": [
+    "making"
+   ],
+   "excerpt": "La nuova release Autodesk Inventor 2026 introduce una serie di miglioramenti progettati per rispondere in modo concreto alle crescenti esigenze del settore manifatturiero. Finalmente disponibile, questa versione ottimizzata si focalizza…",
+   "url": "https://making.oneteam.it/2025/05/30/autodesk-inventor-2026-le-novita-per-il-manifatturiero/",
+   "source": "Making (blog Manufacturing One Team)",
+   "image": "/assets/editorial/2025-05-30-autodesk-inventor-2026-le-novita-per-il-manifatturiero.png",
+   "imageKey": "editorial.autodesk-inventor-2026-le-novita"
+  }
+ ],
+ "events": [
+  {
+   "title": "One Team × Unity – Il potenziale del 3D per il tuo business",
+   "date": "2026-12-01",
+   "dateText": "Martedì 1 dicembre, alle 11:00, scopri il potenziale del 3D per il tuo business, in collaborazione con Unity",
+   "dateNote": "giorno/mese dal testo, anno dedotto dalla data di pubblicazione",
+   "mode": "Online (webinar)",
+   "location": null,
+   "category": [
+    "eventi-formazione",
+    "live-event"
+   ],
+   "excerpt": "Martedì 1 dicembre, alle 11:00, scopri il potenziale del 3D per il tuo business, in collaborazione con Unity",
+   "url": "https://www.oneteam.it/formazione-eventi/one-team-x-unity-il-potenziale-del-3d-per-il-tuo-business/",
+   "published": "2026-11-05",
+   "past": false,
+   "image": "/assets/editorial/evento-2026-12-01-one-team-x-unity-il-potenziale-del-3d-per-il-tuo-business.jpg",
+   "imageKey": "editorial.evento-one-team-x-unity-il-potenziale-del-3d-pe"
+  },
+  {
+   "title": "Conferenza utenti InfoWorks: seminario sulla modellazione idraulica applicata",
+   "date": "2026-11-25",
+   "dateText": "25 novembre | 9:30 – 16:00 (anno dedotto: pagina e materiali pubblicati nel 2026)",
+   "dateNote": "testo della pagina evento",
+   "mode": "In presenza",
+   "location": "I Portici Hotel, Bologna (BO)",
+   "category": [
+    "Infrastrutture/Acqua"
+   ],
+   "excerpt": null,
+   "url": "https://www.oneteam.it/conferenza-utenti-infoworks-seminario-sulla-modellazione-idraulica-applicata/",
+   "published": null,
+   "past": true,
+   "image": null,
+   "imageKey": null
+  },
+  {
+   "title": "One Team BIM Conference – On the Road | Milano 2026",
+   "date": "2026-10-28",
+   "dateText": "28 ottobre 2026 | 9:00 - 14:30",
+   "dateNote": "testo della pagina evento",
+   "mode": "In presenza",
+   "location": "Assimpredil Ance Milano, Via San Maurilio 21, Milano",
+   "category": [
+    "BIM"
+   ],
+   "excerpt": null,
+   "url": "https://www.oneteam.it/bim-conference-on-the-road-milano-2026/",
+   "published": null,
+   "past": true,
+   "image": "/assets/editorial/evento-2026-10-28-one-team-bim-conference-on-the-road-milano-2026.jpg",
+   "imageKey": "editorial.one-team-bim-conference-on-the-road-milano-2026"
+  },
+  {
+   "title": "One Team User Meeting 2026 – AEC & Manufacturing",
+   "date": "2026-09-24",
+   "dateText": "Giovedì 24 settembre, 9:00 – 16:30 (anno dal titolo della pagina)",
+   "dateNote": "testo della pagina evento",
+   "mode": "In presenza",
+   "location": "Enterprise Hotel, Milano",
+   "category": [
+    "BIM/Manufacturing"
+   ],
+   "excerpt": null,
+   "url": "https://www.oneteam.it/one-team-user-meeting-2026/",
+   "published": null,
+   "past": true,
+   "image": "/assets/editorial/evento-2026-09-24-one-team-user-meeting-2026-aec-manufacturing.jpg",
+   "imageKey": "editorial.one-team-user-meeting-2026-aec-manufacturing"
+  },
+  {
+   "title": "One Team Manufacturing Conference 2026",
+   "date": "2026-05-13",
+   "dateText": "13 maggio 2026",
+   "dateNote": "testo della pagina evento",
+   "mode": "In presenza",
+   "location": "Topfuel Racing Arena – Kartodromo, Vignate (MI)",
+   "category": [
+    "Manufacturing"
+   ],
+   "excerpt": null,
+   "url": "https://www.oneteam.it/manufacturing-conference-2026/",
+   "published": null,
+   "past": true,
+   "image": "/assets/editorial/evento-2026-05-13-one-team-manufacturing-conference-2026.jpg",
+   "imageKey": "editorial.one-team-manufacturing-conference-2026"
+  },
+  {
+   "title": "Il BIM per le aziende Manifatturiere: integrazione tra il mondo meccanico ed architettonico-ingegneristico",
+   "date": "2026-04-23",
+   "dateText": "Giovedì 23 aprile, alle ore 15:00, ti invitiamo a questo webinar dedicato al BIM per le aziende manifatturiere",
+   "dateNote": "giorno/mese dal testo, anno dedotto dalla data di pubblicazione",
+   "mode": "Online (webinar)",
+   "location": null,
+   "category": [
+    "eventi-formazione",
+    "live-event"
+   ],
+   "excerpt": "Giovedì 23 aprile, alle ore 15:00, ti invitiamo a questo webinar dedicato al BIM per le aziende manifatturiere",
+   "url": "https://www.oneteam.it/formazione-eventi/il-bim-per-le-aziende-manifatturiere-integrazione-tra-il-mondo-meccanico-ed-architettonico-ingegneristico/",
+   "published": "2026-04-10",
+   "past": true,
+   "image": "/assets/editorial/evento-2026-04-23-il-bim-per-le-aziende-manifatturiere-integrazione-tra-il-mon.jpg",
+   "imageKey": "editorial.evento-il-bim-per-le-aziende-manifatturiere-int"
+  },
+  {
+   "title": "Transizione digitale nei consorzi di bonifica per affrontare il cambiamento climatico. Gestione Informativa Digitale e integrazione BIM-GIS",
+   "date": "2026-04-23",
+   "dateText": "Giovedì 23 aprile, alle ore 10.00, ti invitiamo a questo webinar interamente dedicato ai Consorzi di Bonifica",
+   "dateNote": "giorno/mese dal testo, anno dedotto dalla data di pubblicazione",
+   "mode": "Online (webinar)",
+   "location": null,
+   "category": [
+    "eventi-formazione",
+    "live-event"
+   ],
+   "excerpt": "Giovedì 23 aprile, alle ore 10.00, ti invitiamo a questo webinar interamente dedicato ai Consorzi di Bonifica",
+   "url": "https://www.oneteam.it/formazione-eventi/transizione-digitale-nei-consorzi-di-bonifica-per-affrontare-il-cambiamento-climatico-gestione-informativa-digitale-e-integrazione-bim-gis/",
+   "published": "2026-03-30",
+   "past": true,
+   "image": "/assets/editorial/evento-2026-04-23-transizione-digitale-nei-consorzi-di-bonifica-per-affrontare.jpg",
+   "imageKey": "editorial.evento-transizione-digitale-nei-consorzi-di-bon"
+  },
+  {
+   "title": "One Team BIM Conference – On the Road | Napoli 2026",
+   "date": "2026-04-22",
+   "dateText": "22 aprile 2026, dalle ore 9.00",
+   "dateNote": "testo della pagina evento",
+   "mode": "In presenza",
+   "location": "Università degli Studi di Napoli Federico II",
+   "category": [
+    "BIM"
+   ],
+   "excerpt": null,
+   "url": "https://www.oneteam.it/one-team-bim-conference-napoli-2026/",
+   "published": null,
+   "past": true,
+   "image": "/assets/editorial/evento-2026-04-22-one-team-bim-conference-on-the-road-napoli-2026.jpg",
+   "imageKey": "editorial.one-team-bim-conference-on-the-road-napoli-2026"
+  },
+  {
+   "title": "Forma Design e Forma Data Management: progettazione assistita dal contesto e da analisi energetiche",
+   "date": "2026-04-16",
+   "dateText": "Giovedì 16 aprile, alle ore 11.00, ti invitiamo a questo webinar dedicato alla scoperta delle potenzialità di Autodesk Forma",
+   "dateNote": "giorno/mese dal testo, anno dedotto dalla data di pubblicazione",
+   "mode": "Online (webinar)",
+   "location": null,
+   "category": [
+    "eventi-formazione",
+    "live-event"
+   ],
+   "excerpt": "Giovedì 16 aprile, alle ore 11.00, ti invitiamo a questo webinar dedicato alla scoperta delle potenzialità di Autodesk Forma",
+   "url": "https://www.oneteam.it/formazione-eventi/forma-design-e-forma-data-management-progettazione-assistita-dal-contesto-e-da-analisi-energetiche/",
+   "published": "2026-03-26",
+   "past": true,
+   "image": "/assets/editorial/evento-2026-04-16-forma-design-e-forma-data-management-progettazione-assistita.jpg",
+   "imageKey": "editorial.evento-forma-design-e-forma-data-management-pro"
+  },
+  {
+   "title": "One Team a MCMA Bergamo 2026",
+   "date": "2026-04-14",
+   "dateText": "Il 14 aprile 2026 One Team ti aspetta a MCMA Bergamo",
+   "dateNote": "data nel testo",
+   "mode": "In presenza",
+   "location": "Fiera Bergamo, desk 68",
+   "category": [
+    "live-event"
+   ],
+   "excerpt": "Il 14 aprile 2026 One Team ti aspetta a MCMA Bergamo",
+   "url": "https://www.oneteam.it/formazione-eventi/one-team-a-mcma-bergamo-2026/",
+   "published": "2026-03-25",
+   "past": true,
+   "image": "/assets/editorial/evento-2026-04-14-one-team-a-mcma-bergamo-2026.jpg",
+   "imageKey": "editorial.evento-one-team-a-mcma-bergamo-2026"
+  },
+  {
+   "title": "FeatureCAM e PowerMill: automazione intelligente e strategie avanzate per superfici complesse",
+   "date": "2026-04-09",
+   "dateText": "Giovedì 9 aprile, alle ore 11.00, ti invitiamo a questo webinar dedicato alla scoperta di FeatureCAM e PowerMill.",
+   "dateNote": "giorno/mese dal testo, anno dedotto dalla data di pubblicazione",
+   "mode": "Online (webinar)",
+   "location": null,
+   "category": [
+    "eventi-formazione",
+    "live-event"
+   ],
+   "excerpt": "Giovedì 9 aprile, alle ore 11.00, ti invitiamo a questo webinar dedicato alla scoperta di FeatureCAM e PowerMill.",
+   "url": "https://www.oneteam.it/formazione-eventi/featurecam-e-powermill-automazione-intelligente-e-strategie-avanzate-per-superfici-complesse/",
+   "published": "2026-03-14",
+   "past": true,
+   "image": "/assets/editorial/evento-2026-04-09-featurecam-e-powermill-automazione-intelligente-e-strategie.jpg",
+   "imageKey": "editorial.evento-featurecam-e-powermill-automazione-intel"
+  },
+  {
+   "title": "One Team BIM Conference – On the Road | Torino 2026",
+   "date": "2026-02-25",
+   "dateText": "25 febbraio 2026, dalle ore 9.00",
+   "dateNote": "testo della pagina evento",
+   "mode": "In presenza",
+   "location": "Environment Park, Via Livorno 60, Torino",
+   "category": [
+    "BIM"
+   ],
+   "excerpt": null,
+   "url": "https://www.oneteam.it/one-team-bim-conference-torino-2026/",
+   "published": null,
+   "past": true,
+   "image": "/assets/editorial/evento-2026-02-25-one-team-bim-conference-on-the-road-torino-2026.jpg",
+   "imageKey": "editorial.one-team-bim-conference-on-the-road-torino-2026"
+  },
+  {
+   "title": "One Team a SOLIDS Parma 2026 | 11-12 febbraio 2026",
+   "date": "2026-02-11",
+   "dateText": "A febbraio saremo allo stand D67, Hall 8, di SOLIDS Parma 2026 l'evento dedicato a innovazione di granuli, polveri e materiali sfusi.",
+   "dateNote": "data nel testo",
+   "mode": "In presenza",
+   "location": "SOLIDS Parma, Hall 8 – Stand D67",
+   "category": [
+    "eventi-formazione",
+    "live-event"
+   ],
+   "excerpt": "A febbraio saremo allo stand D67, Hall 8, di SOLIDS Parma 2026 l'evento dedicato a innovazione di granuli, polveri e materiali sfusi.",
+   "url": "https://www.oneteam.it/formazione-eventi/one-team-a-solids-parma-2026/",
+   "published": "2026-01-27",
+   "past": true,
+   "image": "/assets/editorial/evento-2026-02-11-one-team-a-solids-parma-2026.jpg",
+   "imageKey": "editorial.evento-one-team-a-solids-parma-2026"
+  },
+  {
+   "title": "Encoder e BOMer: gli applicativi One Team per integrare Autodesk Inventor e Vault Professional",
+   "date": "2025-11-20",
+   "dateText": "Il 20 novembre alle ore 11.00 ti aspettiamo al webinar su Encoder e BOMer: le soluzioni One Team per Autodesk Inventor e Vault Professional",
+   "dateNote": "giorno/mese dal testo, anno dedotto dalla data di pubblicazione",
+   "mode": "Online (webinar)",
+   "location": null,
+   "category": [
+    "eventi-formazione",
+    "live-event"
+   ],
+   "excerpt": "Il 20 novembre alle ore 11.00 ti aspettiamo al webinar su Encoder e BOMer: le soluzioni One Team per Autodesk Inventor e Vault Professional",
+   "url": "https://www.oneteam.it/formazione-eventi/encoder-e-bomer-applicativi-one-team-per-integrare-inventor-e-vault/",
+   "published": "2025-11-13",
+   "past": true,
+   "image": "/assets/editorial/evento-2025-11-20-encoder-e-bomer-applicativi-one-team-per-integrare-inventor.png",
+   "imageKey": "editorial.evento-encoder-e-bomer-applicativi-one-team-per"
+  },
+  {
+   "title": "One Team a Smart Building Expo 2025 | 19-21 novembre 2025 a Fiera Milano",
+   "date": "2025-11-19",
+   "dateText": "19-21 novembre 2025 a Fiera Milano (dal titolo; la meta description della pagina riporta per errore il testo del corso InfoWorks)",
+   "dateNote": "data nel titolo",
+   "mode": "In presenza",
+   "location": "Fiera Milano",
+   "category": [
+    "eventi-formazione",
+    "live-event"
+   ],
+   "excerpt": null,
+   "url": "https://www.oneteam.it/formazione-eventi/cone-team-a-smart-building-expo-2025/",
+   "published": "2025-11-05",
+   "past": true,
+   "image": "/assets/editorial/evento-2025-11-18-cone-team-a-smart-building-expo-2025.png",
+   "imageKey": "editorial.evento-cone-team-a-smart-building-expo-2025"
+  },
+  {
+   "title": "Corso base sul software InfoWorks ICM – Padova",
+   "date": "2025-11-18",
+   "dateText": "Corso base su InfoWorks ICM il 18 novembre 2025, dalle 10.00 alle 17.00 a Padova, presso il Crowne Plaza in Via Po, 197.",
+   "dateNote": "data nel testo",
+   "mode": "In presenza",
+   "location": "Crowne Plaza, Via Po 197, Padova",
+   "category": [
+    "eventi-formazione",
+    "live-event"
+   ],
+   "excerpt": "Corso base su InfoWorks ICM il 18 novembre 2025, dalle 10.00 alle 17.00 a Padova, presso il Crowne Plaza in Via Po, 197.",
+   "url": "https://www.oneteam.it/formazione-eventi/corso-base-sul-software-infoworks-icm-padova/",
+   "published": "2025-11-03",
+   "past": true,
+   "image": "/assets/editorial/evento-2025-11-18-corso-base-sul-software-infoworks-icm-padova.png",
+   "imageKey": "editorial.evento-corso-base-sul-software-infoworks-icm-pa"
+  },
+  {
+   "title": "One Team User Meeting 2025 – Architecture, Engineering & Construction",
+   "date": "2025-10-28",
+   "dateText": "Martedì 28 ottobre 2025",
+   "dateNote": "testo della pagina evento",
+   "mode": "In presenza",
+   "location": "Palazzo Visconti, Via Cino del Duca 8, Milano",
+   "category": [
+    "BIM"
+   ],
+   "excerpt": null,
+   "url": "https://www.oneteam.it/one-team-user-meeting-2025/",
+   "published": null,
+   "past": true,
+   "image": null,
+   "imageKey": null
+  },
+  {
+   "title": "Webinar | “L’evoluzione della manutenzione con il CMMS Maintenance Connection: il percorso di CAREL”",
+   "date": "2025-10-23",
+   "dateText": "Webinar gratuito L'evoluzione della manutenzione con il CMMS Maintenance Connection: il percorso di CAREL\", 23 ottobre 2025 alle 11.00.",
+   "dateNote": "data nel testo",
+   "mode": "Online (webinar)",
+   "location": null,
+   "category": [
+    "live-event"
+   ],
+   "excerpt": "Webinar gratuito L'evoluzione della manutenzione con il CMMS Maintenance Connection: il percorso di CAREL\", 23 ottobre 2025 alle 11.00.",
+   "url": "https://www.oneteam.it/formazione-eventi/levoluzione-manutenzione-con-cmms-maintenance-connection-percorso-di-carel/",
+   "published": "2025-09-19",
+   "past": true,
+   "image": "/assets/editorial/evento-2025-10-23-levoluzione-manutenzione-con-cmms-maintenance-connection-per.png",
+   "imageKey": "editorial.evento-levoluzione-manutenzione-con-cmms-mainte"
+  },
+  {
+   "title": "Webinar | Progettazione avanzata e BIM Compliant con Autodesk InfoDrainage | 8 ottobre 2025, ore 11.00",
+   "date": "2025-10-08",
+   "dateText": "Webinar gratuito di Daniele Boni \"Progettazione avanzata e BIM Compliant con Autodesk InfoDrainage\", 8 ottobre 2025",
+   "dateNote": "data nel testo",
+   "mode": "Online (webinar)",
+   "location": null,
+   "category": [
+    "live-event"
+   ],
+   "excerpt": "Webinar gratuito di Daniele Boni \"Progettazione avanzata e BIM Compliant con Autodesk InfoDrainage\", 8 ottobre 2025",
+   "url": "https://www.oneteam.it/formazione-eventi/progettazione-avanzata-e-bim-compliant-con-autodesk-infodrainage/",
+   "published": "2025-09-30",
+   "past": true,
+   "image": "/assets/editorial/evento-2025-10-08-progettazione-avanzata-e-bim-compliant-con-autodesk-infodrai.png",
+   "imageKey": "editorial.evento-progettazione-avanzata-e-bim-compliant-c"
+  },
+  {
+   "title": "One Team a MCMA Verona 2025",
+   "date": "2025-10-08",
+   "dateText": "L'8 e il 9 ottobre 2025 One Team ti aspetta allo stand 137 - padiglione 4 di MCMA Verona, la fiera dedicata",
+   "dateNote": "data nel testo",
+   "mode": "In presenza",
+   "location": "Veronafiere, Stand 137 – Padiglione 4",
+   "category": [
+    "live-event"
+   ],
+   "excerpt": "L'8 e il 9 ottobre 2025 One Team ti aspetta allo stand 137 - padiglione 4 di MCMA Verona, la fiera dedicata",
+   "url": "https://www.oneteam.it/formazione-eventi/one-team-a-mcma-verona-2025/",
+   "published": "2025-09-10",
+   "past": true,
+   "image": "/assets/editorial/evento-2025-10-08-one-team-a-mcma-verona-2025.png",
+   "imageKey": "editorial.evento-one-team-a-mcma-verona-2025"
+  },
+  {
+   "title": "One Team ad Accadueo | BolognaFiere, 7-9 ottobre 2025 | Pad. 26, Stand A80",
+   "date": "2025-10-07",
+   "dateText": "Dal 7 al 9 ottobre saremo ad Accadueo 2025, la fiera internazionale dedicata al settore idrico, con HR Wallingford.",
+   "dateNote": "data nel titolo",
+   "mode": "In presenza",
+   "location": "BolognaFiere, Pad. 26 – Stand A80",
+   "category": [
+    "live-event"
+   ],
+   "excerpt": "Dal 7 al 9 ottobre saremo ad Accadueo 2025, la fiera internazionale dedicata al settore idrico, con HR Wallingford.",
+   "url": "https://www.oneteam.it/formazione-eventi/one-team-ad-accadueo-2025/",
+   "published": "2025-09-19",
+   "past": true,
+   "image": "/assets/editorial/evento-2025-10-07-one-team-ad-accadueo-2025.png",
+   "imageKey": "editorial.evento-one-team-ad-accadueo-2025"
+  },
+  {
+   "title": "Webinar | PDM e PLM: quale sistema di gestione dati scegliere?",
+   "date": "2025-09-25",
+   "dateText": "Webinar gratuito \"DM e PLM: quale sistema di gestione dati scegliere?\", giovedì 25 settembre 2025 alle 11.00.",
+   "dateNote": "data nel testo",
+   "mode": "Online (webinar)",
+   "location": null,
+   "category": [
+    "live-event"
+   ],
+   "excerpt": "Webinar gratuito \"DM e PLM: quale sistema di gestione dati scegliere?\", giovedì 25 settembre 2025 alle 11.00.",
+   "url": "https://www.oneteam.it/formazione-eventi/webinar-pdm-e-plm-quale-sistema-di-gestione-dati-scegliere/",
+   "published": "2025-05-09",
+   "past": true,
+   "image": "/assets/editorial/evento-2025-09-25-webinar-pdm-e-plm-quale-sistema-di-gestione-dati-scegliere.png",
+   "imageKey": "editorial.evento-webinar-pdm-e-plm-quale-sistema-di-gesti"
+  },
+  {
+   "title": "One Team BIM Conference – On the Road | Roma 2025",
+   "date": "2025-06-11",
+   "dateText": "11 giugno 2025, dalle ore 9.00 alle 14.00",
+   "dateNote": "testo della pagina evento",
+   "mode": "In presenza",
+   "location": "Ance Roma – ACER, Via di Villa Patrizi 11, Roma",
+   "category": [
+    "BIM"
+   ],
+   "excerpt": null,
+   "url": "https://www.oneteam.it/one-team-bim-conference-roma-2025/",
+   "published": null,
+   "past": true,
+   "image": null,
+   "imageKey": null
+  },
+  {
+   "title": "One Team a Servizi a Rete Tour 2025 | 28-29 maggio 2025 | Brixia Forum, desk 5",
+   "date": "2025-05-28",
+   "dateText": "Il 28 e il 29 maggio 2025 One Team sarà al desk n. 5 del Brixia Forum in Via Caprera, a Brescia, per il Servizi a Rete Tour!",
+   "dateNote": "data nel testo",
+   "mode": "In presenza",
+   "location": "Brixia Forum, Via Caprera, Brescia – desk 5",
+   "category": [
+    "live-event"
+   ],
+   "excerpt": "Il 28 e il 29 maggio 2025 One Team sarà al desk n. 5 del Brixia Forum in Via Caprera, a Brescia, per il Servizi a Rete Tour!",
+   "url": "https://www.oneteam.it/formazione-eventi/one-team-servizi-a-rete-tour-2025/",
+   "published": "2025-05-13",
+   "past": true,
+   "image": "/assets/editorial/evento-2025-05-28-one-team-servizi-a-rete-tour-2025.jpg",
+   "imageKey": "editorial.evento-one-team-servizi-a-rete-tour-2025"
+  },
+  {
+   "title": "One Team Manufacturing Conference 2025",
+   "date": "2025-05-23",
+   "dateText": "23 maggio 2025 (la pagina /manufacturing-conference-2025/ riporta invece 24 maggio 2025: da verificare)",
+   "dateNote": "testo della pagina evento",
+   "mode": "In presenza",
+   "location": "Topfuel Racing Arena – Kartodromo, Vignate (MI)",
+   "category": [
+    "Manufacturing"
+   ],
+   "excerpt": null,
+   "url": "https://www.oneteam.it/manufacturing-conference-2025/",
+   "published": null,
+   "past": true,
+   "image": "/assets/editorial/evento-2025-05-23-one-team-manufacturing-conference-2025.jpg",
+   "imageKey": "editorial.one-team-manufacturing-conference-2025"
+  },
+  {
+   "title": "One Team a SPS Italia 2025 | 13-15 maggio 2025, Pad. 7, Stand B046 | Fiere di Parma",
+   "date": "2025-05-13",
+   "dateText": "Anche One Team sarà a SPS Italia - Smart Production Solutions! Ci troverete allo stand B046, presso il padiglione 7 dal 13 al 15 maggio 2025.",
+   "dateNote": "data nel testo",
+   "mode": "In presenza",
+   "location": "Fiere di Parma, Pad. 7 – Stand B046",
+   "category": [
+    "live-event",
+    "webcast"
+   ],
+   "excerpt": "Anche One Team sarà a SPS Italia - Smart Production Solutions! Ci troverete allo stand B046, presso il padiglione 7 dal 13 al 15 maggio 2025.",
+   "url": "https://www.oneteam.it/formazione-eventi/one-team-a-sps-italia-2025/",
+   "published": "2025-05-07",
+   "past": true,
+   "image": "/assets/editorial/evento-2025-05-13-one-team-a-sps-italia-2025.png",
+   "imageKey": "editorial.evento-one-team-a-sps-italia-2025"
+  },
+  {
+   "title": "Corso base sul software InfoWorks ICM – Milano e Roma",
+   "date": "2025-05-08",
+   "dateText": "Corso base su InfoWorks ICM presso le sedi di One Team a Milano l'8 maggio 2025 e a Roma il 18 giugno 2025, dalle 10.00 alle 17.00.",
+   "dateNote": "data nel testo",
+   "mode": "In presenza",
+   "location": "Sedi One Team di Milano (8 maggio 2025) e Roma (18 giugno 2025)",
+   "category": [
+    "eventi-formazione",
+    "live-event"
+   ],
+   "excerpt": "Corso base su InfoWorks ICM presso le sedi di One Team a Milano l'8 maggio 2025 e a Roma il 18 giugno 2025, dalle 10.00 alle 17.00.",
+   "url": "https://www.oneteam.it/formazione-eventi/corso-infoworks-icm-milano-e-roma/",
+   "published": "2025-04-28",
+   "past": true,
+   "image": "/assets/editorial/evento-2025-05-08-corso-infoworks-icm-milano-e-roma.png",
+   "imageKey": "editorial.evento-corso-infoworks-icm-milano-e-roma"
+  },
+  {
+   "title": "One Team a MCMA Bergamo | 16 aprile 2025, desk 61",
+   "date": "2025-04-16",
+   "dateText": "One Team a MCMA Bergamo, il 16 aprile 2025 al desk 61",
+   "dateNote": "data nel testo",
+   "mode": "In presenza",
+   "location": "MCMA Bergamo, desk 61",
+   "category": [
+    "live-event"
+   ],
+   "excerpt": "One Team a MCMA Bergamo, il 16 aprile 2025 al desk 61",
+   "url": "https://www.oneteam.it/formazione-eventi/one-team-a-mcma-bergamo/",
+   "published": "2025-04-01",
+   "past": true,
+   "image": "/assets/editorial/evento-2025-04-16-one-team-a-mcma-bergamo.png",
+   "imageKey": "editorial.evento-one-team-a-mcma-bergamo"
+  },
+  {
+   "title": "One Team BIM Conference – On the Road | Milano 2025",
+   "date": "2025-03-25",
+   "dateText": "25 marzo 2025, dalle ore 9.00 alle 14.00",
+   "dateNote": "testo della pagina evento",
+   "mode": "In presenza",
+   "location": "Assimpredil Ance, Via S. Maurilio 21, Milano",
+   "category": [
+    "BIM"
+   ],
+   "excerpt": null,
+   "url": "https://www.oneteam.it/bim-conference-milano-2025/",
+   "published": null,
+   "past": true,
+   "image": null,
+   "imageKey": null
+  },
+  {
+   "title": "One Team BIM Conference – On the Road | Torino 2025",
+   "date": "2025-02-28",
+   "dateText": "28 febbraio 2025",
+   "dateNote": "testo della pagina evento",
+   "mode": "In presenza",
+   "location": "Sede SMAT, Torino",
+   "category": [
+    "BIM"
+   ],
+   "excerpt": null,
+   "url": "https://www.oneteam.it/one-team-bim-conference-torino-2025/",
+   "published": null,
+   "past": true,
+   "image": "/assets/editorial/evento-2025-02-28-one-team-bim-conference-on-the-road-torino-2025.png",
+   "imageKey": "editorial.one-team-bim-conference-on-the-road-torino-2025"
+  },
+  {
+   "title": "Integrazione tra Maintenance Connection & RedEye per massimizzare il valore dei propri Asset",
+   "date": "2024-12-04",
+   "dateText": "",
+   "dateNote": "data nel testo",
+   "mode": "Online (webinar)",
+   "location": null,
+   "category": [
+    "webcast"
+   ],
+   "excerpt": "Iscriviti al webinar gratuito “Integrazione tra Maintenance Connection & RedEye per massimizzare il valore dei propri Asset”, il 4 dicembre 2024 alle ore 15.00 Per ottimizzare la gestione dei processi manutentivi pianificando adeguatamente ",
+   "url": "https://www.oneteam.it/formazione-eventi/integrazione-tra-maintenance-connection-redeye-per-massimizzare-il-valore-dei-propri-asset/",
+   "published": "2024-11-22",
+   "past": true,
+   "image": null,
+   "imageKey": null
+  },
+  {
+   "title": "BIM per strade e ferrovie – Nuove norme, strumenti operativi, best practice e trend di sviluppo per il mondo delle infrastrutture",
+   "date": "2023-12-14",
+   "dateText": "L’evoluzione tecnologica continua a proporci nuovi scenari, sempre più suggestivi. L’ultimo esempio è l’impiego dell’AI (Intelligenza Artificiale), di cui sicuramente dovremo occuparci a lungo nei prossimi anni.",
+   "dateNote": "data nella locandina e nel widget eventi del sito",
+   "mode": "In presenza (Live Event)",
+   "location": "Assimpredil ANCE, Milano (dalla locandina)",
+   "category": [
+    "live-event"
+   ],
+   "excerpt": "L’evoluzione tecnologica continua a proporci nuovi scenari, sempre più suggestivi. L’ultimo esempio è l’impiego dell’AI (Intelligenza Artificiale), di cui sicuramente dovremo occuparci a lungo nei prossimi anni.",
+   "url": "https://www.oneteam.it/formazione-eventi/bim-per-strade-e-ferrovie/",
+   "published": "2023-11-15",
+   "past": true,
+   "image": null,
+   "imageKey": null
+  }
+ ],
+ "courses": [
+  {
+   "title": "Model & Code Checking",
+   "category": [
+    "formazione-manageriale"
+   ],
+   "excerpt": "L’obiettivo del corso Model & Code Checking è fornire strumenti avanzati per la verifica dei modelli BIM attraverso i principali software Autodesk BIM authoring, plugin esterni e le potenzialità di Dynamo",
+   "url": "https://www.oneteam.it/formazione-eventi/model-code-checking/",
+   "published": "2022-02-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Introduzione ad Arcade in ArcGIS Pro",
+   "category": [
+    "formazione-esri-per-il-gis"
+   ],
+   "excerpt": "In questo corso verranno ripercorsi alcuni esempi pratici di applicazione in ArcGIS Pro del Linguaggio Arcade, un linguaggio per programmare espressioni sviluppato da Esri e utile per creare personalizzazioni in tutte le applicazioni Esri ArcGIS.",
+   "url": "https://www.oneteam.it/formazione-eventi/introduzione-ad-arcade-in-arcgis-pro/",
+   "published": "2024-07-12",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "ArcGIS Online e panoramica App",
+   "category": [
+    "formazione-esri-per-il-gis"
+   ],
+   "excerpt": "App ArcGIS Online - Il corso ha l’obiettivo di mostrare le funzionalità di diverse app presenti su ArcGIS Online, con un particolare approfondimento sulle app per il rilevamento in campo.",
+   "url": "https://www.oneteam.it/formazione-eventi/app-arcgis-online/",
+   "published": "2021-12-23",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Certificazione BIM",
+   "category": [
+    "certificazione-bim"
+   ],
+   "excerpt": "Certificazione BIM - One Team è un centro d’esame qualificato ICMQ e si pone l’obiettivo di promuovere la cultura e la certificazione in ambito BIM.",
+   "url": "https://www.oneteam.it/formazione-eventi/esame-certificazione-bim/",
+   "published": "2022-03-10",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Le funzionalità avanzate del CAM 2",
+   "category": [
+    "eventi-formazione"
+   ],
+   "excerpt": "Quali sono i vantaggi nell’utilizzo delle estensioni e quali risparmi in termini di tempo e di impostazioni si possono ottenere? All’interno della parte Manufacturing o Produzione di Fusion 360 vi sono delle funzionalità che aggiungono valo",
+   "url": "https://www.oneteam.it/formazione-eventi/le-funzionalita-avanzate-del-cam-308/",
+   "published": "2022-01-21",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Le funzionalità avanzate del CAM",
+   "category": [
+    "eventi-formazione"
+   ],
+   "excerpt": "Quali sono i vantaggi nell’utilizzo delle estensioni e quali risparmi in termini di tempo e di impostazioni si possono ottenere? All’interno della parte Manufacturing o Produzione di Fusion 360 vi sono delle funzionalità che aggiungono valo",
+   "url": "https://www.oneteam.it/formazione-eventi/le-funzionalita-avanzate-del-cam/",
+   "published": "2022-01-18",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Topology – Trace Network",
+   "category": [
+    "formazione-esri-per-il-gis"
+   ],
+   "excerpt": "L’obiettivo del corso è di fornire gli strumenti per la gestione della rete attraverso le regole della Topology e per effettuar delle analisi di funzionamento della rete stessa, tramite la tecnologia Trace Network.",
+   "url": "https://www.oneteam.it/formazione-eventi/topology-trace-network/",
+   "published": "2023-10-17",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Le banche dati geografiche GIS",
+   "category": [
+    "formazione-esri-per-il-gis"
+   ],
+   "excerpt": "L’obiettivo del corso è di affrontare una panoramica delle principali banche dati utili per affrontare un flusso di lavoro in ambiente GIS.",
+   "url": "https://www.oneteam.it/formazione-eventi/le-banche-dati-geografiche-gis/",
+   "published": "2023-10-13",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Strumenti di ArcGIS Pro per la sostenibilità",
+   "category": [
+    "formazione-esri-per-il-gis"
+   ],
+   "excerpt": "L’obiettivo del corso è affrontare una panoramica degli strumenti di ArcGIS Pro che possono essere utili per valutare diversi aspetti e indicatori legati al tema della sostenibilità.",
+   "url": "https://www.oneteam.it/formazione-eventi/strumenti-di-arcgis-pro-per-la-sostenibilita/",
+   "published": "2023-10-13",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Introduzione a Python in ArcGIS",
+   "category": [
+    "formazione-esri-per-il-gis"
+   ],
+   "excerpt": "Introduzione a Python in ArcGIS - Attraverso questo corso verranno forniti suggerimenti sull’ambiente di programmazione e sugli strumenti consigliati per operare al meglio con Python su ArcGIS.",
+   "url": "https://www.oneteam.it/formazione-eventi/introduzione-a-python-in-arcgis/",
+   "published": "2021-12-23",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Uso avanzato di Python in ArcGIS",
+   "category": [
+    "formazione-esri-per-il-gis"
+   ],
+   "excerpt": "Uso avanzato di Python in ArcGIS - Dedicato a tecnici GIS e sviluppatori con una discreta conoscenza di base di Python e del modulo arcpy in ArcGIS Desktop.",
+   "url": "https://www.oneteam.it/formazione-eventi/uso-avanzato-di-python-in-arcgis/",
+   "published": "2021-12-23",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "ArcGIS Pro Avanzato",
+   "category": [
+    "formazione-esri-per-il-gis"
+   ],
+   "excerpt": "L’obiettivo del corso è di fornire al tecnico GIS una panoramica delle funzionalità avanzate di ArcGIS Pro per ottimizzare le analisi geospaziali, produrre layout di stampa ottimizzati e dinamici, comprendere i migliori formati per la gestione del dato spaziale e avere padronanza degli strumenti avanzati in fase di editing.",
+   "url": "https://www.oneteam.it/formazione-eventi/arcgis-avanzato/",
+   "published": "2021-12-23",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "ArcGIS Pro Base",
+   "category": [
+    "formazione-esri-per-il-gis"
+   ],
+   "excerpt": "ArcGIS Pro - L’obiettivo del corso è di fornire gli strumenti per la generazione di mappe, layout di stampa, di generare e modificare dati GIS e di compiere alcune analisi sui dati.",
+   "url": "https://www.oneteam.it/formazione-eventi/arcgis-pro/",
+   "published": "2021-12-23",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Corso di Esri Spatial Analyst per ArcGIS Pro",
+   "category": [
+    "formazione-esri-per-il-gis"
+   ],
+   "excerpt": "L’obiettivo del corso è di offrire una panoramica delle funzionalità principali dell'estensione Spatial Analyst.",
+   "url": "https://www.oneteam.it/formazione-eventi/esri-spatial-analyst-per-arcgis-pro/",
+   "published": "2026-11-09",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Corso di Esri 3D Analyst per ArcGIS Pro",
+   "category": [
+    "formazione-esri-per-il-gis"
+   ],
+   "excerpt": "L’obiettivo del corso è di offrire una panoramica delle funzionalità principali dell'estensione 3D Analyst.",
+   "url": "https://www.oneteam.it/formazione-eventi/esri-3d-analyst-per-arcgis-pro/",
+   "published": "2026-11-09",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Corso di BIM e GIS in ambienti ESRI e Autodesk",
+   "category": [
+    "formazione-esri-per-il-gis"
+   ],
+   "excerpt": "Al termine del corso l’utente sarà in grado di creare un progetto GIS integrato con dati BIM per fare analisi spaziali e sfruttare gli strumenti di condivisione messi a disposizione dalla piattaforma Esri e dalla piattaforma Autodesk.",
+   "url": "https://www.oneteam.it/formazione-eventi/bim-e-gis-in-ambienti-esri-e-autodesk/",
+   "published": "2026-11-09",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "ArcGIS GeoBIM",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture",
+    "formazione-esri-per-il-gis"
+   ],
+   "excerpt": "Al termine del corso l’utente sarà in grado di creare un progetto GIS integrato con dati BIM per fare analisi spaziali e saper sfruttare gli strumenti di condivisione messi a disposizione dalla piattaforma Esri.",
+   "url": "https://www.oneteam.it/formazione-eventi/arcgis-geobim/",
+   "published": "2024-10-16",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Strumenti e dati GIS per il BIM",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture"
+   ],
+   "excerpt": "Introdurre all’uso di strumenti software e dati GIS italiani di tipo Open, per ambientare nel contesto urbano e territoriale i progetti BIM nella fase di studio di fattibilità:",
+   "url": "https://www.oneteam.it/formazione-eventi/corso-strumenti-e-dati-gis-per-il-bim/",
+   "published": "2023-05-30",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "BIM e GIS – Strumenti a supporto di approcci sostenibili in fase di progettazione e gestione del cantiere",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture",
+    "formazione-esri-per-il-gis"
+   ],
+   "excerpt": "Durante il corso, verrà brevemente presentata la normativa di riferimento per lo sviluppo sostenibile, a partire dai 17 obiettivi proposti dall’ONU fino ad arrivare al PNRR.",
+   "url": "https://www.oneteam.it/formazione-eventi/im-e-gis-strumenti-a-supporto-di-approcci-sostenibili-in-fase-di-progettazione-e-gestione-del-cantiere/",
+   "published": "2023-03-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Integrazione BIM GIS in ambiente Esri",
+   "category": [
+    "formazione-esri-per-il-gis"
+   ],
+   "excerpt": "Al termine del corso l’utente sarà in grado di creare un progetto GIS integrato con dati BIM per fare analisi spaziali e saper sfruttare gli strumenti di condivisione messi a disposizione dalla piattaforma Esri.",
+   "url": "https://www.oneteam.it/formazione-eventi/integrazione-tra-bim-e-gis/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Migrazione ad ArcGIS Pro",
+   "category": [
+    "formazione-esri-per-il-gis"
+   ],
+   "excerpt": "Migrazione ad ArcGIS Pro - Corso dedicato agli utenti ArcGIS Desktop che vogliono passare ad ArcGIS Pro e scoprirne tutte le potenzialità.",
+   "url": "https://www.oneteam.it/formazione-eventi/migrazione-ad-arcgis-pro/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Autodesk Simulation CFD",
+   "category": [
+    "formzione-autodesk-per-la-progettazione-meccanica"
+   ],
+   "excerpt": "Autodesk Simulation CFD - Il Corso Autodesk Simulation CFD si pone l’obiettivo di realizzare simulazioni fluidodinamiche e termiche utilizzando il metodo agli elementi finiti (FEM).",
+   "url": "https://www.oneteam.it/formazione-eventi/autodesk-simulation-cfd/",
+   "published": "2021-01-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Autodesk Nastran In-CAD",
+   "category": [
+    "formzione-autodesk-per-la-progettazione-meccanica"
+   ],
+   "excerpt": "Autodesk Nastran In-CAD. Permette di acquisire gli strumenti per la simulazione, consentendo di prevedere le prestazioni del prodotto sin dalle prime fasi della progettazione realizzando così appieno le condizioni di un prototipo digitale.",
+   "url": "https://www.oneteam.it/formazione-eventi/autodesk-nastran-in-cad/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Analisi delle Sollecitazioni in Inventor",
+   "category": [
+    "formzione-autodesk-per-la-progettazione-meccanica"
+   ],
+   "excerpt": "Analisi delle Sollecitazioni in Inventor - Il Corso Analisi delle Sollecitazioni in Inventor si pone l’obiettivo di realizzare simulazioni meccaniche utilizzando il metodo agli elementi finiti (FEM) all’interno del software Inventor.",
+   "url": "https://www.oneteam.it/formazione-eventi/analisi-delle-sollecitazioni-in-inventor/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Country Kit italiano per Civil 3D",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture"
+   ],
+   "excerpt": "Country Kit italiano per Civil 3D",
+   "url": "https://www.oneteam.it/formazione-eventi/country-kit-italiano-per-civil-3d/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Autodesk AutoCAD 3D Base",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture"
+   ],
+   "excerpt": "Autodesk AutoCAD 3D Base - Il corso è dedicato ad apprendere l’utilizzo del 3D di AutoCAD, rivolto ai tecnici che hanno una conoscenza dei comandi appartenenti al corso AutoCAD base.",
+   "url": "https://www.oneteam.it/formazione-eventi/autodesk-autocad-3d-base/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Autodesk InfraWorks",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture"
+   ],
+   "excerpt": "Autodesk InfraWorks - I partecipanti saranno in grad di creare un modello tridimensionale del terreno, utilizzando dati territoriali, sul quale creare e valutare alternative progettuali.",
+   "url": "https://www.oneteam.it/formazione-eventi/autodesk-infraworks/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Autodesk AutoCAD MAP 3D base",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture"
+   ],
+   "excerpt": "Autodesk AutoCAD MAP 3D base - Il corso è finalizzato all’apprendimento degli strumenti necessari ad elaborare e gestire cartografia tematica",
+   "url": "https://www.oneteam.it/formazione-eventi/autodesk-autocad-map-3d-base/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Autodesk Civil 3D Avanzato",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture"
+   ],
+   "excerpt": "Autodesk Civil 3D Avanzato - Approfondimenti dei moduli aggiuntivi, calcolo delle quantità, creazione di sezioni tipologiche personalizzate.",
+   "url": "https://www.oneteam.it/formazione-eventi/autodesk-civil-3d-avanzato/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Autodesk Civil 3D Base",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture"
+   ],
+   "excerpt": "Autodesk Civil 3D Base - I partecipanti saranno in grado di elaborare superfici tridimensionali con particolare attenzione alle interazioni progetto-terreno.",
+   "url": "https://www.oneteam.it/formazione-eventi/autodesk-civil-3d-base/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Autodesk Revit Structure Avanzato",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture"
+   ],
+   "excerpt": "Autodesk Revit Structure Avanzato - Fornire all’utente funzioni di modellazione avanzata e le tecniche fondamentali per la creazione di famiglie caricabili personalizzate.",
+   "url": "https://www.oneteam.it/formazione-eventi/autodesk-revit-structure-avanzato/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Autodesk Revit Structure Base",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture"
+   ],
+   "excerpt": "Autodesk Revit Structure Base - Il corso fornisce gli strumenti necessari per una gestione del progetto strutturale per gli edifici.",
+   "url": "https://www.oneteam.it/formazione-eventi/autodesk-revit-structure-base/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Autodesk Navisworks",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture"
+   ],
+   "excerpt": "Autodesk Navisworks - Fornire all’utente le necessarie competenze per eseguire in Navisworks Manage le attività di coordinamento geometrico e informativo, revisione, controllo delle interferenze, quantity take-off e gestione della time line di progetto.",
+   "url": "https://www.oneteam.it/formazione-eventi/autodesk-navisworks/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Autodesk Revit MEP Avanzato",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture"
+   ],
+   "excerpt": "Autodesk Revit MEP Avanzato - Fornire all’utente funzioni di modellazione avanzata e le tecniche fondamentali per la creazione di famiglie caricabili personalizzate.",
+   "url": "https://www.oneteam.it/formazione-eventi/autodesk-revit-mep-avanzato/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Autodesk Revit MEP Base",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture"
+   ],
+   "excerpt": "Autodesk Revit MEP Base - Il corso fornisce gli strumenti necessari per una gestione del progetto impiantistico per gli edifici.",
+   "url": "https://www.oneteam.it/formazione-eventi/autodesk-revit-mep-base/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Autodesk Revit Architecture Avanzato",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture"
+   ],
+   "excerpt": "Autodesk Revit Architecture Avanzato - Fornire all’utente funzioni di modellazione avanzata e le tecniche fondamentali per la creazione di famiglie caricabili personalizzate.",
+   "url": "https://www.oneteam.it/formazione-eventi/autodesk-revit-architecture-avanzato/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "SubAssembly Composer",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture"
+   ],
+   "excerpt": "SubAssembly Composer - Conoscere e padroneggiare uno strumento molto potente attraverso il quale sarà possibile creare componenti parametrici personali pensati per le esigenze specifiche del progetto.",
+   "url": "https://www.oneteam.it/formazione-eventi/subassembly-composer/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Autodesk Dynamo for Revit Avanzato – Python",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture"
+   ],
+   "excerpt": "Il corso fornisce le nozioni necessarie per estendere le funzionalità di Dynamo attraverso nodi Python Script.",
+   "url": "https://www.oneteam.it/formazione-eventi/autodesk-dynamo-for-revit-avanzato-python/",
+   "published": "2022-09-01",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Autodesk Dynamo for Revit Avanzato – C#",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture"
+   ],
+   "excerpt": "Il corso fornisce le nozioni necessarie per estendere le funzionalità di Dynamo proteggendo la proprietà intellettuale mediante la creazione di package di nodi Zero Touch.",
+   "url": "https://www.oneteam.it/formazione-eventi/autodesk-dynamo-for-revit-avanzato-c/",
+   "published": "2022-08-29",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Autodesk Revit Architecture",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture"
+   ],
+   "excerpt": "Autodesk Revit Architecture - Il corso fornisce gli strumenti necessari per una gestione del progetto architettonico.",
+   "url": "https://www.oneteam.it/formazione-eventi/autodesk-revit-architecture/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Autodesk Revit Interdisciplinare",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture"
+   ],
+   "excerpt": "Autodesk Revit Interdisciplinare - L’obiettivo del corso è apprendere le funzionalità del programma comuni alle discipline architettonica, strutturale e MEP.",
+   "url": "https://www.oneteam.it/formazione-eventi/autodesk-revit-interdisciplinare/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Autodesk Dynamo for Civil 3D",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture"
+   ],
+   "excerpt": "Autodesk Dynamo for Civil 3D - I partecipanti saranno in grado, alla fine, di interagire con gli oggetti di Civil 3D e oggetti AutoCAD.",
+   "url": "https://www.oneteam.it/formazione-eventi/autodesk-dynamo-for-civil-3d/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Autodesk Dynamo for Revit",
+   "category": [
+    "formazione-autodesk-per-il-building-e-le-infrastrutture"
+   ],
+   "excerpt": "Autodesk Dynamo for Revit - I partecipanti saranno in grado, alla fine del corso, di creare geometrie di base ed elementi Revit.",
+   "url": "https://www.oneteam.it/formazione-eventi/autodesk-dynamo-for-revit/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Legal BIM",
+   "category": [
+    "formazione-manageriale"
+   ],
+   "excerpt": "Legal BIM - Illustrare e analizzare i profili giuridici da tenere in considerazione per un corretto approccio al BIM dal punto di vista legale.",
+   "url": "https://www.oneteam.it/formazione-eventi/legal-bim/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "AgileBIM foundation",
+   "category": [],
+   "excerpt": "Illustrare come sia possibile avere un approccio Agile nel mondo delle costruzioni, fornendo processi, pratiche e strumenti idonei a supportare il lavoro di team e seguire lo stato di avanzamento dei lavori, andando a gestire i cambiamenti ",
+   "url": "https://www.oneteam.it/formazione-eventi/agilebim-foundation/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "Fondamenti di BIM Management",
+   "category": [
+    "formazione-manageriale"
+   ],
+   "excerpt": "Fondamenti di BIM Management - L’obiettivo del corso è quello di illustrare gli aspetti essenziali della metodologia BIM.",
+   "url": "https://www.oneteam.it/formazione-eventi/fondamenti-di-bim-management/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  },
+  {
+   "title": "CDE Manager",
+   "category": [
+    "formazione-manageriale"
+   ],
+   "excerpt": "CDE Manager - Il corso ha l’obiettivo di introdurre la metodologia BIM e fornire le competenze per la gestione dell’Ambiente di Condivisione dei Dati (ACDatCDE).",
+   "url": "https://www.oneteam.it/formazione-eventi/cde-manager/",
+   "published": "2021-12-22",
+   "note": "Corso a catalogo: nessuna data di erogazione pubblicata nella pagina"
+  }
+ ],
+ "caseStudies": [
+  {
+   "title": "GP PROJECT: famoso istituto alberghiero cambia pelle grazie al BIM",
+   "date": "2023-01-24",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "BIM",
+   "excerpt": null,
+   "url": "https://www.letitbim.it/2023/01/24/gp-project-famoso-istituto-alberghiero-cambia-pelle-grazie-al-bim/",
+   "listedOn": "https://www.oneteam.it/storie-successo/architecture-engineering-construction/",
+   "image": "/assets/projects/case-studies/gp-project-famoso-istituto-alberghiero-cambia-pelle-grazie-al-bim.jpg",
+   "imageKey": "case.gp-project-famoso-istituto"
+  },
+  {
+   "title": "B&B Progetti: il BIM al servizio dell’ingegneria",
+   "date": "2022-11-25",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "BIM",
+   "excerpt": null,
+   "url": "https://www.letitbim.it/2022/11/25/bb-progetti-il-bim-al-servizio-dellingegneria/",
+   "listedOn": "https://www.oneteam.it/storie-successo/architecture-engineering-construction/",
+   "image": "/assets/projects/case-studies/b-b-progetti-il-bim-al-servizio-dell-ingegneria.jpg",
+   "imageKey": "case.b-b-progetti-il"
+  },
+  {
+   "title": "Architettura del paesaggio: AG&P greenscape e il BIM",
+   "date": "2022-09-30",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "BIM",
+   "excerpt": null,
+   "url": "https://www.letitbim.it/2022/09/30/architettura-del-paesaggio-agp-greenscape-e-il-bim/",
+   "listedOn": "https://www.oneteam.it/storie-successo/architecture-engineering-construction/",
+   "image": "/assets/projects/case-studies/architettura-del-paesaggio-ag-p-greenscape-e-il-bim.jpg",
+   "imageKey": "case.architettura-del-paesaggio-ag"
+  },
+  {
+   "title": "BIM e impiantistica: la storia di successo di MENS s.r.l.",
+   "date": "2022-09-20",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "BIM",
+   "excerpt": null,
+   "url": "https://www.letitbim.it/2022/09/20/bim-e-impiantistica-la-case-history-di-mens-s-r-l/",
+   "listedOn": "https://www.oneteam.it/storie-successo/architecture-engineering-construction/",
+   "image": "/assets/projects/case-studies/bim-e-impiantistica-la-storia-di-successo-di-mens-s-r-l.jpg",
+   "imageKey": "case.bim-e-impiantistica-la"
+  },
+  {
+   "title": "Anas all’avanguardia con la manutenzione digitalizzata in BIM",
+   "date": "2022-07-18",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "BIM",
+   "excerpt": null,
+   "url": "https://www.letitbim.it/2022/07/18/anas-allavanguardia-con-la-manutenzione-digitalizzata-in-bim/",
+   "listedOn": "https://www.oneteam.it/storie-successo/architecture-engineering-construction/",
+   "image": "/assets/projects/case-studies/anas-all-avanguardia-con-la-manutenzione-digitalizzata-in-bim.jpg",
+   "imageKey": "case.anas-all-avanguardia-con"
+  },
+  {
+   "title": "CEFPAS: ente di formazione sanitaria che progetta in BIM",
+   "date": "2022-06-22",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "BIM",
+   "excerpt": null,
+   "url": "https://www.letitbim.it/2022/06/22/cefpas-ente-di-formazione-sanitaria-che-progetta-in-bim/",
+   "listedOn": "https://www.oneteam.it/storie-successo/architecture-engineering-construction/",
+   "image": "/assets/projects/case-studies/cefpas-ente-di-formazione-sanitaria-che-progetta-in-bim.jpg",
+   "imageKey": "case.cefpas-ente-di-formazione"
+  },
+  {
+   "title": "La Regione Sardegna si è convertita al BIM",
+   "date": "2022-12-06",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "BIM",
+   "excerpt": null,
+   "url": "https://www.letitbim.it/2022/12/06/la-regione-sardegna-si-e-convertita-al-bim/",
+   "listedOn": "https://www.oneteam.it/storie-successo/architecture-engineering-construction/",
+   "image": "/assets/projects/case-studies/la-regione-sardegna-si-e-convertita-al-bim.jpg",
+   "imageKey": "case.la-regione-sardegna-si"
+  },
+  {
+   "title": "Ristrutturazione dell’antico ospedale di Norcia: ultimato il progetto in BIM",
+   "date": "2022-05-24",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "BIM",
+   "excerpt": null,
+   "url": "https://www.letitbim.it/2022/05/24/ristrutturazione-dellantico-ospedale-di-norcia-ultimato-il-progetto-in-bim/",
+   "listedOn": "https://www.oneteam.it/storie-successo/architecture-engineering-construction/",
+   "image": "/assets/projects/case-studies/ristrutturazione-dell-antico-ospedale-di-norcia-ultimato-il-progetto-i.jpg",
+   "imageKey": "case.ristrutturazione-dell-antico-ospedale"
+  },
+  {
+   "title": "Il BIM in ACEA: in due anni processi efficienti e innovativi",
+   "date": "2021-09-28",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "BIM",
+   "excerpt": null,
+   "url": "https://www.letitbim.it/2021/09/28/il-bim-in-acea-in-due-anni-processi-efficienti-e-innovativi/",
+   "listedOn": "https://www.oneteam.it/storie-successo/architecture-engineering-construction/",
+   "image": "/assets/projects/case-studies/il-bim-in-acea-in-due-anni-processi-efficienti-e-innovativi.jpg",
+   "imageKey": "case.il-bim-in-acea"
+  },
+  {
+   "title": "Meridian: la scelta di GKSD Edile per l'Istituto Ortopedico Galeazzi",
+   "date": "2021-07-30",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "BIM",
+   "excerpt": null,
+   "url": "https://www.letitbim.it/2021/07/30/meridian-la-scelta-di-gksd-edile-per-listituto-ortopedico-galeazzi/",
+   "listedOn": "https://www.oneteam.it/storie-successo/architecture-engineering-construction/",
+   "image": "/assets/projects/case-studies/meridian-la-scelta-di-gksd-edile-per-l-istituto-ortopedico-galeazzi.jpg",
+   "imageKey": "case.meridian-la-scelta-di"
+  },
+  {
+   "title": "New Engineering espande l’Ospedale di Bolzano con la Nuova Clinica",
+   "date": "2022-02-25",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "BIM",
+   "excerpt": null,
+   "url": "https://www.letitbim.it/2022/02/25/new-engineering-espande-lospedale-di-bolzano-con-la-nuova-clinica/",
+   "listedOn": "https://www.oneteam.it/storie-successo/architecture-engineering-construction/",
+   "image": "/assets/projects/case-studies/new-engineering-espande-l-ospedale-di-bolzano-con-la-nuova-clinica.png",
+   "imageKey": "case.new-engineering-espande-l"
+  },
+  {
+   "title": "One Team e Policreo per il nuovo impianto sciistico di Cortina realizzato in BIM",
+   "date": "2021-04-23",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "BIM",
+   "excerpt": null,
+   "url": "https://www.letitbim.it/2021/04/23/one-team-e-policreo-per-il-nuovo-impianto-sciistico-di-cortina-realizzato-in-bim/",
+   "listedOn": "https://www.oneteam.it/storie-successo/architecture-engineering-construction/",
+   "image": "/assets/projects/case-studies/one-team-e-policreo-per-il-nuovo-impianto-sciistico-di-cortina-realizz.jpg",
+   "imageKey": "case.one-team-e-policreo"
+  },
+  {
+   "title": "A Roma il tempio di Adriano digitalizzato grazie al BIM",
+   "date": "2021-05-21",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "BIM",
+   "excerpt": null,
+   "url": "https://www.letitbim.it/2021/05/21/a-roma-il-tempio-di-adriano-digitalizzato-grazie-al-bim/",
+   "listedOn": "https://www.oneteam.it/storie-successo/architecture-engineering-construction/",
+   "image": "/assets/projects/case-studies/a-roma-il-tempio-di-adriano-digitalizzato-grazie-al-bim.jpg",
+   "imageKey": "case.a-roma-il-tempio"
+  },
+  {
+   "title": "Leardi Srl: quando la digitalizzazione è una vocazione",
+   "date": "2022-10-18",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "GIS",
+   "excerpt": null,
+   "url": "https://gis.oneteam.it/index.php/2022/10/18/leardi-srl-quando-la-digitalizzazione-e-una-vocazione/",
+   "listedOn": "https://www.oneteam.it/storie-successo/gis-sistemi-informativi-territoriali/",
+   "image": "/assets/projects/case-studies/leardi-srl-quando-la-digitalizzazione-e-una-vocazione.jpg",
+   "imageKey": "case.leardi-srl-quando-la"
+  },
+  {
+   "title": "Pianificazione delle emergenze e digitalizzazione: la scommessa vinta dalla Provincia di Parma",
+   "date": "2022-09-16",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "GIS",
+   "excerpt": null,
+   "url": "https://gis.oneteam.it/index.php/2022/09/16/pianificazione-delle-emergenze-e-digitalizzazione-la-scommessa-vinta-dalla-provincia-di-parma/",
+   "listedOn": "https://www.oneteam.it/storie-successo/gis-sistemi-informativi-territoriali/",
+   "image": "/assets/projects/case-studies/pianificazione-delle-emergenze-e-digitalizzazione-la-scommessa-vinta-d.png",
+   "imageKey": "case.pianificazione-delle-emergenze-e"
+  },
+  {
+   "title": "ERSAF: il territorio a portata di click",
+   "date": "2021-11-19",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "GIS",
+   "excerpt": null,
+   "url": "https://gis.oneteam.it/index.php/2021/11/19/ersaf-il-territorio-a-portata-di-click/",
+   "listedOn": "https://www.oneteam.it/storie-successo/gis-sistemi-informativi-territoriali/",
+   "image": "/assets/projects/case-studies/ersaf-il-territorio-a-portata-di-click.jpg",
+   "imageKey": "case.ersaf-il-territorio-a"
+  },
+  {
+   "title": "Centro Studi PIM: il territorio e i suoi dati. Sistematizzare con ArcGIS",
+   "date": "2021-05-28",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "GIS",
+   "excerpt": null,
+   "url": "https://gis.oneteam.it/index.php/2021/05/28/case-history-intervista-con-il-centro-studi-pim/",
+   "listedOn": "https://www.oneteam.it/storie-successo/gis-sistemi-informativi-territoriali/",
+   "image": "/assets/projects/case-studies/centro-studi-pim-il-territorio-e-i-suoi-dati-sistematizzare-con-arcgis.jpg",
+   "imageKey": "case.centro-studi-pim-il"
+  },
+  {
+   "title": "RetiPiù: l’incastro perfetto. Intervista a Paolo Gatti.",
+   "date": "2020-11-06",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "GIS",
+   "excerpt": null,
+   "url": "https://gis.oneteam.it/index.php/2020/11/06/case-history-intervista-gatti-retipiu/",
+   "listedOn": "https://www.oneteam.it/storie-successo/gis-sistemi-informativi-territoriali/",
+   "image": "/assets/projects/case-studies/retipiu-l-incastro-perfetto-intervista-a-paolo-gatti.png",
+   "imageKey": "case.retipiu-l-incastro-perfetto"
+  },
+  {
+   "title": "Winter: i giocattoli tra tradizione e digital",
+   "date": "2022-03-18",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "Media & Entertainment",
+   "excerpt": null,
+   "url": "https://www.letitbim.it/2022/03/18/winter-i-giocattoli-tra-tradizione-e-digital/",
+   "listedOn": "https://www.oneteam.it/storie-successo/media-entertainment/",
+   "image": "/assets/projects/case-studies/winter-i-giocattoli-tra-tradizione-e-digital.png",
+   "imageKey": "case.winter-i-giocattoli-tra"
+  },
+  {
+   "title": "Palomar sceglie Autodesk e One Team per realizzare le sue serie animate",
+   "date": "2022-02-04",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "Media & Entertainment",
+   "excerpt": null,
+   "url": "https://www.letitbim.it/2022/02/04/il-cinema-sposa-il-digitale-palomar-sceglie-one-team/",
+   "listedOn": "https://www.oneteam.it/storie-successo/media-entertainment/",
+   "image": "/assets/projects/case-studies/palomar-sceglie-autodesk-e-one-team-per-realizzare-le-sue-serie-animat.jpg",
+   "imageKey": "case.palomar-sceglie-autodesk-e"
+  },
+  {
+   "title": "PS Costruzioni Meccaniche e One Team: l’innovazione che fa la differenza",
+   "date": "2024-09-06",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "Manufacturing",
+   "excerpt": null,
+   "url": "https://making.oneteam.it/2024/09/06/ps-costruzioni-meccaniche-e-one-team-linnovazione-che-fa-la-differenza/",
+   "listedOn": "https://www.oneteam.it/storie-successo/manufacturing/",
+   "image": "/assets/projects/case-studies/ps-costruzioni-meccaniche-e-one-team-l-innovazione-che-fa-la-differenz.jpg",
+   "imageKey": "case.ps-costruzioni-meccaniche-e"
+  },
+  {
+   "title": "Dieci S.r.l. e One Team: quasi 30 anni di successi insieme",
+   "date": "2023-02-17",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "Manufacturing",
+   "excerpt": null,
+   "url": "https://making.oneteam.it/2023/02/17/dieci-s-r-l-e-one-team-30-anni-di-successi-insieme/",
+   "listedOn": "https://www.oneteam.it/storie-successo/manufacturing/",
+   "image": "/assets/projects/case-studies/dieci-s-r-l-e-one-team-quasi-30-anni-di-successi-insieme.jpg",
+   "imageKey": "case.dieci-s-r-l"
+  },
+  {
+   "title": "S2 Motor Sport e One Team: in sella sulla strada della digitalizzazione",
+   "date": "2022-05-10",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "Manufacturing",
+   "excerpt": null,
+   "url": "https://making.oneteam.it/2022/05/10/s2-motor-sport-e-one-team-in-sella-per-la-digitalizzazione/",
+   "listedOn": "https://www.oneteam.it/storie-successo/manufacturing/",
+   "image": "/assets/projects/case-studies/s2-motor-sport-e-one-team-in-sella-sulla-strada-della-digitalizzazione.jpg",
+   "imageKey": "case.s2-motor-sport-e"
+  },
+  {
+   "title": "One Team e SINFE: a bordo verso nuovi traguardi",
+   "date": "2023-01-30",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "Manufacturing",
+   "excerpt": null,
+   "url": "https://making.oneteam.it/2023/01/30/one-team-e-sinfe-a-bordo-verso-nuovi-traguardi/",
+   "listedOn": "https://www.oneteam.it/storie-successo/manufacturing/",
+   "image": "/assets/projects/case-studies/one-team-e-sinfe-a-bordo-verso-nuovi-traguardi.jpg",
+   "imageKey": "case.one-team-e-sinfe"
+  },
+  {
+   "title": "Dal cartaceo al digitale: l’evoluzione 5.0 di Caleffi",
+   "date": "2021-09-01",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "Manufacturing",
+   "excerpt": null,
+   "url": "https://www.letitbim.it/2021/09/01/dal-cartaceo-al-digitale-levoluzione-5-0-di-caleffi/",
+   "listedOn": "https://www.oneteam.it/storie-successo/manufacturing/",
+   "image": "/assets/projects/case-studies/dal-cartaceo-al-digitale-l-evoluzione-5-0-di-caleffi.png",
+   "imageKey": "case.dal-cartaceo-al-digitale"
+  },
+  {
+   "title": "One Team guida l’innovazione di Punto Finestre S.p.A.",
+   "date": "2022-04-05",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "Manufacturing",
+   "excerpt": null,
+   "url": "https://making.oneteam.it/2022/04/05/punto-finestre-persiane-e-frangisole-smart-e-sostenibili/",
+   "listedOn": "https://www.oneteam.it/storie-successo/manufacturing/",
+   "image": "/assets/projects/case-studies/one-team-guida-l-innovazione-di-punto-finestre-s-p-a.jpg",
+   "imageKey": "case.one-team-guida-l"
+  },
+  {
+   "title": "Roverplastik: la rivoluzione passa dal digitale",
+   "date": "2022-03-11",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "Manufacturing",
+   "excerpt": null,
+   "url": "https://making.oneteam.it/2022/03/11/roverplastik-la-rivoluzione-passa-dal-digitale/",
+   "listedOn": "https://www.oneteam.it/storie-successo/manufacturing/",
+   "image": "/assets/projects/case-studies/roverplastik-la-rivoluzione-passa-dal-digitale.jpg",
+   "imageKey": "case.roverplastik-la-rivoluzione-passa"
+  },
+  {
+   "title": "FIMAC: la digitalizzazione al servizio dell’aerospace",
+   "date": "2022-02-18",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "Manufacturing",
+   "excerpt": null,
+   "url": "https://making.oneteam.it/2022/02/18/fimac-la-digitalizzazione-al-servizio-dellaerospace/",
+   "listedOn": "https://www.oneteam.it/storie-successo/manufacturing/",
+   "image": "/assets/projects/case-studies/fimac-la-digitalizzazione-al-servizio-dell-aerospace.png",
+   "imageKey": "case.fimac-la-digitalizzazione-al"
+  },
+  {
+   "title": "Uniform S.p.A. introduce la tecnologia BIM nei propri processi rendendo disponibile la gamma dei serramenti UNI_ONE in formato parametrico.",
+   "date": "2021-07-26",
+   "dateSource": "data nel percorso URL dell'articolo",
+   "category": "Manufacturing",
+   "excerpt": null,
+   "url": "https://making.oneteam.it/2021/07/26/uniform-s-p-a-introduce-la-tecnologia-bim-nei-propri-processi-rendendo-disponibile-la-gamma-dei-serramenti-uni_one-in-formato-parametrico/",
+   "listedOn": "https://www.oneteam.it/storie-successo/manufacturing/",
+   "image": "/assets/projects/case-studies/uniform-s-p-a-introduce-la-tecnologia-bim-nei-propri-processi-rendendo.jpg",
+   "imageKey": "case.uniform-s-p-a"
+  }
+ ],
+ "jobs": [
+  {
+   "title": "BIM Consultant – AEC Application Engineer Building",
+   "location": "Milano",
+   "excerpt": "Nell’ambito del progetto di potenziamento del nostro settore BIM, abbiamo la necessità di inserire presso la sede di Milano una risorsa che abbia le caratteristiche di seguito descritte.",
+   "apply": "Invio CV a risorseumane@oneteam.it (indicato nella pagina)",
+   "url": "https://www.oneteam.it/lavora-con-noi/",
+   "pageModified": "2026-11-12"
+  },
+  {
+   "title": "BIM Consultant – AEC Application Engineer Building",
+   "location": "Torino",
+   "excerpt": "Nell’ambito del progetto di potenziamento del nostro settore BIM, abbiamo la necessità di inserire presso la sede di Torino una risorsa che abbia le caratteristiche di seguito descritte.",
+   "apply": "Invio CV a risorseumane@oneteam.it (indicato nella pagina)",
+   "url": "https://www.oneteam.it/lavora-con-noi/",
+   "pageModified": "2026-11-12"
+  },
+  {
+   "title": "Sviluppatore Software",
+   "location": "Milano",
+   "excerpt": "One Team ricerca una nuova risorsa da inserire nel team di sviluppo WEB.",
+   "apply": "Invio CV a risorseumane@oneteam.it (indicato nella pagina)",
+   "url": "https://www.oneteam.it/lavora-con-noi/",
+   "pageModified": "2026-11-12"
+  },
+  {
+   "title": "Sistemista IT – Progettazione sistemi aziendali",
+   "location": "Milano",
+   "excerpt": "In ottica di rafforzamento del settore Networking Information Technology di One Team della sede di Milano, siamo alla ricerca di un Sistemista IT.",
+   "apply": "Invio CV a risorseumane@oneteam.it (indicato nella pagina)",
+   "url": "https://www.oneteam.it/lavora-con-noi/",
+   "pageModified": "2026-11-12"
+  }
+ ]
+}

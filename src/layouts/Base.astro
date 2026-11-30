@@ -1,0 +1,77 @@
+---
+// Layout comune: metadati SEO, dati strutturati, header, footer, ricerca.
+import '../styles/tokens.css';
+import '../styles/base.css';
+import '../styles/components.css';
+import '../styles/sections.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import SearchOverlay from '../components/SearchOverlay.astro';
+import { breadcrumb, asset, type Page } from '../lib/content';
+
+interface Props { page?: Page; title?: string; description?: string; route?: string; overHero?: boolean; jsonld?: Record<string, unknown>[]; noindex?: boolean; bodyClass?: string }
+const { page, overHero = false, jsonld = [], bodyClass = '' } = Astro.props;
+const title = Astro.props.title ?? page?.seo.title ?? 'One Team';
+const description = Astro.props.description ?? page?.seo.description ?? '';
+const route = Astro.props.route ?? page?.route ?? '/';
+const site = Astro.site!.origin;
+const canonical = site + (route === '/' ? '/' : route);
+// Ambiente di revisione: non indicizzabile finché LU3G e One Team non approvano la pubblicazione.
+const STAGING = import.meta.env.PUBLIC_STAGING !== 'false';
+const noindex = STAGING || Astro.props.noindex;
+const logo = asset('brand.logo');
+const ogImage = asset('brand.og') ?? logo;
+
+const org = {
+  '@context': 'https://schema.org', '@type': 'Organization', '@id': `${site}/#organization`,
+  name: 'One Team S.p.A.', url: site + '/', ...(logo ? { logo: site + logo.src } : {}),
+  email: 'oneteam@oneteam.it', telephone: '+39 02 47719331',
+  address: { '@type': 'PostalAddress', streetAddress: 'Via Winckelmann, 1', postalCode: '20146', addressLocality: 'Milano', addressRegion: 'MI', addressCountry: 'IT' },
+};
+const website = {
+  '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${site}/#website`, url: site + '/', name: 'One Team', inLanguage: 'it-IT', publisher: { '@id': `${site}/#organization` },
+  potentialAction: { '@type': 'SearchAction', target: `${site}/?cerca={search_term_string}`, 'query-input': 'required name=search_term_string' },
+};
+const crumbs = page && page.route !== '/' ? {
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: breadcrumb(page).map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.label, item: site + (c.href === '/' ? '/' : c.href) })),
+} : null;
+const structured = [route === '/' ? org : null, route === '/' ? website : null, crumbs, ...jsonld].filter(Boolean);
+---
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  {description && <meta name="description" content={description} />}
+  <link rel="canonical" href={canonical} />
+  {noindex && <meta name="robots" content="noindex, nofollow" />}
+  <meta name="theme-color" content="#041e42" />
+  <link rel="icon" href={asset('brand.favicon32')?.src ?? '/favicon.png'} sizes="32x32" />
+  <link rel="preload" href="/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="it_IT" />
+  <meta property="og:site_name" content="One Team" />
+  <meta property="og:title" content={title} />
+  {description && <meta property="og:description" content={description} />}
+  <meta property="og:url" content={canonical} />
+  {ogImage && <meta property="og:image" content={site + ogImage.src} />}
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="sitemap" href="/sitemap.xml" />
+  {structured.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+</head>
+<body class={bodyClass}>
+  <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+  <Header current={route} overHero={overHero} />
+  <main id="contenuto" tabindex="-1">
+    <slot />
+  </main>
+  <Footer />
+  <SearchOverlay />
+  <script>
+    import { initReveal } from '../motion/reveal';
+    initReveal();
+  </script>
+</body>
+</html>

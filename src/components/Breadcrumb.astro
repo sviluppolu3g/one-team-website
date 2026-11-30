@@ -1,0 +1,10 @@
+---
+import { breadcrumb, type Page } from '../lib/content';
+interface Props { page: Page }
+const trail = breadcrumb(Astro.props.page);
+---
+<nav class="breadcrumb" aria-label="Percorso">
+  <ol>
+    {trail.map((c, i) => (<li>{i === trail.length - 1 ? <span aria-current="page">{c.label}</span> : <a href={c.href}>{c.label}</a>}</li>))}
+  </ol>
+</nav>

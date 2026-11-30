@@ -1,0 +1,4252 @@
+{
+ "rules": "Vedi tools/build-links.mjs: alias espliciti, titoli di pagina, intento contatto → /contatti?da=<pagina>, prodotti di terze parti → pagina tecnologia.",
+ "summary": {
+  "internal": 308,
+  "contact": 117,
+  "internal-anchor": 22,
+  "external": 7,
+  "document": 3,
+  "external-maps": 5,
+  "mailto": 1,
+  "form-submit": 1
+ },
+ "related": {
+  "/": [
+   "/servizi",
+   "/servizi/bim",
+   "/servizi/gis",
+   "/servizi/manufacturing",
+   "/servizi/asset-management",
+   "/servizi/system-integration-sviluppo",
+   "/servizi/soluzioni-it",
+   "/servizi/formazione",
+   "/servizi/certificazioni",
+   "/industrie/architettura-e-costruzioni",
+   "/industrie/infrastrutture",
+   "/industrie/territorio-e-ambiente",
+   "/industrie/industria-manifatturiera",
+   "/industrie/industria-chimica-e-farmaceutica",
+   "/industrie/ricerca-e-sviluppo",
+   "/prodotti/autodesk",
+   "/prodotti/esri",
+   "/prodotti/accruent",
+   "/prodotti/tecnologie-it",
+   "/prodotti/one-team/bip",
+   "/prodotti/one-team/geomaster",
+   "/prodotti/one-team/forma-reflect",
+   "/prodotti/one-team",
+   "/progetti-innovazione/progetti-europei",
+   "/progetti-innovazione/case-studies",
+   "/one-team/partner-tecnologici",
+   "/risorse/news"
+  ],
+  "/servizi": [
+   "/servizi/bim",
+   "/servizi/gis",
+   "/servizi/manufacturing",
+   "/servizi/asset-management",
+   "/servizi/system-integration-sviluppo",
+   "/servizi/soluzioni-it",
+   "/servizi/formazione",
+   "/servizi/certificazioni",
+   "/industrie",
+   "/prodotti"
+  ],
+  "/servizi/bim": [
+   "/servizi/bim/bim-implementation",
+   "/servizi/bim/project-coaching-e-training-on-the-job-bim",
+   "/servizi/bim/modellazione-bim-per-edifici-e-infrastrutture",
+   "/servizi/bim/scan-to-bim",
+   "/servizi/bim/model-checking-bim-e-data-validation",
+   "/servizi/bim/bim-document-management",
+   "/servizi/bim/consulenza-per-bandi-di-gara-bim",
+   "/servizi/bim/bim-management-e-cde",
+   "/servizi/bim/integrazione-bim-gis",
+   "/servizi/bim/automation-engineering-per-il-bim",
+   "/servizi/bim/realta-virtuale-e-xr-per-il-bim",
+   "/prodotti/one-team",
+   "/servizi/manufacturing/bim-for-manufacturing",
+   "/servizi/system-integration-sviluppo",
+   "/servizi/certificazioni/certificazioni-bim"
+  ],
+  "/servizi/bim/bim-implementation": [
+   "/servizi/bim/project-coaching-e-training-on-the-job-bim"
+  ],
+  "/servizi/bim/project-coaching-e-training-on-the-job-bim": [
+   "/servizi/formazione/formazione-per-il-bim-management"
+  ],
+  "/servizi/bim/modellazione-bim-per-edifici-e-infrastrutture": [
+   "/servizi/bim/model-checking-bim-e-data-validation",
+   "/servizi/bim/scan-to-bim",
+   "/servizi/manufacturing/bim-for-manufacturing"
+  ],
+  "/servizi/bim/scan-to-bim": [
+   "/servizi/bim/modellazione-bim-per-edifici-e-infrastrutture",
+   "/servizi/bim/integrazione-bim-gis"
+  ],
+  "/servizi/bim/model-checking-bim-e-data-validation": [
+   "/prodotti/one-team/bip",
+   "/servizi/asset-management"
+  ],
+  "/servizi/bim/bim-document-management": [
+   "/servizi/bim/consulenza-per-bandi-di-gara-bim",
+   "/servizi/bim/bim-management-e-cde"
+  ],
+  "/servizi/bim/consulenza-per-bandi-di-gara-bim": [
+   "/servizi/bim/bim-document-management"
+  ],
+  "/servizi/bim/bim-management-e-cde": [
+   "/servizi/system-integration-sviluppo",
+   "/servizi/bim/bim-document-management"
+  ],
+  "/servizi/bim/integrazione-bim-gis": [
+   "/prodotti/one-team/geomaster",
+   "/servizi/gis",
+   "/servizi/system-integration-sviluppo/digital-twin"
+  ],
+  "/servizi/bim/automation-engineering-per-il-bim": [
+   "/servizi/system-integration-sviluppo"
+  ],
+  "/servizi/bim/realta-virtuale-e-xr-per-il-bim": [
+   "/servizi/system-integration-sviluppo/applicazioni-web-enterprise"
+  ],
+  "/servizi/gis": [
+   "/servizi/gis/analisi-dei-processi-e-dei-sistemi-gis",
+   "/servizi/gis/progettazione-di-banche-dati-gis",
+   "/servizi/bim/integrazione-bim-gis",
+   "/servizi/gis/webgis-e-geoportali",
+   "/servizi/gis/consulenza-per-le-field-operations",
+   "/servizi/gis/sviluppo-di-soluzioni-gis-personalizzate",
+   "/servizi/gis/gis-per-utilities-sinfi-e-utility-network",
+   "/servizi/formazione/formazione-esri-per-il-gis",
+   "/prodotti/esri",
+   "/prodotti/one-team",
+   "/servizi/system-integration-sviluppo"
+  ],
+  "/servizi/gis/analisi-dei-processi-e-dei-sistemi-gis": [
+   "/servizi/system-integration-sviluppo",
+   "/servizi/gis/progettazione-di-banche-dati-gis"
+  ],
+  "/servizi/gis/progettazione-di-banche-dati-gis": [
+   "/servizi/gis/webgis-e-geoportali"
+  ],
+  "/servizi/gis/webgis-e-geoportali": [
+   "/prodotti/one-team/geomaster",
+   "/servizi/bim/integrazione-bim-gis"
+  ],
+  "/servizi/gis/consulenza-per-le-field-operations": [
+   "/prodotti/one-team",
+   "/prodotti/one-team/geomaster"
+  ],
+  "/servizi/gis/sviluppo-di-soluzioni-gis-personalizzate": [
+   "/prodotti/one-team/geomaster",
+   "/servizi/system-integration-sviluppo"
+  ],
+  "/servizi/gis/gis-per-utilities-sinfi-e-utility-network": [
+   "/prodotti/one-team",
+   "/prodotti/esri"
+  ],
+  "/servizi/manufacturing": [
+   "/servizi/manufacturing/formazione-e-assistenza-cad",
+   "/servizi/manufacturing/analisi-fem",
+   "/servizi/manufacturing/bim-for-manufacturing",
+   "/servizi/manufacturing/implementazione-pdm",
+   "/servizi/manufacturing/implementazione-plm",
+   "/servizi/manufacturing/gestione-della-manualistica-e-spare-parts",
+   "/servizi/manufacturing/formazione-cam",
+   "/servizi/manufacturing/sviluppo-di-post-processor",
+   "/servizi/manufacturing/stampa-3d",
+   "/servizi/manufacturing/implementazione-fusion-operations-e-flexsim",
+   "/servizi/asset-management/gestione-della-manutenzione-degli-asset-cmms-eam",
+   "/servizi/system-integration-sviluppo",
+   "/industrie/industria-manifatturiera"
+  ],
+  "/servizi/manufacturing/formazione-e-assistenza-cad": [
+   "/servizi/formazione/formazione-autodesk-per-la-progettazione-meccanica-e-la-produzione"
+  ],
+  "/servizi/manufacturing/implementazione-pdm": [
+   "/prodotti/one-team/bomer",
+   "/servizi/manufacturing/implementazione-plm"
+  ],
+  "/servizi/manufacturing/implementazione-plm": [
+   "/servizi/manufacturing/implementazione-pdm",
+   "/servizi/system-integration-sviluppo"
+  ],
+  "/servizi/manufacturing/analisi-fem": [
+   "/servizi/manufacturing/implementazione-fusion-operations-e-flexsim"
+  ],
+  "/servizi/manufacturing/formazione-cam": [
+   "/servizi/manufacturing/sviluppo-di-post-processor"
+  ],
+  "/servizi/manufacturing/sviluppo-di-post-processor": [
+   "/servizi/manufacturing/formazione-cam"
+  ],
+  "/servizi/manufacturing/bim-for-manufacturing": [
+   "/servizi/bim"
+  ],
+  "/servizi/manufacturing/gestione-della-manualistica-e-spare-parts": [
+   "/prodotti/one-team/autodoks",
+   "/servizi/asset-management/gestione-della-documentazione-tecnica"
+  ],
+  "/servizi/manufacturing/stampa-3d": [
+   "/servizi/manufacturing"
+  ],
+  "/servizi/manufacturing/implementazione-fusion-operations-e-flexsim": [
+   "/servizi/manufacturing/analisi-fem"
+  ],
+  "/servizi/asset-management": [
+   "/servizi/asset-management/gestione-della-manutenzione-degli-asset-cmms-eam",
+   "/servizi/asset-management/gestione-della-documentazione-tecnica",
+   "/servizi/asset-management/consulenza-e-integrazione-dei-sistemi",
+   "/prodotti/accruent",
+   "/servizi/system-integration-sviluppo"
+  ],
+  "/servizi/asset-management/gestione-della-manutenzione-degli-asset-cmms-eam": [
+   "/prodotti/accruent",
+   "/servizi/asset-management/consulenza-e-integrazione-dei-sistemi"
+  ],
+  "/servizi/asset-management/gestione-della-documentazione-tecnica": [
+   "/prodotti/accruent",
+   "/servizi/asset-management/consulenza-e-integrazione-dei-sistemi",
+   "/servizi/manufacturing/gestione-della-manualistica-e-spare-parts"
+  ],
+  "/servizi/asset-management/consulenza-e-integrazione-dei-sistemi": [
+   "/servizi/system-integration-sviluppo"
+  ],
+  "/servizi/system-integration-sviluppo": [
+   "/progetti-innovazione/case-studies",
+   "/servizi/system-integration-sviluppo/applicazioni-web-enterprise",
+   "/servizi/system-integration-sviluppo/digital-twin",
+   "/servizi/system-integration-sviluppo/ai-e-mcp-server",
+   "/prodotti/one-team",
+   "/progetti-innovazione/progetti-europei/ecofact"
+  ],
+  "/servizi/system-integration-sviluppo/digital-twin": [
+   "/servizi/bim/scan-to-bim",
+   "/servizi/bim/integrazione-bim-gis",
+   "/progetti-innovazione/progetti-europei/buildon",
+   "/progetti-innovazione/progetti-europei/ecofact"
+  ],
+  "/servizi/system-integration-sviluppo/applicazioni-web-enterprise": [
+   "/servizi/gis/webgis-e-geoportali",
+   "/servizi/system-integration-sviluppo/digital-twin",
+   "/servizi/system-integration-sviluppo/ai-e-mcp-server"
+  ],
+  "/servizi/system-integration-sviluppo/ai-e-mcp-server": [
+   "/servizi/system-integration-sviluppo/applicazioni-web-enterprise"
+  ],
+  "/servizi/soluzioni-it": [
+   "/prodotti/tecnologie-it"
+  ],
+  "/servizi/soluzioni-it/protezione-del-dato": [
+   "/servizi/soluzioni-it",
+   "/prodotti/tecnologie-it",
+   "/servizi/soluzioni-it/cybersecurity"
+  ],
+  "/servizi/soluzioni-it/cybersecurity": [
+   "/servizi/soluzioni-it",
+   "/prodotti/tecnologie-it",
+   "/servizi/soluzioni-it/sicurezza-perimetrale",
+   "/servizi/soluzioni-it/protezione-del-dato"
+  ],
+  "/servizi/soluzioni-it/sicurezza-perimetrale": [
+   "/servizi/soluzioni-it",
+   "/prodotti/tecnologie-it",
+   "/servizi/soluzioni-it/cybersecurity",
+   "/servizi/soluzioni-it/protezione-del-dato"
+  ],
+  "/servizi/soluzioni-it/assistenza-it": [
+   "/servizi/soluzioni-it",
+   "/prodotti/tecnologie-it",
+   "/servizi/soluzioni-it/cybersecurity",
+   "/servizi/soluzioni-it/protezione-del-dato"
+  ],
+  "/servizi/formazione": [
+   "/servizi/formazione/formazione-per-il-bim-management",
+   "/servizi/formazione/formazione-autodesk-per-il-building-e-le-infrastrutture",
+   "/servizi/formazione/formazione-autodesk-per-la-progettazione-meccanica-e-la-produzione",
+   "/servizi/formazione/formazione-esri-per-il-gis",
+   "/servizi/certificazioni"
+  ],
+  "/servizi/formazione/formazione-per-il-bim-management": [
+   "/servizi/bim/project-coaching-e-training-on-the-job-bim"
+  ],
+  "/servizi/formazione/formazione-autodesk-per-la-progettazione-meccanica-e-la-produzione": [
+   "/servizi/manufacturing"
+  ],
+  "/servizi/formazione/formazione-esri-per-il-gis": [
+   "/servizi/gis"
+  ],
+  "/servizi/certificazioni": [
+   "/servizi/certificazioni/certificazioni-bim",
+   "/servizi/formazione/formazione-per-il-bim-management"
+  ],
+  "/servizi/certificazioni/certificazioni-bim": [
+   "/servizi/certificazioni/bim-manager",
+   "/servizi/certificazioni/bim-coordinator",
+   "/servizi/certificazioni/cde-manager",
+   "/servizi/certificazioni/bim-specialist"
+  ],
+  "/servizi/certificazioni/bim-coordinator": [
+   "/servizi/bim/model-checking-bim-e-data-validation"
+  ],
+  "/servizi/certificazioni/cde-manager": [
+   "/servizi/bim/bim-management-e-cde"
+  ],
+  "/servizi/certificazioni/bim-specialist": [
+   "/servizi/certificazioni/certificazioni-bim"
+  ],
+  "/industrie": [
+   "/industrie/architettura-e-costruzioni",
+   "/industrie/infrastrutture",
+   "/industrie/territorio-e-ambiente",
+   "/industrie/industria-manifatturiera",
+   "/industrie/industria-chimica-e-farmaceutica",
+   "/industrie/ricerca-e-sviluppo",
+   "/servizi"
+  ],
+  "/industrie/architettura-e-costruzioni": [
+   "/servizi/bim",
+   "/servizi/bim/bim-management-e-cde",
+   "/servizi/asset-management",
+   "/servizi/formazione",
+   "/servizi/certificazioni",
+   "/progetti-innovazione/progetti-europei"
+  ],
+  "/industrie/infrastrutture": [
+   "/servizi/bim/integrazione-bim-gis",
+   "/servizi/gis/gis-per-utilities-sinfi-e-utility-network",
+   "/servizi/asset-management/gestione-della-manutenzione-degli-asset-cmms-eam"
+  ],
+  "/industrie/territorio-e-ambiente": [
+   "/servizi/gis",
+   "/prodotti/one-team/geomaster",
+   "/servizi/bim/integrazione-bim-gis"
+  ],
+  "/industrie/industria-manifatturiera": [
+   "/servizi/manufacturing",
+   "/servizi/manufacturing/implementazione-pdm",
+   "/servizi/manufacturing/gestione-della-manualistica-e-spare-parts",
+   "/servizi/asset-management/gestione-della-manutenzione-degli-asset-cmms-eam",
+   "/progetti-innovazione/progetti-europei/ecofact"
+  ],
+  "/industrie/industria-chimica-e-farmaceutica": [
+   "/servizi/asset-management/gestione-della-documentazione-tecnica",
+   "/servizi/asset-management/gestione-della-manutenzione-degli-asset-cmms-eam",
+   "/servizi/asset-management/consulenza-e-integrazione-dei-sistemi"
+  ],
+  "/industrie/ricerca-e-sviluppo": [
+   "/progetti-innovazione/progetti-europei"
+  ],
+  "/prodotti": [
+   "/prodotti/one-team",
+   "/prodotti/autodesk",
+   "/prodotti/esri",
+   "/prodotti/accruent",
+   "/prodotti/tecnologie-it",
+   "/industrie/infrastrutture",
+   "/servizi"
+  ],
+  "/prodotti/one-team": [
+   "/prodotti/one-team/bip",
+   "/prodotti/one-team/forma-reflect",
+   "/prodotti/one-team/geomaster",
+   "/prodotti/one-team/autodoks",
+   "/prodotti/one-team/bomer",
+   "/prodotti/one-team/encoder",
+   "/prodotti/one-team/vault-catalog",
+   "/prodotti/one-team/planmaster",
+   "/prodotti/one-team/transmittal",
+   "/servizi/system-integration-sviluppo"
+  ],
+  "/prodotti/autodesk": [
+   "/servizi/manufacturing/formazione-cam",
+   "/servizi/manufacturing/analisi-fem",
+   "/servizi/manufacturing/implementazione-fusion-operations-e-flexsim",
+   "/servizi/asset-management",
+   "/prodotti/one-team",
+   "/servizi/formazione/formazione-autodesk-per-il-building-e-le-infrastrutture"
+  ],
+  "/prodotti/esri": [
+   "/servizi/gis",
+   "/servizi/bim/integrazione-bim-gis",
+   "/servizi/gis/webgis-e-geoportali",
+   "/prodotti/one-team/geomaster",
+   "/servizi/formazione/formazione-esri-per-il-gis"
+  ],
+  "/prodotti/accruent": [
+   "/servizi/asset-management",
+   "/prodotti/one-team/transmittal",
+   "/servizi/asset-management/gestione-della-documentazione-tecnica",
+   "/servizi/asset-management/consulenza-e-integrazione-dei-sistemi"
+  ],
+  "/prodotti/tecnologie-it": [
+   "/servizi/soluzioni-it",
+   "/servizi/soluzioni-it/protezione-del-dato",
+   "/servizi/soluzioni-it/assistenza-it"
+  ],
+  "/prodotti/one-team/bip": [
+   "/servizi/bim/model-checking-bim-e-data-validation"
+  ],
+  "/prodotti/one-team/geomaster": [
+   "/servizi/gis/webgis-e-geoportali",
+   "/servizi/gis/sviluppo-di-soluzioni-gis-personalizzate"
+  ],
+  "/prodotti/one-team/forma-reflect": [
+   "/prodotti/one-team",
+   "/servizi/bim/bim-management-e-cde"
+  ],
+  "/prodotti/one-team/autodoks": [
+   "/servizi/manufacturing/gestione-della-manualistica-e-spare-parts"
+  ],
+  "/prodotti/one-team/bomer": [
+   "/servizi/manufacturing/implementazione-pdm",
+   "/servizi/system-integration-sviluppo"
+  ],
+  "/prodotti/one-team/planmaster": [
+   "/servizi/system-integration-sviluppo"
+  ],
+  "/prodotti/one-team/vault-catalog": [
+   "/servizi/manufacturing/implementazione-pdm",
+   "/prodotti/autodesk"
+  ],
+  "/prodotti/one-team/encoder": [
+   "/servizi/manufacturing/implementazione-pdm",
+   "/prodotti/one-team/bomer"
+  ],
+  "/prodotti/one-team/transmittal": [
+   "/servizi/asset-management/gestione-della-documentazione-tecnica",
+   "/servizi/system-integration-sviluppo"
+  ],
+  "/progetti-innovazione": [
+   "/progetti-innovazione/progetti-europei",
+   "/progetti-innovazione/case-studies"
+  ],
+  "/progetti-innovazione/progetti-europei": [
+   "/progetti-innovazione/progetti-europei/bim4eeb",
+   "/progetti-innovazione/progetti-europei/infinite",
+   "/progetti-innovazione/progetti-europei/ecofact",
+   "/progetti-innovazione/progetti-europei/buildon",
+   "/progetti-innovazione/progetti-europei/crete-valley",
+   "/progetti-innovazione/progetti-europei/retime",
+   "/progetti-innovazione/progetti-europei/integrates"
+  ],
+  "/progetti-innovazione/progetti-europei/bim4eeb": [
+   "/progetti-innovazione/progetti-europei"
+  ],
+  "/progetti-innovazione/progetti-europei/infinite": [
+   "/progetti-innovazione/progetti-europei"
+  ],
+  "/progetti-innovazione/progetti-europei/ecofact": [
+   "/progetti-innovazione/progetti-europei"
+  ],
+  "/progetti-innovazione/progetti-europei/buildon": [
+   "/progetti-innovazione/progetti-europei"
+  ],
+  "/progetti-innovazione/progetti-europei/crete-valley": [
+   "/progetti-innovazione/progetti-europei"
+  ],
+  "/progetti-innovazione/progetti-europei/retime": [
+   "/progetti-innovazione/progetti-europei"
+  ],
+  "/progetti-innovazione/progetti-europei/integrates": [
+   "/progetti-innovazione/progetti-europei"
+  ],
+  "/risorse": [
+   "/risorse/news",
+   "/risorse/eventi",
+   "/risorse/bim-blog",
+   "/risorse/manufacturing-blog",
+   "/risorse/gis-blog"
+  ],
+  "/risorse/news": [
+   "/risorse/bim-blog",
+   "/risorse/manufacturing-blog",
+   "/risorse/gis-blog"
+  ],
+  "/risorse/bim-blog": [
+   "/servizi/bim"
+  ],
+  "/risorse/manufacturing-blog": [
+   "/servizi/manufacturing"
+  ],
+  "/risorse/gis-blog": [
+   "/servizi/gis"
+  ],
+  "/one-team/chi-siamo": [
+   "/servizi",
+   "/progetti-innovazione/progetti-europei",
+   "/one-team/partner-tecnologici",
+   "/one-team/certificazioni-riconoscimenti",
+   "/one-team/sedi"
+  ],
+  "/one-team/partner-tecnologici": [
+   "/prodotti/autodesk",
+   "/prodotti/esri",
+   "/prodotti/accruent",
+   "/servizi/soluzioni-it",
+   "/servizi"
+  ],
+  "/one-team/certificazioni-riconoscimenti": [
+   "/progetti-innovazione/progetti-europei/infinite",
+   "/one-team/partner-tecnologici",
+   "/servizi/certificazioni"
+  ],
+  "/contatti": [
+   "/one-team/sedi",
+   "/one-team/lavora-con-noi"
+  ]
+ },
+ "buttons": [
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Scopri i servizi",
+   "type": "internal",
+   "target": "/servizi",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2F",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "BIM",
+   "type": "internal",
+   "target": "/servizi/bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "GIS",
+   "type": "internal",
+   "target": "/servizi/gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Manufacturing",
+   "type": "internal",
+   "target": "/servizi/manufacturing",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Asset Management",
+   "type": "internal",
+   "target": "/servizi/asset-management",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "System Integration & Sviluppo",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Soluzioni IT",
+   "type": "internal",
+   "target": "/servizi/soluzioni-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Formazione",
+   "type": "internal",
+   "target": "/servizi/formazione",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Certificazioni",
+   "type": "internal",
+   "target": "/servizi/certificazioni",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Architettura e Costruzioni",
+   "type": "internal",
+   "target": "/industrie/architettura-e-costruzioni",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Infrastrutture",
+   "type": "internal",
+   "target": "/industrie/infrastrutture",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Territorio e Ambiente",
+   "type": "internal",
+   "target": "/industrie/territorio-e-ambiente",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Industria Manifatturiera",
+   "type": "internal",
+   "target": "/industrie/industria-manifatturiera",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Industria Chimica e Farmaceutica",
+   "type": "internal",
+   "target": "/industrie/industria-chimica-e-farmaceutica",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Ricerca e Sviluppo",
+   "type": "internal",
+   "target": "/industrie/ricerca-e-sviluppo",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Scopri System Integration & Sviluppo",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Autodesk",
+   "type": "internal",
+   "target": "/prodotti/autodesk",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Esri",
+   "type": "internal",
+   "target": "/prodotti/esri",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Accruent",
+   "type": "internal",
+   "target": "/prodotti/accruent",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Tecnologie IT",
+   "type": "internal",
+   "target": "/prodotti/tecnologie-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "BIP",
+   "type": "internal",
+   "target": "/prodotti/one-team/bip",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Geomaster",
+   "type": "internal",
+   "target": "/prodotti/one-team/geomaster",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Forma Reflect",
+   "type": "internal",
+   "target": "/prodotti/one-team/forma-reflect",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Scopri tutti i prodotti One Team",
+   "type": "internal",
+   "target": "/prodotti/one-team",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Scopri i Progetti di Ricerca",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Scopri i Case Study",
+   "type": "internal",
+   "target": "/progetti-innovazione/case-studies",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Scopri i Partner Tecnologici",
+   "type": "internal",
+   "target": "/one-team/partner-tecnologici",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "News e Approfondimenti",
+   "type": "internal",
+   "target": "/risorse/news",
+   "confidence": "alta"
+  },
+  {
+   "from": "/",
+   "pageId": "p001",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2F",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi",
+   "pageId": "p002",
+   "label": "Trova il servizio adatto",
+   "type": "internal",
+   "target": "/servizi#configuratore",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi",
+   "pageId": "p002",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi",
+   "pageId": "p002",
+   "label": "Scopri i servizi BIM",
+   "type": "internal",
+   "target": "/servizi/bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi",
+   "pageId": "p002",
+   "label": "Scopri i servizi GIS",
+   "type": "internal",
+   "target": "/servizi/gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi",
+   "pageId": "p002",
+   "label": "Scopri i Servizi Manufacturing",
+   "type": "internal",
+   "target": "/servizi/manufacturing",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi",
+   "pageId": "p002",
+   "label": "Scopri Asset Management",
+   "type": "internal",
+   "target": "/servizi/asset-management",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi",
+   "pageId": "p002",
+   "label": "Scopri System Integration & Sviluppo",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi",
+   "pageId": "p002",
+   "label": "Scopri le Soluzioni IT",
+   "type": "internal",
+   "target": "/servizi/soluzioni-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi",
+   "pageId": "p002",
+   "label": "Scopri la Formazione",
+   "type": "internal",
+   "target": "/servizi/formazione",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi",
+   "pageId": "p002",
+   "label": "Scopri le Certificazioni",
+   "type": "internal",
+   "target": "/servizi/certificazioni",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi",
+   "pageId": "p002",
+   "label": "Scopri le Industrie",
+   "type": "internal",
+   "target": "/industrie",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi",
+   "pageId": "p002",
+   "label": "Scopri i Prodotti",
+   "type": "internal",
+   "target": "/prodotti",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi",
+   "pageId": "p002",
+   "label": "Trova la soluzione adatta",
+   "type": "internal",
+   "target": "/servizi#configuratore",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi",
+   "pageId": "p002",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim",
+   "pageId": "p003",
+   "label": "Parla con un esperto BIM",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fbim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim",
+   "pageId": "p003",
+   "label": "Scopri BIM Implementation",
+   "type": "internal",
+   "target": "/servizi/bim/bim-implementation",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim",
+   "pageId": "p003",
+   "label": "Scopri il Project Coaching BIM",
+   "type": "internal",
+   "target": "/servizi/bim/project-coaching-e-training-on-the-job-bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim",
+   "pageId": "p003",
+   "label": "Scopri la modellazione BIM",
+   "type": "internal",
+   "target": "/servizi/bim/modellazione-bim-per-edifici-e-infrastrutture",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim",
+   "pageId": "p003",
+   "label": "Scopri Scan to BIM",
+   "type": "internal",
+   "target": "/servizi/bim/scan-to-bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim",
+   "pageId": "p003",
+   "label": "Scopri Model Checking e Data Validation",
+   "type": "internal",
+   "target": "/servizi/bim/model-checking-bim-e-data-validation",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim",
+   "pageId": "p003",
+   "label": "Scopri BIM Document Management",
+   "type": "internal",
+   "target": "/servizi/bim/bim-document-management",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim",
+   "pageId": "p003",
+   "label": "Scopri la consulenza per le gare BIM",
+   "type": "internal",
+   "target": "/servizi/bim/consulenza-per-bandi-di-gara-bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim",
+   "pageId": "p003",
+   "label": "Scopri BIM Management e CDE",
+   "type": "internal",
+   "target": "/servizi/bim/bim-management-e-cde",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim",
+   "pageId": "p003",
+   "label": "Scopri l’integrazione BIM-GIS",
+   "type": "internal",
+   "target": "/servizi/bim/integrazione-bim-gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim",
+   "pageId": "p003",
+   "label": "Scopri Automation Engineering",
+   "type": "internal",
+   "target": "/servizi/bim/automation-engineering-per-il-bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim",
+   "pageId": "p003",
+   "label": "Scopri la realtà virtuale per il BIM",
+   "type": "internal",
+   "target": "/servizi/bim/realta-virtuale-e-xr-per-il-bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim",
+   "pageId": "p003",
+   "label": "Scopri i prodotti One Team",
+   "type": "internal",
+   "target": "/prodotti/one-team",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim",
+   "pageId": "p003",
+   "label": "Scopri BIM for Manufacturing",
+   "type": "internal",
+   "target": "/servizi/manufacturing/bim-for-manufacturing",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim",
+   "pageId": "p003",
+   "label": "Scopri System Integration & Sviluppo",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim",
+   "pageId": "p003",
+   "label": "Scopri le certificazioni BIM",
+   "type": "internal",
+   "target": "/servizi/certificazioni/certificazioni-bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/bim-implementation",
+   "pageId": "p004",
+   "label": "Valuta il percorso BIM per la tua organizzazione",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fbim%2Fbim-implementation",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/bim-implementation",
+   "pageId": "p004",
+   "label": "Scopri il Project Coaching BIM",
+   "type": "internal",
+   "target": "/servizi/bim/project-coaching-e-training-on-the-job-bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/project-coaching-e-training-on-the-job-bim",
+   "pageId": "p005",
+   "label": "Confrontati con un consulente BIM",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fbim%2Fproject-coaching-e-training-on-the-job-bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/project-coaching-e-training-on-the-job-bim",
+   "pageId": "p005",
+   "label": "Esplora i percorsi di formazione BIM",
+   "type": "internal",
+   "target": "/servizi/formazione/formazione-per-il-bim-management",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/modellazione-bim-per-edifici-e-infrastrutture",
+   "pageId": "p006",
+   "label": "Parla del tuo progetto di modellazione",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fbim%2Fmodellazione-bim-per-edifici-e-infrastrutture",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/modellazione-bim-per-edifici-e-infrastrutture",
+   "pageId": "p006",
+   "label": "Scopri il Model Checking BIM",
+   "type": "internal",
+   "target": "/servizi/bim/model-checking-bim-e-data-validation",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/modellazione-bim-per-edifici-e-infrastrutture",
+   "pageId": "p006",
+   "label": "Scopri Scan to BIM",
+   "type": "internal",
+   "target": "/servizi/bim/scan-to-bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/modellazione-bim-per-edifici-e-infrastrutture",
+   "pageId": "p006",
+   "label": "Scopri BIM for Manufacturing",
+   "type": "internal",
+   "target": "/servizi/manufacturing/bim-for-manufacturing",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/scan-to-bim",
+   "pageId": "p007",
+   "label": "Confrontati con un esperto di Scan to BIM",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fbim%2Fscan-to-bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/scan-to-bim",
+   "pageId": "p007",
+   "label": "Scopri la modellazione BIM",
+   "type": "internal",
+   "target": "/servizi/bim/modellazione-bim-per-edifici-e-infrastrutture",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/scan-to-bim",
+   "pageId": "p007",
+   "label": "Scopri l’integrazione BIM-GIS",
+   "type": "internal",
+   "target": "/servizi/bim/integrazione-bim-gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/model-checking-bim-e-data-validation",
+   "pageId": "p008",
+   "label": "Parla con un esperto di Model Checking",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fbim%2Fmodel-checking-bim-e-data-validation",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/model-checking-bim-e-data-validation",
+   "pageId": "p008",
+   "label": "Scopri BIP",
+   "type": "internal",
+   "target": "/prodotti/one-team/bip",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/model-checking-bim-e-data-validation",
+   "pageId": "p008",
+   "label": "Scopri Asset Management",
+   "type": "internal",
+   "target": "/servizi/asset-management",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/bim-document-management",
+   "pageId": "p009",
+   "label": "Confrontati sulla documentazione BIM",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fbim%2Fbim-document-management",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/bim-document-management",
+   "pageId": "p009",
+   "label": "Scopri la consulenza per le gare BIM",
+   "type": "internal",
+   "target": "/servizi/bim/consulenza-per-bandi-di-gara-bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/bim-document-management",
+   "pageId": "p009",
+   "label": "Scopri BIM Management e CDE",
+   "type": "internal",
+   "target": "/servizi/bim/bim-management-e-cde",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/consulenza-per-bandi-di-gara-bim",
+   "pageId": "p010",
+   "label": "Parla con un consulente per le gare BIM",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fbim%2Fconsulenza-per-bandi-di-gara-bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/consulenza-per-bandi-di-gara-bim",
+   "pageId": "p010",
+   "label": "Scopri BIM Document Management",
+   "type": "internal",
+   "target": "/servizi/bim/bim-document-management",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/bim-management-e-cde",
+   "pageId": "p011",
+   "label": "Parla con un esperto CDE",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fbim%2Fbim-management-e-cde",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/bim-management-e-cde",
+   "pageId": "p011",
+   "label": "Scopri System Integration & Sviluppo",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/bim-management-e-cde",
+   "pageId": "p011",
+   "label": "Scopri BIM Document Management",
+   "type": "internal",
+   "target": "/servizi/bim/bim-document-management",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/integrazione-bim-gis",
+   "pageId": "p012",
+   "label": "Parla con un esperto BIM-GIS",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fbim%2Fintegrazione-bim-gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/integrazione-bim-gis",
+   "pageId": "p012",
+   "label": "Scopri Geomaster",
+   "type": "internal",
+   "target": "/prodotti/one-team/geomaster",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/integrazione-bim-gis",
+   "pageId": "p012",
+   "label": "Scopri i servizi GIS",
+   "type": "internal",
+   "target": "/servizi/gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/integrazione-bim-gis",
+   "pageId": "p012",
+   "label": "Scopri il Digital Twin",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo/digital-twin",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/automation-engineering-per-il-bim",
+   "pageId": "p013",
+   "label": "Valuta un processo da automatizzare",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fbim%2Fautomation-engineering-per-il-bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/automation-engineering-per-il-bim",
+   "pageId": "p013",
+   "label": "Scopri System Integration & Sviluppo",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/realta-virtuale-e-xr-per-il-bim",
+   "pageId": "p014",
+   "label": "Confrontati su un’esperienza immersiva",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fbim%2Frealta-virtuale-e-xr-per-il-bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/bim/realta-virtuale-e-xr-per-il-bim",
+   "pageId": "p014",
+   "label": "Scopri le applicazioni web enterprise",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo/applicazioni-web-enterprise",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis",
+   "pageId": "p015",
+   "label": "Parla con un esperto GIS",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fgis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis",
+   "pageId": "p015",
+   "label": "Analisi dei processi e dei sistemi GIS",
+   "type": "internal",
+   "target": "/servizi/gis/analisi-dei-processi-e-dei-sistemi-gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis",
+   "pageId": "p015",
+   "label": "Progettazione di banche dati GIS",
+   "type": "internal",
+   "target": "/servizi/gis/progettazione-di-banche-dati-gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis",
+   "pageId": "p015",
+   "label": "Integrazione BIM-GIS",
+   "type": "internal",
+   "target": "/servizi/bim/integrazione-bim-gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis",
+   "pageId": "p015",
+   "label": "WebGIS e geoportali",
+   "type": "internal",
+   "target": "/servizi/gis/webgis-e-geoportali",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis",
+   "pageId": "p015",
+   "label": "Consulenza per le Field Operations",
+   "type": "internal",
+   "target": "/servizi/gis/consulenza-per-le-field-operations",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis",
+   "pageId": "p015",
+   "label": "Sviluppo di soluzioni GIS personalizzate",
+   "type": "internal",
+   "target": "/servizi/gis/sviluppo-di-soluzioni-gis-personalizzate",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis",
+   "pageId": "p015",
+   "label": "GIS per utilities, SINFI e Utility Network",
+   "type": "internal",
+   "target": "/servizi/gis/gis-per-utilities-sinfi-e-utility-network",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis",
+   "pageId": "p015",
+   "label": "Formazione Esri per il GIS",
+   "type": "internal",
+   "target": "/servizi/formazione/formazione-esri-per-il-gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis",
+   "pageId": "p015",
+   "label": "Scopri i prodotti Esri",
+   "type": "internal",
+   "target": "/prodotti/esri",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis",
+   "pageId": "p015",
+   "label": "Scopri i prodotti One Team",
+   "type": "internal",
+   "target": "/prodotti/one-team",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis",
+   "pageId": "p015",
+   "label": "Scopri System Integration & Sviluppo",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis",
+   "pageId": "p015",
+   "label": "Parla con un esperto GIS",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fgis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis/analisi-dei-processi-e-dei-sistemi-gis",
+   "pageId": "p016",
+   "label": "Richiedi un’analisi dei processi GIS",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fgis%2Fanalisi-dei-processi-e-dei-sistemi-gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis/analisi-dei-processi-e-dei-sistemi-gis",
+   "pageId": "p016",
+   "label": "Scopri System Integration & Sviluppo",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis/analisi-dei-processi-e-dei-sistemi-gis",
+   "pageId": "p016",
+   "label": "Progettazione di banche dati GIS",
+   "type": "internal",
+   "target": "/servizi/gis/progettazione-di-banche-dati-gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis/analisi-dei-processi-e-dei-sistemi-gis",
+   "pageId": "p016",
+   "label": "Confrontati con uno specialista GIS",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fgis%2Fanalisi-dei-processi-e-dei-sistemi-gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis/progettazione-di-banche-dati-gis",
+   "pageId": "p017",
+   "label": "Parla con uno specialista di banche dati GIS",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fgis%2Fprogettazione-di-banche-dati-gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis/progettazione-di-banche-dati-gis",
+   "pageId": "p017",
+   "label": "WebGIS e geoportali",
+   "type": "internal",
+   "target": "/servizi/gis/webgis-e-geoportali",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis/progettazione-di-banche-dati-gis",
+   "pageId": "p017",
+   "label": "Discuti il tuo progetto GIS",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fgis%2Fprogettazione-di-banche-dati-gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis/webgis-e-geoportali",
+   "pageId": "p018",
+   "label": "Parla con un esperto WebGIS",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fgis%2Fwebgis-e-geoportali",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis/webgis-e-geoportali",
+   "pageId": "p018",
+   "label": "Scopri Geomaster",
+   "type": "internal",
+   "target": "/prodotti/one-team/geomaster",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis/webgis-e-geoportali",
+   "pageId": "p018",
+   "label": "Integrazione BIM-GIS",
+   "type": "internal",
+   "target": "/servizi/bim/integrazione-bim-gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis/webgis-e-geoportali",
+   "pageId": "p018",
+   "label": "Raccontaci il tuo progetto WebGIS",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fgis%2Fwebgis-e-geoportali",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis/consulenza-per-le-field-operations",
+   "pageId": "p019",
+   "label": "Parla con un esperto di attività sul campo",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fgis%2Fconsulenza-per-le-field-operations",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis/consulenza-per-le-field-operations",
+   "pageId": "p019",
+   "label": "Scopri GEMON",
+   "type": "internal-anchor",
+   "target": "/prodotti/one-team#gemon",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/servizi/gis/consulenza-per-le-field-operations",
+   "pageId": "p019",
+   "label": "Scopri Geomaster",
+   "type": "internal",
+   "target": "/prodotti/one-team/geomaster",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis/consulenza-per-le-field-operations",
+   "pageId": "p019",
+   "label": "Progetta le tue attività sul campo",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fgis%2Fconsulenza-per-le-field-operations",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis/sviluppo-di-soluzioni-gis-personalizzate",
+   "pageId": "p020",
+   "label": "Discuti un’esigenza di sviluppo GIS",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fgis%2Fsviluppo-di-soluzioni-gis-personalizzate",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis/sviluppo-di-soluzioni-gis-personalizzate",
+   "pageId": "p020",
+   "label": "Scopri Geomaster",
+   "type": "internal",
+   "target": "/prodotti/one-team/geomaster",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis/sviluppo-di-soluzioni-gis-personalizzate",
+   "pageId": "p020",
+   "label": "Scopri System Integration & Sviluppo",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis/sviluppo-di-soluzioni-gis-personalizzate",
+   "pageId": "p020",
+   "label": "Parla con il team GIS",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fgis%2Fsviluppo-di-soluzioni-gis-personalizzate",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis/gis-per-utilities-sinfi-e-utility-network",
+   "pageId": "p021",
+   "label": "Parla con un esperto di GIS per le reti",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fgis%2Fgis-per-utilities-sinfi-e-utility-network",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis/gis-per-utilities-sinfi-e-utility-network",
+   "pageId": "p021",
+   "label": "Scopri ExportSINFI",
+   "type": "internal-anchor",
+   "target": "/prodotti/one-team#exportsinfi",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/servizi/gis/gis-per-utilities-sinfi-e-utility-network",
+   "pageId": "p021",
+   "label": "Scopri i prodotti Esri",
+   "type": "internal",
+   "target": "/prodotti/esri",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/gis/gis-per-utilities-sinfi-e-utility-network",
+   "pageId": "p021",
+   "label": "Richiedi un confronto tecnico",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fgis%2Fgis-per-utilities-sinfi-e-utility-network",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing",
+   "pageId": "p022",
+   "label": "Parla con un esperto Manufacturing",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fmanufacturing",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing",
+   "pageId": "p022",
+   "label": "Scopri la formazione e l’assistenza CAD",
+   "type": "internal",
+   "target": "/servizi/manufacturing/formazione-e-assistenza-cad",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing",
+   "pageId": "p022",
+   "label": "Scopri l’analisi FEM",
+   "type": "internal",
+   "target": "/servizi/manufacturing/analisi-fem",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing",
+   "pageId": "p022",
+   "label": "Scopri BIM for Manufacturing",
+   "type": "internal",
+   "target": "/servizi/manufacturing/bim-for-manufacturing",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing",
+   "pageId": "p022",
+   "label": "Scopri l’implementazione PDM",
+   "type": "internal",
+   "target": "/servizi/manufacturing/implementazione-pdm",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing",
+   "pageId": "p022",
+   "label": "Scopri l’implementazione PLM",
+   "type": "internal",
+   "target": "/servizi/manufacturing/implementazione-plm",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing",
+   "pageId": "p022",
+   "label": "Scopri manualistica tecnica e Spare Parts",
+   "type": "internal",
+   "target": "/servizi/manufacturing/gestione-della-manualistica-e-spare-parts",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing",
+   "pageId": "p022",
+   "label": "Scopri la formazione CAM",
+   "type": "internal",
+   "target": "/servizi/manufacturing/formazione-cam",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing",
+   "pageId": "p022",
+   "label": "Scopri lo sviluppo di post processor",
+   "type": "internal",
+   "target": "/servizi/manufacturing/sviluppo-di-post-processor",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing",
+   "pageId": "p022",
+   "label": "Scopri la stampa 3D",
+   "type": "internal",
+   "target": "/servizi/manufacturing/stampa-3d",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing",
+   "pageId": "p022",
+   "label": "Scopri Fusion Operations e FlexSim",
+   "type": "internal",
+   "target": "/servizi/manufacturing/implementazione-fusion-operations-e-flexsim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing",
+   "pageId": "p022",
+   "label": "Scopri la gestione della manutenzione degli asset",
+   "type": "internal",
+   "target": "/servizi/asset-management/gestione-della-manutenzione-degli-asset-cmms-eam",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing",
+   "pageId": "p022",
+   "label": "Scopri System Integration & Sviluppo",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing",
+   "pageId": "p022",
+   "label": "Esplora l’Industria Manifatturiera",
+   "type": "internal",
+   "target": "/industrie/industria-manifatturiera",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/formazione-e-assistenza-cad",
+   "pageId": "p023",
+   "label": "Richiedi un assessment gratuito delle competenze CAD",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fmanufacturing%2Fformazione-e-assistenza-cad",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/formazione-e-assistenza-cad",
+   "pageId": "p023",
+   "label": "Scopri la formazione Autodesk per progettazione meccanica e produzione",
+   "type": "internal",
+   "target": "/servizi/formazione/formazione-autodesk-per-la-progettazione-meccanica-e-la-produzione",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/implementazione-pdm",
+   "pageId": "p024",
+   "label": "Parla del tuo archivio tecnico con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fmanufacturing%2Fimplementazione-pdm",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/implementazione-pdm",
+   "pageId": "p024",
+   "label": "Scopri BOMer",
+   "type": "internal",
+   "target": "/prodotti/one-team/bomer",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/implementazione-pdm",
+   "pageId": "p024",
+   "label": "Scopri l’implementazione PLM",
+   "type": "internal",
+   "target": "/servizi/manufacturing/implementazione-plm",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/implementazione-pdm",
+   "pageId": "p024",
+   "label": "Valuta l’implementazione del PDM",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fmanufacturing%2Fimplementazione-pdm",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/implementazione-plm",
+   "pageId": "p025",
+   "label": "Individua il primo processo da digitalizzare",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fmanufacturing%2Fimplementazione-plm",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/implementazione-plm",
+   "pageId": "p025",
+   "label": "Scopri PDM e gestione dei dati tecnici",
+   "type": "internal",
+   "target": "/servizi/manufacturing/implementazione-pdm",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/implementazione-plm",
+   "pageId": "p025",
+   "label": "Scopri System Integration & Sviluppo",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/implementazione-plm",
+   "pageId": "p025",
+   "label": "Parla con un esperto PLM",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fmanufacturing%2Fimplementazione-plm",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/analisi-fem",
+   "pageId": "p026",
+   "label": "Proponi un componente da verificare",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fmanufacturing%2Fanalisi-fem",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/analisi-fem",
+   "pageId": "p026",
+   "label": "Scopri la simulazione dei processi produttivi",
+   "type": "internal",
+   "target": "/servizi/manufacturing/implementazione-fusion-operations-e-flexsim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/analisi-fem",
+   "pageId": "p026",
+   "label": "Parla con un esperto di analisi FEM",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fmanufacturing%2Fanalisi-fem",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/formazione-cam",
+   "pageId": "p027",
+   "label": "Progetta il percorso CAM per il tuo reparto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fmanufacturing%2Fformazione-cam",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/formazione-cam",
+   "pageId": "p027",
+   "label": "Scopri lo sviluppo di post processor",
+   "type": "internal",
+   "target": "/servizi/manufacturing/sviluppo-di-post-processor",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/sviluppo-di-post-processor",
+   "pageId": "p028",
+   "label": "Parlaci della macchina e del controllo CNC",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fmanufacturing%2Fsviluppo-di-post-processor",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/sviluppo-di-post-processor",
+   "pageId": "p028",
+   "label": "Scopri la formazione CAM",
+   "type": "internal",
+   "target": "/servizi/manufacturing/formazione-cam",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/bim-for-manufacturing",
+   "pageId": "p029",
+   "label": "Valuta un prodotto pilota",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fmanufacturing%2Fbim-for-manufacturing",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/bim-for-manufacturing",
+   "pageId": "p029",
+   "label": "Scopri i servizi BIM",
+   "type": "internal",
+   "target": "/servizi/bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/gestione-della-manualistica-e-spare-parts",
+   "pageId": "p030",
+   "label": "Parlaci di un manuale o di un catalogo ricambi",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fmanufacturing%2Fgestione-della-manualistica-e-spare-parts",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/gestione-della-manualistica-e-spare-parts",
+   "pageId": "p030",
+   "label": "Scopri AutoDoks",
+   "type": "internal",
+   "target": "/prodotti/one-team/autodoks",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/gestione-della-manualistica-e-spare-parts",
+   "pageId": "p030",
+   "label": "Scopri la gestione della documentazione tecnica",
+   "type": "internal",
+   "target": "/servizi/asset-management/gestione-della-documentazione-tecnica",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/stampa-3d",
+   "pageId": "p031",
+   "label": "Valuta la fattibilità di un componente",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fmanufacturing%2Fstampa-3d",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/stampa-3d",
+   "pageId": "p031",
+   "label": "Esplora i servizi Manufacturing",
+   "type": "internal",
+   "target": "/servizi/manufacturing",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/implementazione-fusion-operations-e-flexsim",
+   "pageId": "p032",
+   "label": "Parla del tuo processo produttivo",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fmanufacturing%2Fimplementazione-fusion-operations-e-flexsim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/implementazione-fusion-operations-e-flexsim",
+   "pageId": "p032",
+   "label": "Scopri l’analisi FEM",
+   "type": "internal",
+   "target": "/servizi/manufacturing/analisi-fem",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/manufacturing/implementazione-fusion-operations-e-flexsim",
+   "pageId": "p032",
+   "label": "Valuta Fusion Operations e FlexSim per il tuo reparto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fmanufacturing%2Fimplementazione-fusion-operations-e-flexsim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/asset-management",
+   "pageId": "p033",
+   "label": "Scopri i servizi di Asset Management",
+   "type": "internal",
+   "target": "/servizi/asset-management",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/asset-management",
+   "pageId": "p033",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fasset-management",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/asset-management",
+   "pageId": "p033",
+   "label": "Scopri la gestione della manutenzione degli asset",
+   "type": "internal",
+   "target": "/servizi/asset-management/gestione-della-manutenzione-degli-asset-cmms-eam",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/asset-management",
+   "pageId": "p033",
+   "label": "Scopri la gestione della documentazione tecnica",
+   "type": "internal",
+   "target": "/servizi/asset-management/gestione-della-documentazione-tecnica",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/asset-management",
+   "pageId": "p033",
+   "label": "Scopri la consulenza e integrazione dei sistemi",
+   "type": "internal",
+   "target": "/servizi/asset-management/consulenza-e-integrazione-dei-sistemi",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/asset-management",
+   "pageId": "p033",
+   "label": "Scopri i prodotti Accruent",
+   "type": "internal",
+   "target": "/prodotti/accruent",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/asset-management",
+   "pageId": "p033",
+   "label": "Scopri System Integration & Sviluppo",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/asset-management/gestione-della-manutenzione-degli-asset-cmms-eam",
+   "pageId": "p034",
+   "label": "Parla con un esperto di manutenzione",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fasset-management%2Fgestione-della-manutenzione-degli-asset-cmms-eam",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/asset-management/gestione-della-manutenzione-degli-asset-cmms-eam",
+   "pageId": "p034",
+   "label": "Scopri Maintenance Connection",
+   "type": "internal-anchor",
+   "target": "/prodotti/accruent#maintenance-connection",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/servizi/asset-management/gestione-della-manutenzione-degli-asset-cmms-eam",
+   "pageId": "p034",
+   "label": "Scopri la consulenza e integrazione dei sistemi",
+   "type": "internal",
+   "target": "/servizi/asset-management/consulenza-e-integrazione-dei-sistemi",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/asset-management/gestione-della-documentazione-tecnica",
+   "pageId": "p035",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fasset-management%2Fgestione-della-documentazione-tecnica",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/asset-management/gestione-della-documentazione-tecnica",
+   "pageId": "p035",
+   "label": "Scopri Meridian",
+   "type": "internal-anchor",
+   "target": "/prodotti/accruent#meridian",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/servizi/asset-management/gestione-della-documentazione-tecnica",
+   "pageId": "p035",
+   "label": "Scopri RedEye",
+   "type": "internal-anchor",
+   "target": "/prodotti/accruent#redeye",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/servizi/asset-management/gestione-della-documentazione-tecnica",
+   "pageId": "p035",
+   "label": "Scopri la consulenza e integrazione dei sistemi",
+   "type": "internal",
+   "target": "/servizi/asset-management/consulenza-e-integrazione-dei-sistemi",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/asset-management/gestione-della-documentazione-tecnica",
+   "pageId": "p035",
+   "label": "Scopri la gestione della manualistica e degli spare parts",
+   "type": "internal",
+   "target": "/servizi/manufacturing/gestione-della-manualistica-e-spare-parts",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/asset-management/consulenza-e-integrazione-dei-sistemi",
+   "pageId": "p036",
+   "label": "Parla con un esperto di integrazione",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fasset-management%2Fconsulenza-e-integrazione-dei-sistemi",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/asset-management/consulenza-e-integrazione-dei-sistemi",
+   "pageId": "p036",
+   "label": "Scopri System Integration & Sviluppo",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo",
+   "pageId": "p037",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fsystem-integration-sviluppo",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo",
+   "pageId": "p037",
+   "label": "Esplora i casi d’uso",
+   "type": "internal",
+   "target": "/progetti-innovazione/case-studies",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo",
+   "pageId": "p037",
+   "label": "Scopri le Applicazioni Web Enterprise",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo/applicazioni-web-enterprise",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo",
+   "pageId": "p037",
+   "label": "Scopri il Digital Twin",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo/digital-twin",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo",
+   "pageId": "p037",
+   "label": "Approfondisci AI e MCP Server",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo/ai-e-mcp-server",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo",
+   "pageId": "p037",
+   "label": "Scopri i prodotti One Team",
+   "type": "internal",
+   "target": "/prodotti/one-team",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo",
+   "pageId": "p037",
+   "label": "Scopri il progetto ECOFACT",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei/ecofact",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo",
+   "pageId": "p037",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fsystem-integration-sviluppo",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo/digital-twin",
+   "pageId": "p038",
+   "label": "Parla del tuo progetto di Digital Twin",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fsystem-integration-sviluppo%2Fdigital-twin",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo/digital-twin",
+   "pageId": "p038",
+   "label": "Scopri Scan to BIM",
+   "type": "internal",
+   "target": "/servizi/bim/scan-to-bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo/digital-twin",
+   "pageId": "p038",
+   "label": "Scopri l’integrazione BIM-GIS",
+   "type": "internal",
+   "target": "/servizi/bim/integrazione-bim-gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo/digital-twin",
+   "pageId": "p038",
+   "label": "Scopri BuildON",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei/buildon",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo/digital-twin",
+   "pageId": "p038",
+   "label": "Scopri ECOFACT",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei/ecofact",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo/digital-twin",
+   "pageId": "p038",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fsystem-integration-sviluppo%2Fdigital-twin",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo/applicazioni-web-enterprise",
+   "pageId": "p039",
+   "label": "Parla del processo da digitalizzare",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fsystem-integration-sviluppo%2Fapplicazioni-web-enterprise",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo/applicazioni-web-enterprise",
+   "pageId": "p039",
+   "label": "Scopri WebGIS e Geoportali",
+   "type": "internal",
+   "target": "/servizi/gis/webgis-e-geoportali",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo/applicazioni-web-enterprise",
+   "pageId": "p039",
+   "label": "Scopri il Digital Twin",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo/digital-twin",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo/applicazioni-web-enterprise",
+   "pageId": "p039",
+   "label": "Approfondisci AI e MCP Server",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo/ai-e-mcp-server",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo/applicazioni-web-enterprise",
+   "pageId": "p039",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fsystem-integration-sviluppo%2Fapplicazioni-web-enterprise",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo/ai-e-mcp-server",
+   "pageId": "p040",
+   "label": "Valuta un caso d’uso AI",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fsystem-integration-sviluppo%2Fai-e-mcp-server",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo/ai-e-mcp-server",
+   "pageId": "p040",
+   "label": "Scopri le Applicazioni Web Enterprise",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo/applicazioni-web-enterprise",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/system-integration-sviluppo/ai-e-mcp-server",
+   "pageId": "p040",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fsystem-integration-sviluppo%2Fai-e-mcp-server",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it",
+   "pageId": "p041",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fsoluzioni-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it",
+   "pageId": "p041",
+   "label": "Esplora i servizi IT",
+   "type": "internal",
+   "target": "/servizi/soluzioni-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it",
+   "pageId": "p041",
+   "label": "Scopri i prodotti e le tecnologie IT",
+   "type": "internal",
+   "target": "/prodotti/tecnologie-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it",
+   "pageId": "p041",
+   "label": "Scopri i prodotti e le tecnologie IT",
+   "type": "internal",
+   "target": "/prodotti/tecnologie-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it",
+   "pageId": "p041",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fsoluzioni-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/protezione-del-dato",
+   "pageId": "p042",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fsoluzioni-it%2Fprotezione-del-dato",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/protezione-del-dato",
+   "pageId": "p042",
+   "label": "Scopri le Soluzioni IT",
+   "type": "internal",
+   "target": "/servizi/soluzioni-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/protezione-del-dato",
+   "pageId": "p042",
+   "label": "Scopri Syneto",
+   "type": "internal-anchor",
+   "target": "/prodotti/tecnologie-it#syneto",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/servizi/soluzioni-it/protezione-del-dato",
+   "pageId": "p042",
+   "label": "Scopri WatchGuard",
+   "type": "internal-anchor",
+   "target": "/prodotti/tecnologie-it#watchguard",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/servizi/soluzioni-it/protezione-del-dato",
+   "pageId": "p042",
+   "label": "Scopri i prodotti e le tecnologie IT",
+   "type": "internal",
+   "target": "/prodotti/tecnologie-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/protezione-del-dato",
+   "pageId": "p042",
+   "label": "Scopri Cybersecurity",
+   "type": "internal",
+   "target": "/servizi/soluzioni-it/cybersecurity",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/protezione-del-dato",
+   "pageId": "p042",
+   "label": "Scopri tutte le Soluzioni IT",
+   "type": "internal",
+   "target": "/servizi/soluzioni-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/protezione-del-dato",
+   "pageId": "p042",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fsoluzioni-it%2Fprotezione-del-dato",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/cybersecurity",
+   "pageId": "p043",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fsoluzioni-it%2Fcybersecurity",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/cybersecurity",
+   "pageId": "p043",
+   "label": "Scopri le Soluzioni IT",
+   "type": "internal",
+   "target": "/servizi/soluzioni-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/cybersecurity",
+   "pageId": "p043",
+   "label": "Scopri WatchGuard",
+   "type": "internal-anchor",
+   "target": "/prodotti/tecnologie-it#watchguard",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/servizi/soluzioni-it/cybersecurity",
+   "pageId": "p043",
+   "label": "Scopri i prodotti e le tecnologie IT",
+   "type": "internal",
+   "target": "/prodotti/tecnologie-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/cybersecurity",
+   "pageId": "p043",
+   "label": "Scopri Sicurezza Perimetrale",
+   "type": "internal",
+   "target": "/servizi/soluzioni-it/sicurezza-perimetrale",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/cybersecurity",
+   "pageId": "p043",
+   "label": "Scopri Protezione dei Dati Aziendali",
+   "type": "internal",
+   "target": "/servizi/soluzioni-it/protezione-del-dato",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/cybersecurity",
+   "pageId": "p043",
+   "label": "Scopri tutte le Soluzioni IT",
+   "type": "internal",
+   "target": "/servizi/soluzioni-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/cybersecurity",
+   "pageId": "p043",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fsoluzioni-it%2Fcybersecurity",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/sicurezza-perimetrale",
+   "pageId": "p044",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fsoluzioni-it%2Fsicurezza-perimetrale",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/sicurezza-perimetrale",
+   "pageId": "p044",
+   "label": "Scopri le Soluzioni IT",
+   "type": "internal",
+   "target": "/servizi/soluzioni-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/sicurezza-perimetrale",
+   "pageId": "p044",
+   "label": "Scopri WatchGuard",
+   "type": "internal-anchor",
+   "target": "/prodotti/tecnologie-it#watchguard",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/servizi/soluzioni-it/sicurezza-perimetrale",
+   "pageId": "p044",
+   "label": "Scopri Cybersecurity",
+   "type": "internal",
+   "target": "/servizi/soluzioni-it/cybersecurity",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/sicurezza-perimetrale",
+   "pageId": "p044",
+   "label": "Scopri Protezione dei Dati Aziendali",
+   "type": "internal",
+   "target": "/servizi/soluzioni-it/protezione-del-dato",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/sicurezza-perimetrale",
+   "pageId": "p044",
+   "label": "Scopri Cybersecurity",
+   "type": "internal",
+   "target": "/servizi/soluzioni-it/cybersecurity",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/sicurezza-perimetrale",
+   "pageId": "p044",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fsoluzioni-it%2Fsicurezza-perimetrale",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/assistenza-it",
+   "pageId": "p045",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fsoluzioni-it%2Fassistenza-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/assistenza-it",
+   "pageId": "p045",
+   "label": "Scopri le Soluzioni IT",
+   "type": "internal",
+   "target": "/servizi/soluzioni-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/assistenza-it",
+   "pageId": "p045",
+   "label": "Scopri i prodotti e le tecnologie IT",
+   "type": "internal",
+   "target": "/prodotti/tecnologie-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/assistenza-it",
+   "pageId": "p045",
+   "label": "Scopri Cybersecurity",
+   "type": "internal",
+   "target": "/servizi/soluzioni-it/cybersecurity",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/assistenza-it",
+   "pageId": "p045",
+   "label": "Scopri Protezione dei Dati Aziendali",
+   "type": "internal",
+   "target": "/servizi/soluzioni-it/protezione-del-dato",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/soluzioni-it/assistenza-it",
+   "pageId": "p045",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fsoluzioni-it%2Fassistenza-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/formazione",
+   "pageId": "p046",
+   "label": "Richiedi informazioni sulla formazione",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fformazione",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/formazione",
+   "pageId": "p046",
+   "label": "Scopri la formazione per il BIM Management",
+   "type": "internal",
+   "target": "/servizi/formazione/formazione-per-il-bim-management",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/formazione",
+   "pageId": "p046",
+   "label": "Scopri la formazione per Building e Infrastrutture",
+   "type": "internal",
+   "target": "/servizi/formazione/formazione-autodesk-per-il-building-e-le-infrastrutture",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/formazione",
+   "pageId": "p046",
+   "label": "Scopri la formazione per progettazione meccanica e produzione",
+   "type": "internal",
+   "target": "/servizi/formazione/formazione-autodesk-per-la-progettazione-meccanica-e-la-produzione",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/formazione",
+   "pageId": "p046",
+   "label": "Scopri la formazione Esri per il GIS",
+   "type": "internal",
+   "target": "/servizi/formazione/formazione-esri-per-il-gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/formazione",
+   "pageId": "p046",
+   "label": "Vai a Certificazioni",
+   "type": "internal",
+   "target": "/servizi/certificazioni",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/formazione/formazione-per-il-bim-management",
+   "pageId": "p047",
+   "label": "Richiedi un percorso di BIM Management",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fformazione%2Fformazione-per-il-bim-management",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/formazione/formazione-per-il-bim-management",
+   "pageId": "p047",
+   "label": "Scopri il Project Coaching BIM",
+   "type": "internal",
+   "target": "/servizi/bim/project-coaching-e-training-on-the-job-bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/formazione/formazione-autodesk-per-il-building-e-le-infrastrutture",
+   "pageId": "p048",
+   "label": "Richiedi la formazione Autodesk per il tuo team",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fformazione%2Fformazione-autodesk-per-il-building-e-le-infrastrutture",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/formazione/formazione-autodesk-per-la-progettazione-meccanica-e-la-produzione",
+   "pageId": "p049",
+   "label": "Richiedi un programma per progettazione e produzione",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fformazione%2Fformazione-autodesk-per-la-progettazione-meccanica-e-la-produzione",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/formazione/formazione-autodesk-per-la-progettazione-meccanica-e-la-produzione",
+   "pageId": "p049",
+   "label": "Scopri i servizi Manufacturing",
+   "type": "internal",
+   "target": "/servizi/manufacturing",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/formazione/formazione-esri-per-il-gis",
+   "pageId": "p050",
+   "label": "Richiedi un percorso GIS",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fformazione%2Fformazione-esri-per-il-gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/formazione/formazione-esri-per-il-gis",
+   "pageId": "p050",
+   "label": "Scopri i servizi GIS",
+   "type": "internal",
+   "target": "/servizi/gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/certificazioni",
+   "pageId": "p051",
+   "label": "Esplora le certificazioni BIM per ruolo",
+   "type": "internal",
+   "target": "/servizi/certificazioni/certificazioni-bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/certificazioni",
+   "pageId": "p051",
+   "label": "Richiedi un pre-audit aziendale",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fcertificazioni",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/certificazioni",
+   "pageId": "p051",
+   "label": "Vai alla formazione per il BIM Management",
+   "type": "internal",
+   "target": "/servizi/formazione/formazione-per-il-bim-management",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/certificazioni/certificazioni-bim",
+   "pageId": "p052",
+   "label": "Scopri il profilo BIM Manager",
+   "type": "internal",
+   "target": "/servizi/certificazioni/bim-manager",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/certificazioni/certificazioni-bim",
+   "pageId": "p052",
+   "label": "Scopri il profilo BIM Coordinator",
+   "type": "internal",
+   "target": "/servizi/certificazioni/bim-coordinator",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/certificazioni/certificazioni-bim",
+   "pageId": "p052",
+   "label": "Scopri il profilo CDE Manager",
+   "type": "internal",
+   "target": "/servizi/certificazioni/cde-manager",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/certificazioni/certificazioni-bim",
+   "pageId": "p052",
+   "label": "Scopri il profilo BIM Specialist",
+   "type": "internal",
+   "target": "/servizi/certificazioni/bim-specialist",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/certificazioni/certificazioni-bim",
+   "pageId": "p052",
+   "label": "Richiedi informazioni sull’esame",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fcertificazioni%2Fcertificazioni-bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/certificazioni/bim-manager",
+   "pageId": "p053",
+   "label": "Richiedi informazioni per BIM Manager",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fcertificazioni%2Fbim-manager",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/certificazioni/bim-manager",
+   "pageId": "p053",
+   "label": "Confronta i profili BIM",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fcertificazioni%2Fbim-manager",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/certificazioni/bim-coordinator",
+   "pageId": "p054",
+   "label": "Richiedi informazioni per BIM Coordinator",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fcertificazioni%2Fbim-coordinator",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/certificazioni/bim-coordinator",
+   "pageId": "p054",
+   "label": "Scopri il Model Checking BIM",
+   "type": "internal",
+   "target": "/servizi/bim/model-checking-bim-e-data-validation",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/certificazioni/cde-manager",
+   "pageId": "p055",
+   "label": "Richiedi informazioni per CDE Manager",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fcertificazioni%2Fcde-manager",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/certificazioni/cde-manager",
+   "pageId": "p055",
+   "label": "Scopri l’implementazione e gestione del CDE",
+   "type": "internal",
+   "target": "/servizi/bim/bim-management-e-cde",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/certificazioni/bim-specialist",
+   "pageId": "p056",
+   "label": "Richiedi informazioni per BIM Specialist",
+   "type": "contact",
+   "target": "/contatti?da=%2Fservizi%2Fcertificazioni%2Fbim-specialist",
+   "confidence": "alta"
+  },
+  {
+   "from": "/servizi/certificazioni/bim-specialist",
+   "pageId": "p056",
+   "label": "Esplora le certificazioni BIM per ruolo",
+   "type": "internal",
+   "target": "/servizi/certificazioni/certificazioni-bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie",
+   "pageId": "p057",
+   "label": "Esplora i settori",
+   "type": "internal",
+   "target": "/industrie",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie",
+   "pageId": "p057",
+   "label": "Scopri Architettura e Costruzioni",
+   "type": "internal",
+   "target": "/industrie/architettura-e-costruzioni",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie",
+   "pageId": "p057",
+   "label": "Scopri Infrastrutture",
+   "type": "internal",
+   "target": "/industrie/infrastrutture",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie",
+   "pageId": "p057",
+   "label": "Scopri Territorio e Ambiente",
+   "type": "internal",
+   "target": "/industrie/territorio-e-ambiente",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie",
+   "pageId": "p057",
+   "label": "Scopri Industria Manifatturiera",
+   "type": "internal",
+   "target": "/industrie/industria-manifatturiera",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie",
+   "pageId": "p057",
+   "label": "Scopri Industria Chimica e Farmaceutica",
+   "type": "internal",
+   "target": "/industrie/industria-chimica-e-farmaceutica",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie",
+   "pageId": "p057",
+   "label": "Scopri Ricerca e Sviluppo",
+   "type": "internal",
+   "target": "/industrie/ricerca-e-sviluppo",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie",
+   "pageId": "p057",
+   "label": "Scopri tutti i servizi",
+   "type": "internal",
+   "target": "/servizi",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie",
+   "pageId": "p057",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Findustrie",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/architettura-e-costruzioni",
+   "pageId": "p058",
+   "label": "Parla con un esperto BIM",
+   "type": "contact",
+   "target": "/contatti?da=%2Findustrie%2Farchitettura-e-costruzioni",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/architettura-e-costruzioni",
+   "pageId": "p058",
+   "label": "Scopri i servizi BIM",
+   "type": "internal",
+   "target": "/servizi/bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/architettura-e-costruzioni",
+   "pageId": "p058",
+   "label": "Scopri la gestione del CDE",
+   "type": "internal",
+   "target": "/servizi/bim/bim-management-e-cde",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/architettura-e-costruzioni",
+   "pageId": "p058",
+   "label": "Scopri Asset Management",
+   "type": "internal",
+   "target": "/servizi/asset-management",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/architettura-e-costruzioni",
+   "pageId": "p058",
+   "label": "Scopri la Formazione",
+   "type": "internal",
+   "target": "/servizi/formazione",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/architettura-e-costruzioni",
+   "pageId": "p058",
+   "label": "Scopri le Certificazioni",
+   "type": "internal",
+   "target": "/servizi/certificazioni",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/architettura-e-costruzioni",
+   "pageId": "p058",
+   "label": "Scopri i Progetti Europei",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/infrastrutture",
+   "pageId": "p059",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Findustrie%2Finfrastrutture",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/infrastrutture",
+   "pageId": "p059",
+   "label": "Scopri l’integrazione BIM-GIS",
+   "type": "internal",
+   "target": "/servizi/bim/integrazione-bim-gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/infrastrutture",
+   "pageId": "p059",
+   "label": "Scopri i servizi GIS per le utility",
+   "type": "internal",
+   "target": "/servizi/gis/gis-per-utilities-sinfi-e-utility-network",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/infrastrutture",
+   "pageId": "p059",
+   "label": "Scopri la gestione della manutenzione degli asset",
+   "type": "internal",
+   "target": "/servizi/asset-management/gestione-della-manutenzione-degli-asset-cmms-eam",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/territorio-e-ambiente",
+   "pageId": "p060",
+   "label": "Parla con un esperto GIS",
+   "type": "contact",
+   "target": "/contatti?da=%2Findustrie%2Fterritorio-e-ambiente",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/territorio-e-ambiente",
+   "pageId": "p060",
+   "label": "Scopri i servizi GIS",
+   "type": "internal",
+   "target": "/servizi/gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/territorio-e-ambiente",
+   "pageId": "p060",
+   "label": "Scopri Geomaster",
+   "type": "internal",
+   "target": "/prodotti/one-team/geomaster",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/territorio-e-ambiente",
+   "pageId": "p060",
+   "label": "Scopri l’interoperabilità BIM-GIS",
+   "type": "internal",
+   "target": "/servizi/bim/integrazione-bim-gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/industria-manifatturiera",
+   "pageId": "p061",
+   "label": "Scopri i servizi Manufacturing",
+   "type": "internal",
+   "target": "/servizi/manufacturing",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/industria-manifatturiera",
+   "pageId": "p061",
+   "label": "Scopri l’implementazione PDM",
+   "type": "internal",
+   "target": "/servizi/manufacturing/implementazione-pdm",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/industria-manifatturiera",
+   "pageId": "p061",
+   "label": "Scopri la gestione della manualistica e degli spare parts",
+   "type": "internal",
+   "target": "/servizi/manufacturing/gestione-della-manualistica-e-spare-parts",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/industria-manifatturiera",
+   "pageId": "p061",
+   "label": "Scopri la gestione della manutenzione degli asset",
+   "type": "internal",
+   "target": "/servizi/asset-management/gestione-della-manutenzione-degli-asset-cmms-eam",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/industria-manifatturiera",
+   "pageId": "p061",
+   "label": "Scopri il progetto ECOFACT",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei/ecofact",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/industria-chimica-e-farmaceutica",
+   "pageId": "p062",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Findustrie%2Findustria-chimica-e-farmaceutica",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/industria-chimica-e-farmaceutica",
+   "pageId": "p062",
+   "label": "Scopri la gestione della documentazione tecnica",
+   "type": "internal",
+   "target": "/servizi/asset-management/gestione-della-documentazione-tecnica",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/industria-chimica-e-farmaceutica",
+   "pageId": "p062",
+   "label": "Scopri la gestione della manutenzione degli asset",
+   "type": "internal",
+   "target": "/servizi/asset-management/gestione-della-manutenzione-degli-asset-cmms-eam",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/industria-chimica-e-farmaceutica",
+   "pageId": "p062",
+   "label": "Scopri la consulenza e integrazione dei sistemi",
+   "type": "internal",
+   "target": "/servizi/asset-management/consulenza-e-integrazione-dei-sistemi",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/ricerca-e-sviluppo",
+   "pageId": "p063",
+   "label": "Esplora i Progetti Europei",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei",
+   "confidence": "alta"
+  },
+  {
+   "from": "/industrie/ricerca-e-sviluppo",
+   "pageId": "p063",
+   "label": "Vai ai Progetti Europei",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti",
+   "pageId": "p064",
+   "label": "Esplora i prodotti",
+   "type": "internal",
+   "target": "/prodotti",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti",
+   "pageId": "p064",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti",
+   "pageId": "p064",
+   "label": "Scopri i Prodotti One Team",
+   "type": "internal",
+   "target": "/prodotti/one-team",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti",
+   "pageId": "p064",
+   "label": "Scopri Autodesk",
+   "type": "internal",
+   "target": "/prodotti/autodesk",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti",
+   "pageId": "p064",
+   "label": "Scopri Esri",
+   "type": "internal",
+   "target": "/prodotti/esri",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti",
+   "pageId": "p064",
+   "label": "Scopri Accruent",
+   "type": "internal",
+   "target": "/prodotti/accruent",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti",
+   "pageId": "p064",
+   "label": "Scopri le Tecnologie IT",
+   "type": "internal",
+   "target": "/prodotti/tecnologie-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti",
+   "pageId": "p064",
+   "label": "Esplora il settore Infrastrutture",
+   "type": "internal",
+   "target": "/industrie/infrastrutture",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti",
+   "pageId": "p064",
+   "label": "Esplora i servizi",
+   "type": "internal",
+   "target": "/servizi",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti",
+   "pageId": "p064",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team",
+   "pageId": "p065",
+   "label": "Esplora le applicazioni",
+   "type": "internal",
+   "target": "/prodotti/one-team",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team",
+   "pageId": "p065",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fone-team",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team",
+   "pageId": "p065",
+   "label": "Scopri BIP",
+   "type": "internal",
+   "target": "/prodotti/one-team/bip",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team",
+   "pageId": "p065",
+   "label": "Scopri Forma Reflect",
+   "type": "internal",
+   "target": "/prodotti/one-team/forma-reflect",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team",
+   "pageId": "p065",
+   "label": "Scopri Geomaster",
+   "type": "internal",
+   "target": "/prodotti/one-team/geomaster",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team",
+   "pageId": "p065",
+   "label": "Scopri AutoDoks",
+   "type": "internal",
+   "target": "/prodotti/one-team/autodoks",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team",
+   "pageId": "p065",
+   "label": "Scopri BOMer",
+   "type": "internal",
+   "target": "/prodotti/one-team/bomer",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team",
+   "pageId": "p065",
+   "label": "Scopri Encoder",
+   "type": "internal",
+   "target": "/prodotti/one-team/encoder",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team",
+   "pageId": "p065",
+   "label": "Scopri Vault Catalog",
+   "type": "internal",
+   "target": "/prodotti/one-team/vault-catalog",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team",
+   "pageId": "p065",
+   "label": "Scopri PlanMaster",
+   "type": "internal",
+   "target": "/prodotti/one-team/planmaster",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team",
+   "pageId": "p065",
+   "label": "Scopri Transmittal",
+   "type": "internal",
+   "target": "/prodotti/one-team/transmittal",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team",
+   "pageId": "p065",
+   "label": "Scopri System Integration & Sviluppo",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team",
+   "pageId": "p065",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fone-team",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/autodesk",
+   "pageId": "p066",
+   "label": "Esplora le tecnologie Autodesk",
+   "type": "internal",
+   "target": "/prodotti/autodesk",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/autodesk",
+   "pageId": "p066",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fautodesk",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/autodesk",
+   "pageId": "p066",
+   "label": "Scopri Autodesk Revit",
+   "type": "internal-anchor",
+   "target": "/prodotti/autodesk#autodesk-revit",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/prodotti/autodesk",
+   "pageId": "p066",
+   "label": "Scopri Autodesk Navisworks",
+   "type": "internal-anchor",
+   "target": "/prodotti/autodesk#autodesk-navisworks",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/prodotti/autodesk",
+   "pageId": "p066",
+   "label": "Scopri Autodesk ReCap Pro",
+   "type": "internal-anchor",
+   "target": "/prodotti/autodesk#autodesk-recap-pro",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/prodotti/autodesk",
+   "pageId": "p066",
+   "label": "Scopri Autodesk Inventor",
+   "type": "internal-anchor",
+   "target": "/prodotti/autodesk#autodesk-inventor",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/prodotti/autodesk",
+   "pageId": "p066",
+   "label": "Scopri Autodesk Fusion",
+   "type": "internal-anchor",
+   "target": "/prodotti/autodesk#autodesk-fusion",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/prodotti/autodesk",
+   "pageId": "p066",
+   "label": "Scopri Autodesk Vault",
+   "type": "internal-anchor",
+   "target": "/prodotti/autodesk#autodesk-vault",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/prodotti/autodesk",
+   "pageId": "p066",
+   "label": "Scopri Autodesk Fusion Manage",
+   "type": "internal-anchor",
+   "target": "/prodotti/autodesk#autodesk-fusion-manage",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/prodotti/autodesk",
+   "pageId": "p066",
+   "label": "Scopri la formazione CAM",
+   "type": "internal",
+   "target": "/servizi/manufacturing/formazione-cam",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/autodesk",
+   "pageId": "p066",
+   "label": "Scopri le analisi FEM",
+   "type": "internal",
+   "target": "/servizi/manufacturing/analisi-fem",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/autodesk",
+   "pageId": "p066",
+   "label": "Scopri l’implementazione di Fusion Operations e FlexSim",
+   "type": "internal",
+   "target": "/servizi/manufacturing/implementazione-fusion-operations-e-flexsim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/autodesk",
+   "pageId": "p066",
+   "label": "Esplora i servizi di Asset Management",
+   "type": "internal",
+   "target": "/servizi/asset-management",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/autodesk",
+   "pageId": "p066",
+   "label": "Scopri i prodotti One Team",
+   "type": "internal",
+   "target": "/prodotti/one-team",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/autodesk",
+   "pageId": "p066",
+   "label": "Scopri la formazione Autodesk",
+   "type": "internal",
+   "target": "/servizi/formazione/formazione-autodesk-per-il-building-e-le-infrastrutture",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/autodesk",
+   "pageId": "p066",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fautodesk",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/esri",
+   "pageId": "p067",
+   "label": "Esplora i servizi GIS",
+   "type": "internal",
+   "target": "/servizi/gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/esri",
+   "pageId": "p067",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fesri",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/esri",
+   "pageId": "p067",
+   "label": "Scopri ArcGIS Enterprise",
+   "type": "internal-anchor",
+   "target": "/prodotti/esri#arcgis-enterprise",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/prodotti/esri",
+   "pageId": "p067",
+   "label": "Scopri ArcGIS Online",
+   "type": "internal-anchor",
+   "target": "/prodotti/esri#arcgis-online",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/prodotti/esri",
+   "pageId": "p067",
+   "label": "Scopri Utility Network",
+   "type": "internal-anchor",
+   "target": "/prodotti/esri#utility-network",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/prodotti/esri",
+   "pageId": "p067",
+   "label": "Scopri l’interoperabilità BIM-GIS",
+   "type": "internal",
+   "target": "/servizi/bim/integrazione-bim-gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/esri",
+   "pageId": "p067",
+   "label": "Scopri GIS-Web",
+   "type": "internal",
+   "target": "/servizi/gis/webgis-e-geoportali",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/esri",
+   "pageId": "p067",
+   "label": "Scopri Geomaster",
+   "type": "internal",
+   "target": "/prodotti/one-team/geomaster",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/esri",
+   "pageId": "p067",
+   "label": "Scopri la formazione Esri per il GIS",
+   "type": "internal",
+   "target": "/servizi/formazione/formazione-esri-per-il-gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/esri",
+   "pageId": "p067",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fesri",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/accruent",
+   "pageId": "p068",
+   "label": "Esplora i servizi di Asset Management",
+   "type": "internal",
+   "target": "/servizi/asset-management",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/accruent",
+   "pageId": "p068",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Faccruent",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/accruent",
+   "pageId": "p068",
+   "label": "Scopri Maintenance Connection",
+   "type": "internal-anchor",
+   "target": "/prodotti/accruent#maintenance-connection",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/prodotti/accruent",
+   "pageId": "p068",
+   "label": "Scopri Meridian",
+   "type": "internal-anchor",
+   "target": "/prodotti/accruent#meridian",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/prodotti/accruent",
+   "pageId": "p068",
+   "label": "Scopri RedEye",
+   "type": "internal-anchor",
+   "target": "/prodotti/accruent#redeye",
+   "confidence": "media",
+   "note": "Prodotto di terze parti senza pagina dedicata nel PDF: sezione nella pagina tecnologia"
+  },
+  {
+   "from": "/prodotti/accruent",
+   "pageId": "p068",
+   "label": "Scopri Transmittal",
+   "type": "internal",
+   "target": "/prodotti/one-team/transmittal",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/accruent",
+   "pageId": "p068",
+   "label": "Scopri la gestione della documentazione tecnica",
+   "type": "internal",
+   "target": "/servizi/asset-management/gestione-della-documentazione-tecnica",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/accruent",
+   "pageId": "p068",
+   "label": "Scopri consulenza e integrazione dei sistemi",
+   "type": "internal",
+   "target": "/servizi/asset-management/consulenza-e-integrazione-dei-sistemi",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/accruent",
+   "pageId": "p068",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Faccruent",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/tecnologie-it",
+   "pageId": "p069",
+   "label": "Scopri il servizio Soluzioni IT",
+   "type": "internal",
+   "target": "/servizi/soluzioni-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/tecnologie-it",
+   "pageId": "p069",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Ftecnologie-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/tecnologie-it",
+   "pageId": "p069",
+   "label": "Scopri la protezione del dato",
+   "type": "internal",
+   "target": "/servizi/soluzioni-it/protezione-del-dato",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/tecnologie-it",
+   "pageId": "p069",
+   "label": "Scopri l’assistenza IT",
+   "type": "internal",
+   "target": "/servizi/soluzioni-it/assistenza-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/bip",
+   "pageId": "p070",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fone-team%2Fbip",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/bip",
+   "pageId": "p070",
+   "label": "Scopri il servizio di Model Checking",
+   "type": "internal",
+   "target": "/servizi/bim/model-checking-bim-e-data-validation",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/bip",
+   "pageId": "p070",
+   "label": "Parla con un esperto BIM",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fone-team%2Fbip",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/geomaster",
+   "pageId": "p071",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fone-team%2Fgeomaster",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/geomaster",
+   "pageId": "p071",
+   "label": "Scopri GIS-Web",
+   "type": "internal",
+   "target": "/servizi/gis/webgis-e-geoportali",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/geomaster",
+   "pageId": "p071",
+   "label": "Scopri lo sviluppo di soluzioni GIS personalizzate",
+   "type": "internal",
+   "target": "/servizi/gis/sviluppo-di-soluzioni-gis-personalizzate",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/geomaster",
+   "pageId": "p071",
+   "label": "Parla con un esperto GIS",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fone-team%2Fgeomaster",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/forma-reflect",
+   "pageId": "p072",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fone-team%2Fforma-reflect",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/forma-reflect",
+   "pageId": "p072",
+   "label": "Scopri i prodotti One Team",
+   "type": "internal",
+   "target": "/prodotti/one-team",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/forma-reflect",
+   "pageId": "p072",
+   "label": "Scopri CDE Implementation & Management",
+   "type": "internal",
+   "target": "/servizi/bim/bim-management-e-cde",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/forma-reflect",
+   "pageId": "p072",
+   "label": "Parla con un esperto BIM",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fone-team%2Fforma-reflect",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/autodoks",
+   "pageId": "p073",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fone-team%2Fautodoks",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/autodoks",
+   "pageId": "p073",
+   "label": "Scopri il servizio Manualistica e Spare Parts",
+   "type": "internal",
+   "target": "/servizi/manufacturing/gestione-della-manualistica-e-spare-parts",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/autodoks",
+   "pageId": "p073",
+   "label": "Parla con un esperto di documentazione tecnica",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fone-team%2Fautodoks",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/bomer",
+   "pageId": "p074",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fone-team%2Fbomer",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/bomer",
+   "pageId": "p074",
+   "label": "Scopri l’implementazione PDM",
+   "type": "internal",
+   "target": "/servizi/manufacturing/implementazione-pdm",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/bomer",
+   "pageId": "p074",
+   "label": "Scopri System Integration & Sviluppo",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/bomer",
+   "pageId": "p074",
+   "label": "Parla con un esperto Manufacturing",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fone-team%2Fbomer",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/planmaster",
+   "pageId": "p075",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fone-team%2Fplanmaster",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/planmaster",
+   "pageId": "p075",
+   "label": "Scopri System Integration & Sviluppo",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/planmaster",
+   "pageId": "p075",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fone-team%2Fplanmaster",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/vault-catalog",
+   "pageId": "p076",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fone-team%2Fvault-catalog",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/vault-catalog",
+   "pageId": "p076",
+   "label": "Scopri l’implementazione PDM",
+   "type": "internal",
+   "target": "/servizi/manufacturing/implementazione-pdm",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/vault-catalog",
+   "pageId": "p076",
+   "label": "Scopri i prodotti Autodesk",
+   "type": "internal",
+   "target": "/prodotti/autodesk",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/vault-catalog",
+   "pageId": "p076",
+   "label": "Parla con un esperto Manufacturing",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fone-team%2Fvault-catalog",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/encoder",
+   "pageId": "p077",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fone-team%2Fencoder",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/encoder",
+   "pageId": "p077",
+   "label": "Scopri l’implementazione PDM",
+   "type": "internal",
+   "target": "/servizi/manufacturing/implementazione-pdm",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/encoder",
+   "pageId": "p077",
+   "label": "Scopri BOMer",
+   "type": "internal",
+   "target": "/prodotti/one-team/bomer",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/encoder",
+   "pageId": "p077",
+   "label": "Parla con un esperto Manufacturing",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fone-team%2Fencoder",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/transmittal",
+   "pageId": "p078",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fone-team%2Ftransmittal",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/transmittal",
+   "pageId": "p078",
+   "label": "Scopri la gestione della documentazione tecnica",
+   "type": "internal",
+   "target": "/servizi/asset-management/gestione-della-documentazione-tecnica",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/transmittal",
+   "pageId": "p078",
+   "label": "Scopri System Integration & Sviluppo",
+   "type": "internal",
+   "target": "/servizi/system-integration-sviluppo",
+   "confidence": "alta"
+  },
+  {
+   "from": "/prodotti/one-team/transmittal",
+   "pageId": "p078",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprodotti%2Fone-team%2Ftransmittal",
+   "confidence": "alta"
+  },
+  {
+   "from": "/progetti-innovazione",
+   "pageId": "p079",
+   "label": "Esplora i progetti europei",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei",
+   "confidence": "alta"
+  },
+  {
+   "from": "/progetti-innovazione",
+   "pageId": "p079",
+   "label": "Esplora i Case Study",
+   "type": "internal",
+   "target": "/progetti-innovazione/case-studies",
+   "confidence": "alta"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei",
+   "pageId": "p080",
+   "label": "Scopri BIM4EEB",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei/bim4eeb",
+   "confidence": "alta"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei",
+   "pageId": "p080",
+   "label": "Scopri INFINITE",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei/infinite",
+   "confidence": "alta"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei",
+   "pageId": "p080",
+   "label": "Scopri ECOFACT",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei/ecofact",
+   "confidence": "alta"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei",
+   "pageId": "p080",
+   "label": "Scopri BuildON",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei/buildon",
+   "confidence": "alta"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei",
+   "pageId": "p080",
+   "label": "Scopri CRETE VALLEY",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei/crete-valley",
+   "confidence": "alta"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei",
+   "pageId": "p080",
+   "label": "Scopri RETIME",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei/retime",
+   "confidence": "alta"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei",
+   "pageId": "p080",
+   "label": "Scopri INTEGRATES",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei/integrates",
+   "confidence": "alta"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei",
+   "pageId": "p080",
+   "label": "Proponi una collaborazione",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprogetti-innovazione%2Fprogetti-europei",
+   "confidence": "alta"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei/bim4eeb",
+   "pageId": "p081",
+   "label": "Consulta la scheda europea su CORDIS",
+   "type": "external",
+   "target": "cordis",
+   "confidence": "media",
+   "note": "URL CORDIS del progetto da confermare"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei/bim4eeb",
+   "pageId": "p081",
+   "label": "Tutti i progetti europei",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei",
+   "confidence": "alta"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei/infinite",
+   "pageId": "p082",
+   "label": "Consulta la scheda europea su CORDIS",
+   "type": "external",
+   "target": "cordis",
+   "confidence": "media",
+   "note": "URL CORDIS del progetto da confermare"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei/infinite",
+   "pageId": "p082",
+   "label": "Tutti i progetti europei",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei",
+   "confidence": "alta"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei/ecofact",
+   "pageId": "p083",
+   "label": "Consulta la scheda europea su CORDIS",
+   "type": "external",
+   "target": "cordis",
+   "confidence": "media",
+   "note": "URL CORDIS del progetto da confermare"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei/ecofact",
+   "pageId": "p083",
+   "label": "Tutti i progetti europei",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei",
+   "confidence": "alta"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei/buildon",
+   "pageId": "p084",
+   "label": "Consulta la scheda europea su CORDIS",
+   "type": "external",
+   "target": "cordis",
+   "confidence": "media",
+   "note": "URL CORDIS del progetto da confermare"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei/buildon",
+   "pageId": "p084",
+   "label": "Tutti i progetti europei",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei",
+   "confidence": "alta"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei/crete-valley",
+   "pageId": "p085",
+   "label": "Consulta la scheda europea su CORDIS",
+   "type": "external",
+   "target": "cordis",
+   "confidence": "media",
+   "note": "URL CORDIS del progetto da confermare"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei/crete-valley",
+   "pageId": "p085",
+   "label": "Tutti i progetti europei",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei",
+   "confidence": "alta"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei/retime",
+   "pageId": "p086",
+   "label": "Consulta la scheda europea su CORDIS",
+   "type": "external",
+   "target": "cordis",
+   "confidence": "media",
+   "note": "URL CORDIS del progetto da confermare"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei/retime",
+   "pageId": "p086",
+   "label": "Tutti i progetti europei",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei",
+   "confidence": "alta"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei/integrates",
+   "pageId": "p087",
+   "label": "Consulta la scheda europea su CORDIS",
+   "type": "external",
+   "target": "cordis",
+   "confidence": "media",
+   "note": "URL CORDIS del progetto da confermare"
+  },
+  {
+   "from": "/progetti-innovazione/progetti-europei/integrates",
+   "pageId": "p087",
+   "label": "Tutti i progetti europei",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei",
+   "confidence": "alta"
+  },
+  {
+   "from": "/progetti-innovazione/case-studies",
+   "pageId": "p088",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fprogetti-innovazione%2Fcase-studies",
+   "confidence": "alta"
+  },
+  {
+   "from": "/risorse",
+   "pageId": "p089",
+   "label": "News e approfondimenti",
+   "type": "internal",
+   "target": "/risorse/news",
+   "confidence": "alta"
+  },
+  {
+   "from": "/risorse",
+   "pageId": "p089",
+   "label": "Eventi e webinar",
+   "type": "internal",
+   "target": "/risorse/eventi",
+   "confidence": "alta"
+  },
+  {
+   "from": "/risorse",
+   "pageId": "p089",
+   "label": "BIM Blog",
+   "type": "internal",
+   "target": "/risorse/bim-blog",
+   "confidence": "alta"
+  },
+  {
+   "from": "/risorse",
+   "pageId": "p089",
+   "label": "Manufacturing Blog",
+   "type": "internal",
+   "target": "/risorse/manufacturing-blog",
+   "confidence": "alta"
+  },
+  {
+   "from": "/risorse",
+   "pageId": "p089",
+   "label": "GIS Blog",
+   "type": "internal",
+   "target": "/risorse/gis-blog",
+   "confidence": "alta"
+  },
+  {
+   "from": "/risorse/news",
+   "pageId": "p090",
+   "label": "BIM Blog",
+   "type": "internal",
+   "target": "/risorse/bim-blog",
+   "confidence": "alta"
+  },
+  {
+   "from": "/risorse/news",
+   "pageId": "p090",
+   "label": "Manufacturing Blog",
+   "type": "internal",
+   "target": "/risorse/manufacturing-blog",
+   "confidence": "alta"
+  },
+  {
+   "from": "/risorse/news",
+   "pageId": "p090",
+   "label": "GIS Blog",
+   "type": "internal",
+   "target": "/risorse/gis-blog",
+   "confidence": "alta"
+  },
+  {
+   "from": "/risorse/bim-blog",
+   "pageId": "p092",
+   "label": "Scopri i servizi BIM",
+   "type": "internal",
+   "target": "/servizi/bim",
+   "confidence": "alta"
+  },
+  {
+   "from": "/risorse/manufacturing-blog",
+   "pageId": "p093",
+   "label": "Scopri i servizi Manufacturing",
+   "type": "internal",
+   "target": "/servizi/manufacturing",
+   "confidence": "alta"
+  },
+  {
+   "from": "/risorse/gis-blog",
+   "pageId": "p094",
+   "label": "Scopri i servizi GIS",
+   "type": "internal",
+   "target": "/servizi/gis",
+   "confidence": "alta"
+  },
+  {
+   "from": "/one-team/chi-siamo",
+   "pageId": "p095",
+   "label": "Scopri i servizi",
+   "type": "internal",
+   "target": "/servizi",
+   "confidence": "alta"
+  },
+  {
+   "from": "/one-team/chi-siamo",
+   "pageId": "p095",
+   "label": "Esplora i progetti europei",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei",
+   "confidence": "alta"
+  },
+  {
+   "from": "/one-team/chi-siamo",
+   "pageId": "p095",
+   "label": "Partner tecnologici",
+   "type": "internal",
+   "target": "/one-team/partner-tecnologici",
+   "confidence": "alta"
+  },
+  {
+   "from": "/one-team/chi-siamo",
+   "pageId": "p095",
+   "label": "Certificazioni e riconoscimenti",
+   "type": "internal",
+   "target": "/one-team/certificazioni-riconoscimenti",
+   "confidence": "alta"
+  },
+  {
+   "from": "/one-team/chi-siamo",
+   "pageId": "p095",
+   "label": "Trova una sede One Team",
+   "type": "internal",
+   "target": "/one-team/sedi",
+   "confidence": "alta"
+  },
+  {
+   "from": "/one-team/partner-tecnologici",
+   "pageId": "p096",
+   "label": "Scopri Autodesk",
+   "type": "internal",
+   "target": "/prodotti/autodesk",
+   "confidence": "alta"
+  },
+  {
+   "from": "/one-team/partner-tecnologici",
+   "pageId": "p096",
+   "label": "Scopri Esri",
+   "type": "internal",
+   "target": "/prodotti/esri",
+   "confidence": "alta"
+  },
+  {
+   "from": "/one-team/partner-tecnologici",
+   "pageId": "p096",
+   "label": "Scopri Accruent",
+   "type": "internal",
+   "target": "/prodotti/accruent",
+   "confidence": "alta"
+  },
+  {
+   "from": "/one-team/partner-tecnologici",
+   "pageId": "p096",
+   "label": "Scopri le Soluzioni IT",
+   "type": "internal",
+   "target": "/servizi/soluzioni-it",
+   "confidence": "alta"
+  },
+  {
+   "from": "/one-team/partner-tecnologici",
+   "pageId": "p096",
+   "label": "Scopri i servizi",
+   "type": "internal",
+   "target": "/servizi",
+   "confidence": "alta"
+  },
+  {
+   "from": "/one-team/partner-tecnologici",
+   "pageId": "p096",
+   "label": "Parla con un esperto",
+   "type": "contact",
+   "target": "/contatti?da=%2Fone-team%2Fpartner-tecnologici",
+   "confidence": "alta"
+  },
+  {
+   "from": "/one-team/certificazioni-riconoscimenti",
+   "pageId": "p097",
+   "label": "Scarica la Parte Generale del Modello 231",
+   "type": "document",
+   "target": null,
+   "confidence": "bassa",
+   "note": "Documento/servizio da fornire da One Team (Modello 231, Codice Etico, whistleblowing)"
+  },
+  {
+   "from": "/one-team/certificazioni-riconoscimenti",
+   "pageId": "p097",
+   "label": "Scarica il Codice Etico",
+   "type": "document",
+   "target": null,
+   "confidence": "bassa",
+   "note": "Documento/servizio da fornire da One Team (Modello 231, Codice Etico, whistleblowing)"
+  },
+  {
+   "from": "/one-team/certificazioni-riconoscimenti",
+   "pageId": "p097",
+   "label": "Accedi al canale di segnalazione",
+   "type": "document",
+   "target": null,
+   "confidence": "bassa",
+   "note": "Documento/servizio da fornire da One Team (Modello 231, Codice Etico, whistleblowing)"
+  },
+  {
+   "from": "/one-team/certificazioni-riconoscimenti",
+   "pageId": "p097",
+   "label": "Scopri il progetto INFINITE",
+   "type": "internal",
+   "target": "/progetti-innovazione/progetti-europei/infinite",
+   "confidence": "alta"
+  },
+  {
+   "from": "/one-team/certificazioni-riconoscimenti",
+   "pageId": "p097",
+   "label": "Scopri i partner tecnologici",
+   "type": "internal",
+   "target": "/one-team/partner-tecnologici",
+   "confidence": "alta"
+  },
+  {
+   "from": "/one-team/certificazioni-riconoscimenti",
+   "pageId": "p097",
+   "label": "Esplora i servizi di certificazione BIM",
+   "type": "internal",
+   "target": "/servizi/certificazioni",
+   "confidence": "alta"
+  },
+  {
+   "from": "/one-team/sedi",
+   "pageId": "p098",
+   "label": "Indicazioni stradali",
+   "type": "external-maps",
+   "target": "maps",
+   "confidence": "alta",
+   "note": "Google Maps con l’indirizzo della sede"
+  },
+  {
+   "from": "/one-team/sedi",
+   "pageId": "p098",
+   "label": "Indicazioni stradali",
+   "type": "external-maps",
+   "target": "maps",
+   "confidence": "alta",
+   "note": "Google Maps con l’indirizzo della sede"
+  },
+  {
+   "from": "/one-team/sedi",
+   "pageId": "p098",
+   "label": "Indicazioni stradali",
+   "type": "external-maps",
+   "target": "maps",
+   "confidence": "alta",
+   "note": "Google Maps con l’indirizzo della sede"
+  },
+  {
+   "from": "/one-team/sedi",
+   "pageId": "p098",
+   "label": "Indicazioni stradali",
+   "type": "external-maps",
+   "target": "maps",
+   "confidence": "alta",
+   "note": "Google Maps con l’indirizzo della sede"
+  },
+  {
+   "from": "/one-team/sedi",
+   "pageId": "p098",
+   "label": "Indicazioni stradali",
+   "type": "external-maps",
+   "target": "maps",
+   "confidence": "alta",
+   "note": "Google Maps con l’indirizzo della sede"
+  },
+  {
+   "from": "/one-team/sedi",
+   "pageId": "p098",
+   "label": "Contattaci",
+   "type": "contact",
+   "target": "/contatti?da=%2Fone-team%2Fsedi",
+   "confidence": "alta"
+  },
+  {
+   "from": "/one-team/lavora-con-noi",
+   "pageId": "p099",
+   "label": "Invia la tua candidatura",
+   "type": "mailto",
+   "target": "mailto:risorseumane@oneteam.it",
+   "confidence": "alta",
+   "note": "Indirizzo indicato nel PDF"
+  },
+  {
+   "from": "/one-team/lavora-con-noi",
+   "pageId": "p099",
+   "label": "Scopri le posizioni aperte",
+   "type": "internal",
+   "target": "/one-team/lavora-con-noi#posizioni-aperte",
+   "confidence": "alta"
+  },
+  {
+   "from": "/one-team/lavora-con-noi",
+   "pageId": "p099",
+   "label": "Candidatura spontanea",
+   "type": "internal",
+   "target": "/one-team/lavora-con-noi#candidatura-spontanea",
+   "confidence": "alta"
+  },
+  {
+   "from": "/contatti",
+   "pageId": "p100",
+   "label": "Invia la richiesta",
+   "type": "form-submit",
+   "target": null,
+   "confidence": "alta"
+  },
+  {
+   "from": "/contatti",
+   "pageId": "p100",
+   "label": "Scopri le sedi",
+   "type": "internal",
+   "target": "/one-team/sedi",
+   "confidence": "alta"
+  },
+  {
+   "from": "/contatti",
+   "pageId": "p100",
+   "label": "Lavora con noi",
+   "type": "internal",
+   "target": "/one-team/lavora-con-noi",
+   "confidence": "alta"
+  }
+ ]
+}

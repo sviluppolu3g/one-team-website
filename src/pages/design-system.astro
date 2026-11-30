@@ -1,0 +1,74 @@
+---
+// Pagina tecnica di consultazione del design system (non fa parte del sito editoriale: noindex, fuori sitemap).
+import Base from '../layouts/Base.astro';
+import Button from '../components/Button.astro';
+import Icon from '../components/Icon.astro';
+import AreaGraphic from '../components/AreaGraphic.astro';
+import SiDiagram from '../components/SiDiagram.astro';
+import ContactForm from '../components/ContactForm.astro';
+import Needs from '../components/Needs.astro';
+const colors = [
+  ['--navy-950', '#020f24', 'Fondo immersivo'], ['--navy-900', '#041e42', 'Navy del logo · istituzionale'], ['--navy-800', '#0a2c5c', ''],
+  ['--blue-700', '#103c80', 'Institutional Blue · hover CTA'], ['--blue-600', '#005bc4', 'Primary Blue · link e CTA (6,4:1)'], ['--blue-400', '#368ef5', 'Electric Blue · tratti e nodi (non testo)'],
+  ['--blue-300', '#7fb6f8', 'Link su scuro'], ['--blue-100', '#eaf2fc', 'Ice Blue · superfici'], ['--grey-50', '#f5f7fa', 'Light Grey · superfici alternate'],
+  ['--grey-200', '#d3dce7', 'Filetti'], ['--ink', '#152334', 'Testo'], ['--white', '#ffffff', 'Fondo'],
+];
+const areas = ['bim', 'gis', 'manufacturing', 'asset', 'integration', 'it', 'training', 'certification'];
+---
+<Base title="Design system · One Team (uso interno)" description="Consultazione interna del design system One Team." route="/design-system" noindex>
+  <div class="ds container">
+    <header class="ds-head">
+      <p class="t-small t-muted">Pagina tecnica di revisione — non pubblica</p>
+      <h1 class="t-h1">Design system One Team</h1>
+      <p class="t-lead">Token, tipografia, componenti, stati e motion graphic usati nelle 100 pagine. Documentazione completa in DESIGN.md e MOTION-SYSTEM.md.</p>
+    </header>
+
+    <section class="ds-sec"><h2 class="t-h2">Colore</h2>
+      <ul role="list" class="ds-swatches">{colors.map(([v, hex, use]) => (<li><span class="ds-chip" style={`background:var(${v})`}></span><code>{v}</code><span class="tnum">{hex}</span><span class="t-small t-muted">{use}</span></li>))}</ul>
+    </section>
+
+    <section class="ds-sec"><h2 class="t-h2">Tipografia — Mona Sans (larghezza e peso variabili) · Mona Sans Mono</h2>
+      <p class="t-display">Display 116%</p>
+      <p class="t-h1">Titolo H1 interno</p>
+      <p class="t-h2">Titolo H2 editoriale</p>
+      <p class="t-h3">Titolo H3 di gruppo</p>
+      <p class="t-lead">Paragrafo introduttivo: misura 60–66 caratteri, interlinea 1,5.</p>
+      <p>Testo corrente 17px, interlinea 1,62. Dal rilievo alla nuvola di punti, dal modello informativo alla gestione dell’opera.</p>
+      <p class="t-mono">Mona Sans Mono · solo per dati, coordinate, etichette dei diagrammi</p>
+    </section>
+
+    <section class="ds-sec"><h2 class="t-h2">Bottoni e link</h2>
+      <div class="btn-row"><Button href="#" label="Primario" variant="primary" /><Button href="#" label="Secondario" /><Button href="#" label="Link testuale" variant="link" /><Button label="Documento da fornire" linkType="document" /><Button href="https://example.org" label="Esterno" linkType="external" /></div>
+      <div class="surface-dark surface-deep ds-dark"><div class="btn-row"><Button href="#" label="Su fondo scuro" variant="on-dark" /><Button href="#" label="Secondario scuro" /><Button href="#" label="Primario scuro" variant="primary" /></div></div>
+      <div class="btn-row" style="margin-top:1rem"><button class="chip" aria-pressed="true">Filtro attivo</button><button class="chip" aria-pressed="false">Filtro</button></div>
+    </section>
+
+    <section class="ds-sec"><h2 class="t-h2">Elenchi e dati</h2>
+      <div class="grid-12"><div style="grid-column:1/span 6"><ul class="node-list" role="list"><li>Elenco a nodi (bullet dal simbolo del logo)</li><li>Seconda voce</li><li>Terza voce</li></ul></div>
+      <div style="grid-column:7/-1"><dl class="data-table"><div class="data-row"><dt>Programma europeo</dt><dd>Horizon 2020</dd></div><div class="data-row"><dt>Grant Agreement</dt><dd class="tnum">958373</dd></div></dl></div></div>
+    </section>
+
+    <section class="ds-sec"><h2 class="t-h2">Motion graphic per area (Livello 2)</h2>
+      <ul role="list" class="ds-areas">{areas.map((a) => (<li><AreaGraphic area={a} /><span class="t-mono">{a}</span></li>))}</ul>
+    </section>
+
+    <section class="ds-sec surface-dark surface-deep ds-dark"><h2 class="t-h2">Diagramma System Integration (Livello 1)</h2><SiDiagram /></section>
+
+    <section class="ds-sec"><h2 class="t-h2">Configuratore</h2><Needs /></section>
+    <section class="ds-sec"><h2 class="t-h2">Modulo contatti</h2><ContactForm /></section>
+  </div>
+</Base>
+<style>
+  .ds { padding-block: var(--s-8) var(--s-10); }
+  .ds-head { max-width: 70ch; display: grid; gap: var(--s-4); }
+  .ds-sec { margin-top: var(--s-9); display: grid; gap: var(--s-5); }
+  .ds-sec > h2 { color: var(--navy-900); }
+  .ds-dark { padding: var(--s-6); }
+  .ds-dark > h2 { color: #fff; }
+  .ds-swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: var(--s-5); margin: 0; padding: 0; }
+  .ds-swatches li { display: grid; gap: 0.25rem; }
+  .ds-chip { height: 72px; border: 1px solid var(--line); border-radius: var(--radius-s); }
+  .ds-areas { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: var(--col-gap); margin: 0; padding: 0; }
+  .ds-areas li { display: grid; gap: 0.5rem; }
+  .ds-areas :global(.area-graphic) { aspect-ratio: 4 / 3; border: 1px solid var(--line); background: #fff; }
+</style>

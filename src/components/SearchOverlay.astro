@@ -1,0 +1,33 @@
+---
+// Ricerca globale: overlay modale con indice statico di tutte le 100 pagine (/search-index.json).
+import Icon from './Icon.astro';
+const suggestions = ['Scan to BIM', 'Digital Twin', 'WebGIS', 'CMMS', 'PDM', 'Cybersecurity', 'Certificazione BIM Manager', 'Utility Network'];
+---
+<div class="search" data-search hidden>
+  <div class="search-backdrop" data-search-close></div>
+  <div class="search-panel" role="dialog" aria-modal="true" aria-labelledby="search-title">
+    <div class="container search-head">
+      <h2 id="search-title" class="sr-only">Cerca nel sito One Team</h2>
+      <label class="search-field">
+        <Icon name="search" size={24} />
+        <span class="sr-only">Cerca servizi, prodotti, industrie, tecnologie</span>
+        <input type="search" data-search-input autocomplete="off" spellcheck="false" placeholder="Cerca un servizio, una tecnologia o un problema da risolvere" aria-controls="search-results" aria-describedby="search-status" />
+      </label>
+      <button type="button" class="search-close" data-search-close aria-label="Chiudi la ricerca"><Icon name="close" size={22} /></button>
+    </div>
+    <div class="container search-body">
+      <p id="search-status" class="search-status t-small" aria-live="polite"></p>
+      <div class="search-suggest" data-search-suggest>
+        <p class="search-suggest-title t-small t-muted">Ricerche frequenti</p>
+        <ul role="list" class="search-chips">
+          {suggestions.map((s) => (<li><button type="button" class="chip" data-suggest={s}>{s}</button></li>))}
+        </ul>
+      </div>
+      <div id="search-results" class="search-results" data-search-results></div>
+    </div>
+  </div>
+</div>
+<script>
+  import { initSearch } from '../motion/search';
+  initSearch();
+</script>

@@ -1,0 +1,17 @@
+---
+// Immagine con sorgente WebP quando disponibile accanto all'originale (generata da tools/ in fase di build degli asset).
+import fs from 'node:fs';
+import path from 'node:path';
+interface Props { src: string; alt: string; width?: number; height?: number; class?: string; loading?: 'lazy' | 'eager'; sizes?: string; fetchpriority?: 'high' | 'low' | 'auto' }
+const { src, alt, width, height, class: cls, loading = 'lazy', sizes, fetchpriority } = Astro.props;
+const pub = (p: string) => path.join(process.cwd(), 'public', p);
+const webp = src.replace(/\.(png|jpe?g)$/i, '.webp');
+const hasWebp = webp !== src && fs.existsSync(pub(webp));
+const exists = fs.existsSync(pub(src));
+---
+{exists && (
+  <picture class={cls}>
+    {hasWebp && <source type="image/webp" srcset={webp} />}
+    <img src={src} alt={alt} width={width} height={height} loading={loading} decoding="async" sizes={sizes} fetchpriority={fetchpriority} />
+  </picture>
+)}

@@ -1,0 +1,60 @@
+{
+  "slug": "active-theory",
+  "url": "https://activetheory.net/",
+  "errors": [],
+  "title": "Active Theory · Creative Digital Experiences",
+  "tech": {
+    "gsap": false,
+    "gsapVersion": null,
+    "scrollTrigger": false,
+    "three": false,
+    "threeRev": null,
+    "lenis": false,
+    "locomotive": false,
+    "react": false,
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "vue": false,
+    "lottie": false,
+    "rive": false,
+    "barba": false,
+    "swup": false,
+    "pixi": false,
+    "spline": false,
+    "canvases": 1,
+    "canvasSizes": [
+      {
+        "w": 2160,
+        "h": 1350
+      }
+    ],
+    "videos": 2,
+    "svgs": 0,
+    "scriptHosts": [
+      "activetheory.net",
+      "www.googletagmanager.com"
+    ],
+    "h1": null,
+    "h2": null,
+    "p": {
+      "font": "nbarchitekt, monospace",
+      "size": "14px",
+      "lh": "21px",
+      "weight": "400",
+      "ls": "normal",
+      "text": "What are you looking for?"
+    },
+    "nav": null,
+    "body": "Times",
+    "fonts": [
+      "nbarchitekt 400",
+      "nbarchitekt 300(u)",
+      "nbarchitekt 700"
+    ],
+    "docHeight": 900
+  },
+  "cookie": "/reject/i"
+}

@@ -1,0 +1,41 @@
+---
+// Rende una sequenza di blocchi "di testo" (paragrafi, elenchi, H3 interni, bottoni) senza card.
+// Elenchi: con descrizione → righe definite; brevi → elenco a nodi su più colonne.
+import Button from './Button.astro';
+import type { Block } from '../lib/content';
+interface Props { blocks: Block[]; context?: string; lead?: boolean; buttonsAs?: 'row' | 'links'; headingLevel?: 'h3' | 'h4' }
+const { blocks, context, lead = false, buttonsAs = 'row', headingLevel = 'h3' } = Astro.props;
+const buttons = blocks.filter((b) => b.type === 'button') as any[];
+const rest = blocks.filter((b) => b.type !== 'button' && b.type !== 'component');
+const H = headingLevel;
+let firstP = true;
+---
+<div class="flow prose">
+  {rest.map((b: any) => {
+    if (b.type === 'p') { const isLead = lead && firstP; firstP = false; return <p class:list={{ 't-lead': isLead }}>{b.text}</p>; }
+    if (b.type === 'h3') return <H class="t-h3 flow-h">{b.text}</H>;
+    if (b.type === 'list') {
+      const rich = b.items.some((i: any) => i.desc?.length);
+      const short = !rich && b.items.every((i: any) => i.text.length < 70);
+      return rich ? (
+        <dl class="def-list">
+          {b.items.map((i: any) => (<div class="def-row"><dt>{i.text}</dt><dd>{(i.desc ?? []).map((d: string, k: number) => <p class:list={{ 'def-sub': k === 0 && i.desc.length > 1 && d.length < 60 }}>{d}</p>)}</dd></div>))}
+        </dl>
+      ) : (
+        <ul class:list={['node-list', { 'node-list-cols': short && b.items.length > 4 }]} role="list">
+          {b.items.map((i: any) => (<li>{i.text}</li>))}
+        </ul>
+      );
+    }
+    return null;
+  })}
+  {buttons.length > 0 && (buttonsAs === 'links' || buttons.length > 2 ? (
+    <ul class="link-list" role="list">
+      {buttons.map((b) => (<li><Button href={b.href} label={b.text} linkType={b.linkType} context={context} variant="link" /></li>))}
+    </ul>
+  ) : (
+    <div class="btn-row flow-btns">
+      {buttons.map((b, k) => (<Button href={b.href} label={b.text} linkType={b.linkType} context={context} variant={b.linkType === 'contact' ? 'primary' : 'secondary'} />))}
+    </div>
+  ))}
+</div>

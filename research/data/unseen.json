@@ -1,0 +1,83 @@
+{
+  "slug": "unseen",
+  "url": "https://unseen.co/",
+  "errors": [],
+  "title": "Unseen Studio® – Brand, Digital & Motion",
+  "tech": {
+    "gsap": false,
+    "gsapVersion": null,
+    "scrollTrigger": false,
+    "three": true,
+    "threeRev": "143",
+    "lenis": false,
+    "locomotive": false,
+    "react": false,
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "vue": false,
+    "lottie": false,
+    "rive": false,
+    "barba": false,
+    "swup": false,
+    "pixi": false,
+    "spline": false,
+    "canvases": 1,
+    "canvasSizes": [
+      {
+        "w": 1440,
+        "h": 900
+      }
+    ],
+    "videos": 0,
+    "svgs": 30,
+    "scriptHosts": [
+      "secure.insightful-cloud-365.com",
+      "a.usbrowserspeed.com",
+      "ipv6.insightful-cloud-365.com",
+      "www.googletagmanager.com",
+      "tag.demandbase.com",
+      "unseen.co"
+    ],
+    "h1": {
+      "font": "\"Neue Montreal\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif",
+      "size": "28.8px",
+      "lh": "43.2px",
+      "weight": "700",
+      "ls": "normal",
+      "text": "Home"
+    },
+    "h2": {
+      "font": "\"Neue Montreal\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif",
+      "size": "86.4px",
+      "lh": "77.76px",
+      "weight": "700",
+      "ls": "normal",
+      "text": "Say hello"
+    },
+    "p": {
+      "font": "\"Neue Montreal\", sans-serif",
+      "size": "14.4px",
+      "lh": "16.56px",
+      "weight": "400",
+      "ls": "-0.36px",
+      "text": "A brand, digital and motion studio creating\nrefreshingly unexpected ideas and striking vis"
+    },
+    "nav": {
+      "font": "\"Neue Montreal\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif",
+      "size": "14.4px",
+      "lh": "21.6px",
+      "weight": "400",
+      "ls": "normal",
+      "text": ""
+    },
+    "body": "\"Neue Montreal\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif",
+    "fonts": [
+      "Neue Montreal 400",
+      "Saol Display 400"
+    ],
+    "docHeight": 900
+  }
+}

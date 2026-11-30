@@ -1,0 +1,84 @@
+{
+  "slug": "palantir",
+  "url": "https://www.palantir.com/",
+  "errors": [],
+  "cookie": "/reject all/i",
+  "title": "Home | Palantir",
+  "tech": {
+    "gsap": false,
+    "gsapVersion": null,
+    "scrollTrigger": false,
+    "three": false,
+    "threeRev": null,
+    "lenis": false,
+    "locomotive": false,
+    "react": true,
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "vue": false,
+    "lottie": false,
+    "rive": false,
+    "barba": false,
+    "swup": false,
+    "pixi": false,
+    "spline": false,
+    "canvases": 0,
+    "canvasSizes": [],
+    "videos": 6,
+    "svgs": 15,
+    "scriptHosts": [
+      "www.googletagmanager.com",
+      "www.palantir.com",
+      "cdn.cookielaw.org"
+    ],
+    "h1": {
+      "font": "\"Alliance No.1\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "size": "18px",
+      "lh": "25px",
+      "weight": "400",
+      "ls": "normal",
+      "text": "Sovereign AI Systems for Every Decision"
+    },
+    "h2": {
+      "font": "\"Alliance No.1\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "size": "18px",
+      "lh": "25px",
+      "weight": "400",
+      "ls": "normal",
+      "text": "Featured News"
+    },
+    "p": {
+      "font": "\"Alliance No.1\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "size": "16px",
+      "lh": "22.8576px",
+      "weight": "400",
+      "ls": "normal",
+      "text": "Palantir software halves sepsis deaths at US hospital"
+    },
+    "nav": {
+      "font": "\"Alliance No.1\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "size": "34px",
+      "lh": "40.001px",
+      "weight": "400",
+      "ls": "normal",
+      "text": "Sovereign AI"
+    },
+    "body": "\"Alliance No.1\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Fira Sans\", \"Droid Sans\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "fonts": [
+      "Alliance No.1 400",
+      "Alliance No.1 400(u)",
+      "Alliance No.1 700(u)",
+      "Alliance No.2 400",
+      "Alliance No.2 400(u)",
+      "Alliance No.2 700(u)",
+      "Apercu Mono Pro 500(u)",
+      "Alliance No.1 500(u)",
+      "Alliance No.1 600",
+      "Rosart 400(u)"
+    ],
+    "docHeight": 6554
+  }
+}

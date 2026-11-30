@@ -1,0 +1,213 @@
+old_url,new_route,status,confidence,note
+https://www.oneteam.it/,/,301,alta,Homepage
+https://www.oneteam.it/my-account/,/,301,bassa,Area account e-commerce dismessa; da verificare
+https://www.oneteam.it/formazione-manageriale/,/servizi/formazione/formazione-per-il-bim-management,301,alta,
+https://www.oneteam.it/case-studies/,/progetti-innovazione/case-studies,301,alta,
+https://www.oneteam.it/la-soluzioni-hardware/,/prodotti/tecnologie-it,301,bassa,Pagina hardware/e-commerce; da verificare
+https://www.oneteam.it/corsi-a-calendario-autodesk-building/,/servizi/formazione/formazione-autodesk-per-il-building-e-le-infrastrutture,301,alta,
+https://www.oneteam.it/formazione-autodesk-per-la-progettazione-meccanica/,/servizi/formazione/formazione-autodesk-per-la-progettazione-meccanica-e-la-produzione,301,alta,
+https://www.oneteam.it/formazione-manageriale-2/,/servizi/formazione/formazione-per-il-bim-management,301,alta,
+https://www.oneteam.it/formazione-webcast/,/risorse/eventi,301,media,Webcast on demand
+https://www.oneteam.it/autodesk-platinum-partner/collection-autodesk-per-architettura-ingegneria-e-costruzioni/,/prodotti/autodesk,301,alta,Collection AEC
+https://www.oneteam.it/programma-customer-satisfaction-di-autodesk/,/prodotti/autodesk,301,bassa,Programma CSAT Autodesk; da verificare
+https://www.oneteam.it/arcgis-enterprise/,/prodotti/esri,301,alta,
+https://www.oneteam.it/arcgis-for-desktop/,/prodotti/esri,301,alta,
+https://www.oneteam.it/arcgis-pro/,/prodotti/esri,301,alta,
+https://www.oneteam.it/arcgis-online/,/prodotti/esri,301,alta,
+https://www.oneteam.it/app-esri/,/prodotti/esri,301,alta,
+https://www.oneteam.it/urbano-canalis/,/prodotti/esri,301,bassa,Prodotto StudioARS (partner non previsto); da verificare
+https://www.oneteam.it/urbano-hydra/,/prodotti/esri,301,bassa,Prodotto StudioARS (partner non previsto); da verificare
+https://www.oneteam.it/transoft-2/,/one-team/partner-tecnologici,301,media,Partner Transoft Solutions
+https://www.oneteam.it/autoturn/,/one-team/partner-tecnologici,301,bassa,Prodotto Transoft; da verificare
+https://www.oneteam.it/aviplan/,/one-team/partner-tecnologici,301,bassa,Prodotto Transoft; da verificare
+https://www.oneteam.it/torus/,/one-team/partner-tecnologici,301,bassa,Prodotto Transoft; da verificare
+https://www.oneteam.it/parkcad/,/one-team/partner-tecnologici,301,bassa,Prodotto Transoft; da verificare
+https://www.oneteam.it/autoturn-rail-3d/,/one-team/partner-tecnologici,301,bassa,Prodotto Transoft; da verificare
+https://www.oneteam.it/smeup/,/one-team/chi-siamo,301,media,Gruppo smeup
+https://www.oneteam.it/studioars/,/one-team/partner-tecnologici,301,bassa,Partner StudioARS; da verificare
+https://www.oneteam.it/digital-manufacturing-skills/,/servizi/formazione/formazione-autodesk-per-la-progettazione-meccanica-e-la-produzione,301,media,
+https://www.oneteam.it/storia/,/one-team/chi-siamo,301,alta,
+https://www.oneteam.it/planmaster/,/prodotti/one-team/planmaster,301,alta,
+https://www.oneteam.it/erp-integration/,/prodotti/one-team,301,media,One Team ERP Integration non ha pagina dedicata; valutare /servizi/system-integration-sviluppo
+https://www.oneteam.it/vault-catalog/,/prodotti/one-team/vault-catalog,301,alta,
+https://www.oneteam.it/arcfalda/,/prodotti/one-team,301,bassa,Prodotto One Team ArcFalda non presente nel nuovo sito; da verificare
+https://www.oneteam.it/ot-transmittal/,/prodotti/one-team/transmittal,301,alta,
+https://www.oneteam.it/archibus/,/prodotti/accruent,301,bassa,Archibus non è prodotto Accruent; valutare /servizi/asset-management; da verificare
+https://www.oneteam.it/autodoks/,/prodotti/one-team/autodoks,301,alta,
+https://www.oneteam.it/consulenza-bandi-di-gara/,/servizi/bim/consulenza-per-bandi-di-gara-bim,301,alta,
+https://www.oneteam.it/certificazione-professionali-e-aziendali/,/servizi/certificazioni,301,alta,
+https://www.oneteam.it/project-coaching-generative-design/,/servizi/bim/automation-engineering-per-il-bim,301,media,Generative design → automation; valutare /servizi/bim/project-coaching-e-training-on-the-job-bim
+https://www.oneteam.it/modellazione-e-creazione-famiglie/,/servizi/bim/modellazione-bim-per-edifici-e-infrastrutture,301,alta,
+https://www.oneteam.it/service-model-checking-verifica-modelli/,/servizi/bim/model-checking-bim-e-data-validation,301,alta,
+https://www.oneteam.it/scan-to-bim/,/servizi/bim/scan-to-bim,301,alta,
+https://www.oneteam.it/realta-virtuale/,/servizi/bim/realta-virtuale-e-xr-per-il-bim,301,alta,
+https://www.oneteam.it/servizi-manufacturing/,/servizi/manufacturing,301,alta,
+https://www.oneteam.it/servizi-manufacturing-cad/,/servizi/manufacturing/formazione-e-assistenza-cad,301,alta,
+https://www.oneteam.it/sviluppo-di-post-processor/,/servizi/manufacturing/sviluppo-di-post-processor,301,alta,
+https://www.oneteam.it/mes-industry-4-0/,/servizi/manufacturing/implementazione-fusion-operations-e-flexsim,301,media,MES/Industry 4.0 → Fusion Operations
+https://www.oneteam.it/stampa-3d/,/servizi/manufacturing/stampa-3d,301,alta,
+https://www.oneteam.it/pdm-plm/,/servizi/manufacturing/implementazione-pdm,301,media,Valutare anche /servizi/manufacturing/implementazione-plm
+https://www.oneteam.it/geocollaboration/,/prodotti/one-team/geomaster,301,media,Pagina Geocollaboration basata su Geomaster
+https://www.oneteam.it/soluzioni-per-le-costruzioni/multiutilities/,/industrie/infrastrutture,301,media,Multiutilities
+https://www.oneteam.it/soluzioni-per-le-costruzioni/strade-ferrovie/,/industrie/infrastrutture,301,alta,
+https://www.oneteam.it/soluzioni-per-le-costruzioni/aeroporti/,/industrie/infrastrutture,301,alta,
+https://www.oneteam.it/checkout/,/prodotti,301,bassa,Checkout e-commerce dismesso (oggi reindirizza a /cart/); da verificare
+https://www.oneteam.it/privacy-policy/,/contatti,301,bassa,Nessuna pagina privacy nella SITEMAP del nuovo sito: prevedere /privacy-policy; da verificare
+https://www.oneteam.it/termini-e-condizioni-di-vendita/,/contatti,301,bassa,Condizioni e-commerce dismesse; da verificare
+https://www.oneteam.it/soluzioni-per-il-manufacturing/,/industrie/industria-manifatturiera,301,alta,
+https://www.oneteam.it/produzione/,/industrie/industria-manifatturiera,301,media,Soluzioni Manufacturing › Produzione
+https://www.oneteam.it/gestione/,/industrie/industria-manifatturiera,301,media,Soluzioni Manufacturing › Gestione
+https://www.oneteam.it/cam/,/servizi/manufacturing/formazione-cam,301,alta,
+https://www.oneteam.it/progettazione/,/industrie/industria-manifatturiera,301,media,Soluzioni Manufacturing › Progettazione
+https://www.oneteam.it/analisi-fem/,/servizi/manufacturing/analisi-fem,301,alta,
+https://www.oneteam.it/autodesk-account/,/prodotti/autodesk,301,media,Guida account Autodesk
+https://www.oneteam.it/metabuilding/,/progetti-innovazione,301,bassa,Progetto METABUILDING (non tra i progetti europei elencati); da verificare
+https://www.oneteam.it/sinfi/,/servizi/gis/gis-per-utilities-sinfi-e-utility-network,301,alta,
+https://www.oneteam.it/strutturazione-banche-dati-gis/,/servizi/gis/progettazione-di-banche-dati-gis,301,alta,
+https://www.oneteam.it/analisi-processi-e-integrazione-sistemi/,/servizi/gis/analisi-dei-processi-e-dei-sistemi-gis,301,alta,
+https://www.oneteam.it/field-operation/,/servizi/gis/consulenza-per-le-field-operations,301,alta,
+https://www.oneteam.it/sviluppo-soluzioni-custom/,/servizi/gis/sviluppo-di-soluzioni-gis-personalizzate,301,alta,
+https://www.oneteam.it/formazione-e-project-coaching/,/servizi/formazione/formazione-esri-per-il-gis,301,media,Formazione e project coaching GIS
+https://www.oneteam.it/common-data-environment-cde-implementation/,/servizi/bim/bim-management-e-cde,301,alta,
+https://www.oneteam.it/bim-implementation/,/servizi/bim/bim-implementation,301,alta,
+https://www.oneteam.it/archvision-rp/,/one-team/partner-tecnologici,301,bassa,Prodotto MCS ArchVISION RP; da verificare
+https://www.oneteam.it/supplier-development-program-enel-one-team/,/progetti-innovazione,301,bassa,Programma Enel SDP; da verificare
+https://www.oneteam.it/utility-network/,/servizi/gis/gis-per-utilities-sinfi-e-utility-network,301,alta,
+https://www.oneteam.it/mobilita-infrastrutture/,/industrie/infrastrutture,301,alta,
+https://www.oneteam.it/?page_id=5643,/,301,bassa,URL ?page_id non pubblicato (HTTP 404 al controllo del 2026-11-27); valutare 410; da verificare
+https://www.oneteam.it/storie-successo/,/progetti-innovazione/case-studies,301,alta,
+https://www.oneteam.it/arcgis-geobim/,/prodotti/esri,301,alta,Valutare anche /servizi/bim/integrazione-bim-gis
+https://www.oneteam.it/esri-2/,/prodotti/esri,301,alta,
+https://www.oneteam.it/cart/,/prodotti,301,bassa,Carrello e-commerce dismesso; da verificare
+https://www.oneteam.it/one-team-point/,/one-team/sedi,301,media,One Team Point (showroom/sede); da verificare
+https://www.oneteam.it/servizi-gis/,/servizi/gis,301,alta,
+https://www.oneteam.it/integrazione-bim-gis/,/servizi/bim/integrazione-bim-gis,301,alta,
+https://www.oneteam.it/metodo-one-team/,/one-team/chi-siamo,301,media,Metodo One Team
+https://www.oneteam.it/storie-successo/media-entertainment/,/progetti-innovazione/case-studies,301,media,Categoria Media & Entertainment non prevista nel nuovo sito
+https://www.oneteam.it/storie-successo/architecture-engineering-construction/,/progetti-innovazione/case-studies,301,media,Valutare filtro categoria BIM
+https://www.oneteam.it/storie-successo/gis-sistemi-informativi-territoriali/,/progetti-innovazione/case-studies,301,media,Valutare filtro categoria GIS
+https://www.oneteam.it/infrastructure-kit-for-revit/,/prodotti/one-team,301,bassa,Prodotto non presente nel nuovo sito; da verificare
+https://www.oneteam.it/plannerly/,/servizi/bim/bim-management-e-cde,301,bassa,Plannerly; da verificare
+https://www.oneteam.it/infocad-fm/,/servizi/asset-management,301,media,infocad.FM
+https://www.oneteam.it/titan4/,/servizi/manufacturing,301,bassa,Partner Titan4; da verificare
+https://www.oneteam.it/partner/,/one-team/partner-tecnologici,301,alta,
+https://www.oneteam.it/bim-4-manufacturing/,/servizi/manufacturing/bim-for-manufacturing,301,alta,
+https://www.oneteam.it/soluzioni-per-i-sistemi-informativi-territoriali/,/servizi/gis,301,media,Valutare /industrie/territorio-e-ambiente
+https://www.oneteam.it/soluzioni-per-le-costruzioni/,/industrie/architettura-e-costruzioni,301,alta,
+https://www.oneteam.it/soluzioni-per-le-costruzioni/edifici/,/industrie/architettura-e-costruzioni,301,alta,
+https://www.oneteam.it/bim-e-gis/,/servizi/bim/integrazione-bim-gis,301,alta,
+https://www.oneteam.it/syneto/,/servizi/soluzioni-it/protezione-del-dato,301,media,Partner Syneto
+https://www.oneteam.it/sicurezza/,/servizi/soluzioni-it/cybersecurity,301,media,Valutare /servizi/soluzioni-it/sicurezza-perimetrale
+https://www.oneteam.it/assistenza/,/servizi/soluzioni-it/assistenza-it,301,alta,
+https://www.oneteam.it/autodesk-platinum-partner/,/prodotti/autodesk,301,alta,
+https://www.oneteam.it/unity/,/servizi/bim/realta-virtuale-e-xr-per-il-bim,301,media,Unity/XR; contiene caso CRETE VALLEY
+https://www.oneteam.it/accruent-2/,/prodotti/accruent,301,alta,
+https://www.oneteam.it/maintenance-connection/,/prodotti/accruent,301,alta,
+https://www.oneteam.it/shop-online/,/prodotti/autodesk,301,bassa,Shop licenze Autodesk dismesso; da verificare
+https://www.oneteam.it/utilities/,/servizi/gis/gis-per-utilities-sinfi-e-utility-network,301,alta,
+https://www.oneteam.it/webmapping-e-geomarketing/,/servizi/gis/webgis-e-geoportali,301,alta,
+https://www.oneteam.it/pianificazione-territoriale-e-integrazione-bim/,/industrie/territorio-e-ambiente,301,media,
+https://www.oneteam.it/integrazione-bim/,/servizi/bim/integrazione-bim-gis,301,media,Soluzioni GIS › Integrazione BIM
+https://www.oneteam.it/infrastrutture-digitali-e-sostenibili/,/risorse/eventi,301,bassa,Evento 2023 (sostenibilità); da verificare
+https://www.oneteam.it/contatti/,/contatti,301,alta,
+https://www.oneteam.it/lenovo/,/prodotti/tecnologie-it,301,media,Partner hardware Lenovo
+https://www.oneteam.it/formazione-webcast/gis-sistemi-informativi-territoriali/,/risorse/eventi,301,media,Webcast on demand GIS
+https://www.oneteam.it/formazione-webcast/manufacturing/,/risorse/eventi,301,media,Webcast on demand Manufacturing
+https://www.oneteam.it/formazione-webcast/architecture-engineering-construction-bim/,/risorse/eventi,301,media,Webcast on demand BIM
+https://www.oneteam.it/?page_id=38740,/,301,bassa,URL ?page_id non pubblicato (HTTP 404 al controllo del 2026-11-27); valutare 410; da verificare
+https://www.oneteam.it/arcutilities-reti-2/,/servizi/gis/gis-per-utilities-sinfi-e-utility-network,301,bassa,Prodotto ArcUtilities Reti non presente; da verificare
+https://www.oneteam.it/bim-conference-2023/,/risorse/eventi,301,media,Pagina evento 2023 (passato); da verificare se mantenere archivio eventi
+https://www.oneteam.it/state-of-design-make-2023-report/,/prodotti/autodesk,301,bassa,Report Autodesk 2023 (download); da verificare
+https://www.oneteam.it/bim-conference-on-the-road-torino/,/risorse/eventi,301,media,Pagina evento; da verificare se mantenere archivio eventi
+https://www.oneteam.it/manufacturing-conference-2023/,/risorse/eventi,301,media,Pagina evento 2023 (passato); da verificare se mantenere archivio eventi
+https://www.oneteam.it/meridian/,/prodotti/accruent,301,alta,
+https://www.oneteam.it/environmental-monitoring/,/industrie/territorio-e-ambiente,301,alta,
+https://www.oneteam.it/soluzioni-hardware/,/prodotti/tecnologie-it,301,bassa,Pagina hardware/e-commerce; da verificare
+https://www.oneteam.it/acc-reflect/,/prodotti/one-team/forma-reflect,301,alta,ACC Reflect rinominato Forma Reflect
+https://www.oneteam.it/bip-bim-inspect-platform/,/prodotti/one-team/bip,301,alta,
+https://www.oneteam.it/one-team-user-meeting-aec-2023/,/risorse/eventi,301,media,Pagina evento 2023 (passato); da verificare se mantenere archivio eventi
+https://www.oneteam.it/one-team-user-meeting-manufacturing-2023/,/risorse/eventi,301,media,Pagina evento 2023 (passato); da verificare se mantenere archivio eventi
+https://www.oneteam.it/storie-successo/manufacturing/,/progetti-innovazione/case-studies,301,media,Valutare filtro categoria Manufacturing
+https://www.oneteam.it/hyper-nodes-package/,/prodotti/one-team,301,bassa,Prodotto Hyper Nodes Package non presente nel nuovo sito; da verificare
+https://www.oneteam.it/one-team-prodotti/,/prodotti/one-team,301,alta,
+https://www.oneteam.it/la-nuova-esperienza-di-acquisto-di-autodesk/,/prodotti/autodesk,301,media,
+https://www.oneteam.it/licenze-autodesk-autocad-e-autocad-lt/,/prodotti/autodesk,301,media,Promo licenze scaduta
+https://www.oneteam.it/civimap/,/prodotti/one-team,301,bassa,Prodotto CiviMap non presente nel nuovo sito; da verificare
+https://www.oneteam.it/one-team-user-meeting-aec/,/risorse/eventi,301,media,Pagina evento; da verificare se mantenere archivio eventi
+https://www.oneteam.it/one-team-user-meeting-manufacturing/,/risorse/eventi,301,media,Pagina evento; da verificare se mantenere archivio eventi
+https://www.oneteam.it/soluzioni-per-facilities-e-asset-management/,/servizi/asset-management,301,alta,
+https://www.oneteam.it/bim-conference-on-the-road-roma-2024/,/risorse/eventi,301,media,Pagina evento 2024 (passato); da verificare se mantenere archivio eventi
+https://www.oneteam.it/arcutilities-strade/,/prodotti/one-team,301,bassa,Prodotto ArcUtilities Strade non presente; da verificare
+https://www.oneteam.it/manufacturing-conference-2024/,/risorse/eventi,301,media,Pagina evento 2024 (passato); da verificare se mantenere archivio eventi
+https://www.oneteam.it/one-team-bim-conference-torino-2025/,/risorse/eventi,301,media,Pagina evento 2025 (passato); da verificare se mantenere archivio eventi
+https://www.oneteam.it/bim-conference-on-the-road-milano-2024/,/risorse/eventi,301,media,Pagina evento 2024 (passato); da verificare se mantenere archivio eventi
+https://www.oneteam.it/informativa-one-team-srl/,/contatti,301,bassa,Informativa privacy: prevedere pagina legale; da verificare
+https://www.oneteam.it/bim-conference-milano-2025/,/risorse/eventi,301,media,Pagina evento 2025 (passato); da verificare se mantenere archivio eventi
+https://www.oneteam.it/note-generali-formazione-bim-dedicata-a-fondazione-geometri-italiani/,/servizi/formazione/formazione-per-il-bim-management,301,bassa,Pagina convenzione Fondazione Geometri; da verificare
+https://www.oneteam.it/factorial/,/prodotti/tecnologie-it,301,bassa,Factorial (HR software); da verificare
+https://www.oneteam.it/manufacturing-conference-2025/,/risorse/eventi,301,media,Pagina evento 2025 (passato); da verificare se mantenere archivio eventi
+https://www.oneteam.it/manufacturing-conference/,/risorse/eventi,301,media,Pagina evento; da verificare se mantenere archivio eventi
+https://www.oneteam.it/one-team-bim-conference-roma-2025/,/risorse/eventi,301,media,Pagina evento 2025 (passato); da verificare se mantenere archivio eventi
+https://www.oneteam.it/one-team-user-meeting/,/risorse/eventi,301,media,Pagina evento; da verificare se mantenere archivio eventi
+https://www.oneteam.it/one-team-user-meeting-2025/,/risorse/eventi,301,media,Pagina evento 2025 (passato); da verificare se mantenere archivio eventi
+https://www.oneteam.it/formazione-esri-per-il-gis/,/servizi/formazione/formazione-esri-per-il-gis,301,alta,
+https://www.oneteam.it/aggiornamento-dati-privacy-one-team/,/contatti,301,bassa,Form aggiornamento dati privacy; da verificare
+https://www.oneteam.it/corsi-a-calendario/,/servizi/formazione,301,alta,Calendario corsi
+https://www.oneteam.it/one-team-bim-conference-torino-2026/,/risorse/eventi,301,media,Pagina evento 2026; da verificare se mantenere archivio eventi
+https://www.oneteam.it/exportsinfi/,/servizi/gis/gis-per-utilities-sinfi-e-utility-network,301,media,Prodotto ExportSINFI
+https://www.oneteam.it/one-team-bim-conference-napoli-2026/,/risorse/eventi,301,media,Pagina evento 2026; da verificare se mantenere archivio eventi
+https://www.oneteam.it/gemon/,/prodotti/one-team,301,bassa,Prodotto GEMON non presente; da verificare
+https://www.oneteam.it/geomaster/,/prodotti/one-team/geomaster,301,alta,
+https://www.oneteam.it/prova-formcraft-autoresponder/,/,301,bassa,Pagina di test: valutare 410 Gone; da verificare
+https://www.oneteam.it/manufacturing-conference-2/,/risorse/eventi,301,media,Pagina evento; da verificare se mantenere archivio eventi
+https://www.oneteam.it/lavora-con-noi/,/one-team/lavora-con-noi,301,alta,
+https://www.oneteam.it/redeye/,/prodotti/accruent,301,alta,
+https://www.oneteam.it/manufacturing-conference-2026/,/risorse/eventi,301,media,Pagina evento 2026; da verificare se mantenere archivio eventi
+https://www.oneteam.it/certificazione-bim-elenco/,/servizi/certificazioni/certificazioni-bim,301,alta,Elenco certificati BIM
+https://www.oneteam.it/adobe/,/prodotti/tecnologie-it,301,bassa,Adobe non citato nel nuovo sito; da verificare
+https://www.oneteam.it/autodesk-forma/,/prodotti/autodesk,301,alta,
+https://www.oneteam.it/autodesk-fusion/,/prodotti/autodesk,301,alta,
+https://www.oneteam.it/autodesk-platinum-partner/product-design-manufacturing-collection/,/prodotti/autodesk,301,alta,Collection PD&M
+https://www.oneteam.it/autodesk-inventor/,/prodotti/autodesk,301,alta,
+https://www.oneteam.it/one-team-user-meeting-2026/,/risorse/eventi,301,media,Pagina evento 2026; da verificare se mantenere archivio eventi
+https://www.oneteam.it/autodesk-infoworks-icm/,/prodotti/autodesk,301,alta,
+https://www.oneteam.it/autodesk-infodrainage/,/prodotti/autodesk,301,alta,
+https://www.oneteam.it/autodesk-info360-asset/,/prodotti/autodesk,301,alta,
+https://www.oneteam.it/about/,/one-team/chi-siamo,301,alta,
+https://www.oneteam.it/bim-conference/,/risorse/eventi,301,media,Pagina evento; da verificare se mantenere archivio eventi
+https://www.oneteam.it/bim-conference-on-the-road-milano-2026/,/risorse/eventi,301,media,Pagina evento 2026; da verificare se mantenere archivio eventi
+https://www.oneteam.it/autodesk-autocad/,/prodotti/autodesk,301,alta,
+https://www.oneteam.it/eventi-webinar/,/risorse/eventi,301,alta,
+https://www.oneteam.it/bluebeam/,/prodotti/autodesk,301,bassa,Bluebeam non ha pagina dedicata; valutare /one-team/partner-tecnologici; da verificare
+https://www.oneteam.it/sketchup/,/one-team/partner-tecnologici,301,bassa,SketchUp non ha pagina dedicata; da verificare
+https://www.oneteam.it/conferenza-utenti-infoworks-seminario-sulla-modellazione-idraulica-applicata/,/risorse/eventi,301,media,Pagina evento; da verificare se mantenere archivio eventi
+https://www.oneteam.it/shop/,/prodotti,301,bassa,Shop online dismesso; da verificare
+https://www.oneteam.it/prodotto/microsoft-office-2019-home-business/,/prodotti/tecnologie-it,301,bassa,Scheda prodotto e-commerce; da verificare
+https://www.oneteam.it/prodotto/infrastructure-kit-for-revit/,/prodotti/one-team,301,bassa,Scheda e-commerce prodotto One Team non presente nel nuovo sito; da verificare
+https://www.oneteam.it/prodotto/hp-designjet-t1700-44-top-level/,/prodotti/tecnologie-it,301,bassa,Scheda prodotto hardware e-commerce (plotter HP); da verificare
+https://www.oneteam.it/prodotto/hp-designjet-t730-36-entry-level/,/prodotti/tecnologie-it,301,bassa,Scheda prodotto hardware e-commerce (plotter HP); da verificare
+https://www.oneteam.it/prodotto/hp-designjet-t1600-36-middle-level/,/prodotti/tecnologie-it,301,bassa,Scheda prodotto hardware e-commerce (plotter HP); da verificare
+https://www.oneteam.it/prodotto/hp-designjet-t850-36-in-entry-level/,/prodotti/tecnologie-it,301,bassa,Scheda prodotto hardware e-commerce (plotter HP); da verificare
+https://www.oneteam.it/prodotto/hp-designjet-t950-36-in-entry-level/,/prodotti/tecnologie-it,301,bassa,Scheda prodotto hardware e-commerce (plotter HP); da verificare
+https://www.oneteam.it/prodotto/hp-designjet-t2600-ps-mfp-36-middle-level/,/prodotti/tecnologie-it,301,bassa,Scheda prodotto hardware e-commerce (plotter HP); da verificare
+https://www.oneteam.it/prodotto/hp-designjet-t850-36-in-mfp-entry-level/,/prodotti/tecnologie-it,301,bassa,Scheda prodotto hardware e-commerce (plotter HP); da verificare
+https://www.oneteam.it/prodotto/hp-designjet-t950-36-in-mfp-entry-level/,/prodotti/tecnologie-it,301,bassa,Scheda prodotto hardware e-commerce (plotter HP); da verificare
+https://www.oneteam.it/prodotto/hp-designjet-t830-mfp-36-entry-level/,/prodotti/tecnologie-it,301,bassa,Scheda prodotto hardware e-commerce (plotter HP); da verificare
+https://www.oneteam.it/prodotto/autodesk-maya-2020/,/prodotti/autodesk,301,media,Scheda prodotto e-commerce Autodesk; da verificare
+https://www.oneteam.it/prodotto/3ds-max/,/prodotti/autodesk,301,media,Scheda prodotto e-commerce Autodesk; da verificare
+https://www.oneteam.it/prodotto/autocad-civil-3d/,/prodotti/autodesk,301,media,Scheda prodotto e-commerce Autodesk; da verificare
+https://www.oneteam.it/prodotto/revit-lt/,/prodotti/autodesk,301,media,Scheda prodotto e-commerce Autodesk; da verificare
+https://www.oneteam.it/prodotto/autocad-revit-lt-suite/,/prodotti/autodesk,301,media,Scheda prodotto e-commerce Autodesk; da verificare
+https://www.oneteam.it/prodotto/product-design-manufacturing-collection/,/prodotti/autodesk,301,media,Scheda prodotto e-commerce Autodesk; da verificare
+https://www.oneteam.it/prodotto/advance-steel/,/prodotti/autodesk,301,media,Scheda prodotto e-commerce Autodesk; da verificare
+https://www.oneteam.it/prodotto/vault-professional/,/prodotti/autodesk,301,media,Scheda prodotto e-commerce Autodesk; da verificare
+https://www.oneteam.it/prodotto/inventor-professional/,/prodotti/autodesk,301,media,Scheda prodotto e-commerce Autodesk; da verificare
+https://www.oneteam.it/prodotto/fusion-cloud/,/prodotti/autodesk,301,media,Scheda prodotto e-commerce Autodesk; da verificare
+https://www.oneteam.it/prodotto/autocad-lt-2/,/prodotti/autodesk,301,media,Scheda prodotto e-commerce Autodesk; da verificare
+https://www.oneteam.it/prodotto/autocad/,/prodotti/autodesk,301,media,Scheda prodotto e-commerce Autodesk; da verificare
+https://www.oneteam.it/prodotto/revit/,/prodotti/autodesk,301,media,Scheda prodotto e-commerce Autodesk; da verificare
+https://www.oneteam.it/prodotto/sketchup-go-abbonamento-annuale/,/one-team/partner-tecnologici,301,bassa,Scheda prodotto e-commerce SketchUp; da verificare
+https://www.oneteam.it/prodotto/sketchup-pro-abbonamento-annuale/,/one-team/partner-tecnologici,301,bassa,Scheda prodotto e-commerce SketchUp; da verificare
+https://www.oneteam.it/prodotto/sketchup-pro-scan/,/one-team/partner-tecnologici,301,bassa,Scheda prodotto e-commerce SketchUp; da verificare
+https://www.oneteam.it/prodotto/sketchup-studio-abbonamento-annuale/,/one-team/partner-tecnologici,301,bassa,Scheda prodotto e-commerce SketchUp; da verificare
+https://www.oneteam.it/prodotto/sketchup-pro-advanced-workflows/,/one-team/partner-tecnologici,301,bassa,Scheda prodotto e-commerce SketchUp; da verificare

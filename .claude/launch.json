@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "sito", "runtimeExecutable": "/bin/sh", "runtimeArgs": ["-c", "cd \"$HOME/Documents/one-team-website\" && PATH=$HOME/.local/node/bin:$PATH exec npm run dev"], "port": 4321 },
+    { "name": "prototipi", "runtimeExecutable": "/bin/sh", "runtimeArgs": ["-c", "cd \"$HOME/Documents/one-team-website\" && exec $HOME/.local/node/bin/node tools/static-server.mjs 4400"], "port": 4400 }
+  ]
+}

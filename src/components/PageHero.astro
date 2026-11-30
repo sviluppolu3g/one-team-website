@@ -1,0 +1,38 @@
+---
+// Hero delle pagine interne: breadcrumb, H1 (PDF), introduzione, CTA e visual tematico.
+import Breadcrumb from './Breadcrumb.astro';
+import Flow from './Flow.astro';
+import Button from './Button.astro';
+import AreaGraphic from './AreaGraphic.astro';
+import Img from './Img.astro';
+import { areaOf, asset, type Page, type Block } from '../lib/content';
+interface Props { page: Page; intro: Block[]; visual?: 'graphic' | 'logo' | 'image' | 'none'; logoKey?: string; imageKey?: string }
+const { page, intro, logoKey, imageKey } = Astro.props;
+const area = areaOf(page);
+const paragraphs = intro.filter((b) => b.type !== 'button');
+const buttons = intro.filter((b) => b.type === 'button') as any[];
+const logo = logoKey ? asset(logoKey) : undefined;
+const image = imageKey ? asset(imageKey) : undefined;
+const visual = Astro.props.visual ?? (image ? 'image' : 'graphic');
+const level = ['service-area', 'hub', 'industry', 'technology', 'product'].includes(page.template) ? 'expressive' : 'editorial';
+---
+<header class:list={['phero', `phero-${page.template}`, `phero-${visual}`]}>
+  <div class="container phero-grid">
+    <div class="phero-copy">
+      <Breadcrumb page={page} />
+      {logo && <img class="phero-logo" src={logo.src} alt={logo.alt} width={logo.width} height={logo.height} />}
+      <h1 class="t-h1 phero-title">{page.h1}</h1>
+      <div class="phero-intro"><Flow blocks={paragraphs} context={page.title} lead /></div>
+      {buttons.length > 0 && (
+        <div class="btn-row phero-ctas">
+          {buttons.map((b, i) => (<Button href={b.href} label={b.text} linkType={b.linkType} context={page.title} variant={i === 0 ? 'primary' : 'secondary'} />))}
+        </div>
+      )}
+    </div>
+    <div class="phero-visual" aria-hidden={visual === 'graphic' ? undefined : 'false'}>
+      {visual === 'graphic' && <AreaGraphic area={area} level={level} />}
+      {visual === 'image' && image && <Img src={image.src} alt={image.alt} width={image.width} height={image.height} class="phero-img" loading="eager" fetchpriority="high" />}
+      {visual === 'logo' && logo && <div class="phero-logo-plate"><img src={logo.src} alt={logo.alt} width={logo.width} height={logo.height} /></div>}
+    </div>
+  </div>
+</header>

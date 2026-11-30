@@ -1,0 +1,41 @@
+---
+// Footer: contatti dalla pagina Contatti del PDF (p100) e alberatura completa.
+import { navigation, asset } from '../lib/content';
+import Icon from './Icon.astro';
+const nav = navigation();
+const logo = asset('brand.logoWhite') ?? asset('brand.logo') ?? { src: '/assets/brand/one-team-logo.png' };
+const isWhite = !!asset('brand.logoWhite');
+const year = new Date().getFullYear();
+---
+<footer class="site-footer surface-dark surface-deep" aria-labelledby="footer-title">
+  <h2 id="footer-title" class="sr-only">Informazioni su One Team</h2>
+  <div class="container footer-top">
+    <div class="footer-id">
+      <a href="/" class="footer-logo" aria-label="One Team — Home"><img src={logo.src} alt="One Team" width="170" height="48" class:list={{ 'logo-invert': !isWhite }} loading="lazy" /></a>
+      <address class="footer-address">
+        <strong>One Team S.p.A.</strong><br />
+        Via Winckelmann, 1<br />20146 Milano<br />
+        <a href="tel:+390247719331" class="tnum">Tel. 02 47719331</a><br />
+        <a href="mailto:oneteam@oneteam.it">oneteam@oneteam.it</a>
+      </address>
+      <div class="footer-ctas">
+        <a class="btn btn-on-dark" href="/contatti"><span>Contatti</span><Icon name="arrow" /></a>
+        <a class="footer-textlink" href="/one-team/sedi">Sedi e One Team Point<Icon name="arrow" size={16} /></a>
+      </div>
+    </div>
+    <nav class="footer-nav" aria-label="Mappa del sito">
+      {nav.map((g) => (
+        <div class="footer-col">
+          <h3 class="footer-col-head"><a href={g.href}>{g.label}</a></h3>
+          <ul role="list">
+            {g.children.map((c) => (<li><a href={c.href}>{c.label}</a></li>))}
+          </ul>
+        </div>
+      ))}
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© {year} One Team S.p.A.</p>
+    <p class="footer-note">Ambiente di revisione LU3G — non indicizzato.</p>
+  </div>
+</footer>

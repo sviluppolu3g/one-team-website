@@ -1,0 +1,9 @@
+node_modules/
+tools/node_modules/
+dist/
+.astro/
+.DS_Store
+.env
+.env.*
+docs/*.zip
+_export-github.tgz

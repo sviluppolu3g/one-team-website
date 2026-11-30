@@ -1,0 +1,126 @@
+/* ==========================================================================
+   One Team — design token
+   Fonte colore: navy del logo ufficiale (#041E42, misurato dal PNG) + palette brief §11.
+   Tutti i valori del sito passano da qui: per un tema/brand diverso si modifica solo questo file.
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Mona Sans';
+  font-style: normal;
+  font-weight: 200 900;
+  font-stretch: 75% 125%;
+  font-display: swap;
+  src: url('/fonts/mona-sans-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Mona Sans';
+  font-style: normal;
+  font-weight: 200 900;
+  font-stretch: 75% 125%;
+  font-display: swap;
+  src: url('/fonts/mona-sans-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Mona Sans Mono';
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url('/fonts/mona-sans-mono-vf.woff2') format('woff2');
+}
+
+:root {
+  /* --- Colore: blu del brand --- */
+  --navy-950: #020f24;      /* fondo più profondo (sezioni immersive) */
+  --navy-900: #041e42;      /* navy del logo — colore istituzionale */
+  --navy-800: #0a2c5c;
+  --blue-700: #103c80;      /* Institutional Blue */
+  --blue-600: #005bc4;      /* Primary Blue — link e CTA su fondo chiaro */
+  --blue-500: #1f73d8;
+  --blue-400: #368ef5;      /* Electric Blue — interazioni e segni tecnologici */
+  --blue-300: #7fb6f8;
+  --blue-200: #bcd8fb;
+  --blue-100: #eaf2fc;      /* Ice Blue */
+  --grey-50:  #f5f7fa;      /* Light Grey */
+  --grey-100: #e8edf3;
+  --grey-200: #d3dce7;
+  --grey-400: #8a9bb0;
+  --grey-600: #4d6078;
+  --ink:      #152334;      /* Dark Text */
+  --white:    #ffffff;
+
+  /* ruoli */
+  --bg: var(--white);
+  --bg-alt: var(--grey-50);
+  --bg-ice: var(--blue-100);
+  --text: var(--ink);
+  --text-muted: #44566d;    /* 7.1:1 su bianco */
+  --line: var(--grey-200);
+  --line-strong: #b6c3d3;
+  --link: var(--blue-600);
+  --accent: var(--blue-400);
+  --focus: #1f73d8;
+
+  /* superfici scure */
+  --dark-bg: var(--navy-900);
+  --dark-text: #f2f6fc;
+  --dark-muted: #a9bdd8;    /* 7.5:1 su navy-900 */
+  --dark-line: rgba(160, 190, 230, 0.18);
+
+  /* --- Tipografia --- */
+  --font-sans: 'Mona Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Mona Sans Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* scala fluida (360 → 1440) */
+  --fs-display: clamp(2.6rem, 1.4rem + 5.4vw, 6rem);    /* H1 home */
+  --fs-h1: clamp(2.15rem, 1.35rem + 3.6vw, 4.6rem);      /* H1 interni */
+  --fs-h2: clamp(1.7rem, 1.2rem + 2vw, 3rem);
+  --fs-h3: clamp(1.18rem, 1.05rem + 0.55vw, 1.5rem);
+  --fs-lead: clamp(1.0625rem, 1rem + 0.2vw, 1.125rem);   /* 17 → 18px (era fino a 22px: ridotto su richiesta LU3G, 30/11/2026) */
+  --fs-body: 1rem;         /* 16px (richiesta LU3G, 30/11/2026) */
+  --fs-small: 0.9375rem;
+  --fs-micro: 0.8125rem;
+
+  --lh-tight: 1.02;
+  --lh-head: 1.1;
+  --lh-body: 1.62;
+
+  --wdth-display: 112%;     /* larghezza Mona Sans per titoli: tavola tecnica */
+  --wdth-head: 104%;
+  --wdth-label: 92%;
+
+  /* --- Spazio (scala 4pt) --- */
+  --s-1: 0.25rem; --s-2: 0.5rem; --s-3: 0.75rem; --s-4: 1rem; --s-5: 1.5rem;
+  --s-6: 2rem; --s-7: 3rem; --s-8: 4rem; --s-9: 6rem; --s-10: 8rem;
+  --section-y: clamp(4.5rem, 2.5rem + 7vw, 9.5rem);
+  --section-y-tight: clamp(3rem, 2rem + 4vw, 6rem);
+
+  /* --- Griglia --- */
+  --container: 1440px;
+  --gutter: clamp(1.25rem, 0.6rem + 2.6vw, 3.5rem);
+  --col-gap: clamp(1rem, 0.5rem + 1.4vw, 2rem);
+  --measure: 66ch;
+
+  /* --- Forma --- */
+  --radius-s: 2px;
+  --radius-m: 4px;
+  --radius-l: 8px;
+
+  /* --- Movimento (vedi MOTION-SYSTEM.md) --- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);       /* expo out: ingressi */
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);   /* cambi di stato */
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);        /* uscite */
+  --dur-1: 120ms;  /* feedback immediato (hover, press) */
+  --dur-2: 220ms;  /* micro-transizioni (menu, tab) */
+  --dur-3: 420ms;  /* pannelli, overlay */
+  --dur-4: 900ms;  /* reveal editoriali */
+
+  --header-h: 72px;
+  --z-header: 50;
+  --z-overlay: 80;
+}
+
+@media (max-width: 760px) {
+  :root { --header-h: 62px; }
+}

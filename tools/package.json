@@ -1,0 +1,20 @@
+{
+  "name": "tools",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "fontkit": "^3.0.0",
+    "lighthouse": "^13.6.0",
+    "pdfjs-dist": "^4.10.38",
+    "pngjs": "^7.0.0",
+    "sharp": "^0.33.5"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "hexagon",
+  "url": "https://hexagon.com/",
+  "errors": [],
+  "cookie": "/reject all/i",
+  "title": "Hexagon measures the world and shapes its future | Hexagon",
+  "tech": {
+    "gsap": false,
+    "gsapVersion": null,
+    "scrollTrigger": false,
+    "three": false,
+    "threeRev": null,
+    "lenis": false,
+    "locomotive": false,
+    "react": true,
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "vue": false,
+    "lottie": false,
+    "rive": false,
+    "barba": false,
+    "swup": false,
+    "pixi": false,
+    "spline": false,
+    "canvases": 0,
+    "canvasSizes": [],
+    "videos": 0,
+    "svgs": 117,
+    "scriptHosts": [
+      "hexagon.com",
+      "cdn.cookielaw.org",
+      "www.googletagmanager.com"
+    ],
+    "h1": {
+      "font": "\"Hexagon Akkurat\"",
+      "size": "67px",
+      "lh": "76px",
+      "weight": "400",
+      "ls": "-2.5008px",
+      "text": "From microns to Mars"
+    },
+    "h2": {
+      "font": "\"Hexagon Akkurat\"",
+      "size": "44px",
+      "lh": "48px",
+      "weight": "400",
+      "ls": "-1.7008px",
+      "text": "Our measurement technologies give our customers the confidence to build, navigate, and inn"
+    },
+    "p": {
+      "font": "\"Hexagon Akkurat\"",
+      "size": "20px",
+      "lh": "28px",
+      "weight": "400",
+      "ls": "-0.2192px",
+      "text": "Hexagon’s precision measurement, positioning, and autonomous solutions transform the world"
+    },
+    "nav": {
+      "font": "Arial",
+      "size": "16px",
+      "lh": "24px",
+      "weight": "400",
+      "ls": "normal",
+      "text": "Explore the findings"
+    },
+    "body": "Arial",
+    "fonts": [
+      "Material Symbols Sharp 100 400(u)",
+      "Hexagon Akkurat 400",
+      "Hexagon Akkurat Bold 700(u)",
+      "slick 400(u)"
+    ],
+    "docHeight": 8275
+  }
+}

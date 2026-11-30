@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moodboard One Team</title>
+<meta name="description" content="Moodboard della creative research per il sito One Team (LU3G): screenshot di studio raggruppati per tema.">
+<style>
+:root{--bg:#ffffff;--panel:#f5f7fa;--ice:#eaf2fc;--ink:#152334;--muted:#4a5a70;--line:#d9e1ec;--blue:#005bc4;--navy:#071b38;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#071b38;--panel:#0c2448;--ice:#103c80;--ink:#eaf2fc;--muted:#a9bad3;--line:#1d3a66;--blue:#79b0f7}}
+:root[data-theme="dark"]{--bg:#071b38;--panel:#0c2448;--ice:#103c80;--ink:#eaf2fc;--muted:#a9bad3;--line:#1d3a66;--blue:#79b0f7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans)}
+.wrap{max-width:1440px;margin:0 auto;padding:0 clamp(16px,4vw,56px)}
+.top{border-bottom:1px solid var(--line);padding:clamp(32px,6vw,72px) 0 28px}
+.eyebrow{font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 18px}
+h1{font-size:clamp(2rem,1.2rem + 3vw,3.5rem);line-height:1.04;letter-spacing:-.03em;font-weight:500;margin:0;max-width:18ch}
+.lead{max-width:62ch;color:var(--muted);font-size:clamp(1rem,.95rem + .3vw,1.15rem);margin:18px 0 0}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.toc ol{list-style:none;display:flex;gap:4px 22px;flex-wrap:wrap;margin:0;padding:12px 0;counter-reset:t}
+nav.toc li{counter-increment:t;white-space:nowrap}
+@media (max-width:700px){nav.toc ol{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}}
+section{scroll-margin-top:52px}
+nav.toc a{color:var(--ink);text-decoration:none;font-size:14px}
+nav.toc a::before{content:"0" counter(t) " ";font:12px var(--mono);color:var(--blue)}
+nav.toc a:hover,nav.toc a:focus-visible{color:var(--blue)}
+section{padding:clamp(40px,6vw,80px) 0 8px;border-bottom:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:repeat(12,1fr);gap:8px 24px;align-items:end;margin-bottom:28px}
+.sec-head h2{grid-column:span 5;font-size:clamp(1.5rem,1.1rem + 1.4vw,2.25rem);line-height:1.1;letter-spacing:-.02em;font-weight:500;margin:0}
+.sec-head p{grid-column:6 / span 5;margin:0;color:var(--muted)}
+.sec-head .count{grid-column:11 / span 2;text-align:right;font:12px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+@media (max-width:800px){.sec-head h2,.sec-head p,.sec-head .count{grid-column:1 / -1;text-align:left}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:28px 24px;padding-bottom:48px}
+.card{margin:0;display:flex;flex-direction:column;gap:10px}
+.card.mobile .shot{aspect-ratio:auto;max-width:220px}
+.card.mobile .shot img{height:auto;aspect-ratio:390/844;object-fit:cover}
+.shot{display:block;border:1px solid var(--line);background:var(--panel);aspect-ratio:16/10;overflow:hidden}
+.shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.shot:hover img,.shot:focus-visible img{transform:scale(1.02)}
+@media (prefers-reduced-motion:reduce){.shot img{transition:none}}
+.shot:focus-visible,.src:focus-visible,nav.toc a:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+figcaption{display:flex;flex-direction:column;gap:3px}
+.name{font-weight:600;font-size:15px}
+.cap{color:var(--muted);font-size:14px;line-height:1.45}
+.src{font:12px var(--mono);color:var(--blue);text-decoration:none;word-break:break-all}
+.src:hover{text-decoration:underline}
+footer{padding:40px 0 64px;color:var(--muted);font-size:14px}
+footer code{font-family:var(--mono);font-size:13px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <p class="eyebrow">One Team · LU3G · Creative research · 27.11.2026</p>
+  <h1>Moodboard delle reference</h1>
+  <p class="lead">Screenshot di studio raccolti con Playwright su 28 siti (studi creativi, enterprise tech, engineering, GIS, energia, spazio, architettura). Clicca un’immagine per vederla a piena risoluzione. L’analisi completa è in <code>CREATIVE-RESEARCH.md</code>. Tutte le immagini appartengono ai rispettivi proprietari e sono usate solo come riferimento interno.</p>
+</div></header>
+<nav class="toc" aria-label="Temi"><div class="wrap"><ol><li><a href="#hero">Hero e motion</a></li><li><a href="#type">Tipografia e composizione editoriale</a></li><li><a href="#nav">Navigazione e mega menu</a></li><li><a href="#data">Visualizzazione di dati e sistemi</a></li><li><a href="#product">Pagine prodotto e servizio</a></li></ol></div></nav>
+<main class="wrap">
+
+<section id="hero" aria-labelledby="h-hero">
+  <header class="sec-head"><h2 id="h-hero">Hero e motion</h2><p>Un gesto visivo forte, possibilmente incorniciato su fondo chiaro. Da evitare intro e gate.</p><span class="count">9 schede</span></header>
+  <div class="grid">
+    <figure class="card">
+      <a class="shot" href="./screenshots/lusion-hero.png" target="_blank" rel="noopener"><img src="./screenshots/lusion-hero.png" alt="Lusion: Scena WebGL contenuta in un riquadro su fondo chiaro: il 3D resta un oggetto della pagina." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Lusion</span><span class="cap">Scena WebGL contenuta in un riquadro su fondo chiaro: il 3D resta un oggetto della pagina.</span><a class="src" href="https://lusion.co/" target="_blank" rel="noopener noreferrer">lusion.co ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/lusion-scroll2.png" target="_blank" rel="noopener"><img src="./screenshots/lusion-scroll2.png" alt="Lusion: Il riquadro scorre via e lascia spazio a un display tipografico enorme." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Lusion</span><span class="cap">Il riquadro scorre via e lascia spazio a un display tipografico enorme.</span><a class="src" href="https://lusion.co/" target="_blank" rel="noopener noreferrer">lusion.co ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/stripe-hero.png" target="_blank" rel="noopener"><img src="./screenshots/stripe-hero.png" alt="Stripe: Un solo gesto (gradiente WebGL) su bianco; H1 peso 300 con la seconda frase in tono." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Stripe</span><span class="cap">Un solo gesto (gradiente WebGL) su bianco; H1 peso 300 con la seconda frase in tono.</span><a class="src" href="https://stripe.com/" target="_blank" rel="noopener noreferrer">stripe.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/immersive-garden-scroll.png" target="_blank" rel="noopener"><img src="./screenshots/immersive-garden-scroll.png" alt="Immersive Garden: 3D monocromo bianco su bianco e serif editoriale: sofisticazione senza neon." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Immersive Garden</span><span class="cap">3D monocromo bianco su bianco e serif editoriale: sofisticazione senza neon.</span><a class="src" href="https://immersive-g.com/" target="_blank" rel="noopener noreferrer">immersive-g.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/bentley-hero.png" target="_blank" rel="noopener"><img src="./screenshots/bentley-hero.png" alt="Bentley Systems: Parola gigante in maschera sul video; header bianco flottante." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Bentley Systems</span><span class="cap">Parola gigante in maschera sul video; header bianco flottante.</span><a class="src" href="https://www.bentley.com/" target="_blank" rel="noopener noreferrer">bentley.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/kindle-energy-scroll2.png" target="_blank" rel="noopener"><img src="./screenshots/kindle-energy-scroll2.png" alt="Kindle Energy: Passaggio da foto reale a render isometrico: Physical to Digital." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Kindle Energy</span><span class="cap">Passaggio da foto reale a render isometrico: Physical to Digital.</span><a class="src" href="https://www.kindle-energy.com/" target="_blank" rel="noopener noreferrer">kindle-energy.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/3ds-hero.png" target="_blank" rel="noopener"><img src="./screenshots/3ds-hero.png" alt="Dassault Systèmes: Voxel che si scompongono: metafora del virtual twin (Concept C)." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Dassault Systèmes</span><span class="cap">Voxel che si scompongono: metafora del virtual twin (Concept C).</span><a class="src" href="https://www.3ds.com/" target="_blank" rel="noopener noreferrer">3ds.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/active-theory-scroll.png" target="_blank" rel="noopener"><img src="./screenshots/active-theory-scroll.png" alt="Active Theory: Mondo WebGL navigabile: solo ispirazione, scroll e contenuti dentro il canvas (da evitare)." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Active Theory</span><span class="cap">Mondo WebGL navigabile: solo ispirazione, scroll e contenuti dentro il canvas (da evitare).</span><a class="src" href="https://activetheory.net/" target="_blank" rel="noopener noreferrer">activetheory.net ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/unseen-hero.png" target="_blank" rel="noopener"><img src="./screenshots/unseen-hero.png" alt="Unseen Studio: Segno proprietario animato, ma con gate &quot;Enter&quot; obbligatorio (anti-pattern)." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Unseen Studio</span><span class="cap">Segno proprietario animato, ma con gate &quot;Enter&quot; obbligatorio (anti-pattern).</span><a class="src" href="https://unseen.co/" target="_blank" rel="noopener noreferrer">unseen.co ↗</a></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="type" aria-labelledby="h-type">
+  <header class="sec-head"><h2 id="h-type">Tipografia e composizione editoriale</h2><p>Grotesk leggero con tracking negativo, mono per i dati, asimmetria su 12 colonne.</p><span class="count">10 schede</span></header>
+  <div class="grid">
+    <figure class="card">
+      <a class="shot" href="./screenshots/locomotive-scroll.png" target="_blank" rel="noopener"><img src="./screenshots/locomotive-scroll.png" alt="Locomotive: Lead paragraph in scala display, liste di link con filetti, composizione asimmetrica." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Locomotive</span><span class="cap">Lead paragraph in scala display, liste di link con filetti, composizione asimmetrica.</span><a class="src" href="https://locomotive.ca/en" target="_blank" rel="noopener noreferrer">locomotive.ca/en ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/locomotive-hero.png" target="_blank" rel="noopener"><img src="./screenshots/locomotive-hero.png" alt="Locomotive: Blocco a colore pieno alternato alle pagine bianche." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Locomotive</span><span class="cap">Blocco a colore pieno alternato alle pagine bianche.</span><a class="src" href="https://locomotive.ca/en" target="_blank" rel="noopener noreferrer">locomotive.ca/en ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/arup-hero.png" target="_blank" rel="noopener"><img src="./screenshots/arup-hero.png" alt="Arup: Serif Spectral 68/75 px, tracking −4,76: tono umano per l’ingegneria." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Arup</span><span class="cap">Serif Spectral 68/75 px, tracking −4,76: tono umano per l’ingegneria.</span><a class="src" href="https://www.arup.com/" target="_blank" rel="noopener noreferrer">arup.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/linear-hero.png" target="_blank" rel="noopener"><img src="./screenshots/linear-hero.png" alt="Linear: Inter 64/64 peso 510: titoli compatti come blocchi, prodotto reale come visual." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Linear</span><span class="cap">Inter 64/64 peso 510: titoli compatti come blocchi, prodotto reale come visual.</span><a class="src" href="https://linear.app/" target="_blank" rel="noopener noreferrer">linear.app ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/ibm-hero.png" target="_blank" rel="noopener"><img src="./screenshots/ibm-hero.png" alt="IBM: Plex Sans peso 300 in blu, spigoli vivi, nessuna ombra." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">IBM</span><span class="cap">Plex Sans peso 300 in blu, spigoli vivi, nessuna ombra.</span><a class="src" href="https://www.ibm.com/" target="_blank" rel="noopener noreferrer">ibm.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/atalanta-hero.png" target="_blank" rel="noopener"><img src="./screenshots/atalanta-hero.png" alt="Atalanta: Griglia a colonne visibile, evidenziazione per tono nel titolo." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Atalanta</span><span class="cap">Griglia a colonne visibile, evidenziazione per tono nel titolo.</span><a class="src" href="https://www.atalanta.tech/" target="_blank" rel="noopener noreferrer">atalanta.tech ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/waabi-scroll2.png" target="_blank" rel="noopener"><img src="./screenshots/waabi-scroll2.png" alt="Waabi: Display con interlinea &lt; 1, news con data in mono." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Waabi</span><span class="cap">Display con interlinea &lt; 1, news con data in mono.</span><a class="src" href="https://waabi.ai/" target="_blank" rel="noopener noreferrer">waabi.ai ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/palantir-scroll.png" target="_blank" rel="noopener"><img src="./screenshots/palantir-scroll.png" alt="Palantir: Indice tipografico numerato dei prodotti: alternativa alle card." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Palantir</span><span class="cap">Indice tipografico numerato dei prodotti: alternativa alle card.</span><a class="src" href="https://www.palantir.com/" target="_blank" rel="noopener noreferrer">palantir.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/studio-freight-hero.png" target="_blank" rel="noopener"><img src="./screenshots/studio-freight-hero.png" alt="Studio Freight: Griglia modulare con vuoti calcolati, mono per la navigazione." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Studio Freight</span><span class="cap">Griglia modulare con vuoti calcolati, mono per la navigazione.</span><a class="src" href="https://studiofreight.com/" target="_blank" rel="noopener noreferrer">studiofreight.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/obys-scroll2.png" target="_blank" rel="noopener"><img src="./screenshots/obys-scroll2.png" alt="Obys: Parentesi di inquadratura come mirino: segno riutilizzabile (crop mark)." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Obys</span><span class="cap">Parentesi di inquadratura come mirino: segno riutilizzabile (crop mark).</span><a class="src" href="https://obys.agency/" target="_blank" rel="noopener noreferrer">obys.agency ↗</a></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="nav" aria-labelledby="h-nav">
+  <header class="sec-head"><h2 id="h-nav">Navigazione e mega menu</h2><p>Pattern consigliato: due pannelli (macroaree a sinistra, servizi con descrizione a destra), prima voce già aperta.</p><span class="count">16 schede</span></header>
+  <div class="grid">
+    <figure class="card">
+      <a class="shot" href="./screenshots/ibm-menu.png" target="_blank" rel="noopener"><img src="./screenshots/ibm-menu.png" alt="IBM: Due pannelli: categorie a sinistra, prodotti con descrizione su 3 colonne, &quot;Explore all&quot;." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">IBM</span><span class="cap">Due pannelli: categorie a sinistra, prodotti con descrizione su 3 colonne, &quot;Explore all&quot;.</span><a class="src" href="https://www.ibm.com/" target="_blank" rel="noopener noreferrer">ibm.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/mapbox-menu-sub.png" target="_blank" rel="noopener"><img src="./screenshots/mapbox-menu-sub.png" alt="Mapbox: Due pannelli chiari e compatti; il pannello destro cambia in hover." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Mapbox</span><span class="cap">Due pannelli chiari e compatti; il pannello destro cambia in hover.</span><a class="src" href="https://www.mapbox.com/" target="_blank" rel="noopener noreferrer">mapbox.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/siemens-menu-sub.png" target="_blank" rel="noopener"><img src="./screenshots/siemens-menu-sub.png" alt="Siemens: Due pannelli su blu notte; righe nome | descrizione separate da filetti." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Siemens</span><span class="cap">Due pannelli su blu notte; righe nome | descrizione separate da filetti.</span><a class="src" href="https://www.siemens.com/" target="_blank" rel="noopener noreferrer">siemens.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/siemens-menu.png" target="_blank" rel="noopener"><img src="./screenshots/siemens-menu.png" alt="Siemens: Da evitare: pannello destro vuoto finché non si sceglie una categoria." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Siemens</span><span class="cap">Da evitare: pannello destro vuoto finché non si sceglie una categoria.</span><a class="src" href="https://www.siemens.com/" target="_blank" rel="noopener noreferrer">siemens.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/stripe-menu.png" target="_blank" rel="noopener"><img src="./screenshots/stripe-menu.png" alt="Stripe: Colonne per categoria, ogni voce con descrizione di una riga, card evento." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Stripe</span><span class="cap">Colonne per categoria, ogni voce con descrizione di una riga, card evento.</span><a class="src" href="https://stripe.com/" target="_blank" rel="noopener noreferrer">stripe.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/autodesk-menu.png" target="_blank" rel="noopener"><img src="./screenshots/autodesk-menu.png" alt="Autodesk: Settore → collezione → top products, più colonna di servizi trasversali." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Autodesk</span><span class="cap">Settore → collezione → top products, più colonna di servizi trasversali.</span><a class="src" href="https://www.autodesk.com/" target="_blank" rel="noopener noreferrer">autodesk.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/bentley-menu.png" target="_blank" rel="noopener"><img src="./screenshots/bentley-menu.png" alt="Bentley Systems: Featured products e &quot;Expand what you can do&quot;, con ricerca dentro il menu." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Bentley Systems</span><span class="cap">Featured products e &quot;Expand what you can do&quot;, con ricerca dentro il menu.</span><a class="src" href="https://www.bentley.com/" target="_blank" rel="noopener noreferrer">bentley.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/hexagon-menu-sub.png" target="_blank" rel="noopener"><img src="./screenshots/hexagon-menu-sub.png" alt="Hexagon: Tre pannelli con card editoriale; overlay a tutta altezza (pesante)." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Hexagon</span><span class="cap">Tre pannelli con card editoriale; overlay a tutta altezza (pesante).</span><a class="src" href="https://hexagon.com/" target="_blank" rel="noopener noreferrer">hexagon.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/3ds-menu.png" target="_blank" rel="noopener"><img src="./screenshots/3ds-menu.png" alt="Dassault Systèmes: Menu solo tipografico, prodotto con claim di una riga." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Dassault Systèmes</span><span class="cap">Menu solo tipografico, prodotto con claim di una riga.</span><a class="src" href="https://www.3ds.com/" target="_blank" rel="noopener noreferrer">3ds.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/esri-menu.png" target="_blank" rel="noopener"><img src="./screenshots/esri-menu.png" alt="Esri: Navigare per capacità (Capabilities), non solo per prodotto." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Esri</span><span class="cap">Navigare per capacità (Capabilities), non solo per prodotto.</span><a class="src" href="https://www.esri.com/en-us/home" target="_blank" rel="noopener noreferrer">esri.com/en-us/home ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/linear-menu.png" target="_blank" rel="noopener"><img src="./screenshots/linear-menu.png" alt="Linear: Pannello compatto: titolo e descrizione, link secondari a lato." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Linear</span><span class="cap">Pannello compatto: titolo e descrizione, link secondari a lato.</span><a class="src" href="https://linear.app/" target="_blank" rel="noopener noreferrer">linear.app ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/arup-services-finder.png" target="_blank" rel="noopener"><img src="./screenshots/arup-services-finder.png" alt="Arup: Finder dei servizi: ricerca e filtri incrociati servizi × mercati." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Arup</span><span class="cap">Finder dei servizi: ricerca e filtri incrociati servizi × mercati.</span><a class="src" href="https://www.arup.com/" target="_blank" rel="noopener noreferrer">arup.com ↗</a></figcaption>
+    </figure>
+    <figure class="card mobile">
+      <a class="shot" href="./screenshots/stripe-mobile-menu.png" target="_blank" rel="noopener"><img src="./screenshots/stripe-mobile-menu.png" alt="Stripe (mobile): Drill-down con chevron, CTA fisse in basso." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Stripe (mobile)</span><span class="cap">Drill-down con chevron, CTA fisse in basso.</span><a class="src" href="https://stripe.com/" target="_blank" rel="noopener noreferrer">stripe.com ↗</a></figcaption>
+    </figure>
+    <figure class="card mobile">
+      <a class="shot" href="./screenshots/siemens-mobile-menu.png" target="_blank" rel="noopener"><img src="./screenshots/siemens-mobile-menu.png" alt="Siemens (mobile): Drill-down su fondo blu notte." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Siemens (mobile)</span><span class="cap">Drill-down su fondo blu notte.</span><a class="src" href="https://www.siemens.com/" target="_blank" rel="noopener noreferrer">siemens.com ↗</a></figcaption>
+    </figure>
+    <figure class="card mobile">
+      <a class="shot" href="./screenshots/ibm-mobile-menu.png" target="_blank" rel="noopener"><img src="./screenshots/ibm-mobile-menu.png" alt="IBM (mobile): Lista a livelli con chevron." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">IBM (mobile)</span><span class="cap">Lista a livelli con chevron.</span><a class="src" href="https://www.ibm.com/" target="_blank" rel="noopener noreferrer">ibm.com ↗</a></figcaption>
+    </figure>
+    <figure class="card mobile">
+      <a class="shot" href="./screenshots/esri-mobile-menu.png" target="_blank" rel="noopener"><img src="./screenshots/esri-mobile-menu.png" alt="Esri (mobile): Cinque voci, Sign In in fondo." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Esri (mobile)</span><span class="cap">Cinque voci, Sign In in fondo.</span><a class="src" href="https://www.esri.com/en-us/home" target="_blank" rel="noopener noreferrer">esri.com/en-us/home ↗</a></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="data" aria-labelledby="h-data">
+  <header class="sec-head"><h2 id="h-data">Visualizzazione di dati e sistemi</h2><p>Tratto tecnico su fondo chiaro, dati reali, wireframe e layer: il linguaggio di GIS, BIM e System Integration.</p><span class="count">9 schede</span></header>
+  <div class="grid">
+    <figure class="card">
+      <a class="shot" href="./screenshots/eclipse-space-scroll.png" target="_blank" rel="noopener"><img src="./screenshots/eclipse-space-scroll.png" alt="Eclipse Space: Disegno tecnico a linea (globo e orbite) su bianco: linguaggio CAD luminoso." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Eclipse Space</span><span class="cap">Disegno tecnico a linea (globo e orbite) su bianco: linguaggio CAD luminoso.</span><a class="src" href="https://www.eclipse.space/" target="_blank" rel="noopener noreferrer">eclipse.space ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/mapbox-scroll2.png" target="_blank" rel="noopener"><img src="./screenshots/mapbox-scroll2.png" alt="Mapbox: Città isometrica a wireframe con pin: vicina alla motion GIS e BIM." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Mapbox</span><span class="cap">Città isometrica a wireframe con pin: vicina alla motion GIS e BIM.</span><a class="src" href="https://www.mapbox.com/" target="_blank" rel="noopener noreferrer">mapbox.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/mapbox-scroll.png" target="_blank" rel="noopener"><img src="./screenshots/mapbox-scroll.png" alt="Mapbox: Mappe reali e UI di prodotto come prova tecnologica." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Mapbox</span><span class="cap">Mappe reali e UI di prodotto come prova tecnologica.</span><a class="src" href="https://www.mapbox.com/" target="_blank" rel="noopener noreferrer">mapbox.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/cesium-scroll.png" target="_blank" rel="noopener"><img src="./screenshots/cesium-scroll.png" alt="Cesium: 3D Tiles autentici (città, terreni) come argomento." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Cesium</span><span class="cap">3D Tiles autentici (città, terreni) come argomento.</span><a class="src" href="https://cesium.com/" target="_blank" rel="noopener noreferrer">cesium.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/esri-hero.png" target="_blank" rel="noopener"><img src="./screenshots/esri-hero.png" alt="Esri: Città 3D con heatmap: contenuto giusto, palette viola da evitare." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Esri</span><span class="cap">Città 3D con heatmap: contenuto giusto, palette viola da evitare.</span><a class="src" href="https://www.esri.com/en-us/home" target="_blank" rel="noopener noreferrer">esri.com/en-us/home ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/kindle-energy-scroll.png" target="_blank" rel="noopener"><img src="./screenshots/kindle-energy-scroll.png" alt="Kindle Energy: Capitoli del ciclo di vita come navigazione e indicatore segmentato: Asset Lifecycle." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Kindle Energy</span><span class="cap">Capitoli del ciclo di vita come navigazione e indicatore segmentato: Asset Lifecycle.</span><a class="src" href="https://www.kindle-energy.com/" target="_blank" rel="noopener noreferrer">kindle-energy.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/hexagon-scroll2.png" target="_blank" rel="noopener"><img src="./screenshots/hexagon-scroll2.png" alt="Hexagon: Sezione blu con barre di avanzamento e citazione." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Hexagon</span><span class="cap">Sezione blu con barre di avanzamento e citazione.</span><a class="src" href="https://hexagon.com/" target="_blank" rel="noopener noreferrer">hexagon.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/stripe-scroll.png" target="_blank" rel="noopener"><img src="./screenshots/stripe-scroll.png" alt="Stripe: Card dei casi di successo con logo e gradiente." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Stripe</span><span class="cap">Card dei casi di successo con logo e gradiente.</span><a class="src" href="https://stripe.com/" target="_blank" rel="noopener noreferrer">stripe.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/linear-scroll2.png" target="_blank" rel="noopener"><img src="./screenshots/linear-scroll2.png" alt="Linear: Changelog come timeline orizzontale con nodi e date." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Linear</span><span class="cap">Changelog come timeline orizzontale con nodi e date.</span><a class="src" href="https://linear.app/" target="_blank" rel="noopener noreferrer">linear.app ↗</a></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="product" aria-labelledby="h-product">
+  <header class="sec-head"><h2 id="h-product">Pagine prodotto e servizio</h2><p>Storytelling a capitoli, sotto-navigazione sticky, fasce e mosaici invece di card identiche.</p><span class="count">12 schede</span></header>
+  <div class="grid">
+    <figure class="card">
+      <a class="shot" href="./screenshots/apple-macbook-pro-proled-hero.png" target="_blank" rel="noopener"><img src="./screenshots/apple-macbook-pro-proled-hero.png" alt="Apple MacBook Pro: Eyebrow più titolo display, un’idea per schermata." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Apple MacBook Pro</span><span class="cap">Eyebrow più titolo display, un’idea per schermata.</span><a class="src" href="https://www.apple.com/macbook-pro/proled-xdr-display/" target="_blank" rel="noopener noreferrer">apple.com/macbook-pro/proled-xdr-display ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/apple-macbook-pro-proled-scroll.png" target="_blank" rel="noopener"><img src="./screenshots/apple-macbook-pro-proled-scroll.png" alt="Apple MacBook Pro: Sotto-navigazione locale sticky (Overview, Tech Specs, Compare, Buy)." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Apple MacBook Pro</span><span class="cap">Sotto-navigazione locale sticky (Overview, Tech Specs, Compare, Buy).</span><a class="src" href="https://www.apple.com/macbook-pro/proled-xdr-display/" target="_blank" rel="noopener noreferrer">apple.com/macbook-pro/proled-xdr-display ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/apple-macbook-pro-hero.png" target="_blank" rel="noopener"><img src="./screenshots/apple-macbook-pro-hero.png" alt="Apple MacBook Pro (scelta modello): Pagina di scelta tra due modelli: confronto chiaro." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Apple MacBook Pro (scelta modello)</span><span class="cap">Pagina di scelta tra due modelli: confronto chiaro.</span><a class="src" href="https://www.apple.com/macbook-pro/" target="_blank" rel="noopener noreferrer">apple.com/macbook-pro ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/anduril-scroll.png" target="_blank" rel="noopener"><img src="./screenshots/anduril-scroll.png" alt="Anduril: Prodotti come fasce orizzontali a tutta larghezza." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Anduril</span><span class="cap">Prodotti come fasce orizzontali a tutta larghezza.</span><a class="src" href="https://www.anduril.com/" target="_blank" rel="noopener noreferrer">anduril.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/foster-partners-scroll.png" target="_blank" rel="noopener"><img src="./screenshots/foster-partners-scroll.png" alt="Foster + Partners: Mosaico asimmetrico delle discipline: modello per le 6 industrie." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Foster + Partners</span><span class="cap">Mosaico asimmetrico delle discipline: modello per le 6 industrie.</span><a class="src" href="https://www.fosterandpartners.com/" target="_blank" rel="noopener noreferrer">fosterandpartners.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/waabi-scroll.png" target="_blank" rel="noopener"><img src="./screenshots/waabi-scroll.png" alt="Waabi: La piattaforma spiegata in tre tile verticali." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Waabi</span><span class="cap">La piattaforma spiegata in tre tile verticali.</span><a class="src" href="https://waabi.ai/" target="_blank" rel="noopener noreferrer">waabi.ai ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/siemens-scroll.png" target="_blank" rel="noopener"><img src="./screenshots/siemens-scroll.png" alt="Siemens: Card fotografiche con overlay e categoria in maiuscoletto." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Siemens</span><span class="cap">Card fotografiche con overlay e categoria in maiuscoletto.</span><a class="src" href="https://www.siemens.com/" target="_blank" rel="noopener noreferrer">siemens.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/ibm-scroll.png" target="_blank" rel="noopener"><img src="./screenshots/ibm-scroll.png" alt="IBM: Tile a spigolo vivo con pittogramma e freccia." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">IBM</span><span class="cap">Tile a spigolo vivo con pittogramma e freccia.</span><a class="src" href="https://www.ibm.com/" target="_blank" rel="noopener noreferrer">ibm.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/autodesk-scroll.png" target="_blank" rel="noopener"><img src="./screenshots/autodesk-scroll.png" alt="Autodesk: Casi cliente con loghi in pill, citazione e CTA." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Autodesk</span><span class="cap">Casi cliente con loghi in pill, citazione e CTA.</span><a class="src" href="https://www.autodesk.com/" target="_blank" rel="noopener noreferrer">autodesk.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/bentley-scroll.png" target="_blank" rel="noopener"><img src="./screenshots/bentley-scroll.png" alt="Bentley Systems: Settori fotografici con descrizione (in carosello: da evitare)." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Bentley Systems</span><span class="cap">Settori fotografici con descrizione (in carosello: da evitare).</span><a class="src" href="https://www.bentley.com/" target="_blank" rel="noopener noreferrer">bentley.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/palantir-scroll2.png" target="_blank" rel="noopener"><img src="./screenshots/palantir-scroll2.png" alt="Palantir: CTA rettangolari grandi a fine pagina, footer denso di settori." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Palantir</span><span class="cap">CTA rettangolari grandi a fine pagina, footer denso di settori.</span><a class="src" href="https://www.palantir.com/" target="_blank" rel="noopener noreferrer">palantir.com ↗</a></figcaption>
+    </figure>
+    <figure class="card">
+      <a class="shot" href="./screenshots/arup-scroll2.png" target="_blank" rel="noopener"><img src="./screenshots/arup-scroll2.png" alt="Arup: Footer a colore pieno: modello per la CTA finale in blu." loading="lazy" decoding="async"></a>
+      <figcaption><span class="name">Arup</span><span class="cap">Footer a colore pieno: modello per la CTA finale in blu.</span><a class="src" href="https://www.arup.com/" target="_blank" rel="noopener noreferrer">arup.com ↗</a></figcaption>
+    </figure>
+  </div>
+</section>
+</main>
+<footer class="wrap">Non accessibili: awwwards.com (403), cssdesignawards.com (502), pagine di dettaglio di land-book (challenge), zettajoule.com (timeout), resn.com (DNS, usato resn.co.nz). Script: <code>tools/analyze.mjs</code>, <code>tools/megamenu.mjs</code>, <code>tools/build-moodboard.mjs</code>.</footer>
+</body>
+</html>

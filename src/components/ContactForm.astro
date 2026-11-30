@@ -1,0 +1,50 @@
+---
+// Modulo contatti con i campi, le opzioni e i consensi del PDF (p. 144).
+// Conserva il contesto di provenienza (?da=, ?richiesta=, risultato del configuratore).
+// Nessun backend configurato: la validazione è completa, l'invio reale va integrato (vedi README › Integrazioni).
+import Icon from './Icon.astro';
+const areas = ['BIM', 'GIS', 'Manufacturing', 'Asset Management', 'System Integration & Sviluppo', 'Soluzioni IT', 'Formazione', 'Certificazioni', 'Ricerca e Sviluppo / Innovazione', 'Altro'];
+const helps = ['Vorrei informazioni su una soluzione o un prodotto', 'Vorrei parlare di un progetto', 'Ho bisogno di consulenza', 'Vorrei proporre una collaborazione o un progetto di Ricerca & Innovazione', 'Sono già cliente e ho bisogno di assistenza', 'Altro'];
+const endpoint = import.meta.env.PUBLIC_FORM_ENDPOINT ?? '';
+---
+<form class="cform" data-cform data-endpoint={endpoint} novalidate aria-describedby="cform-note">
+  <p id="cform-note" class="t-small t-muted cform-note">I campi contrassegnati con * sono obbligatori.</p>
+  <div class="cform-context" data-context hidden>
+    <span class="cform-context-label">Richiesta da</span>
+    <strong data-context-text></strong>
+    <input type="hidden" name="contesto" />
+  </div>
+  <div class="cform-grid">
+    <div class="field"><label for="f-nome">Nome*</label><input id="f-nome" name="nome" autocomplete="given-name" required /><p class="field-err" id="e-nome" hidden></p></div>
+    <div class="field"><label for="f-cognome">Cognome*</label><input id="f-cognome" name="cognome" autocomplete="family-name" required /><p class="field-err" id="e-cognome" hidden></p></div>
+    <div class="field"><label for="f-azienda">Azienda*</label><input id="f-azienda" name="azienda" autocomplete="organization" required /><p class="field-err" id="e-azienda" hidden></p></div>
+    <div class="field"><label for="f-ruolo">Ruolo</label><input id="f-ruolo" name="ruolo" autocomplete="organization-title" /></div>
+    <div class="field"><label for="f-email">Email aziendale*</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required /><p class="field-err" id="e-email" hidden></p></div>
+    <div class="field"><label for="f-tel">Telefono</label><input id="f-tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel" /><p class="field-err" id="e-tel" hidden></p></div>
+  </div>
+  <fieldset class="field field-choices" aria-describedby="e-area">
+    <legend>Area di interesse*</legend>
+    <div class="choices">{areas.map((a, i) => (<label class="choice"><input type="radio" name="area" value={a} required={i === 0} /><span>{a}</span></label>))}</div>
+    <p class="field-err" id="e-area" hidden></p>
+  </fieldset>
+  <fieldset class="field field-choices" aria-describedby="e-aiuto">
+    <legend>Come possiamo aiutarti?*</legend>
+    <div class="choices choices-wide">{helps.map((a, i) => (<label class="choice"><input type="radio" name="aiuto" value={a} required={i === 0} /><span>{a}</span></label>))}</div>
+    <p class="field-err" id="e-aiuto" hidden></p>
+  </fieldset>
+  <div class="field"><label for="f-msg">Messaggio*</label><textarea id="f-msg" name="messaggio" rows="6" required></textarea><p class="field-err" id="e-msg" hidden></p></div>
+  <div class="consents">
+    <label class="check"><input type="checkbox" name="privacy" required /><span>Consenso Privacy*</span></label>
+    <p class="field-err" id="e-privacy" hidden></p>
+    <label class="check"><input type="checkbox" name="marketing" /><span>Consenso marketing</span></label>
+    <label class="check"><input type="checkbox" name="terzi" /><span>Consenso a terzi</span></label>
+  </div>
+  <div class="cform-actions">
+    <button type="submit" class="btn btn-primary"><span data-label>Invia la richiesta</span><Icon name="arrow" /></button>
+    <p class="cform-status" role="status" aria-live="polite" data-status></p>
+  </div>
+</form>
+<script>
+  import { initContactForm } from '../motion/contact-form';
+  initContactForm();
+</script>

@@ -1,0 +1,78 @@
+{
+  "slug": "resn",
+  "url": "https://resn.co.nz/",
+  "errors": [],
+  "title": "Resn - Creative Digital Agency | Ideation, Design, and Development",
+  "tech": {
+    "gsap": false,
+    "gsapVersion": null,
+    "scrollTrigger": false,
+    "three": true,
+    "threeRev": null,
+    "lenis": false,
+    "locomotive": false,
+    "react": false,
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "vue": false,
+    "lottie": false,
+    "rive": false,
+    "barba": false,
+    "swup": false,
+    "pixi": false,
+    "spline": false,
+    "canvases": 6,
+    "canvasSizes": [
+      {
+        "w": 18,
+        "h": 72
+      },
+      {
+        "w": 72,
+        "h": 16
+      },
+      {
+        "w": 1440,
+        "h": 900
+      }
+    ],
+    "videos": 0,
+    "svgs": 2,
+    "scriptHosts": [
+      "snap.licdn.com",
+      "js.hs-analytics.net",
+      "js.hsadspixel.net",
+      "js.hubspot.com",
+      "js.hs-banner.com",
+      "resn.co.nz",
+      "www.googletagmanager.com"
+    ],
+    "h1": {
+      "font": "Fort-Extralight, Arial, sans-serif",
+      "size": "43.2px",
+      "lh": "43.2px",
+      "weight": "400",
+      "ls": "normal",
+      "text": "Resn · Creative Studio\nEst. 2004"
+    },
+    "h2": null,
+    "p": null,
+    "nav": null,
+    "body": "sans-serif",
+    "fonts": [
+      "Fort-Extralight normal",
+      "Fort-Light normal",
+      "Fort-Book normal",
+      "Fort-Medium normal",
+      "Fort-Bold normal(u)",
+      "WorkSans-Thin normal(u)",
+      "WorkSans-ExtraLight normal(u)",
+      "WorkSans-Light normal(u)",
+      "WorkSans-Regular normal(u)"
+    ],
+    "docHeight": 900
+  }
+}

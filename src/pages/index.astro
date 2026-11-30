@@ -1,0 +1,371 @@
+---
+// Home — massimo livello creativo (brief §16). Tutti i testi arrivano dal PDF (content/pages.json, p001);
+// qui si decide solo la rappresentazione di ciascuna sezione.
+import Base from '../layouts/Base.astro';
+import '../styles/home.css';
+import Button from '../components/Button.astro';
+import Icon from '../components/Icon.astro';
+import Img from '../components/Img.astro';
+import Flow from '../components/Flow.astro';
+import AreaGraphic from '../components/AreaGraphic.astro';
+import SiDiagram from '../components/SiDiagram.astro';
+import { byRoute, splitSections, groupByH3, asset, dynamic, AREA_KEYS, type Block } from '../lib/content';
+import { HERO_IMAGE } from '../lib/visuals';
+
+const page = byRoute['/'];
+const { intro, sections } = splitSections(page);
+const sec = (start: string) => sections.find((s) => s.heading!.startsWith(start))!;
+const P = (bs: Block[]) => bs.filter((b) => b.type === 'p') as { text: string }[];
+const B = (bs: Block[]) => bs.filter((b) => b.type === 'button') as any[];
+const L = (bs: Block[]) => (bs.find((b) => b.type === 'list') as any)?.items ?? [];
+const ctx = page.title;
+
+const sValue = sec('Trasformiamo');
+const sServices = sec('Servizi per la digitalizzazione');
+const sProcess = sec('La soluzione parte');
+const sIndustries = sec('Competenze verticali');
+const sSI = sec('System Integration');
+const sTech = sec('Tecnologie e prodotti');
+const sResearch = sec('Progetti di ricerca');
+const sCases = sec('Dalle tecnologie');
+const sPartners = sec('Un ecosistema');
+const sNews = sec('News, eventi');
+
+const serviceGroups = groupByH3(sServices.blocks).filter((g) => g.heading);
+const areaRoute = (label: string) => byRoute['/servizi'].children.find((r) => byRoute[r].navLabel === label || byRoute[r].macro === label) ?? '/servizi';
+// Esigenze della Home → servizi del sito (associazione esplicita, vedi DESIGN.md › Home)
+const NEED_LINKS: string[][] = [
+  ['/servizi/formazione', '/servizi/bim/bim-implementation', '/servizi/manufacturing/formazione-e-assistenza-cad'],
+  ['/servizi/system-integration-sviluppo', '/servizi/asset-management/consulenza-e-integrazione-dei-sistemi', '/servizi/system-integration-sviluppo/applicazioni-web-enterprise'],
+  ['/servizi/asset-management/gestione-della-documentazione-tecnica', '/servizi/manufacturing/implementazione-pdm', '/servizi/bim/bim-management-e-cde'],
+  ['/servizi/asset-management/gestione-della-manutenzione-degli-asset-cmms-eam', '/servizi/asset-management', '/prodotti/accruent'],
+  ['/servizi/manufacturing', '/servizi/manufacturing/implementazione-plm', '/servizi/manufacturing/implementazione-fusion-operations-e-flexsim', '/servizi/manufacturing/analisi-fem'],
+  ['/servizi/bim', '/servizi/bim/scan-to-bim', '/servizi/bim/modellazione-bim-per-edifici-e-infrastrutture', '/servizi/system-integration-sviluppo/digital-twin'],
+  ['/servizi/gis', '/servizi/gis/webgis-e-geoportali', '/servizi/gis/gis-per-utilities-sinfi-e-utility-network'],
+];
+const needs = L(sProcess.blocks) as { text: string }[];
+const industryBtns = B(sIndustries.blocks);
+const siGroups = groupByH3(sSI.blocks);
+// voci dell'indice System Integration → pagine di servizio corrispondenti
+const SI_LINKS: Record<string, string> = {
+  'Intelligenza Artificiale': '/servizi/system-integration-sviluppo/ai-e-mcp-server',
+  'Digital Twin': '/servizi/system-integration-sviluppo/digital-twin',
+  'System Integration': '/servizi/system-integration-sviluppo',
+  'Applicazioni Web Enterprise': '/servizi/system-integration-sviluppo/applicazioni-web-enterprise',
+};
+const techGroups = groupByH3(sTech.blocks);
+const techBtns = B(techGroups.find((g) => g.heading === 'Tecnologie')?.blocks ?? []);
+const prodGroup = techGroups.find((g) => g.heading?.startsWith('Prodotti'));
+const prodBtns = B(prodGroup?.blocks ?? []);
+const research = groupByH3(sResearch.blocks);
+const newsList = L(sNews.blocks) as { text: string }[];
+const closing = groupByH3(sNews.blocks).find((g) => g.heading?.startsWith('Trasformiamo insieme'));
+const newsBefore = groupByH3(sNews.blocks)[0];
+const TECH_LOGO: Record<string, string> = { Autodesk: 'badge.autodeskPlatinum', Esri: 'badge.esriGold', Accruent: 'partner.accruent' };
+const PROD_LOGO: Record<string, string> = { BIP: 'product.bip.logo', Geomaster: 'product.geomaster.logo', 'Forma Reflect': 'product.formaReflect.icon' };
+// loghi con margini ritagliati (tools/trim-logos.mjs) per una lettura uniforme nella fascia a scorrimento
+const partners = ['autodeskplatinum', 'esrigold', 'accruent', 'leica', 'hp', 'lenovo', 'unity', 'bluebeam', 'transoft', 'syneto', 'sketchup', 'factorial'].map((k) => 'marquee.' + k).map((k) => asset(k)).filter(Boolean);
+const eu = ['/progetti-innovazione/progetti-europei/ecofact', '/progetti-innovazione/progetti-europei/integrates'].map((r) => byRoute[r]);
+const facts = (p: any) => ((p.blocks.find((b: any) => b.type === 'list')?.items ?? []) as any[]).map((i) => i.text.split(' · ')).filter((x) => x.length === 2 && /Programma|Periodo|Grant/.test(x[0]));
+const cases = [...dynamic.caseStudies].sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '')).slice(0, 3);
+const latest = [...dynamic.news].sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '')).slice(0, 3);
+const nextEvent = dynamic.events.filter((e) => e.date >= new Date().toISOString().slice(0, 10)).sort((a, b) => a.date.localeCompare(b.date))[0];
+const NEWS_ROUTE: Record<string, string> = { 'News e approfondimenti': '/risorse/news', 'Eventi e webinar': '/risorse/eventi', BIM: '/risorse/bim-blog', Manufacturing: '/risorse/manufacturing-blog', GIS: '/risorse/gis-blog' };
+const fmt = (d: string) => new Date(d).toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' });
+const indImg: Record<string, string | undefined> = Object.fromEntries(industryBtns.map((b: any) => [b.href, HERO_IMAGE[b.href] ?? (b.href.includes('ricerca') ? 'industry.ricerca.hero' : undefined)]));
+---
+<Base page={page} overHero bodyClass="tpl-home">
+  <!-- HERO -->
+  <section class="hhero" aria-labelledby="hhero-h">
+    <canvas class="hhero-scene" aria-hidden="true" data-hero-scene></canvas>
+    <div class="container hhero-grid">
+      <h1 id="hhero-h" class="t-display hhero-title">{page.h1}</h1>
+      <!-- Introduzione divisa in due paragrafi alla fine della prima frase (testo invariato, richiesta LU3G) -->
+      <div class="hhero-intro">{intro.filter((b) => b.type === 'p').flatMap((b: any) => b.text.split(/(?<=\.)\s+(?=[A-ZÀ-Ý])/)).map((t) => <p>{t}</p>)}</div>
+      <div class="btn-row hhero-ctas">
+        {B(intro).map((b, i) => (<Button href={i === 0 ? '/servizi' : b.href} label={b.text} linkType={b.linkType} context={ctx} variant={i === 0 ? 'primary' : 'secondary'} />))}
+      </div>
+    </div>
+    <!-- Banda a scorrimento continuo: la seconda copia serve solo al loop (nascosta alle tecnologie assistive) -->
+    <nav class="hhero-areas" aria-label="Macroaree dei servizi">
+      <div class="hhero-marquee" data-marquee>
+        <ul role="list" class="hhero-track">
+          {serviceGroups.map((g) => (<li><a href={areaRoute(g.heading!)}>{g.heading}</a></li>))}
+        </ul>
+        <ul role="list" class="hhero-track" aria-hidden="true">
+          {serviceGroups.map((g) => (<li><a href={areaRoute(g.heading!)} tabindex="-1">{g.heading}</a></li>))}
+        </ul>
+      </div>
+    </nav>
+  </section>
+
+  <!-- VALORE: blocco editoriale tipografico con linea che si traccia durante lo scroll -->
+  <section class="hvalue" aria-labelledby="hvalue-h" data-scroll-line>
+    <div class="container grid-12 hvalue-grid">
+      <span class="hvalue-line" aria-hidden="true"><span class="hvalue-dot"></span></span>
+      <h2 id="hvalue-h" class="hvalue-title" data-reveal>{sValue.heading}</h2>
+      <div class="hvalue-body" data-reveal="stagger">
+        {P(sValue.blocks).map((p, i) => <p class:list={{ 't-lead': i === 0 }}>{p.text}</p>)}
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIZI: indice interattivo con anteprima contestuale -->
+  <section class="hservices surface-alt" aria-labelledby="hservices-h">
+    <div class="container">
+      <h2 id="hservices-h" class="t-h2 hsec-title" data-reveal>{sServices.heading}</h2>
+      <div class="hservices-grid" data-services-index>
+        <ol role="list" class="hservices-list">
+          {serviceGroups.map((g, i) => {
+            const href = areaRoute(g.heading!); const area = AREA_KEYS[g.heading!] ?? 'integration';
+            return (
+              <li class="hsvc" data-area={area} data-idx={i}>
+                <a href={href} class="hsvc-link">
+                  <span class="hsvc-idx tnum" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+                  <span class="hsvc-name">{g.heading}</span>
+                  <span class="hsvc-desc">{P(g.blocks)[0]?.text}</span>
+                  <Icon name="arrow" size={22} class="hsvc-go" />
+                </a>
+              </li>
+            );
+          })}
+        </ol>
+        <div class="hservices-preview" aria-hidden="true">
+          {serviceGroups.map((g, i) => (<div class="hsvc-panel" data-panel-idx={i} hidden={i !== 0}><AreaGraphic area={AREA_KEYS[g.heading!] ?? 'integration'} /></div>))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESSI: dalle esigenze ai servizi -->
+  <section class="hprocess" aria-labelledby="hprocess-h">
+    <div class="container grid-12">
+      <div class="hprocess-head">
+        <h2 id="hprocess-h" class="t-h2 hsec-title" data-reveal>{sProcess.heading}</h2>
+        {P(sProcess.blocks).map((p) => <p class="t-lead hprocess-lead">{p.text}</p>)}
+        <a class="btn btn-secondary hprocess-cfg" href="/servizi#configuratore"><span>{byRoute['/servizi'].blocks.find((b: any) => b.type === 'button' && /servizio adatto/.test(b.text))?.text}</span><Icon name="arrow" /></a>
+      </div>
+      <!-- Carosello manuale (frecce, trascinamento, swipe, tastiera): una card per esigenza con i servizi collegati come bottoni -->
+      <div class="hneeds" data-carousel role="region" aria-roledescription="carosello" aria-label={sProcess.heading!}>
+        <ul role="list" class="hcar-track" data-car-track tabindex="0" aria-label="Esigenze e servizi collegati">
+          {needs.map((n, i) => (
+            <li class="hcar-card surface-dark" role="group" aria-roledescription="scheda" aria-label={`${i + 1} di ${needs.length}`}>
+              <p class="hcar-title">{n.text}</p>
+              <ul role="list" class="hcar-btns">
+                {NEED_LINKS[i].map((r) => byRoute[r] && (
+                  <li><a class="btn btn-secondary hcar-btn" href={r}><span>{byRoute[r].title.split(' – ')[0]}</span><Icon name="arrow" size={16} /></a></li>
+                ))}
+              </ul>
+            </li>
+          ))}
+        </ul>
+        <div class="hcar-nav">
+          <button type="button" class="hcar-arrow" data-car-prev aria-label="Esigenza precedente"><Icon name="back" size={20} /></button>
+          <button type="button" class="hcar-arrow" data-car-next aria-label="Esigenza successiva"><Icon name="arrow" size={20} /></button>
+          <span class="hcar-count tnum" data-car-count aria-live="polite">1 / {needs.length}</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INDUSTRIE: mosaico con immagini reali -->
+  <section class="hind surface-light" aria-labelledby="hind-h">
+    <div class="container">
+      <div class="grid-12 hind-head">
+        <h2 id="hind-h" class="t-h2 hsec-title" data-reveal>{sIndustries.heading}</h2>
+        <div class="hind-intro">{P(sIndustries.blocks).map((p) => <p class="t-lead">{p.text}</p>)}</div>
+      </div>
+      <ul role="list" class="hind-mosaic" data-reveal="stagger">
+        {industryBtns.map((b: any, i: number) => { const a = indImg[b.href] ? asset(indImg[b.href]!) : undefined; return (
+          <li class={`hind-tile hind-tile-${i}`}>
+            <a href={b.href}>
+              {a && <Img src={a.src} alt="" width={a.width} height={a.height} class="hind-img" sizes="(max-width: 760px) 100vw, 40vw" />}
+              <span class="hind-name">{b.text}<Icon name="arrow" size={20} /></span>
+            </a>
+          </li>
+        ); })}
+      </ul>
+    </div>
+  </section>
+
+  <!-- SYSTEM INTEGRATION: sezione distintiva, diagramma interattivo -->
+  <section class="hsi surface-dark surface-deep" aria-labelledby="hsi-h">
+    <div class="container">
+      <div class="grid-12 hsi-head">
+        <!-- a sinistra titolo + bottone; a destra il testo introduttivo, allineato in alto al titolo -->
+        <div class="hsi-left" data-reveal>
+          <h2 id="hsi-h" class="t-h2 hsi-title">{sSI.heading}</h2>
+          <div class="hsi-left-cta">{siGroups.slice(1).flatMap((g) => B(g.blocks)).map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="on-dark" />)}</div>
+        </div>
+        <div class="hsi-intro" data-reveal>{P(siGroups[0].blocks).map((p, i) => <p class:list={{ 't-lead': i === 0 }}>{p.text}</p>)}</div>
+      </div>
+      <SiDiagram />
+      <!-- Layout "indice" (scelto da LU3G): righe grandi, descrizione che si apre su hover/focus; sempre visibile su touch -->
+      <div class="hsi-index">
+        {siGroups.slice(1).map((g) => (
+          <div class="hsi-group grid-12" data-reveal>
+            <h3 class="t-h3 hsi-group-title">{g.heading}</h3>
+            <ul role="list" class="hsi-rows">
+              {L(g.blocks).map((it: any) => (
+                <li class="hsi-row">
+                  <a href={SI_LINKS[it.text] ?? '/servizi/system-integration-sviluppo'} class="hsi-row-link">
+                    <span class="hsi-row-name">{it.text}</span>
+                    <span class="hsi-row-desc">{(it.desc ?? []).map((d: string, k: number) => <span class:list={{ 'hsi-row-sub': k === 0 && it.desc.length > 1 }}>{d}</span>)}</span>
+                    <Icon name="arrow" size={24} class="hsi-row-go" />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- TECNOLOGIE E PRODOTTI -->
+  <section class="htech" aria-labelledby="htech-h">
+    <div class="container">
+      <div class="grid-12 hsec-head">
+        <h2 id="htech-h" class="t-h2 hsec-title" data-reveal>{sTech.heading}</h2>
+        <div class="hsec-intro">{P(techGroups[0].blocks).map((p) => <p class="t-lead">{p.text}</p>)}</div>
+      </div>
+      <!-- Layout A (scelto da LU3G): fascia loghi partner a tutta larghezza + tre schede prodotto grandi -->
+      <div class="htech-band">
+        <h3 class="t-h3 htech-sub">Tecnologie</h3>
+        <ul role="list" class="htech-logos" data-reveal="stagger">
+          {techBtns.map((b: any) => { const lg = TECH_LOGO[b.text] ? asset(TECH_LOGO[b.text]) : undefined; return (
+            <li><a href={b.href} class="htech-tile" data-logo={b.text.toLowerCase().replace(/\s+/g, '-')}>
+              <span class="htech-logo">{lg ? <img src={lg.src} alt={b.text} width={lg.width} height={lg.height} loading="lazy" /> : <span class="htech-word">{b.text}</span>}</span>
+              <span class="htech-label">{b.text}<Icon name="arrow" size={16} /></span>
+            </a></li>
+          ); })}
+        </ul>
+      </div>
+      <div class="htech-band">
+        <h3 class="t-h3 htech-sub">{prodGroup?.heading}</h3>
+        <ul role="list" class="htech-cards" data-reveal="stagger">
+          {prodBtns.filter((b: any) => !/tutti/.test(b.text)).map((b: any) => { const lg = PROD_LOGO[b.text] ? asset(PROD_LOGO[b.text]) : undefined; const pg = byRoute[b.href]; return (
+            <li><a href={b.href} class="htech-card">
+              <span class="htech-card-mark">{lg && <img src={lg.src} alt="" width={lg.width} height={lg.height} loading="lazy" />}</span>
+              <span class="htech-card-name">{pg?.h1.split(' – ')[0] ?? b.text}</span>
+              <span class="htech-card-claim">{pg?.h1.split(' – ')[1]}</span>
+              <span class="htech-card-go"><Icon name="arrow" size={20} /></span>
+            </a></li>
+          ); })}
+        </ul>
+        <div class="htech-all">{prodBtns.filter((b: any) => /tutti/.test(b.text)).map((b: any) => (<Button href={b.href} label={b.text} linkType={b.linkType} variant="secondary" />))}</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RICERCA E INNOVAZIONE -->
+  <section class="hres surface-ice" aria-labelledby="hres-h">
+    <!-- sfondo: globo di nodi collegati (dal simbolo del logo), decorativo -->
+    <canvas class="hres-bg" aria-hidden="true" data-research-bg></canvas>
+    <div class="container grid-12">
+      <div class="hres-copy">
+        <h2 id="hres-h" class="t-h2 hsec-title" data-reveal>{sResearch.heading}</h2>
+        {research.filter((g) => g.heading).map((g) => (<><h3 class="t-h3 hres-sub">{g.heading}</h3><Flow blocks={g.blocks} context={ctx} /></>))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE STUDY -->
+  <section class="hcases" aria-labelledby="hcases-h">
+    <div class="container">
+      <div class="grid-12 hsec-head">
+        <h2 id="hcases-h" class="t-h2 hsec-title" data-reveal>{sCases.heading}</h2>
+        <div class="hsec-intro">{P(sCases.blocks).map((p) => <p class="t-lead">{p.text}</p>)}{B(sCases.blocks).map((b) => <div class="flow-btns"><Button href={b.href} label={b.text} linkType={b.linkType} /></div>)}</div>
+      </div>
+      <ul role="list" class="case-list" data-reveal="stagger">
+        {cases.map((c) => (
+          <li class="case"><a class="case-link" href={c.url} target="_blank" rel="noopener">
+            {c.image && <Img src={c.image} alt="" width={640} height={400} class="case-img" />}
+            <span class="case-meta">{c.category}{c.date && <> · {new Date(c.date).getFullYear()}</>}</span>
+            <span class="case-title">{c.title}</span>
+            <span class="case-go" aria-hidden="true"><Icon name="external" size={16} /></span>
+          </a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- PARTNER -->
+  <section class="hpartners surface-light" aria-labelledby="hpartners-h">
+    <div class="container grid-12">
+      <div class="hpartners-copy">
+        <h2 id="hpartners-h" class="t-h2 hsec-title" data-reveal>{sPartners.heading}</h2>
+        {P(sPartners.blocks).map((p) => <p>{p.text}</p>)}
+        {B(sPartners.blocks).map((b) => <div class="flow-btns"><Button href={b.href} label={b.text} linkType={b.linkType} /></div>)}
+      </div>
+    </div>
+    <!-- Loghi partner a scorrimento continuo (loop); la seconda copia serve solo al loop ed è nascosta alle tecnologie assistive -->
+    <div class="hpartners-marquee" data-logo-marquee aria-label="Partner tecnologici" role="region">
+      <ul role="list" class="hpartners-track">
+        {partners.map((a) => (<li><img src={a!.src} alt={a!.alt} width={a!.width} height={a!.height} loading="lazy" /></li>))}
+      </ul>
+      <ul role="list" class="hpartners-track" aria-hidden="true">
+        {partners.map((a) => (<li><img src={a!.src} alt="" width={a!.width} height={a!.height} loading="lazy" /></li>))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="hnews" aria-labelledby="hnews-h">
+    <div class="container">
+      <div class="grid-12 hsec-head">
+        <h2 id="hnews-h" class="t-h2 hsec-title" data-reveal>{sNews.heading}</h2>
+        <div class="hsec-intro">
+          {P(newsBefore.blocks).map((p) => <p class="t-lead">{p.text}</p>)}
+          <ul role="list" class="hnews-cats">{newsList.map((n) => (<li><a class="chip" href={NEWS_ROUTE[n.text] ?? '/risorse'}>{n.text}</a></li>))}</ul>
+        </div>
+      </div>
+      <div class="hnews-grid">
+        <ul role="list" class="article-list hnews-list" data-reveal="stagger">
+          {latest.map((n) => (
+            <li class="article"><a href={n.url} target="_blank" rel="noopener" class="article-link">
+              {n.image && <Img src={n.image} alt="" width={480} height={300} class="article-img" />}
+              <span class="article-meta"><span class="article-topic">{n.category}</span><time datetime={n.date}>{fmt(n.date)}</time></span>
+              <span class="article-title">{n.title}</span>
+              <span class="article-source">{n.source}<Icon name="external" size={14} /></span>
+            </a></li>
+          ))}
+        </ul>
+        {nextEvent && (
+          <a class="hnews-event" href={nextEvent.url} target="_blank" rel="noopener">
+            <span class="hnews-event-k">Eventi e webinar</span>
+            <time datetime={nextEvent.date} class="hnews-event-date tnum">{fmt(nextEvent.date)}</time>
+            <span class="hnews-event-title">{nextEvent.title}</span>
+            <span class="hnews-event-mode">{nextEvent.mode}</span>
+            <Icon name="external" size={18} />
+          </a>
+        )}
+      </div>
+      {/* bottone "News e Approfondimenti" rimosso su richiesta LU3G: le categorie qui sopra portano già agli archivi */}
+    </div>
+  </section>
+
+  <!-- CTA FINALE -->
+  {closing && (
+    <section class="hcta surface-dark surface-deep" aria-labelledby="hcta-h">
+      <svg class="hcta-lines" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          {Array.from({ length: 9 }, (_, i) => <path d={`M-20 ${420 - i * 14} C 360 ${420 - i * 14}, 520 ${150 + i * 10}, 760 ${150 + i * 10} S 1180 ${430 - i * 16}, 1460 ${430 - i * 16}`} opacity={0.15 + i * 0.07} class="hcta-path" style={`--d:${i * 0.25}s`} />)}
+          <circle cx="760" cy="150" r="5" fill="currentColor" /><circle cx="760" cy="150" r="16" opacity=".5" /><circle cx="760" cy="150" r="30" opacity=".25" />
+        </g>
+      </svg>
+      <div class="container hcta-grid">
+        <h3 id="hcta-h" class="t-display hcta-title" data-reveal>{closing.heading}</h3>
+        <div class="hcta-body" data-reveal>
+          {P(closing.blocks).map((p) => <p class="t-lead">{p.text}</p>)}
+          {B(closing.blocks).map((b) => <div class="flow-btns"><Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="on-dark" /></div>)}
+        </div>
+      </div>
+    </section>
+  )}
+</Base>
+
+<script>
+  import { initHome } from '../motion/home';
+  initHome();
+</script>

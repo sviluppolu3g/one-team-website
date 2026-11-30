@@ -1,0 +1,163 @@
+---
+// Sezione H2 generica: il layout dipende dalla forma del contenuto (lib/compose.ts).
+import Flow from './Flow.astro';
+import Button from './Button.astro';
+import ComponentBlock from './ComponentBlock.astro';
+import Icon from './Icon.astro';
+import Img from './Img.astro';
+import { shapeOf, surfaceFor, buttonsOf, nonButtons } from '../lib/compose';
+import type { Section, Page } from '../lib/content';
+interface Props { section: Section; page: Page; index: number; total: number; surface?: 'light' | 'alt' | 'dark' | 'ice' | 'deep'; figure?: { src: string; alt: string; width?: number; height?: number } }
+const { section, page, index, total, figure } = Astro.props;
+const shape = shapeOf(section);
+const surface = Astro.props.surface ?? surfaceFor(page, index, total, shape);
+const ctx = page.title;
+const lead = section.blocks.filter((b) => b.type !== 'h3');
+const firstH3 = section.blocks.findIndex((b) => b.type === 'h3');
+const before = firstH3 >= 0 ? section.blocks.slice(0, firstH3) : section.blocks;
+const titled = shape.groups.filter((g) => g.heading);
+const flip = index % 2 === 1;
+const components = section.blocks.filter((b) => b.type === 'component');
+// Scheda CORDIS: URL standard costruito dal Grant Agreement indicato nel PDF
+const cordisUrl = (p: Page) => { const l = p.blocks.find((b) => b.type === 'list') as any; const ga = l?.items.find((i: any) => /^Grant Agreement/.test(i.text))?.text.split(' · ')[1]?.trim(); return ga ? `https://cordis.europa.eu/project/id/${ga}` : null; };
+const fact = (t: string) => { const [k, ...v] = t.split(' · '); return [k, v.join(' · ')]; };
+---
+<section class:list={['sec', `surface-${surface}`, `sec-${shape.layout}`, { 'sec-flip': flip }]} id={section.id} aria-labelledby={`${section.id}-h`}>
+  <div class="container">
+    {shape.layout === 'statement' && (
+      <div class="grid-12 sec-statement-grid" data-reveal>
+        <h2 id={`${section.id}-h`} class="t-h2 sec-title">{section.heading}</h2>
+        <div class="sec-statement-body"><Flow blocks={lead} context={ctx} lead /></div>
+      </div>
+    )}
+
+    {shape.layout === 'editorial' && figure && (
+      <div class="grid-12 sec-figure-grid" data-reveal>
+        <div class="sec-figure-copy">
+          <h2 id={`${section.id}-h`} class="t-h2 sec-title">{section.heading}</h2>
+          <Flow blocks={section.blocks} context={ctx} lead={shape.paragraphs > 1} />
+        </div>
+        <figure class="sec-figure"><Img src={figure.src} alt={figure.alt} width={figure.width} height={figure.height} /></figure>
+      </div>
+    )}
+
+    {shape.layout === 'editorial' && !figure && (
+      <div class="grid-12 sec-editorial-grid" data-reveal>
+        <h2 id={`${section.id}-h`} class="t-h2 sec-title">{section.heading}</h2>
+        <div class="sec-body"><Flow blocks={section.blocks} context={ctx} lead={shape.paragraphs > 1} /></div>
+      </div>
+    )}
+
+    {shape.layout === 'list-feature' && (
+      <div class="grid-12 sec-editorial-grid" data-reveal>
+        <h2 id={`${section.id}-h`} class="t-h2 sec-title">{section.heading}</h2>
+        <div class="sec-body sec-body-wide"><Flow blocks={section.blocks} context={ctx} /></div>
+      </div>
+    )}
+
+    {(shape.layout === 'index' || shape.layout === 'steps') && (
+      <>
+        <div class="grid-12 sec-head" data-reveal>
+          <h2 id={`${section.id}-h`} class="t-h2 sec-title">{section.heading}</h2>
+          {nonButtons(before).length > 0 && <div class="sec-intro"><Flow blocks={before} context={ctx} /></div>}
+        </div>
+        <ol class:list={['rows', { 'rows-steps': shape.layout === 'steps' }]} role="list" data-reveal="stagger">
+          {titled.map((g, k) => (
+            <li class="row">
+              {shape.layout === 'steps' && <span class="row-step tnum" aria-hidden="true">{String(k + 1).padStart(2, '0')}</span>}
+              <h3 class="t-h3 row-title">{g.heading}</h3>
+              <div class="row-body"><Flow blocks={nonButtons(g.blocks)} context={ctx} /></div>
+              {buttonsOf(g.blocks).length > 0 && (
+                <ul class="row-links" role="list">
+                  {buttonsOf(g.blocks).map((b) => (<li><Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="link" /></li>))}
+                </ul>
+              )}
+            </li>
+          ))}
+        </ol>
+      </>
+    )}
+
+    {shape.layout === 'pairs' && (
+      <>
+        <div class="grid-12 sec-head" data-reveal>
+          <h2 id={`${section.id}-h`} class="t-h2 sec-title">{section.heading}</h2>
+          {before.length > 0 && <div class="sec-intro"><Flow blocks={before} context={ctx} /></div>}
+        </div>
+        <div class="pairs" data-reveal="stagger">
+          {titled.map((g) => (
+            <div class="pair">
+              <h3 class="t-h3 pair-title">{g.heading}</h3>
+              <Flow blocks={g.blocks} context={ctx} buttonsAs="links" />
+            </div>
+          ))}
+        </div>
+      </>
+    )}
+
+    {shape.layout === 'facts' && (
+      <div class="grid-12 sec-facts-grid" data-reveal>
+        <h2 id={`${section.id}-h`} class="t-h2 sec-title">{section.heading}</h2>
+        <div class="sec-body">
+          <dl class="data-table">
+            {(section.blocks.find((b) => b.type === 'list') as any).items.map((i: any) => { const [k, v] = fact(i.text); return (<div class="data-row"><dt>{k}</dt><dd>{v}</dd></div>); })}
+          </dl>
+          <div class="btn-row flow-btns">
+            {buttonsOf(section.blocks).map((b) => (<Button href={b.linkType === 'external' && b.text.includes('CORDIS') ? cordisUrl(page) : b.href} label={b.text} linkType={b.linkType === 'external' && !cordisUrl(page) ? 'document' : b.linkType} context={ctx} />))}
+          </div>
+        </div>
+      </div>
+    )}
+
+    {shape.layout === 'locations' && (
+      <>
+        <div class="grid-12 sec-head" data-reveal>
+          <h2 id={`${section.id}-h`} class="t-h2 sec-title">{section.heading}</h2>
+          {before.length > 0 && <div class="sec-intro"><Flow blocks={before} context={ctx} /></div>}
+        </div>
+        <ul class="locations" role="list" data-reveal="stagger">
+          {titled.map((g) => {
+            const lines = g.blocks.filter((b) => b.type === 'p').map((b: any) => b.text);
+            const isSentence = (l: string) => l.length > 40 && /\.$/.test(l);
+            const addr = lines.filter((l) => !/^(Tel\.|E-mail)/.test(l) && !isSentence(l));
+            const tel = lines.find((l) => l.startsWith('Tel.'));
+            const mail = lines.find((l) => l.startsWith('E-mail'));
+            const note = lines.find((l) => isSentence(l) && !l.startsWith('Tel.') && !l.startsWith('E-mail'));
+            const isCta = !addr.length;
+            if (isCta) return (<li class="location location-cta"><h3 class="t-h3">{g.heading}</h3><Flow blocks={g.blocks} context={ctx} /></li>);
+            const mapQ = encodeURIComponent(addr.filter((l) => !/S\.p\.A\./.test(l)).join(', '));
+            return (
+              <li class="location">
+                <h3 class="t-h3 location-title">{g.heading}</h3>
+                <address>{addr.map((l) => <span>{l}</span>)}</address>
+                {tel && <a class="location-tel tnum" href={`tel:+39${tel.replace(/\D/g, '')}`}><Icon name="phone" size={16} />{tel}</a>}
+                {mail && <a class="location-tel" href={`mailto:${mail.replace(/^E-mail:\s*/, '')}`}><Icon name="mail" size={16} />{mail}</a>}
+                {note && <p class="t-small t-muted location-note">{note}</p>}
+                {buttonsOf(g.blocks).map((b) => (<Button href={`https://www.google.com/maps/search/?api=1&query=${mapQ}`} label={b.text} linkType="external" variant="link" />))}
+              </li>
+            );
+          })}
+        </ul>
+      </>
+    )}
+
+    {shape.layout === 'links' && (
+      <div class="grid-12 sec-editorial-grid" data-reveal>
+        <h2 id={`${section.id}-h`} class="t-h2 sec-title">{section.heading}</h2>
+        <div class="sec-body"><Flow blocks={section.blocks} context={ctx} buttonsAs="links" /></div>
+      </div>
+    )}
+
+    {shape.layout === 'component' && (
+      <div class="grid-12 sec-head" data-reveal>
+        <h2 id={`${section.id}-h`} class="t-h2 sec-title">{section.heading}</h2>
+      </div>
+    )}
+
+    {components.map((c: any) => (<ComponentBlock text={c.text} page={page} />))}
+    {shape.layout === 'component' && buttonsOf(section.blocks).length > 0 && (
+      <div class="btn-row flow-btns">{buttonsOf(section.blocks).map((b) => (<Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} />))}</div>
+    )}
+  </div>
+</section>
+

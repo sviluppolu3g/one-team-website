@@ -1,0 +1,29 @@
+---
+// Chiusura di pagina in blu istituzionale: usa la CTA di contatto della pagina (testo del PDF) e i recapiti
+// della pagina Contatti. Nessun testo nuovo. Le pagine che chiudono già con una CTA nel PDF non la duplicano.
+import Icon from './Icon.astro';
+import Button from './Button.astro';
+import type { Page } from '../lib/content';
+interface Props { page: Page }
+const { page } = Astro.props;
+if (page.template === 'contact') return;
+const contact = (page.blocks.find((b: any) => b.type === 'button' && b.linkType === 'contact') as any) ?? { text: 'Parla con un esperto', href: '/contatti', linkType: 'contact' };
+---
+<aside class="closing surface-dark surface-deep" aria-label="Contatti">
+  <div class="container closing-grid">
+    <div class="closing-lines" aria-hidden="true">
+      <svg viewBox="0 0 600 200" preserveAspectRatio="none"><g fill="none" stroke="currentColor" stroke-width="1">
+        <path d="M0 150 C 120 150, 160 60, 300 60 S 480 150, 600 150" /><path d="M0 170 C 140 170, 180 90, 300 90 S 460 170, 600 170" opacity=".5" />
+        <path d="M0 120 C 100 120, 170 30, 300 30 S 500 120, 600 120" opacity=".35" />
+        <circle cx="300" cy="60" r="3.5" fill="currentColor" /><circle cx="300" cy="30" r="2.5" fill="currentColor" opacity=".6" /></g></svg>
+    </div>
+    <div class="closing-cta">
+      <Button href={contact.href ?? '/contatti'} label={contact.text} linkType="contact" context={page.title} variant="on-dark" />
+    </div>
+    <dl class="closing-contacts">
+      <div><dt>Telefono</dt><dd><a class="tnum" href="tel:+390247719331">02 47719331</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:oneteam@oneteam.it">oneteam@oneteam.it</a></dd></div>
+      <div><dt>Sedi</dt><dd><a href="/one-team/sedi">Milano, Torino, Brescia, Reggio Emilia, Roma e One Team Point<Icon name="arrow" size={14} /></a></dd></div>
+    </dl>
+  </div>
+</aside>

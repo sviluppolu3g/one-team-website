@@ -1,0 +1,2276 @@
+{
+ "_meta": {
+  "generated": "2026-11-27",
+  "note": "Mappa centralizzata degli asset. src = originale; webp = versione ottimizzata (max 2400px) generata con sharp. Vedi ASSET-INVENTORY.md per fonti e diritti."
+ },
+ "brand.logo": {
+  "src": "/assets/brand/one-team-logo.png",
+  "webp": "/assets/brand/one-team-logo.webp",
+  "alt": "Logo One Team",
+  "width": 300,
+  "height": 85,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2021/05/OneTeam.png"
+ },
+ "brand.logo2x": {
+  "src": "/assets/brand/one-team-logo@2x.png",
+  "webp": "/assets/brand/one-team-logo@2x.webp",
+  "alt": "Logo One Team",
+  "width": 600,
+  "height": 170,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2021/05/OneTeam@2x.png"
+ },
+ "brand.logoFooter": {
+  "src": "/assets/brand/one-team-logo-footer.png",
+  "webp": "/assets/brand/one-team-logo-footer.webp",
+  "alt": "Logo One Team",
+  "width": 240,
+  "height": 68,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2021/05/OneTeam-footer.png"
+ },
+ "brand.logoStacked": {
+  "src": "/assets/brand/one-team-logo-verticale.jpg",
+  "webp": "/assets/brand/one-team-logo-verticale.webp",
+  "alt": "Logo One Team",
+  "width": 800,
+  "height": 799,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/04/OneTeam_RGB.jpg"
+ },
+ "brand.logoSolutions": {
+  "src": "/assets/brand/one-team-solutions-logo.png",
+  "webp": "/assets/brand/one-team-solutions-logo.webp",
+  "alt": "Logo One Team Solutions",
+  "width": 800,
+  "height": 362,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/OneTeam_RGB_Solutions-02.png"
+ },
+ "brand.favicon16": {
+  "src": "/assets/brand/favicon-16.png",
+  "webp": null,
+  "alt": "Simbolo One Team",
+  "width": 16,
+  "height": 16,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/03/favicon16.png"
+ },
+ "brand.favicon32": {
+  "src": "/assets/brand/favicon-32.png",
+  "webp": null,
+  "alt": "Simbolo One Team",
+  "width": 32,
+  "height": 32,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/03/favicon32.png"
+ },
+ "brand.otPlatinumLockup": {
+  "src": "/assets/brand/one-team-autodesk-platinum-partner-lockup.jpg",
+  "webp": "/assets/brand/one-team-autodesk-platinum-partner-lockup.webp",
+  "alt": "One Team, Autodesk Platinum Partner",
+  "width": 1276,
+  "height": 577,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/04/OT_Platinum_blue.jpg"
+ },
+ "badge.autodeskPlatinum": {
+  "src": "/assets/brand/badge-autodesk-platinum-partner.png",
+  "webp": "/assets/brand/badge-autodesk-platinum-partner.webp",
+  "alt": "Autodesk Platinum Partner",
+  "width": 845,
+  "height": 215,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2026/10/autodesk-platinum-partner-logo-rgb-black_sfondobianco.png"
+ },
+ "badge.autodeskPlatinumSmall": {
+  "src": "/assets/brand/badge-ot-platinum.png",
+  "webp": "/assets/brand/badge-ot-platinum.webp",
+  "alt": "Autodesk Platinum Partner",
+  "width": 342,
+  "height": 89,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/OT_PLATINUM-500x211-1.png"
+ },
+ "badge.autodeskAtc": {
+  "src": "/assets/brand/badge-autodesk-authorized-training-center.png",
+  "webp": "/assets/brand/badge-autodesk-authorized-training-center.webp",
+  "alt": "Autodesk Authorized Training Center",
+  "width": 839,
+  "height": 214,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/autodesk-authorized-training-center-logo-rgb-black.png"
+ },
+ "badge.esriGold": {
+  "src": "/assets/brand/badge-esri-partner-network-gold.png",
+  "webp": "/assets/brand/badge-esri-partner-network-gold.webp",
+  "alt": "Esri Partner Network Gold",
+  "width": 1119,
+  "height": 286,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2026/01/H_esriPartnerNet-gold_sRGB.png"
+ },
+ "badge.arcgisMarketplace": {
+  "src": "/assets/brand/badge-arcgis-marketplace-provider.png",
+  "webp": "/assets/brand/badge-arcgis-marketplace-provider.webp",
+  "alt": "ArcGIS Marketplace Provider",
+  "width": 1038,
+  "height": 367,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2025/03/arcgis-marketplace-provider-big.png"
+ },
+ "badge.accruentGold": {
+  "src": "/assets/brand/badge-accruent-gold-partner.png",
+  "webp": "/assets/brand/badge-accruent-gold-partner.webp",
+  "alt": "Accruent Gold Partner",
+  "width": 4609,
+  "height": 4610,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/02/Gold-Partner-Logo.png"
+ },
+ "badge.hpGold": {
+  "src": "/assets/brand/badge-hp-gold-partner.png",
+  "webp": "/assets/brand/badge-hp-gold-partner.webp",
+  "alt": "HP Gold Partner",
+  "width": 295,
+  "height": 143,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/HP_bordo.png"
+ },
+ "badge.unityPlatinum": {
+  "src": "/assets/brand/badge-unity-platinum-authorized-reseller.png",
+  "webp": "/assets/brand/badge-unity-platinum-authorized-reseller.webp",
+  "alt": "Unity Platinum Authorized Reseller",
+  "width": 1010,
+  "height": 275,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/02/U_PlatinumAuthorizedReseller_Badge_Black_RGB.png"
+ },
+ "partner.autodesk": {
+  "src": "/assets/partners/autodesk-platinum-partner.png",
+  "webp": "/assets/partners/autodesk-platinum-partner.webp",
+  "alt": "Autodesk",
+  "width": 556,
+  "height": 273,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/autodesk.png"
+ },
+ "partner.esri": {
+  "src": "/assets/brand/badge-esri-partner-network-gold.png",
+  "webp": "/assets/brand/badge-esri-partner-network-gold.webp",
+  "alt": "Esri",
+  "width": 1119,
+  "height": 286,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2026/01/H_esriPartnerNet-gold_sRGB.png"
+ },
+ "partner.accruent": {
+  "src": "/assets/partners/accruent-gold-partner.png",
+  "webp": "/assets/partners/accruent-gold-partner.webp",
+  "alt": "Accruent",
+  "width": 295,
+  "height": 143,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/02/accruent-gold-partner-home.png"
+ },
+ "partner.leica": {
+  "src": "/assets/partners/hexagon-leica-geosystems.png",
+  "webp": "/assets/partners/hexagon-leica-geosystems.webp",
+  "alt": "Hexagon Leica Geosystems",
+  "width": 295,
+  "height": 145,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/03/leica2.png"
+ },
+ "partner.hp": {
+  "src": "/assets/brand/badge-hp-gold-partner.png",
+  "webp": "/assets/brand/badge-hp-gold-partner.webp",
+  "alt": "HP",
+  "width": 295,
+  "height": 143,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/HP_bordo.png"
+ },
+ "partner.lenovo": {
+  "src": "/assets/partners/lenovo.png",
+  "webp": "/assets/partners/lenovo.webp",
+  "alt": "Lenovo",
+  "width": 556,
+  "height": 273,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/lenovo.png"
+ },
+ "partner.transoft": {
+  "src": "/assets/partners/transoft-solutions.png",
+  "webp": "/assets/partners/transoft-solutions.webp",
+  "alt": "Transoft Solutions",
+  "width": 556,
+  "height": 273,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/transoft.png"
+ },
+ "partner.unity": {
+  "src": "/assets/partners/unity-platinum-reseller.png",
+  "webp": "/assets/partners/unity-platinum-reseller.webp",
+  "alt": "Unity",
+  "width": 295,
+  "height": 143,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/04/Progetto-senza-titolo-4.png"
+ },
+ "partner.titan4": {
+  "src": "/assets/partners/titan4.png",
+  "webp": "/assets/partners/titan4.webp",
+  "alt": "Titan4",
+  "width": 320,
+  "height": 132,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/04/Logo-Titan4-1.png"
+ },
+ "partner.bluebeam": {
+  "src": "/assets/partners/bluebeam.png",
+  "webp": "/assets/partners/bluebeam.webp",
+  "alt": "Bluebeam",
+  "width": 720,
+  "height": 143,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2024/06/BB-Logo-Horizontal-Blue-4x.png"
+ },
+ "partner.sketchup": {
+  "src": "/assets/partners/sketchup-trimble.png",
+  "webp": "/assets/partners/sketchup-trimble.webp",
+  "alt": "SketchUp",
+  "width": 2240,
+  "height": 597,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2025/10/SketchUp-TrimbleProduct-Logo.png"
+ },
+ "partner.maintenanceConnection": {
+  "src": "/assets/partners/accruent-maintenance-connection.png",
+  "webp": "/assets/partners/accruent-maintenance-connection.webp",
+  "alt": "Maintenance Connection",
+  "width": 599,
+  "height": 124,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2021/09/mc.png"
+ },
+ "partner.meridian": {
+  "src": "/assets/partners/accruent-meridian.png",
+  "webp": "/assets/partners/accruent-meridian.webp",
+  "alt": "Meridian",
+  "width": 599,
+  "height": 124,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2021/09/meridianpsd.png"
+ },
+ "partner.redeye": {
+  "src": "/assets/partners/accruent-redeye.svg",
+  "webp": null,
+  "alt": "Accruent RedEye",
+  "width": 923,
+  "height": 212,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2026/05/Accruent-RedEye-Logo.svg"
+ },
+ "partner.syneto": {
+  "src": "/assets/partners/syneto.jpg",
+  "webp": "/assets/partners/syneto.webp",
+  "alt": "Syneto",
+  "width": 1382,
+  "height": 540,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2021/12/syneto-logo-new-motto.jpg"
+ },
+ "partner.factorial": {
+  "src": "/assets/partners/factorial.svg",
+  "webp": null,
+  "alt": "Factorial",
+  "width": 688,
+  "height": 144,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2025/05/Factorial-logo.svg"
+ },
+ "partner.infocadFm": {
+  "src": "/assets/partners/infocad-fm.png",
+  "webp": "/assets/partners/infocad-fm.webp",
+  "alt": "infocad.FM",
+  "width": 1920,
+  "height": 640,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/03/logo_Infocad_BIM_for_Facility_Management_def.png"
+ },
+ "partner.plannerly": {
+  "src": "/assets/partners/plannerly.png",
+  "webp": "/assets/partners/plannerly.webp",
+  "alt": "Plannerly",
+  "width": 800,
+  "height": 800,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/03/Progetto-senza-titolo-2.png"
+ },
+ "partner.smeup": {
+  "src": "/assets/partners/smeup.png",
+  "webp": "/assets/partners/smeup.webp",
+  "alt": "smeup",
+  "width": 800,
+  "height": 700,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2021/06/smeup-oneteam.png"
+ },
+ "partner.fondoProfessioni": {
+  "src": "/assets/partners/fondo-professioni.png",
+  "webp": "/assets/partners/fondo-professioni.webp",
+  "alt": "Fondo Professioni",
+  "width": 3072,
+  "height": 682,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/06/Logo_FP_H_Colors.png"
+ },
+ "partner.autodesk.aecCollection": {
+  "src": "/assets/partners/autodesk-aec-collection-lockup.png",
+  "webp": "/assets/partners/autodesk-aec-collection-lockup.webp",
+  "alt": "Autodesk AEC Collection",
+  "width": 2147,
+  "height": 426,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/07/Architecture-Engineering-Construction-Collection-2023-lockup-Blk-OL-ADSK-No-Year-stacked.png"
+ },
+ "partner.autodesk.pdmCollection": {
+  "src": "/assets/partners/autodesk-product-design-manufacturing-collection-lockup.png",
+  "webp": "/assets/partners/autodesk-product-design-manufacturing-collection-lockup.webp",
+  "alt": "Autodesk Product Design & Manufacturing Collection",
+  "width": 2121,
+  "height": 455,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/04/Product-Design-Manufacturing-Collection-2023-lockup-Blk-OL-ADSK-No-Year-Stacked.png"
+ },
+ "partner.autodesk.meCollection": {
+  "src": "/assets/partners/autodesk-media-entertainment-collection-lockup.png",
+  "webp": "/assets/partners/autodesk-media-entertainment-collection-lockup.webp",
+  "alt": "Autodesk Media & Entertainment Collection",
+  "width": 1985,
+  "height": 425,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/04/Media-Entertainment-Collection-2023-lockup-Blk-OL-ADSK-No-Year-Stacked.png"
+ },
+ "partner.autodesk.autocad": {
+  "src": "/assets/partners/autodesk-autocad-lockup.png",
+  "webp": "/assets/partners/autodesk-autocad-lockup.webp",
+  "alt": "Autodesk AutoCAD",
+  "width": 1948,
+  "height": 322,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2026/10/AutoCAD-2026-lockup-Blk-OL-ADSK-No-Year-1-line.png"
+ },
+ "partner.autodesk.forma": {
+  "src": "/assets/partners/autodesk-forma-lockup.png",
+  "webp": "/assets/partners/autodesk-forma-lockup.webp",
+  "alt": "Autodesk Forma",
+  "width": 1078,
+  "height": 268,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2026/09/Forma-lockup-Blk-OL-ADSK-No-Year-Stacked.png"
+ },
+ "partner.autodesk.fusion": {
+  "src": "/assets/partners/autodesk-fusion-lockup.png",
+  "webp": "/assets/partners/autodesk-fusion-lockup.webp",
+  "alt": "Autodesk Fusion",
+  "width": 1788,
+  "height": 322,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2026/10/Fusion-2025-lockup-Blk-OL-ADSK-No-Year-1-line.png"
+ },
+ "partner.autodesk.inventor": {
+  "src": "/assets/partners/autodesk-inventor-lockup.png",
+  "webp": "/assets/partners/autodesk-inventor-lockup.webp",
+  "alt": "Autodesk Inventor",
+  "width": 1930,
+  "height": 322,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2026/10/Inventor-2023-lockup-Blk-OL-ADSK-No-Year-1-line.png"
+ },
+ "partner.esri.arcgisDesktop": {
+  "src": "/assets/partners/esri-arcgis-desktop-icon.png",
+  "webp": "/assets/partners/esri-arcgis-desktop-icon.webp",
+  "alt": "ArcGIS Desktop",
+  "width": 350,
+  "height": 350,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/03/1.png"
+ },
+ "partner.esri.arcgisPro": {
+  "src": "/assets/partners/esri-arcgis-pro-icon.png",
+  "webp": "/assets/partners/esri-arcgis-pro-icon.webp",
+  "alt": "ArcGIS Pro",
+  "width": 350,
+  "height": 350,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/03/2.png"
+ },
+ "partner.esri.arcgisEnterprise": {
+  "src": "/assets/partners/esri-arcgis-enterprise-icon.png",
+  "webp": "/assets/partners/esri-arcgis-enterprise-icon.webp",
+  "alt": "ArcGIS Enterprise",
+  "width": 350,
+  "height": 350,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/03/3.png"
+ },
+ "partner.esri.apps": {
+  "src": "/assets/partners/esri-apps-icon.png",
+  "webp": "/assets/partners/esri-apps-icon.webp",
+  "alt": "App Esri",
+  "width": 350,
+  "height": 350,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/03/4.png"
+ },
+ "partner.esri.arcgisOnline": {
+  "src": "/assets/partners/esri-arcgis-online-icon.png",
+  "webp": "/assets/partners/esri-arcgis-online-icon.webp",
+  "alt": "ArcGIS Online",
+  "width": 350,
+  "height": 350,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/03/5.png"
+ },
+ "partner.esri.arcgisGeobim": {
+  "src": "/assets/partners/esri-arcgis-geobim-icon.png",
+  "webp": "/assets/partners/esri-arcgis-geobim-icon.webp",
+  "alt": "ArcGIS GeoBIM",
+  "width": 350,
+  "height": 350,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/08/Progetto-senza-titolo.png"
+ },
+ "partner.accruent.mcScreenshot": {
+  "src": "/assets/partners/accruent-maintenance-connection-dashboard.png",
+  "webp": "/assets/partners/accruent-maintenance-connection-dashboard.webp",
+  "alt": "Dashboard di Maintenance Connection con indicatori di manutenzione",
+  "width": 2780,
+  "height": 1768,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2026/05/Immagine3-1.png"
+ },
+ "partner.accruent.redeyeScreenshot": {
+  "src": "/assets/partners/accruent-redeye-interfaccia.png",
+  "webp": "/assets/partners/accruent-redeye-interfaccia.webp",
+  "alt": "Interfaccia di Accruent RedEye per la gestione dei disegni tecnici",
+  "width": 3286,
+  "height": 2019,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2026/05/Immagine2.png"
+ },
+ "product.bip.logo": {
+  "src": "/assets/products/bip-bim-inspect-platform-logo.png",
+  "webp": "/assets/products/bip-bim-inspect-platform-logo.webp",
+  "alt": "Logo BIP – BIM Inspect Platform",
+  "width": 2470,
+  "height": 1567,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/11/BIP_LogoDEF.png"
+ },
+ "product.bip.icon": {
+  "src": "/assets/products/bip-icona.png",
+  "webp": "/assets/products/bip-icona.webp",
+  "alt": "Icona BIP",
+  "width": 1080,
+  "height": 852,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/11/BIP_loghino-pag-prodotti.png"
+ },
+ "product.bip.infographic": {
+  "src": "/assets/products/bip-infografica.png",
+  "webp": "/assets/products/bip-infografica.webp",
+  "alt": "Infografica del funzionamento di BIP tra modello BIM, piattaforme Autodesk e sistemi gestionali",
+  "width": 3052,
+  "height": 1578,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/11/infografica.png"
+ },
+ "product.geomaster.logo": {
+  "src": "/assets/products/geomaster-logo.png",
+  "webp": "/assets/products/geomaster-logo.webp",
+  "alt": "Logo Geomaster",
+  "width": 7958,
+  "height": 1647,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2025/03/Geomaster_Logo_RGB_fondo-bianco.png"
+ },
+ "product.geomaster.visual": {
+  "src": "/assets/products/geomaster-visual-app.jpg",
+  "webp": "/assets/products/geomaster-visual-app.webp",
+  "alt": "Smartphone con mappa di Geomaster in ambiente montano",
+  "width": 800,
+  "height": 800,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – da verificare prima della pubblicazione (materiale datato)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/Geomaster_quadrata.jpg"
+ },
+ "product.geomaster.icon": {
+  "src": "/assets/products/geomaster-icona.png",
+  "webp": "/assets/products/geomaster-icona.webp",
+  "alt": "Icona Geomaster",
+  "width": 512,
+  "height": 512,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2021/12/001-map.png"
+ },
+ "product.formaReflect.logo": {
+  "src": "/assets/products/forma-reflect-logo-acc-reflect.png",
+  "webp": "/assets/products/forma-reflect-logo-acc-reflect.webp",
+  "alt": "Logo ACC Reflect, oggi Forma Reflect",
+  "width": 1250,
+  "height": 862,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – da verificare prima della pubblicazione (materiale datato)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2024/07/Logo_ACCReflect_RGB_Versione-fondo-bianco.png"
+ },
+ "product.formaReflect.icon": {
+  "src": "/assets/products/forma-reflect-icona.png",
+  "webp": "/assets/products/forma-reflect-icona.webp",
+  "alt": "Icona Forma Reflect",
+  "width": 1713,
+  "height": 779,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/11/Loghino_Pag-prodotti.png"
+ },
+ "product.formaReflect.banner": {
+  "src": "/assets/products/forma-reflect-destinazioni-backup.png",
+  "webp": "/assets/products/forma-reflect-destinazioni-backup.webp",
+  "alt": "Destinazioni di backup supportate: archivio locale, SharePoint, Meridian, hub ACC e BIM 360",
+  "width": 811,
+  "height": 226,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – da verificare prima della pubblicazione (materiale datato)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/09/ITA-BannerProdotto.png"
+ },
+ "product.autodoks.logo": {
+  "src": "/assets/products/autodoks-logo.jpg",
+  "webp": "/assets/products/autodoks-logo.webp",
+  "alt": "Logo AutoDoks",
+  "width": 500,
+  "height": 92,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/logo-autodoks.jpg"
+ },
+ "product.autodoks.diagram": {
+  "src": "/assets/products/autodoks-schema-funzionale.jpg",
+  "webp": "/assets/products/autodoks-schema-funzionale.webp",
+  "alt": "Schema delle integrazioni di AutoDoks",
+  "width": 1200,
+  "height": 733,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – da verificare prima della pubblicazione (materiale datato)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/Autodoks.jpg"
+ },
+ "product.planmaster.icon": {
+  "src": "/assets/products/planmaster-icona.png",
+  "webp": "/assets/products/planmaster-icona.webp",
+  "alt": "Icona PlanMaster",
+  "width": 512,
+  "height": 512,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2021/12/003-bar-graph.png"
+ },
+ "product.planmaster.screenshot1": {
+  "src": "/assets/products/planmaster-screenshot-pianificazione.png",
+  "webp": "/assets/products/planmaster-screenshot-pianificazione.webp",
+  "alt": "Schermata di pianificazione di PlanMaster con diagramma di Gantt",
+  "width": 1024,
+  "height": 521,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – da verificare prima della pubblicazione (materiale datato)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2021/12/pianificazione1-1024x521-1.png"
+ },
+ "product.planmaster.screenshot2": {
+  "src": "/assets/products/planmaster-screenshot-timesheet.png",
+  "webp": "/assets/products/planmaster-screenshot-timesheet.webp",
+  "alt": "Schermata timesheet di PlanMaster",
+  "width": 1024,
+  "height": 336,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – da verificare prima della pubblicazione (materiale datato)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2021/12/timesheet1-1024x336-1.png"
+ },
+ "product.planmaster.screenshot3": {
+  "src": "/assets/products/planmaster-screenshot-report.jpg",
+  "webp": "/assets/products/planmaster-screenshot-report.webp",
+  "alt": "Report delle ore per commessa generato da PlanMaster",
+  "width": 385,
+  "height": 361,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – da verificare prima della pubblicazione (materiale datato)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2021/12/reporting2.jpg"
+ },
+ "product.vaultCatalog.icon": {
+  "src": "/assets/products/vault-catalog-icona.png",
+  "webp": "/assets/products/vault-catalog-icona.webp",
+  "alt": "Icona Vault Catalog",
+  "width": 512,
+  "height": 512,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2021/12/005-folder.png"
+ },
+ "product.transmittal.icon": {
+  "src": "/assets/products/transmittal-icona.png",
+  "webp": "/assets/products/transmittal-icona.webp",
+  "alt": "Icona Transmittal",
+  "width": 512,
+  "height": 512,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2021/12/006-document.png"
+ },
+ "product.encoderBomer.webinar": {
+  "src": "/assets/products/encoder-bomer-copertina-webinar.png",
+  "webp": "/assets/products/encoder-bomer-copertina-webinar.webp",
+  "alt": "Copertina del webinar su Encoder e BOMer, applicativi One Team per Inventor e Vault",
+  "width": 1920,
+  "height": 1080,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2025/11/Copertina_Webinar-Bomer-Encoder-1.png"
+ },
+ "product.civimap.logo": {
+  "src": "/assets/products/civimap-logo.png",
+  "webp": "/assets/products/civimap-logo.webp",
+  "alt": "Logo CiviMap",
+  "width": 1200,
+  "height": 1200,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2024/07/RGB_CiviMap_Logo_Fondo-bianco.png"
+ },
+ "product.hyperNodes.logo": {
+  "src": "/assets/products/hyper-nodes-package-logo.png",
+  "webp": "/assets/products/hyper-nodes-package-logo.webp",
+  "alt": "Logo Hyper Nodes Package",
+  "width": 1835,
+  "height": 1497,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2024/09/RGB_HyperNodesPackage_Logo.png"
+ },
+ "product.erpIntegration.icon": {
+  "src": "/assets/products/erp-integration-icona.png",
+  "webp": "/assets/products/erp-integration-icona.webp",
+  "alt": "Icona ERP Integration",
+  "width": 1451,
+  "height": 1455,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/11/OT-ERP_Integration.png"
+ },
+ "product.infrastructureKit.banner": {
+  "src": "/assets/products/infrastructure-kit-for-revit.jpg",
+  "webp": "/assets/products/infrastructure-kit-for-revit.webp",
+  "alt": "Galleria stradale illuminata, immagine di Infrastructure Kit for Revit",
+  "width": 600,
+  "height": 170,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2021/12/infrastructure-kit-for-revit.jpg"
+ },
+ "project.creteValley.logo": {
+  "src": "/assets/projects/crete-valley-logo.svg",
+  "webp": null,
+  "alt": "Logo del progetto CRETE VALLEY",
+  "width": 613,
+  "height": 110,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Emblema UE: uso secondo le regole di visibilità del programma di finanziamento, da verificare",
+  "source": "https://www.oneteam.it/wp-content/uploads/2024/06/Logo-1.svg"
+ },
+ "project.creteValley.map": {
+  "src": "/assets/projects/crete-valley-mappa-creta.png",
+  "webp": "/assets/projects/crete-valley-mappa-creta.webp",
+  "alt": "Mappa dell'isola di Creta con i siti del progetto CRETE VALLEY",
+  "width": 1209,
+  "height": 765,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2024/06/map2.png"
+ },
+ "project.eu.cofunded": {
+  "src": "/assets/projects/eu-co-funded-by-the-european-union.png",
+  "webp": "/assets/projects/eu-co-funded-by-the-european-union.webp",
+  "alt": "Cofinanziato dall'Unione europea",
+  "width": 317,
+  "height": 71,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Emblema UE: uso secondo le regole di visibilità del programma di finanziamento, da verificare",
+  "source": "https://www.oneteam.it/wp-content/uploads/2024/06/cveu.png"
+ },
+ "service.bim.hero": {
+  "src": "/assets/services/bim-modello-edificio-digital-twin.jpg",
+  "webp": "/assets/services/bim-modello-edificio-digital-twin.webp",
+  "alt": "Modello BIM di un edificio con strutture e impianti in evidenza",
+  "width": 900,
+  "height": 767,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/aec-bim-to-digital-twin-digital-transformation-01.jpg"
+ },
+ "service.bim.cde": {
+  "src": "/assets/services/bim-cantiere-edificio-cde.jpg",
+  "webp": "/assets/services/bim-cantiere-edificio-cde.webp",
+  "alt": "Edificio in costruzione con ponteggi e facciata in vetro",
+  "width": 900,
+  "height": 900,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/cde.jpg"
+ },
+ "service.bim.fieldTablet": {
+  "src": "/assets/services/bim-cantiere-tablet.jpg",
+  "webp": "/assets/services/bim-cantiere-tablet.webp",
+  "alt": "Tecnici in cantiere consultano il progetto su un tablet",
+  "width": 900,
+  "height": 599,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/Construction-GEJohnson-ColoradoSprings-1224.jpg"
+ },
+ "service.bim.scanPointCloud": {
+  "src": "/assets/services/scan-to-bim-nuvola-di-punti-recap.jpg",
+  "webp": "/assets/services/scan-to-bim-nuvola-di-punti-recap.webp",
+  "alt": "Nuvola di punti di un rilievo laser scanner visualizzata in ReCap Pro",
+  "width": 1152,
+  "height": 648,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – da verificare prima della pubblicazione (materiale datato)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2021/07/Immagine_1-Nuvola-di-punti-in-RecapPro.jpg"
+ },
+ "service.bim.scanLeica": {
+  "src": "/assets/services/scan-to-bim-laser-scanner-leica-blk360.jpg",
+  "webp": "/assets/services/scan-to-bim-laser-scanner-leica-blk360.webp",
+  "alt": "Laser scanner Leica BLK360",
+  "width": 800,
+  "height": 800,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2021/07/Immagine_2-leica_blk360.jpg"
+ },
+ "service.bim.modelChecking": {
+  "src": "/assets/services/model-checking-verifica-modello.png",
+  "webp": "/assets/services/model-checking-verifica-modello.webp",
+  "alt": "Modello strutturale BIM sottoposto a verifica",
+  "width": 900,
+  "height": 900,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/verifica-modelli.png"
+ },
+ "service.bim.modelCheckingDesk": {
+  "src": "/assets/services/model-checking-progettista.jpg",
+  "webp": "/assets/services/model-checking-progettista.webp",
+  "alt": "Progettista che verifica un progetto al computer",
+  "width": 900,
+  "height": 900,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/model-checking.jpg"
+ },
+ "service.bim.generative": {
+  "src": "/assets/services/automation-generative-design-pavillion.jpg",
+  "webp": "/assets/services/automation-generative-design-pavillion.webp",
+  "alt": "Struttura a guscio progettata con generative design",
+  "width": 900,
+  "height": 506,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/generative-design-Dynamo-Pavillion-03.jpg"
+ },
+ "service.bim.generativeDiagram": {
+  "src": "/assets/services/automation-generative-design-ottimizzazione.jpg",
+  "webp": "/assets/services/automation-generative-design-ottimizzazione.webp",
+  "alt": "Analisi di ottimizzazione con generative design su un masterplan",
+  "width": 900,
+  "height": 506,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/generative-design-optimization-diagram.jpg"
+ },
+ "service.bim.vr": {
+  "src": "/assets/services/realta-virtuale-visori-vr.jpg",
+  "webp": "/assets/services/realta-virtuale-visori-vr.webp",
+  "alt": "Professionisti esplorano un progetto con visori di realtà virtuale",
+  "width": 800,
+  "height": 533,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/03/VR-Center-6K-0904.jpg"
+ },
+ "service.bim.bimGis": {
+  "src": "/assets/services/integrazione-bim-gis-schema.png",
+  "webp": "/assets/services/integrazione-bim-gis-schema.webp",
+  "alt": "Schema degli ambiti di integrazione BIM-GIS",
+  "width": 1189,
+  "height": 844,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/03/bim_gis_site.png"
+ },
+ "service.bim.bandi": {
+  "src": "/assets/services/consulenza-bandi-gara-riunione.jpg",
+  "webp": "/assets/services/consulenza-bandi-gara-riunione.webp",
+  "alt": "Consulenti analizzano documenti di gara al computer",
+  "width": 900,
+  "height": 900,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/Consulenza_Audit.jpg"
+ },
+ "service.gis.hero": {
+  "src": "/assets/services/gis-mappatura-aerea-territorio.jpg",
+  "webp": "/assets/services/gis-mappatura-aerea-territorio.webp",
+  "alt": "Vista aerea di un territorio con layer GIS sovrapposti",
+  "width": 1980,
+  "height": 1206,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/IMG_3.jpg"
+ },
+ "service.gis.layers": {
+  "src": "/assets/services/gis-layer-banche-dati.jpg",
+  "webp": "/assets/services/gis-layer-banche-dati.webp",
+  "alt": "Livelli informativi cartografici sovrapposti",
+  "width": 764,
+  "height": 1000,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/03/GIS_img_2.jpg"
+ },
+ "service.gis.utilities": {
+  "src": "/assets/services/gis-utility-network-mappa.png",
+  "webp": "/assets/services/gis-utility-network-mappa.webp",
+  "alt": "Mappa schematica di una rete di sottoservizi",
+  "width": 631,
+  "height": 406,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/05/gis-utilities.png"
+ },
+ "service.gis.fieldOps": {
+  "src": "/assets/services/gis-field-operations-tablet-cantiere.jpg",
+  "webp": "/assets/services/gis-field-operations-tablet-cantiere.webp",
+  "alt": "Tecnico con casco consulta dati sul tablet in cantiere",
+  "width": 534,
+  "height": 800,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/04/Construction-Miron-Iowa-0753.jpg"
+ },
+ "service.gis.webgis": {
+  "src": "/assets/services/webgis-monitoraggio-ambientale-app.jpg",
+  "webp": "/assets/services/webgis-monitoraggio-ambientale-app.webp",
+  "alt": "Applicazione WebGIS di monitoraggio ambientale con mappa e tabella dati",
+  "width": 1933,
+  "height": 967,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – da verificare prima della pubblicazione (materiale datato)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2024/05/Cattura.jpg"
+ },
+ "service.gis.planning": {
+  "src": "/assets/services/gis-pianificazione-territoriale-analisi.png",
+  "webp": "/assets/services/gis-pianificazione-territoriale-analisi.webp",
+  "alt": "Analisi territoriali 3D con mappe di calore sugli edifici",
+  "width": 1200,
+  "height": 800,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/05/Progetto-senza-titolo-12.png"
+ },
+ "service.manufacturing.hero": {
+  "src": "/assets/services/manufacturing-taglio-plasma-officina.jpg",
+  "webp": "/assets/services/manufacturing-taglio-plasma-officina.webp",
+  "alt": "Lavorazione industriale con taglio laser in officina",
+  "width": 2000,
+  "height": 1333,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/banda_making_3.jpg"
+ },
+ "service.manufacturing.factory": {
+  "src": "/assets/services/manufacturing-fabbrica-digitale-render.jpg",
+  "webp": "/assets/services/manufacturing-fabbrica-digitale-render.webp",
+  "alt": "Render di uno stabilimento produttivo digitalizzato",
+  "width": 1200,
+  "height": 675,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/mfg_slide_1.jpg"
+ },
+ "service.manufacturing.cad": {
+  "src": "/assets/services/manufacturing-progettista-cad.jpg",
+  "webp": "/assets/services/manufacturing-progettista-cad.webp",
+  "alt": "Progettista al lavoro su un modello CAD 3D",
+  "width": 720,
+  "height": 720,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/mfg_design.jpg"
+ },
+ "service.manufacturing.engine": {
+  "src": "/assets/services/manufacturing-modello-cad-meccanico.jpg",
+  "webp": "/assets/services/manufacturing-modello-cad-meccanico.webp",
+  "alt": "Modello 3D di un assieme meccanico",
+  "width": 900,
+  "height": 900,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/mfg_engine.jpg"
+ },
+ "service.manufacturing.make": {
+  "src": "/assets/services/manufacturing-produzione-taglio.jpg",
+  "webp": "/assets/services/manufacturing-produzione-taglio.webp",
+  "alt": "Macchina di taglio in produzione con scintille",
+  "width": 900,
+  "height": 900,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/mfg_make.jpg"
+ },
+ "service.manufacturing.manage": {
+  "src": "/assets/services/manufacturing-gestione-produzione.jpg",
+  "webp": "/assets/services/manufacturing-gestione-produzione.webp",
+  "alt": "Operatore al lavoro in un reparto produttivo",
+  "width": 900,
+  "height": 900,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/mfg_manage.jpg"
+ },
+ "service.manufacturing.fem": {
+  "src": "/assets/services/analisi-fem-simulazione.jpg",
+  "webp": "/assets/services/analisi-fem-simulazione.webp",
+  "alt": "Simulazione agli elementi finiti di un componente meccanico",
+  "width": 520,
+  "height": 358,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/analisi-fem-oneteam.jpg"
+ },
+ "service.manufacturing.cfd": {
+  "src": "/assets/services/analisi-fem-cfd-fluidodinamica.jpg",
+  "webp": "/assets/services/analisi-fem-cfd-fluidodinamica.webp",
+  "alt": "Simulazione fluidodinamica di un componente",
+  "width": 584,
+  "height": 545,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/autodesk-cfd-oneteam.jpg"
+ },
+ "service.manufacturing.cam": {
+  "src": "/assets/services/cam-lavorazione-cnc-render.jpg",
+  "webp": "/assets/services/cam-lavorazione-cnc-render.webp",
+  "alt": "Lavorazione CNC di un blocco motore",
+  "width": 799,
+  "height": 472,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/03/dm-cnc-machining-automation-engine-block-fixture-render.jpg"
+ },
+ "service.manufacturing.postProcessor": {
+  "src": "/assets/services/post-processor-componente-fresato.jpg",
+  "webp": "/assets/services/post-processor-componente-fresato.webp",
+  "alt": "Componente metallico lavorato a controllo numerico",
+  "width": 800,
+  "height": 800,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/03/Manufacturing_Post_Processor_Utility.jpg"
+ },
+ "service.manufacturing.print3d": {
+  "src": "/assets/services/stampa-3d-progettazione.jpg",
+  "webp": "/assets/services/stampa-3d-progettazione.webp",
+  "alt": "Progettista lavora su un modello 3D al laptop",
+  "width": 800,
+  "height": 533,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/03/Manufacturing-Whill-Yokohama-005-1.jpg"
+ },
+ "service.manufacturing.bim4m": {
+  "src": "/assets/services/bim-for-manufacturing-prefabbricazione.jpg",
+  "webp": "/assets/services/bim-for-manufacturing-prefabbricazione.webp",
+  "alt": "Stabilimento di prefabbricazione di moduli edilizi",
+  "width": 800,
+  "height": 600,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/03/Construction-FactoryOS-Vallejo-0064.jpg"
+ },
+ "service.manufacturing.tablet": {
+  "src": "/assets/services/manufacturing-fusion-tablet.jpg",
+  "webp": "/assets/services/manufacturing-fusion-tablet.webp",
+  "alt": "Progettazione di un componente con penna e tablet",
+  "width": 800,
+  "height": 534,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/03/Tech-Center-San-Francisco-Fusion-360-05.jpg"
+ },
+ "service.systemIntegration.dev": {
+  "src": "/assets/services/sviluppo-software-tablet.jpg",
+  "webp": "/assets/services/sviluppo-software-tablet.webp",
+  "alt": "Tecnico consulta un disegno tecnico su tablet",
+  "width": 800,
+  "height": 533,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/04/Fabrication-Miller-Electric-30.jpg"
+ },
+ "service.systemIntegration.desk": {
+  "src": "/assets/services/system-integration-postazione-lavoro.jpg",
+  "webp": "/assets/services/system-integration-postazione-lavoro.webp",
+  "alt": "Postazione di lavoro con tablet e tastiera",
+  "width": 900,
+  "height": 599,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/Fabrication-Miller-Electric-32.jpg"
+ },
+ "service.it.datacenter": {
+  "src": "/assets/services/soluzioni-it-datacenter.jpg",
+  "webp": "/assets/services/soluzioni-it-datacenter.webp",
+  "alt": "Corridoio di una sala server",
+  "width": 1024,
+  "height": 1024,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/04/d26fb466-3dc2-41cb-a1db-31ff9583fd94.jpg"
+ },
+ "service.formazione.aula": {
+  "src": "/assets/services/formazione-aula-informatica.jpg",
+  "webp": "/assets/services/formazione-aula-informatica.webp",
+  "alt": "Aula di formazione con postazioni computer",
+  "width": 720,
+  "height": 720,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/certificazione.jpg"
+ },
+ "service.formazione.coaching": {
+  "src": "/assets/services/formazione-coaching-gruppo.jpg",
+  "webp": "/assets/services/formazione-coaching-gruppo.webp",
+  "alt": "Professionisti durante una sessione di formazione",
+  "width": 800,
+  "height": 533,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/03/coach.jpg"
+ },
+ "service.certificazioni.bim": {
+  "src": "/assets/services/certificazioni-bim-professionista.jpg",
+  "webp": "/assets/services/certificazioni-bim-professionista.webp",
+  "alt": "Professionista al computer durante il percorso di certificazione",
+  "width": 853,
+  "height": 853,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/certificazione-bim.jpg"
+ },
+ "service.certificazioni.percorsi": {
+  "src": "/assets/services/certificazioni-bim-percorsi-icmq.jpg",
+  "webp": "/assets/services/certificazioni-bim-percorsi-icmq.webp",
+  "alt": "Schema dei percorsi di certificazione professionale BIM",
+  "width": 720,
+  "height": 960,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – da verificare prima della pubblicazione (materiale datato)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/03/percorsi_certificazione_BIM_11_21.jpg"
+ },
+ "industry.infrastrutture.hero": {
+  "src": "/assets/industries/infrastrutture-citta-ferrovia-render.jpg",
+  "webp": "/assets/industries/infrastrutture-citta-ferrovia-render.webp",
+  "alt": "Città con infrastrutture ferroviarie, stradali e aeroportuali",
+  "width": 1980,
+  "height": 1114,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/aec_slide_1.jpg"
+ },
+ "industry.infrastrutture.rail": {
+  "src": "/assets/industries/infrastrutture-stazione-ferroviaria.jpg",
+  "webp": "/assets/industries/infrastrutture-stazione-ferroviaria.webp",
+  "alt": "Stazione ferroviaria con binari e viabilità",
+  "width": 800,
+  "height": 800,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/Infrastructure_Rail_Station-02-1.jpg"
+ },
+ "industry.infrastrutture.road": {
+  "src": "/assets/industries/infrastrutture-strada-bim-gis.jpg",
+  "webp": "/assets/industries/infrastrutture-strada-bim-gis.webp",
+  "alt": "Tracciato stradale modellato nel contesto territoriale",
+  "width": 900,
+  "height": 900,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/Infrastructure-BIM-GIS.jpg"
+ },
+ "industry.architettura.hero": {
+  "src": "/assets/industries/architettura-costruzioni-edifici-render.jpg",
+  "webp": "/assets/industries/architettura-costruzioni-edifici-render.webp",
+  "alt": "Città con edifici in evidenza in un modello digitale",
+  "width": 1980,
+  "height": 1115,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/soluzioni-costruzioni_2.jpg"
+ },
+ "industry.utilities.hero": {
+  "src": "/assets/industries/multiutilities-reti-render.jpg",
+  "webp": "/assets/industries/multiutilities-reti-render.webp",
+  "alt": "Città con reti di servizi evidenziate in un modello digitale",
+  "width": 1918,
+  "height": 1080,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/soluzioni_costruzioni_3b.jpg"
+ },
+ "industry.aeroporti.hero": {
+  "src": "/assets/industries/aeroporti-render.jpg",
+  "webp": "/assets/industries/aeroporti-render.webp",
+  "alt": "Area aeroportuale evidenziata in un modello urbano digitale",
+  "width": 1980,
+  "height": 1115,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/soluzioni-costruzioni_7.jpg"
+ },
+ "industry.territorio.hero": {
+  "src": "/assets/services/gis-mappatura-aerea-territorio.jpg",
+  "webp": "/assets/services/gis-mappatura-aerea-territorio.webp",
+  "alt": "Vista aerea del territorio con layer GIS",
+  "width": 1980,
+  "height": 1206,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/IMG_3.jpg"
+ },
+ "industry.manifattura.hero": {
+  "src": "/assets/services/manufacturing-taglio-plasma-officina.jpg",
+  "webp": "/assets/services/manufacturing-taglio-plasma-officina.webp",
+  "alt": "Lavorazione industriale in officina",
+  "width": 2000,
+  "height": 1333,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/banda_making_3.jpg"
+ },
+ "industry.chimica.hero": {
+  "src": "/assets/industries/industria-chimica-impianto.png",
+  "webp": "/assets/industries/industria-chimica-impianto.webp",
+  "alt": "Impianto industriale chimico al tramonto",
+  "width": 1024,
+  "height": 1024,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2024/04/Immagine01.png"
+ },
+ "industry.ricerca.hero": {
+  "src": "/assets/services/bim-modello-edificio-digital-twin.jpg",
+  "webp": "/assets/services/bim-modello-edificio-digital-twin.webp",
+  "alt": "Digital twin di un edificio",
+  "width": 900,
+  "height": 767,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/aec-bim-to-digital-twin-digital-transformation-01.jpg"
+ },
+ "company.iso9001": {
+  "src": "/assets/company/certificazione-iso-9001-tuv-rheinland.png",
+  "webp": "/assets/company/certificazione-iso-9001-tuv-rheinland.webp",
+  "alt": "Certificazione ISO 9001:2015 TÜV Rheinland",
+  "width": 236,
+  "height": 87,
+  "credit": "Ente certificatore (fonte: oneteam.it)",
+  "rights": "Marchio di certificazione di terzi: uso consentito ai certificati, da confermare con l'ente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2021/06/9105086140_316509.png"
+ },
+ "company.iso20000": {
+  "src": "/assets/company/certificazione-iso-20000-csqa.png",
+  "webp": "/assets/company/certificazione-iso-20000-csqa.webp",
+  "alt": "Certificazione ISO/IEC 20000-1 CSQA",
+  "width": 269,
+  "height": 174,
+  "credit": "Ente certificatore (fonte: oneteam.it)",
+  "rights": "Marchio di certificazione di terzi: uso consentito ai certificati, da confermare con l'ente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2024/04/Logo-iso-20000.png"
+ },
+ "company.icmq": {
+  "src": "/assets/company/icmq-organismo-valutazione-bim.png",
+  "webp": "/assets/company/icmq-organismo-valutazione-bim.webp",
+  "alt": "One Team Organismo di Valutazione ICMQ per esperti BIM UNI 11337-7",
+  "width": 1420,
+  "height": 457,
+  "credit": "Ente certificatore (fonte: oneteam.it)",
+  "rights": "Marchio di certificazione di terzi: uso consentito ai certificati, da confermare con l'ente",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/03/logo-ICMQ-BIM-x-ONETEAM.png"
+ },
+ "company.assobim": {
+  "src": "/assets/company/assobim-logo.jpg",
+  "webp": "/assets/company/assobim-logo.webp",
+  "alt": "ASSOBIM",
+  "width": 1631,
+  "height": 240,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2025/02/ASSOBIM_logo.jpg"
+ },
+ "company.autodeskPlatinumAbout": {
+  "src": "/assets/company/autodesk-platinum-partner-chi-siamo.png",
+  "webp": "/assets/company/autodesk-platinum-partner-chi-siamo.webp",
+  "alt": "Autodesk Platinum Partner",
+  "width": 500,
+  "height": 273,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/Progetto-senza-titolo-4.png"
+ },
+ "case.gp-project-famoso-istituto": {
+  "src": "/assets/projects/case-studies/gp-project-famoso-istituto-alberghiero-cambia-pelle-grazie-al-bim.jpg",
+  "webp": "/assets/projects/case-studies/gp-project-famoso-istituto-alberghiero-cambia-pelle-grazie-al-bim.webp",
+  "alt": "Immagine del case study: GP PROJECT: famoso istituto alberghiero cambia pelle grazie al BIM",
+  "width": 1280,
+  "height": 720,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/02/GP-PROJECT-BIM.jpg"
+ },
+ "case.b-b-progetti-il": {
+  "src": "/assets/projects/case-studies/b-b-progetti-il-bim-al-servizio-dell-ingegneria.jpg",
+  "webp": "/assets/projects/case-studies/b-b-progetti-il-bim-al-servizio-dell-ingegneria.webp",
+  "alt": "Immagine del case study: B&B Progetti: il BIM al servizio dell’ingegneria",
+  "width": 1440,
+  "height": 900,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/02/BB-Progetti-il-BIM-al-servizio-dellingegneria.jpg"
+ },
+ "case.architettura-del-paesaggio-ag": {
+  "src": "/assets/projects/case-studies/architettura-del-paesaggio-ag-p-greenscape-e-il-bim.jpg",
+  "webp": "/assets/projects/case-studies/architettura-del-paesaggio-ag-p-greenscape-e-il-bim.webp",
+  "alt": "Immagine del case study: Architettura del paesaggio: AG&P greenscape e il BIM",
+  "width": 624,
+  "height": 353,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/02/agp-greenscape-e-il-bim.jpg"
+ },
+ "case.bim-e-impiantistica-la": {
+  "src": "/assets/projects/case-studies/bim-e-impiantistica-la-storia-di-successo-di-mens-s-r-l.jpg",
+  "webp": "/assets/projects/case-studies/bim-e-impiantistica-la-storia-di-successo-di-mens-s-r-l.webp",
+  "alt": "Immagine del case study: BIM e impiantistica: la storia di successo di MENS s.r.l.",
+  "width": 1024,
+  "height": 576,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/02/INT-1711_30-Crea-Immagine-1024x576-1.jpg"
+ },
+ "case.anas-all-avanguardia-con": {
+  "src": "/assets/projects/case-studies/anas-all-avanguardia-con-la-manutenzione-digitalizzata-in-bim.jpg",
+  "webp": "/assets/projects/case-studies/anas-all-avanguardia-con-la-manutenzione-digitalizzata-in-bim.webp",
+  "alt": "Immagine del case study: Anas all’avanguardia con la manutenzione digitalizzata in BIM",
+  "width": 1024,
+  "height": 538,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/02/anas-one-team.jpg"
+ },
+ "case.cefpas-ente-di-formazione": {
+  "src": "/assets/projects/case-studies/cefpas-ente-di-formazione-sanitaria-che-progetta-in-bim.jpg",
+  "webp": "/assets/projects/case-studies/cefpas-ente-di-formazione-sanitaria-che-progetta-in-bim.webp",
+  "alt": "Immagine del case study: CEFPAS: ente di formazione sanitaria che progetta in BIM",
+  "width": 1024,
+  "height": 576,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/02/9_VISTA_CAMPUS-CEFPAS-CALTANISSETTA-1024x576-1.jpg"
+ },
+ "case.la-regione-sardegna-si": {
+  "src": "/assets/projects/case-studies/la-regione-sardegna-si-e-convertita-al-bim.jpg",
+  "webp": "/assets/projects/case-studies/la-regione-sardegna-si-e-convertita-al-bim.webp",
+  "alt": "Immagine del case study: La Regione Sardegna si è convertita al BIM",
+  "width": 1024,
+  "height": 768,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/02/regione-sardegna-bim.jpg"
+ },
+ "case.ristrutturazione-dell-antico-ospedale": {
+  "src": "/assets/projects/case-studies/ristrutturazione-dell-antico-ospedale-di-norcia-ultimato-il-progetto-i.jpg",
+  "webp": "/assets/projects/case-studies/ristrutturazione-dell-antico-ospedale-di-norcia-ultimato-il-progetto-i.webp",
+  "alt": "Immagine del case study: Ristrutturazione dell’antico ospedale di Norcia: ultimato il progetto in BIM",
+  "width": 1024,
+  "height": 768,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/02/V1_scala-1024x768-1.jpg"
+ },
+ "case.il-bim-in-acea": {
+  "src": "/assets/projects/case-studies/il-bim-in-acea-in-due-anni-processi-efficienti-e-innovativi.jpg",
+  "webp": "/assets/projects/case-studies/il-bim-in-acea-in-due-anni-processi-efficienti-e-innovativi.webp",
+  "alt": "Immagine del case study: Il BIM in ACEA: in due anni processi efficienti e innovativi",
+  "width": 300,
+  "height": 300,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/04/acea-success-story.jpg"
+ },
+ "case.meridian-la-scelta-di": {
+  "src": "/assets/projects/case-studies/meridian-la-scelta-di-gksd-edile-per-l-istituto-ortopedico-galeazzi.jpg",
+  "webp": "/assets/projects/case-studies/meridian-la-scelta-di-gksd-edile-per-l-istituto-ortopedico-galeazzi.webp",
+  "alt": "Immagine del case study: Meridian: la scelta di GKSD Edile per l'Istituto Ortopedico Galeazzi",
+  "width": 600,
+  "height": 400,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/04/gksd-success-story.jpg"
+ },
+ "case.new-engineering-espande-l": {
+  "src": "/assets/projects/case-studies/new-engineering-espande-l-ospedale-di-bolzano-con-la-nuova-clinica.png",
+  "webp": "/assets/projects/case-studies/new-engineering-espande-l-ospedale-di-bolzano-con-la-nuova-clinica.webp",
+  "alt": "Immagine del case study: New Engineering espande l’Ospedale di Bolzano con la Nuova Clinica",
+  "width": 1024,
+  "height": 473,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/04/storia-successo-new-engineering.png"
+ },
+ "case.one-team-e-policreo": {
+  "src": "/assets/projects/case-studies/one-team-e-policreo-per-il-nuovo-impianto-sciistico-di-cortina-realizz.jpg",
+  "webp": "/assets/projects/case-studies/one-team-e-policreo-per-il-nuovo-impianto-sciistico-di-cortina-realizz.webp",
+  "alt": "Immagine del case study: One Team e Policreo per il nuovo impianto sciistico di Cortina realizzato in BIM",
+  "width": 600,
+  "height": 315,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/04/policreo-success-story.jpg"
+ },
+ "case.a-roma-il-tempio": {
+  "src": "/assets/projects/case-studies/a-roma-il-tempio-di-adriano-digitalizzato-grazie-al-bim.jpg",
+  "webp": "/assets/projects/case-studies/a-roma-il-tempio-di-adriano-digitalizzato-grazie-al-bim.webp",
+  "alt": "Immagine del case study: A Roma il tempio di Adriano digitalizzato grazie al BIM",
+  "width": 600,
+  "height": 315,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/04/teatro-adriano-success-story.jpg"
+ },
+ "case.leardi-srl-quando-la": {
+  "src": "/assets/projects/case-studies/leardi-srl-quando-la-digitalizzazione-e-una-vocazione.jpg",
+  "webp": "/assets/projects/case-studies/leardi-srl-quando-la-digitalizzazione-e-una-vocazione.webp",
+  "alt": "Immagine del case study: Leardi Srl: quando la digitalizzazione è una vocazione",
+  "width": 642,
+  "height": 428,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/02/FIELD.jpg"
+ },
+ "case.pianificazione-delle-emergenze-e": {
+  "src": "/assets/projects/case-studies/pianificazione-delle-emergenze-e-digitalizzazione-la-scommessa-vinta-d.png",
+  "webp": "/assets/projects/case-studies/pianificazione-delle-emergenze-e-digitalizzazione-la-scommessa-vinta-d.webp",
+  "alt": "Immagine del case study: Pianificazione delle emergenze e digitalizzazione: la scommessa vinta dalla Provincia di Parma",
+  "width": 643,
+  "height": 317,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/02/provincia-di-parma-one-team.png"
+ },
+ "case.ersaf-il-territorio-a": {
+  "src": "/assets/projects/case-studies/ersaf-il-territorio-a-portata-di-click.jpg",
+  "webp": "/assets/projects/case-studies/ersaf-il-territorio-a-portata-di-click.webp",
+  "alt": "Immagine del case study: ERSAF: il territorio a portata di click",
+  "width": 1024,
+  "height": 509,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/04/ersaf-success-story.jpg"
+ },
+ "case.centro-studi-pim-il": {
+  "src": "/assets/projects/case-studies/centro-studi-pim-il-territorio-e-i-suoi-dati-sistematizzare-con-arcgis.jpg",
+  "webp": "/assets/projects/case-studies/centro-studi-pim-il-territorio-e-i-suoi-dati-sistematizzare-con-arcgis.webp",
+  "alt": "Immagine del case study: Centro Studi PIM: il territorio e i suoi dati. Sistematizzare con ArcGIS",
+  "width": 1654,
+  "height": 1304,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/04/centro-studi-pmi-success-story.jpg"
+ },
+ "case.retipiu-l-incastro-perfetto": {
+  "src": "/assets/projects/case-studies/retipiu-l-incastro-perfetto-intervista-a-paolo-gatti.png",
+  "webp": "/assets/projects/case-studies/retipiu-l-incastro-perfetto-intervista-a-paolo-gatti.webp",
+  "alt": "Immagine del case study: RetiPiù: l’incastro perfetto. Intervista a Paolo Gatti.",
+  "width": 1307,
+  "height": 539,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/04/storia-successo-retipiu.png"
+ },
+ "case.winter-i-giocattoli-tra": {
+  "src": "/assets/projects/case-studies/winter-i-giocattoli-tra-tradizione-e-digital.png",
+  "webp": "/assets/projects/case-studies/winter-i-giocattoli-tra-tradizione-e-digital.webp",
+  "alt": "Immagine del case study: Winter: i giocattoli tra tradizione e digital",
+  "width": 1024,
+  "height": 575,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/04/storia-successo-winter.png"
+ },
+ "case.palomar-sceglie-autodesk-e": {
+  "src": "/assets/projects/case-studies/palomar-sceglie-autodesk-e-one-team-per-realizzare-le-sue-serie-animat.jpg",
+  "webp": "/assets/projects/case-studies/palomar-sceglie-autodesk-e-one-team-per-realizzare-le-sue-serie-animat.webp",
+  "alt": "Immagine del case study: Palomar sceglie Autodesk e One Team per realizzare le sue serie animate",
+  "width": 776,
+  "height": 310,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/04/palomar-success-story.jpg"
+ },
+ "case.ps-costruzioni-meccaniche-e": {
+  "src": "/assets/projects/case-studies/ps-costruzioni-meccaniche-e-one-team-l-innovazione-che-fa-la-differenz.jpg",
+  "webp": "/assets/projects/case-studies/ps-costruzioni-meccaniche-e-one-team-l-innovazione-che-fa-la-differenz.webp",
+  "alt": "Immagine del case study: PS Costruzioni Meccaniche e One Team: l’innovazione che fa la differenza",
+  "width": 1024,
+  "height": 576,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2024/09/634-IMMAGINE-4-1024x576-1.jpg"
+ },
+ "case.dieci-s-r-l": {
+  "src": "/assets/projects/case-studies/dieci-s-r-l-e-one-team-quasi-30-anni-di-successi-insieme.jpg",
+  "webp": "/assets/projects/case-studies/dieci-s-r-l-e-one-team-quasi-30-anni-di-successi-insieme.webp",
+  "alt": "Immagine del case study: Dieci S.r.l. e One Team: quasi 30 anni di successi insieme",
+  "width": 768,
+  "height": 429,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/02/Dieci-S.r.l.-One-Team.jpg"
+ },
+ "case.s2-motor-sport-e": {
+  "src": "/assets/projects/case-studies/s2-motor-sport-e-one-team-in-sella-sulla-strada-della-digitalizzazione.jpg",
+  "webp": "/assets/projects/case-studies/s2-motor-sport-e-one-team-in-sella-sulla-strada-della-digitalizzazione.webp",
+  "alt": "Immagine del case study: S2 Motor Sport e One Team: in sella sulla strada della digitalizzazione",
+  "width": 1500,
+  "height": 999,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/02/S2-Motor-Sport-one-team.jpg"
+ },
+ "case.one-team-e-sinfe": {
+  "src": "/assets/projects/case-studies/one-team-e-sinfe-a-bordo-verso-nuovi-traguardi.jpg",
+  "webp": "/assets/projects/case-studies/one-team-e-sinfe-a-bordo-verso-nuovi-traguardi.webp",
+  "alt": "Immagine del case study: One Team e SINFE: a bordo verso nuovi traguardi",
+  "width": 1024,
+  "height": 683,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/02/sinfe-one-team.jpg"
+ },
+ "case.dal-cartaceo-al-digitale": {
+  "src": "/assets/projects/case-studies/dal-cartaceo-al-digitale-l-evoluzione-5-0-di-caleffi.png",
+  "webp": "/assets/projects/case-studies/dal-cartaceo-al-digitale-l-evoluzione-5-0-di-caleffi.webp",
+  "alt": "Immagine del case study: Dal cartaceo al digitale: l’evoluzione 5.0 di Caleffi",
+  "width": 768,
+  "height": 417,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/04/storia-successo-caleffi.png"
+ },
+ "case.one-team-guida-l": {
+  "src": "/assets/projects/case-studies/one-team-guida-l-innovazione-di-punto-finestre-s-p-a.jpg",
+  "webp": "/assets/projects/case-studies/one-team-guida-l-innovazione-di-punto-finestre-s-p-a.webp",
+  "alt": "Immagine del case study: One Team guida l’innovazione di Punto Finestre S.p.A.",
+  "width": 768,
+  "height": 653,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/04/punto-di-finestre-success-story.jpg"
+ },
+ "case.roverplastik-la-rivoluzione-passa": {
+  "src": "/assets/projects/case-studies/roverplastik-la-rivoluzione-passa-dal-digitale.jpg",
+  "webp": "/assets/projects/case-studies/roverplastik-la-rivoluzione-passa-dal-digitale.webp",
+  "alt": "Immagine del case study: Roverplastik: la rivoluzione passa dal digitale",
+  "width": 1024,
+  "height": 738,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/04/roverplastik-success-story.jpg"
+ },
+ "case.fimac-la-digitalizzazione-al": {
+  "src": "/assets/projects/case-studies/fimac-la-digitalizzazione-al-servizio-dell-aerospace.png",
+  "webp": "/assets/projects/case-studies/fimac-la-digitalizzazione-al-servizio-dell-aerospace.webp",
+  "alt": "Immagine del case study: FIMAC: la digitalizzazione al servizio dell’aerospace",
+  "width": 1501,
+  "height": 740,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/04/storia-successo-fimac.png"
+ },
+ "case.uniform-s-p-a": {
+  "src": "/assets/projects/case-studies/uniform-s-p-a-introduce-la-tecnologia-bim-nei-propri-processi-rendendo.jpg",
+  "webp": "/assets/projects/case-studies/uniform-s-p-a-introduce-la-tecnologia-bim-nei-propri-processi-rendendo.webp",
+  "alt": "Immagine del case study: Uniform S.p.A. introduce la tecnologia BIM nei propri processi rendendo disponibile la gamma dei serramenti UNI_ONE in formato parametrico.",
+  "width": 737,
+  "height": 1024,
+  "credit": "Fonte: oneteam.it (Storie di successo) – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di cliente/terzi pubblicata nel case study)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/04/uniform-success-story.jpg"
+ },
+ "editorial.cavidotto-elettrico-in-autodesk-civil": {
+  "src": "/assets/editorial/2026-11-16-cavidotto-elettrico-in-autodesk-civil-3d-il-nuovo-componente-parametri.jpg",
+  "webp": "/assets/editorial/2026-11-16-cavidotto-elettrico-in-autodesk-civil-3d-il-nuovo-componente-parametri.webp",
+  "alt": "Immagine di copertina dell'articolo: Cavidotto elettrico in Autodesk Civil 3D: il nuovo componente parametrico CKITA",
+  "width": 1200,
+  "height": 600,
+  "credit": "Let it BIM (blog BIM One Team)",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://www.letitbim.it/wp-content/uploads/2026/11/1200x600_Locandina-1.jpg"
+ },
+ "editorial.il-digitale-e-la-trasformazione": {
+  "src": "/assets/editorial/2026-11-05-il-digitale-e-la-trasformazione-dei-processi.jpg",
+  "webp": "/assets/editorial/2026-11-05-il-digitale-e-la-trasformazione-dei-processi.webp",
+  "alt": "Immagine di copertina dell'articolo: Il digitale e la trasformazione dei processi",
+  "width": 1200,
+  "height": 600,
+  "credit": "Let it BIM (blog BIM One Team)",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://www.letitbim.it/wp-content/uploads/2026/11/1200x600_Locandina.jpg"
+ },
+ "editorial.bim-per-la-progettazione-stradale": {
+  "src": "/assets/editorial/2026-10-19-bim-per-la-progettazione-stradale-la-formazione-di-one-team-al-politec.jpg",
+  "webp": "/assets/editorial/2026-10-19-bim-per-la-progettazione-stradale-la-formazione-di-one-team-al-politec.webp",
+  "alt": "Immagine di copertina dell'articolo: BIM per la progettazione stradale: la formazione di One Team al Politecnico di Milano",
+  "width": 1200,
+  "height": 600,
+  "credit": "Let it BIM (blog BIM One Team)",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://www.letitbim.it/wp-content/uploads/2026/10/1200x600_Locandina.jpg"
+ },
+ "editorial.one-team-bim-conference-milano": {
+  "src": "/assets/editorial/2026-10-02-one-team-bim-conference-milano-2026-dalla-progettazione-al-cantiere.jpg",
+  "webp": "/assets/editorial/2026-10-02-one-team-bim-conference-milano-2026-dalla-progettazione-al-cantiere.webp",
+  "alt": "Immagine di copertina dell'articolo: One Team BIM Conference Milano 2026, dalla progettazione al cantiere",
+  "width": 1200,
+  "height": 600,
+  "credit": "Let it BIM (blog BIM One Team)",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://www.letitbim.it/wp-content/uploads/2026/10/Grafiche-varie-BIM-Milano_BLOG.jpg"
+ },
+ "editorial.il-one-team-user-meeting": {
+  "src": "/assets/editorial/2026-09-07-il-one-team-user-meeting-torna-con-la-20-edizione.jpg",
+  "webp": "/assets/editorial/2026-09-07-il-one-team-user-meeting-torna-con-la-20-edizione.webp",
+  "alt": "Immagine di copertina dell'articolo: Il One Team User Meeting torna con la 20ª edizione",
+  "width": 1200,
+  "height": 600,
+  "credit": "Let it BIM (blog BIM One Team)",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://www.letitbim.it/wp-content/uploads/2026/09/Grafica-OTUM_BLOG.jpg"
+ },
+ "editorial.dal-modello-bim-al-digital": {
+  "src": "/assets/editorial/2026-08-31-dal-modello-bim-al-digital-twin-idrico-la-strategia-digitale-integrata.jpg",
+  "webp": "/assets/editorial/2026-08-31-dal-modello-bim-al-digital-twin-idrico-la-strategia-digitale-integrata.webp",
+  "alt": "Immagine di copertina dell'articolo: Dal Modello BIM al Digital Twin Idrico: la strategia digitale integrata di CAP e One Team",
+  "width": 1200,
+  "height": 600,
+  "credit": "Let it BIM (blog BIM One Team)",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://www.letitbim.it/wp-content/uploads/2026/08/1200x600_Locandina.jpg"
+ },
+ "editorial.il-metodo-one-team-nel": {
+  "src": "/assets/editorial/2026-06-26-il-metodo-one-team-nel-progetto-per-ingegnerie-toscane.jpg",
+  "webp": "/assets/editorial/2026-06-26-il-metodo-one-team-nel-progetto-per-ingegnerie-toscane.webp",
+  "alt": "Immagine di copertina dell'articolo: Il Metodo One Team nel progetto per Ingegnerie Toscane",
+  "width": 1200,
+  "height": 600,
+  "credit": "Let it BIM (blog BIM One Team)",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://www.letitbim.it/wp-content/uploads/2026/06/1200x600_Locandina.jpg"
+ },
+ "editorial.civil-3d-2026-2-nuove": {
+  "src": "/assets/editorial/2026-05-25-civil-3d-2026-2-nuove-funzioni-per-la-progettazione-idraulica.jpg",
+  "webp": "/assets/editorial/2026-05-25-civil-3d-2026-2-nuove-funzioni-per-la-progettazione-idraulica.webp",
+  "alt": "Immagine di copertina dell'articolo: Civil 3D 2026.2: nuove funzioni per la progettazione idraulica",
+  "width": 1200,
+  "height": 600,
+  "credit": "Let it BIM (blog BIM One Team)",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://www.letitbim.it/wp-content/uploads/2026/05/1200x600_Locandina-3.jpg"
+ },
+ "editorial.dati-controllo-e-collaborazione-il": {
+  "src": "/assets/editorial/2026-05-15-dati-controllo-e-collaborazione-il-ruolo-dell-acdat-nelle-commesse.jpg",
+  "webp": "/assets/editorial/2026-05-15-dati-controllo-e-collaborazione-il-ruolo-dell-acdat-nelle-commesse.webp",
+  "alt": "Immagine di copertina dell'articolo: Dati, controllo e collaborazione: il ruolo dell’ACDat nelle commesse",
+  "width": 1200,
+  "height": 600,
+  "credit": "Let it BIM (blog BIM One Team)",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://www.letitbim.it/wp-content/uploads/2026/05/1200x600_Locandina.jpg"
+ },
+ "editorial.calcolo-delle-pavimentazioni-in-civil": {
+  "src": "/assets/editorial/2026-04-28-calcolo-delle-pavimentazioni-in-civil-3d-upgrade-per-la-progettazione.jpg",
+  "webp": "/assets/editorial/2026-04-28-calcolo-delle-pavimentazioni-in-civil-3d-upgrade-per-la-progettazione.webp",
+  "alt": "Immagine di copertina dell'articolo: Calcolo delle pavimentazioni in Civil 3D: upgrade per la progettazione stradale",
+  "width": 1200,
+  "height": 600,
+  "credit": "Let it BIM (blog BIM One Team)",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://www.letitbim.it/wp-content/uploads/2026/04/1200x600_Locandina.jpg"
+ },
+ "editorial.export-per-sinfi-one-team": {
+  "src": "/assets/editorial/2026-11-23-export-per-sinfi-one-team-e-gia-pronta-per-le-nuove-specifiche-4-0.jpg",
+  "webp": "/assets/editorial/2026-11-23-export-per-sinfi-one-team-e-gia-pronta-per-le-nuove-specifiche-4-0.webp",
+  "alt": "Immagine di copertina dell'articolo: Export per SINFI: One Team è già pronta per le nuove specifiche 4.0",
+  "width": 1225,
+  "height": 595,
+  "credit": "Blog GIS One Team",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://gis.oneteam.it/wp-content/uploads/2026/11/articolosinfi.jpg"
+ },
+ "editorial.la-digitalizzazione-al-servizio-del": {
+  "src": "/assets/editorial/2026-11-11-la-digitalizzazione-al-servizio-del-territorio-il-consorzio-di-bonific.jpg",
+  "webp": "/assets/editorial/2026-11-11-la-digitalizzazione-al-servizio-del-territorio-il-consorzio-di-bonific.webp",
+  "alt": "Immagine di copertina dell'articolo: La digitalizzazione al servizio del territorio: il Consorzio di Bonifica Est Ticino Villoresi con One Team",
+  "width": 1915,
+  "height": 862,
+  "credit": "Blog GIS One Team",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://gis.oneteam.it/wp-content/uploads/2026/11/copertina.jpg"
+ },
+ "editorial.i-video-del-one-team": {
+  "src": "/assets/editorial/2026-10-26-i-video-del-one-team-user-meeting-2026.jpg",
+  "webp": "/assets/editorial/2026-10-26-i-video-del-one-team-user-meeting-2026.webp",
+  "alt": "Immagine di copertina dell'articolo: I Video del One Team User Meeting 2026!",
+  "width": 1232,
+  "height": 677,
+  "credit": "Blog GIS One Team",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://gis.oneteam.it/wp-content/uploads/2026/10/rilancio_copertina.jpg"
+ },
+ "editorial.formazione-gis-per-aziende-e": {
+  "src": "/assets/editorial/2026-10-05-formazione-gis-per-aziende-e-professionisti-con-one-team.png",
+  "webp": "/assets/editorial/2026-10-05-formazione-gis-per-aziende-e-professionisti-con-one-team.webp",
+  "alt": "Immagine di copertina dell'articolo: Formazione GIS per aziende e professionisti con One Team",
+  "width": 2398,
+  "height": 1239,
+  "credit": "Blog GIS One Team",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://gis.oneteam.it/wp-content/uploads/2026/09/Formazione-GIS-One-Team-1.png"
+ },
+ "editorial.arcgis-pro-ai-assistant-beta": {
+  "src": "/assets/editorial/2026-09-23-arcgis-pro-ai-assistant-beta-guida-e-funzionamento.png",
+  "webp": "/assets/editorial/2026-09-23-arcgis-pro-ai-assistant-beta-guida-e-funzionamento.webp",
+  "alt": "Immagine di copertina dell'articolo: ArcGIS Pro AI Assistant (Beta): Guida e Funzionamento",
+  "width": 1574,
+  "height": 921,
+  "credit": "Blog GIS One Team",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://gis.oneteam.it/wp-content/uploads/2026/09/image-25.png"
+ },
+ "editorial.consigli-per-un-porting-efficace": {
+  "src": "/assets/editorial/2026-09-09-consigli-per-un-porting-efficace-a-utility-network.png",
+  "webp": "/assets/editorial/2026-09-09-consigli-per-un-porting-efficace-a-utility-network.webp",
+  "alt": "Immagine di copertina dell'articolo: Consigli per un porting efficace a Utility Network",
+  "width": 1193,
+  "height": 656,
+  "credit": "Blog GIS One Team",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://gis.oneteam.it/wp-content/uploads/2026/09/copertina_UN.png"
+ },
+ "editorial.come-creare-una-dashboard-bim": {
+  "src": "/assets/editorial/2026-09-07-come-creare-una-dashboard-bim-gis-integrando-dati-gis-open.png",
+  "webp": "/assets/editorial/2026-09-07-come-creare-una-dashboard-bim-gis-integrando-dati-gis-open.webp",
+  "alt": "Immagine di copertina dell'articolo: Come creare una dashboard BIM-GIS integrando dati GIS open",
+  "width": 1184,
+  "height": 646,
+  "credit": "Blog GIS One Team",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://gis.oneteam.it/wp-content/uploads/2026/09/copertina_dashboard.png"
+ },
+ "editorial.one-team-x-wownature": {
+  "src": "/assets/editorial/2026-08-31-one-team-x-wownature.png",
+  "webp": "/assets/editorial/2026-08-31-one-team-x-wownature.webp",
+  "alt": "Immagine di copertina dell'articolo: One Team x WOWnature",
+  "width": 1007,
+  "height": 491,
+  "credit": "Blog GIS One Team",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://gis.oneteam.it/wp-content/uploads/2026/08/opzione1copertinaWOWnature.png"
+ },
+ "editorial.scopriamo-insieme-le-novita-di": {
+  "src": "/assets/editorial/2026-07-22-scopriamo-insieme-le-novita-di-arcgis-pro-3-7.jpg",
+  "webp": "/assets/editorial/2026-07-22-scopriamo-insieme-le-novita-di-arcgis-pro-3-7.webp",
+  "alt": "Immagine di copertina dell'articolo: Scopriamo insieme le novità di ArcGIS Pro 3.7",
+  "width": 1133,
+  "height": 558,
+  "credit": "Blog GIS One Team",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://gis.oneteam.it/wp-content/uploads/2026/07/pro37.jpg"
+ },
+ "editorial.disponibile-on-demand-il-corso": {
+  "src": "/assets/editorial/2026-07-14-disponibile-on-demand-il-corso-sulla-geoai-in-esri.jpg",
+  "webp": "/assets/editorial/2026-07-14-disponibile-on-demand-il-corso-sulla-geoai-in-esri.webp",
+  "alt": "Immagine di copertina dell'articolo: Disponibile on-demand il corso sulla GeoAI in Esri!",
+  "width": 1231,
+  "height": 548,
+  "credit": "Blog GIS One Team",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://gis.oneteam.it/wp-content/uploads/2026/07/corso_copertina.jpg"
+ },
+ "editorial.generative-design-il-tuo-nuovo": {
+  "src": "/assets/editorial/2025-12-12-generative-design-il-tuo-nuovo-collega-virtuale.png",
+  "webp": "/assets/editorial/2025-12-12-generative-design-il-tuo-nuovo-collega-virtuale.webp",
+  "alt": "Immagine di copertina dell'articolo: Generative Design: il tuo nuovo collega virtuale",
+  "width": 1189,
+  "height": 586,
+  "credit": "Making (blog Manufacturing One Team)",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://making.oneteam.it/wp-content/uploads/2025/12/Generative-Design-1.png"
+ },
+ "editorial.featurecam-e-powermill-quale-sistema": {
+  "src": "/assets/editorial/2025-11-28-featurecam-e-powermill-quale-sistema-scegliere.png",
+  "webp": "/assets/editorial/2025-11-28-featurecam-e-powermill-quale-sistema-scegliere.webp",
+  "alt": "Immagine di copertina dell'articolo: FeatureCAM e PowerMill: quale sistema scegliere?",
+  "width": 1189,
+  "height": 586,
+  "credit": "Making (blog Manufacturing One Team)",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://making.oneteam.it/wp-content/uploads/2025/11/FeatureCAM-e-PowerMill.png"
+ },
+ "editorial.fresatura-e-tornitura-le-basi": {
+  "src": "/assets/editorial/2025-11-14-fresatura-e-tornitura-le-basi-della-produzione-moderna.png",
+  "webp": "/assets/editorial/2025-11-14-fresatura-e-tornitura-le-basi-della-produzione-moderna.webp",
+  "alt": "Immagine di copertina dell'articolo: Fresatura e tornitura: le basi della produzione moderna",
+  "width": 1189,
+  "height": 586,
+  "credit": "Making (blog Manufacturing One Team)",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://making.oneteam.it/wp-content/uploads/2025/11/Fresatura-e-Tornitura.png"
+ },
+ "editorial.pdm-e-plm-quale-sistema": {
+  "src": "/assets/editorial/2025-10-17-pdm-e-plm-quale-sistema-di-gestione-dati-scegliere.png",
+  "webp": "/assets/editorial/2025-10-17-pdm-e-plm-quale-sistema-di-gestione-dati-scegliere.webp",
+  "alt": "Immagine di copertina dell'articolo: PDM e PLM: quale sistema di gestione dati scegliere?",
+  "width": 285,
+  "height": 272,
+  "credit": "Making (blog Manufacturing One Team)",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://making.oneteam.it/wp-content/uploads/2025/10/Immagine1.1.png"
+ },
+ "editorial.il-cam-nella-produzione-dall": {
+  "src": "/assets/editorial/2025-09-12-il-cam-nella-produzione-dall-industria-all-artigianato.png",
+  "webp": "/assets/editorial/2025-09-12-il-cam-nella-produzione-dall-industria-all-artigianato.webp",
+  "alt": "Immagine di copertina dell'articolo: Il CAM nella produzione: dall’industria all’artigianato",
+  "width": 1200,
+  "height": 600,
+  "credit": "Making (blog Manufacturing One Team)",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://making.oneteam.it/wp-content/uploads/2025/09/1200x600.png"
+ },
+ "editorial.autocad-2026-cosa-c-e": {
+  "src": "/assets/editorial/2025-07-25-autocad-2026-cosa-c-e-di-nuovo.png",
+  "webp": "/assets/editorial/2025-07-25-autocad-2026-cosa-c-e-di-nuovo.webp",
+  "alt": "Immagine di copertina dell'articolo: AutoCAD 2026: cosa c’è di nuovo?",
+  "width": 1200,
+  "height": 600,
+  "credit": "Making (blog Manufacturing One Team)",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://making.oneteam.it/wp-content/uploads/2025/07/AutoCAD-2026-cosa-ce-di-nuovo.png"
+ },
+ "editorial.autodesk-fusion-il-cloud-che": {
+  "src": "/assets/editorial/2025-07-11-autodesk-fusion-il-cloud-che-cambia-il-manifatturiero.png",
+  "webp": "/assets/editorial/2025-07-11-autodesk-fusion-il-cloud-che-cambia-il-manifatturiero.webp",
+  "alt": "Immagine di copertina dell'articolo: Autodesk Fusion: il cloud che cambia il manifatturiero",
+  "width": 1189,
+  "height": 596,
+  "credit": "Making (blog Manufacturing One Team)",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://making.oneteam.it/wp-content/uploads/2025/07/Autodesk-Fusion.png"
+ },
+ "editorial.autodesk-vault-2026-tutte-le": {
+  "src": "/assets/editorial/2025-07-03-autodesk-vault-2026-tutte-le-novita-della-nuova-release.png",
+  "webp": "/assets/editorial/2025-07-03-autodesk-vault-2026-tutte-le-novita-della-nuova-release.webp",
+  "alt": "Immagine di copertina dell'articolo: Autodesk Vault 2026, tutte le novità della nuova release",
+  "width": 1198,
+  "height": 596,
+  "credit": "Making (blog Manufacturing One Team)",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://making.oneteam.it/wp-content/uploads/2025/07/Autodesk-Vault-2026.png"
+ },
+ "editorial.autodesk-ai-per-il-manufacturing": {
+  "src": "/assets/editorial/2025-06-13-autodesk-ai-per-il-manufacturing.png",
+  "webp": "/assets/editorial/2025-06-13-autodesk-ai-per-il-manufacturing.webp",
+  "alt": "Immagine di copertina dell'articolo: Autodesk AI per il manufacturing",
+  "width": 1200,
+  "height": 600,
+  "credit": "Making (blog Manufacturing One Team)",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://making.oneteam.it/wp-content/uploads/2025/06/Autodesk-AI-per-il-manufacturing.png"
+ },
+ "editorial.autodesk-inventor-2026-le-novita": {
+  "src": "/assets/editorial/2025-05-30-autodesk-inventor-2026-le-novita-per-il-manifatturiero.png",
+  "webp": "/assets/editorial/2025-05-30-autodesk-inventor-2026-le-novita-per-il-manifatturiero.webp",
+  "alt": "Immagine di copertina dell'articolo: Autodesk Inventor 2026: le novità per il manifatturiero",
+  "width": 1027,
+  "height": 965,
+  "credit": "Making (blog Manufacturing One Team)",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock) – immagine di copertina di articolo One Team, può contenere testo/loghi",
+  "source": "https://making.oneteam.it/wp-content/uploads/2025/05/1mfginv.png"
+ },
+ "editorial.evento-one-team-x-unity-il-potenziale-del-3d-pe": {
+  "src": "/assets/editorial/evento-2026-12-01-one-team-x-unity-il-potenziale-del-3d-per-il-tuo-business.jpg",
+  "webp": "/assets/editorial/evento-2026-12-01-one-team-x-unity-il-potenziale-del-3d-per-il-tuo-business.webp",
+  "alt": "Locandina dell'evento: One Team × Unity – Il potenziale del 3D per il tuo business",
+  "width": 1200,
+  "height": 800,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – locandina con testo, valida solo per l'evento",
+  "source": "http://www.oneteam.it/wp-content/uploads/2026/11/OTxUnity_DEM.jpg"
+ },
+ "editorial.evento-il-bim-per-le-aziende-manifatturiere-int": {
+  "src": "/assets/editorial/evento-2026-04-23-il-bim-per-le-aziende-manifatturiere-integrazione-tra-il-mon.jpg",
+  "webp": "/assets/editorial/evento-2026-04-23-il-bim-per-le-aziende-manifatturiere-integrazione-tra-il-mon.webp",
+  "alt": "Locandina dell'evento: Il BIM per le aziende Manifatturiere: integrazione tra il mondo meccanico ed architettonico-ingegneristico",
+  "width": 1200,
+  "height": 500,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – locandina con testo, valida solo per l'evento",
+  "source": "http://www.oneteam.it/wp-content/uploads/2026/04/sito_webinar-B4M-1.jpg"
+ },
+ "editorial.evento-transizione-digitale-nei-consorzi-di-bon": {
+  "src": "/assets/editorial/evento-2026-04-23-transizione-digitale-nei-consorzi-di-bonifica-per-affrontare.jpg",
+  "webp": "/assets/editorial/evento-2026-04-23-transizione-digitale-nei-consorzi-di-bonifica-per-affrontare.webp",
+  "alt": "Locandina dell'evento: Transizione digitale nei consorzi di bonifica per affrontare il cambiamento climatico. Gestione Informativa Digitale e integrazione BIM-GIS",
+  "width": 1200,
+  "height": 500,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – locandina con testo, valida solo per l'evento",
+  "source": "http://www.oneteam.it/wp-content/uploads/2026/03/sito_webinar-BIM-GIS-2.jpg"
+ },
+ "editorial.evento-forma-design-e-forma-data-management-pro": {
+  "src": "/assets/editorial/evento-2026-04-16-forma-design-e-forma-data-management-progettazione-assistita.jpg",
+  "webp": "/assets/editorial/evento-2026-04-16-forma-design-e-forma-data-management-progettazione-assistita.webp",
+  "alt": "Locandina dell'evento: Forma Design e Forma Data Management: progettazione assistita dal contesto e da analisi energetiche",
+  "width": 1200,
+  "height": 500,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – locandina con testo, valida solo per l'evento",
+  "source": "http://www.oneteam.it/wp-content/uploads/2026/03/SITO_webinar-ACC-e-Forma3.jpg"
+ },
+ "editorial.evento-one-team-a-mcma-bergamo-2026": {
+  "src": "/assets/editorial/evento-2026-04-14-one-team-a-mcma-bergamo-2026.jpg",
+  "webp": "/assets/editorial/evento-2026-04-14-one-team-a-mcma-bergamo-2026.webp",
+  "alt": "Locandina dell'evento: One Team a MCMA Bergamo 2026",
+  "width": 1600,
+  "height": 667,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – locandina con testo, valida solo per l'evento",
+  "source": "http://www.oneteam.it/wp-content/uploads/2026/03/sito.jpg"
+ },
+ "editorial.evento-featurecam-e-powermill-automazione-intel": {
+  "src": "/assets/editorial/evento-2026-04-09-featurecam-e-powermill-automazione-intelligente-e-strategie.jpg",
+  "webp": "/assets/editorial/evento-2026-04-09-featurecam-e-powermill-automazione-intelligente-e-strategie.webp",
+  "alt": "Locandina dell'evento: FeatureCAM e PowerMill: automazione intelligente e strategie avanzate per superfici complesse",
+  "width": 1200,
+  "height": 500,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – locandina con testo, valida solo per l'evento",
+  "source": "http://www.oneteam.it/wp-content/uploads/2026/03/webinar-cam_sito.jpg"
+ },
+ "editorial.evento-one-team-a-solids-parma-2026": {
+  "src": "/assets/editorial/evento-2026-02-11-one-team-a-solids-parma-2026.jpg",
+  "webp": "/assets/editorial/evento-2026-02-11-one-team-a-solids-parma-2026.webp",
+  "alt": "Locandina dell'evento: One Team a SOLIDS Parma 2026 | 11-12 febbraio 2026",
+  "width": 1600,
+  "height": 836,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – locandina con testo, valida solo per l'evento",
+  "source": "http://www.oneteam.it/wp-content/uploads/2026/01/SolidsParma_linkedin-2.jpg"
+ },
+ "editorial.evento-encoder-e-bomer-applicativi-one-team-per": {
+  "src": "/assets/editorial/evento-2025-11-20-encoder-e-bomer-applicativi-one-team-per-integrare-inventor.png",
+  "webp": "/assets/editorial/evento-2025-11-20-encoder-e-bomer-applicativi-one-team-per-integrare-inventor.webp",
+  "alt": "Locandina dell'evento: Encoder e BOMer: gli applicativi One Team per integrare Autodesk Inventor e Vault Professional",
+  "width": 1920,
+  "height": 1080,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – locandina con testo, valida solo per l'evento",
+  "source": "http://www.oneteam.it/wp-content/uploads/2025/11/Copertina_Webinar-Bomer-Encoder-1.png"
+ },
+ "editorial.evento-cone-team-a-smart-building-expo-2025": {
+  "src": "/assets/editorial/evento-2025-11-18-cone-team-a-smart-building-expo-2025.png",
+  "webp": "/assets/editorial/evento-2025-11-18-cone-team-a-smart-building-expo-2025.webp",
+  "alt": "Locandina dell'evento: One Team a Smart Building Expo 2025 | 19-21 novembre 2025 a Fiera Milano",
+  "width": 1920,
+  "height": 1080,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – locandina con testo, valida solo per l'evento",
+  "source": "http://www.oneteam.it/wp-content/uploads/2025/11/1920x1080-copertina-SBE.png"
+ },
+ "editorial.evento-corso-base-sul-software-infoworks-icm-pa": {
+  "src": "/assets/editorial/evento-2025-11-18-corso-base-sul-software-infoworks-icm-padova.png",
+  "webp": "/assets/editorial/evento-2025-11-18-corso-base-sul-software-infoworks-icm-padova.webp",
+  "alt": "Locandina dell'evento: Corso base sul software InfoWorks ICM – Padova",
+  "width": 1200,
+  "height": 800,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – locandina con testo, valida solo per l'evento",
+  "source": "http://www.oneteam.it/wp-content/uploads/2025/11/1200x800_Copertina.png"
+ },
+ "editorial.evento-progettazione-avanzata-e-bim-compliant-c": {
+  "src": "/assets/editorial/evento-2025-10-08-progettazione-avanzata-e-bim-compliant-con-autodesk-infodrai.png",
+  "webp": "/assets/editorial/evento-2025-10-08-progettazione-avanzata-e-bim-compliant-con-autodesk-infodrai.webp",
+  "alt": "Locandina dell'evento: Webinar | Progettazione avanzata e BIM Compliant con Autodesk InfoDrainage | 8 ottobre 2025, ore 11.00",
+  "width": 1920,
+  "height": 1080,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – locandina con testo, valida solo per l'evento",
+  "source": "http://www.oneteam.it/wp-content/uploads/2025/09/POST.png"
+ },
+ "editorial.evento-one-team-ad-accadueo-2025": {
+  "src": "/assets/editorial/evento-2025-10-07-one-team-ad-accadueo-2025.png",
+  "webp": "/assets/editorial/evento-2025-10-07-one-team-ad-accadueo-2025.webp",
+  "alt": "Locandina dell'evento: One Team ad Accadueo | BolognaFiere, 7-9 ottobre 2025 | Pad. 26, Stand A80",
+  "width": 1920,
+  "height": 1080,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – locandina con testo, valida solo per l'evento",
+  "source": "http://www.oneteam.it/wp-content/uploads/2025/09/1920x1080-pagina-web-1.png"
+ },
+ "editorial.evento-levoluzione-manutenzione-con-cmms-mainte": {
+  "src": "/assets/editorial/evento-2025-10-23-levoluzione-manutenzione-con-cmms-maintenance-connection-per.png",
+  "webp": "/assets/editorial/evento-2025-10-23-levoluzione-manutenzione-con-cmms-maintenance-connection-per.webp",
+  "alt": "Locandina dell'evento: Webinar | “L’evoluzione della manutenzione con il CMMS Maintenance Connection: il percorso di CAREL”",
+  "width": 1920,
+  "height": 1080,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – locandina con testo, valida solo per l'evento",
+  "source": "http://www.oneteam.it/wp-content/uploads/2025/09/Frame-29-1.png"
+ },
+ "editorial.evento-one-team-a-mcma-verona-2025": {
+  "src": "/assets/editorial/evento-2025-10-08-one-team-a-mcma-verona-2025.png",
+  "webp": "/assets/editorial/evento-2025-10-08-one-team-a-mcma-verona-2025.webp",
+  "alt": "Locandina dell'evento: One Team a MCMA Verona 2025",
+  "width": 1920,
+  "height": 1080,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – locandina con testo, valida solo per l'evento",
+  "source": "http://www.oneteam.it/wp-content/uploads/2025/09/1920x1080-MCMA-Verona.png"
+ },
+ "editorial.evento-one-team-servizi-a-rete-tour-2025": {
+  "src": "/assets/editorial/evento-2025-05-28-one-team-servizi-a-rete-tour-2025.jpg",
+  "webp": "/assets/editorial/evento-2025-05-28-one-team-servizi-a-rete-tour-2025.webp",
+  "alt": "Locandina dell'evento: One Team a Servizi a Rete Tour 2025 | 28-29 maggio 2025 | Brixia Forum, desk 5",
+  "width": 1200,
+  "height": 800,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – locandina con testo, valida solo per l'evento",
+  "source": "http://www.oneteam.it/wp-content/uploads/2025/05/ONE-TEAM_Immagine-personalizzata-1200x800-1.jpg"
+ },
+ "editorial.evento-webinar-pdm-e-plm-quale-sistema-di-gesti": {
+  "src": "/assets/editorial/evento-2025-09-25-webinar-pdm-e-plm-quale-sistema-di-gestione-dati-scegliere.png",
+  "webp": "/assets/editorial/evento-2025-09-25-webinar-pdm-e-plm-quale-sistema-di-gestione-dati-scegliere.webp",
+  "alt": "Locandina dell'evento: Webinar | PDM e PLM: quale sistema di gestione dati scegliere?",
+  "width": 1200,
+  "height": 800,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – locandina con testo, valida solo per l'evento",
+  "source": "http://www.oneteam.it/wp-content/uploads/2025/05/Frame-3.png"
+ },
+ "editorial.evento-one-team-a-sps-italia-2025": {
+  "src": "/assets/editorial/evento-2025-05-13-one-team-a-sps-italia-2025.png",
+  "webp": "/assets/editorial/evento-2025-05-13-one-team-a-sps-italia-2025.webp",
+  "alt": "Locandina dell'evento: One Team a SPS Italia 2025 | 13-15 maggio 2025, Pad. 7, Stand B046 | Fiere di Parma",
+  "width": 1200,
+  "height": 800,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – locandina con testo, valida solo per l'evento",
+  "source": "http://www.oneteam.it/wp-content/uploads/2025/05/1200x800_SPS-ITALIA.png"
+ },
+ "editorial.evento-corso-infoworks-icm-milano-e-roma": {
+  "src": "/assets/editorial/evento-2025-05-08-corso-infoworks-icm-milano-e-roma.png",
+  "webp": "/assets/editorial/evento-2025-05-08-corso-infoworks-icm-milano-e-roma.webp",
+  "alt": "Locandina dell'evento: Corso base sul software InfoWorks ICM – Milano e Roma",
+  "width": 1200,
+  "height": 800,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – locandina con testo, valida solo per l'evento",
+  "source": "http://www.oneteam.it/wp-content/uploads/2025/04/1200x800_Copertina-2.png"
+ },
+ "editorial.evento-one-team-a-mcma-bergamo": {
+  "src": "/assets/editorial/evento-2025-04-16-one-team-a-mcma-bergamo.png",
+  "webp": "/assets/editorial/evento-2025-04-16-one-team-a-mcma-bergamo.webp",
+  "alt": "Locandina dell'evento: One Team a MCMA Bergamo | 16 aprile 2025, desk 61",
+  "width": 1200,
+  "height": 800,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – locandina con testo, valida solo per l'evento",
+  "source": "http://www.oneteam.it/wp-content/uploads/2025/04/1200x800_MCMA.png"
+ },
+ "editorial.evento-one-team-bim-conference-on-the-road-tori": {
+  "src": "/assets/editorial/evento-2025-02-28-one-team-bim-conference-on-the-road-torino-2025.png",
+  "webp": "/assets/editorial/evento-2025-02-28-one-team-bim-conference-on-the-road-torino-2025.webp",
+  "alt": "Locandina dell'evento: One Team BIM Conference On the Road | Torino 2025",
+  "width": 1200,
+  "height": 800,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – locandina con testo, valida solo per l'evento",
+  "source": "http://www.oneteam.it/wp-content/uploads/2025/02/1200x800_BIM-Conf-Torino-1.png"
+ },
+ "editorial.one-team-bim-conference-on-the-road-milano-2026": {
+  "src": "/assets/editorial/evento-2026-10-28-one-team-bim-conference-on-the-road-milano-2026.jpg",
+  "webp": "/assets/editorial/evento-2026-10-28-one-team-bim-conference-on-the-road-milano-2026.webp",
+  "alt": "Locandina dell'evento: One Team BIM Conference – On the Road | Milano 2026",
+  "width": 1200,
+  "height": 627,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – grafica evento con testo",
+  "source": "https://www.oneteam.it/wp-content/uploads/2026/09/Grafiche-varie-BIM-Milano_LINKEDIN.jpg"
+ },
+ "editorial.one-team-bim-conference-on-the-road-napoli-2026": {
+  "src": "/assets/editorial/evento-2026-04-22-one-team-bim-conference-on-the-road-napoli-2026.jpg",
+  "webp": "/assets/editorial/evento-2026-04-22-one-team-bim-conference-on-the-road-napoli-2026.webp",
+  "alt": "Locandina dell'evento: One Team BIM Conference – On the Road | Napoli 2026",
+  "width": 3508,
+  "height": 2288,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – grafica evento con testo",
+  "source": "https://www.oneteam.it/wp-content/uploads/2026/03/ppt-locandina-BIM-CONFERENCE-Napoli.jpg"
+ },
+ "editorial.one-team-bim-conference-on-the-road-torino-2026": {
+  "src": "/assets/editorial/evento-2026-02-25-one-team-bim-conference-on-the-road-torino-2026.jpg",
+  "webp": "/assets/editorial/evento-2026-02-25-one-team-bim-conference-on-the-road-torino-2026.webp",
+  "alt": "Locandina dell'evento: One Team BIM Conference – On the Road | Torino 2026",
+  "width": 1200,
+  "height": 800,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – grafica evento con testo",
+  "source": "https://www.oneteam.it/wp-content/uploads/2026/01/1200x800_BIMTORINO_DEM_vetro.jpg"
+ },
+ "editorial.one-team-manufacturing-conference-2026": {
+  "src": "/assets/editorial/evento-2026-05-13-one-team-manufacturing-conference-2026.jpg",
+  "webp": "/assets/editorial/evento-2026-05-13-one-team-manufacturing-conference-2026.webp",
+  "alt": "Locandina dell'evento: One Team Manufacturing Conference 2026",
+  "width": 1920,
+  "height": 1080,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – grafica evento con testo",
+  "source": "https://www.oneteam.it/wp-content/uploads/2026/04/1920x1080_template-per-locandina.jpg"
+ },
+ "editorial.one-team-user-meeting-2026-aec-manufacturing": {
+  "src": "/assets/editorial/evento-2026-09-24-one-team-user-meeting-2026-aec-manufacturing.jpg",
+  "webp": "/assets/editorial/evento-2026-09-24-one-team-user-meeting-2026-aec-manufacturing.webp",
+  "alt": "Locandina dell'evento: One Team User Meeting 2026 – AEC & Manufacturing",
+  "width": 750,
+  "height": 500,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – grafica evento con testo",
+  "source": "https://www.oneteam.it/wp-content/uploads/2026/09/Grafica-OTUM-VUOTA.jpg"
+ },
+ "editorial.one-team-manufacturing-conference-2025": {
+  "src": "/assets/editorial/evento-2025-05-23-one-team-manufacturing-conference-2025.jpg",
+  "webp": "/assets/editorial/evento-2025-05-23-one-team-manufacturing-conference-2025.webp",
+  "alt": "Pista della Topfuel Racing Arena di Vignate, sede della One Team Manufacturing Conference",
+  "width": 2048,
+  "height": 1365,
+  "credit": "Fonte: oneteam.it – autore non indicato",
+  "rights": "Da verificare prima della pubblicazione (immagine di terzi / stock)",
+  "source": "https://www.oneteam.it/wp-content/uploads/2025/05/top-fuel-evento-aziendale-sky-motori-gara-2.jpg"
+ },
+ "editorial.one-team-bim-conference-on-the-road-torino-2025": {
+  "src": "/assets/editorial/evento-2025-02-28-one-team-bim-conference-on-the-road-torino-2025.png",
+  "webp": "/assets/editorial/evento-2025-02-28-one-team-bim-conference-on-the-road-torino-2025.webp",
+  "alt": "Locandina dell'evento: One Team BIM Conference – On the Road | Torino 2025",
+  "width": 1920,
+  "height": 1080,
+  "credit": "One Team",
+  "rights": "Asset del cliente One Team – uso consentito; verificare versione ufficiale con il cliente – grafica evento con testo",
+  "source": "https://www.oneteam.it/wp-content/uploads/2025/04/immagine-sito.png"
+ },
+ "marquee.autodeskplatinum": {
+  "src": "/assets/partners/marquee/autodeskplatinum.png",
+  "alt": "Autodesk Platinum Partner",
+  "width": 913,
+  "height": 283,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2026/10/autodesk-platinum-partner-logo-rgb-black_sfondobianco.png",
+  "note": "Copia ritagliata di /assets/brand/badge-autodesk-platinum-partner.png per la fascia loghi"
+ },
+ "marquee.esrigold": {
+  "src": "/assets/partners/marquee/esrigold.png",
+  "alt": "Esri Partner Network Gold",
+  "width": 1065,
+  "height": 265,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2026/01/H_esriPartnerNet-gold_sRGB.png",
+  "note": "Copia ritagliata di /assets/brand/badge-esri-partner-network-gold.png per la fascia loghi"
+ },
+ "marquee.accruent": {
+  "src": "/assets/partners/marquee/accruent.png",
+  "alt": "Accruent",
+  "width": 143,
+  "height": 125,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/02/accruent-gold-partner-home.png",
+  "note": "Copia ritagliata di /assets/partners/accruent-gold-partner.png per la fascia loghi"
+ },
+ "marquee.leica": {
+  "src": "/assets/partners/marquee/leica.png",
+  "alt": "Hexagon Leica Geosystems",
+  "width": 217,
+  "height": 50,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/03/leica2.png",
+  "note": "Copia ritagliata di /assets/partners/hexagon-leica-geosystems.png per la fascia loghi"
+ },
+ "marquee.hp": {
+  "src": "/assets/partners/marquee/hp.png",
+  "alt": "HP",
+  "width": 222,
+  "height": 113,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/HP_bordo.png",
+  "note": "Copia ritagliata di /assets/brand/badge-hp-gold-partner.png per la fascia loghi"
+ },
+ "marquee.lenovo": {
+  "src": "/assets/partners/marquee/lenovo.png",
+  "alt": "Lenovo",
+  "width": 468,
+  "height": 123,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/lenovo.png",
+  "note": "Copia ritagliata di /assets/partners/lenovo.png per la fascia loghi"
+ },
+ "marquee.unity": {
+  "src": "/assets/partners/marquee/unity.png",
+  "alt": "Unity",
+  "width": 194,
+  "height": 63,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2023/04/Progetto-senza-titolo-4.png",
+  "note": "Copia ritagliata di /assets/partners/unity-platinum-reseller.png per la fascia loghi"
+ },
+ "marquee.bluebeam": {
+  "src": "/assets/partners/marquee/bluebeam.png",
+  "alt": "Bluebeam",
+  "width": 752,
+  "height": 199,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2024/06/BB-Logo-Horizontal-Blue-4x.png",
+  "note": "Copia ritagliata di /assets/partners/bluebeam.png per la fascia loghi"
+ },
+ "marquee.transoft": {
+  "src": "/assets/partners/marquee/transoft.png",
+  "alt": "Transoft Solutions",
+  "width": 326,
+  "height": 173,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2022/02/transoft.png",
+  "note": "Copia ritagliata di /assets/partners/transoft-solutions.png per la fascia loghi"
+ },
+ "marquee.syneto": {
+  "src": "/assets/partners/marquee/syneto.png",
+  "alt": "Syneto",
+  "width": 1425,
+  "height": 613,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2021/12/syneto-logo-new-motto.jpg",
+  "note": "Copia ritagliata di /assets/partners/syneto.jpg per la fascia loghi"
+ },
+ "marquee.sketchup": {
+  "src": "/assets/partners/marquee/sketchup.png",
+  "alt": "SketchUp",
+  "width": 2420,
+  "height": 777,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2025/10/SketchUp-TrimbleProduct-Logo.png",
+  "note": "Copia ritagliata di /assets/partners/sketchup-trimble.png per la fascia loghi"
+ },
+ "marquee.factorial": {
+  "src": "/assets/partners/marquee/factorial.png",
+  "alt": "Factorial",
+  "width": 744,
+  "height": 200,
+  "credit": "Marchio del rispettivo titolare (fonte: oneteam.it)",
+  "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
+  "source": "https://www.oneteam.it/wp-content/uploads/2025/05/Factorial-logo.svg",
+  "note": "Copia ritagliata di /assets/partners/factorial.svg per la fascia loghi"
+ }
+}

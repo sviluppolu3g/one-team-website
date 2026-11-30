@@ -1,0 +1,902 @@
+[
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/index.html",
+    "line": 1,
+    "snippet": "1.2:1 (need 4.5:1) — text #041e42 on #020f24 (and 3 more)"
+  },
+  {
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/index.html",
+    "line": 1,
+    "snippet": "3.0:1 (need 4.5:1) — text #005bc4 on #020f24"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/index.html",
+    "line": 1,
+    "snippet": "<section> \"hservices\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/index.html",
+    "line": 1,
+    "snippet": "<div> \"hservices-preview\": children flush against border+bg on all sides (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/index.html",
+    "line": 1,
+    "snippet": "<section> \"hsi\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/index.html",
+    "line": 1,
+    "snippet": "<section> \"hres\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/index.html",
+    "line": 1,
+    "snippet": "<section> \"hpartners\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/index.html",
+    "line": 1,
+    "snippet": "<section> \"hcta\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/index.html",
+    "line": 1,
+    "snippet": "<div> \"container\": children flush against border-top on top (no inset)"
+  },
+  {
+    "antipattern": "overused-font",
+    "name": "Overused font",
+    "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/index.html",
+    "line": 0,
+    "snippet": "Primary font: mona sans"
+  },
+  {
+    "antipattern": "flat-type-hierarchy",
+    "name": "Flat type hierarchy",
+    "description": "Dominant heading and body roles are separated by less than 1.25× at every step, leaving the size hierarchy flat. Add at least one stronger size step.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/index.html",
+    "line": 0,
+    "snippet": "Role sizes: h3 16px, body 17px, h2 17px (largest adjacent step 1.06:1; target 1.25:1; weight separates headings from body text)",
+    "advisory": true
+  },
+  {
+    "antipattern": "repeating-stripes-gradient",
+    "name": "Repeating-gradient stripes",
+    "description": "Repeating-gradient stripes used as surface decoration are a recurring generated-UI signature. Reach for a deliberate texture or leave the surface plain.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/index.html",
+    "line": 0,
+    "snippet": "repeating-gradient decorative stripes",
+    "advisory": true
+  },
+  {
+    "antipattern": "codex-grid-background",
+    "name": "Decorative grid-line background",
+    "description": "A decorative grid or line-field background drawn with hairline linear-gradient layers tiled by a fixed pixel cell is a recurring generated-UI signature. Reserve grid overlays for actual canvas, map, blueprint, or measurement surfaces; elsewhere use product structure or a plain surface.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/index.html",
+    "line": 0,
+    "snippet": "two-axis grid-line gradient background",
+    "advisory": true
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/index.html",
+    "line": 1,
+    "snippet": "<section> \"sec\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/index.html",
+    "line": 1,
+    "snippet": "<section> \"sec\": children flush against border-top on top (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/index.html",
+    "line": 1,
+    "snippet": "<div> \"container\": children flush against border-top on top (no inset)"
+  },
+  {
+    "antipattern": "overused-font",
+    "name": "Overused font",
+    "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/index.html",
+    "line": 0,
+    "snippet": "Primary font: mona sans"
+  },
+  {
+    "antipattern": "flat-type-hierarchy",
+    "name": "Flat type hierarchy",
+    "description": "Dominant heading and body roles are separated by less than 1.25× at every step, leaving the size hierarchy flat. Add at least one stronger size step.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/index.html",
+    "line": 0,
+    "snippet": "Role sizes: h3 16px, body 17px, h2 17px (largest adjacent step 1.06:1; target 1.25:1; weight separates headings from body text)",
+    "advisory": true
+  },
+  {
+    "antipattern": "repeating-stripes-gradient",
+    "name": "Repeating-gradient stripes",
+    "description": "Repeating-gradient stripes used as surface decoration are a recurring generated-UI signature. Reach for a deliberate texture or leave the surface plain.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/index.html",
+    "line": 0,
+    "snippet": "repeating-gradient decorative stripes",
+    "advisory": true
+  },
+  {
+    "antipattern": "codex-grid-background",
+    "name": "Decorative grid-line background",
+    "description": "A decorative grid or line-field background drawn with hairline linear-gradient layers tiled by a fixed pixel cell is a recurring generated-UI signature. Reserve grid overlays for actual canvas, map, blueprint, or measurement surfaces; elsewhere use product structure or a plain surface.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/index.html",
+    "line": 0,
+    "snippet": "two-axis grid-line gradient background",
+    "advisory": true
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/scan-to-bim/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/scan-to-bim/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/scan-to-bim/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/scan-to-bim/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/scan-to-bim/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/scan-to-bim/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/scan-to-bim/index.html",
+    "line": 1,
+    "snippet": "<section> \"sec\": children flush against border-top on top (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/scan-to-bim/index.html",
+    "line": 1,
+    "snippet": "<section> \"sec\": children flush against border-top on top (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/scan-to-bim/index.html",
+    "line": 1,
+    "snippet": "<div> \"container\": children flush against border-top on top (no inset)"
+  },
+  {
+    "antipattern": "overused-font",
+    "name": "Overused font",
+    "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/scan-to-bim/index.html",
+    "line": 0,
+    "snippet": "Primary font: mona sans"
+  },
+  {
+    "antipattern": "flat-type-hierarchy",
+    "name": "Flat type hierarchy",
+    "description": "Dominant heading and body roles are separated by less than 1.25× at every step, leaving the size hierarchy flat. Add at least one stronger size step.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/scan-to-bim/index.html",
+    "line": 0,
+    "snippet": "Role sizes: h3 16px, body 17px, h2 17px (largest adjacent step 1.06:1; target 1.25:1; weight separates headings from body text)",
+    "advisory": true
+  },
+  {
+    "antipattern": "repeating-stripes-gradient",
+    "name": "Repeating-gradient stripes",
+    "description": "Repeating-gradient stripes used as surface decoration are a recurring generated-UI signature. Reach for a deliberate texture or leave the surface plain.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/scan-to-bim/index.html",
+    "line": 0,
+    "snippet": "repeating-gradient decorative stripes",
+    "advisory": true
+  },
+  {
+    "antipattern": "codex-grid-background",
+    "name": "Decorative grid-line background",
+    "description": "A decorative grid or line-field background drawn with hairline linear-gradient layers tiled by a fixed pixel cell is a recurring generated-UI signature. Reserve grid overlays for actual canvas, map, blueprint, or measurement surfaces; elsewhere use product structure or a plain surface.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/bim/scan-to-bim/index.html",
+    "line": 0,
+    "snippet": "two-axis grid-line gradient background",
+    "advisory": true
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/industrie/infrastrutture/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/industrie/infrastrutture/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/industrie/infrastrutture/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/industrie/infrastrutture/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/industrie/infrastrutture/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/industrie/infrastrutture/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/industrie/infrastrutture/index.html",
+    "line": 1,
+    "snippet": "<section> \"sec\": children flush against border-top on top (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/industrie/infrastrutture/index.html",
+    "line": 1,
+    "snippet": "<section> \"sec\": children flush against border-top on top (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/industrie/infrastrutture/index.html",
+    "line": 1,
+    "snippet": "<div> \"container\": children flush against border-top on top (no inset)"
+  },
+  {
+    "antipattern": "overused-font",
+    "name": "Overused font",
+    "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/industrie/infrastrutture/index.html",
+    "line": 0,
+    "snippet": "Primary font: mona sans"
+  },
+  {
+    "antipattern": "flat-type-hierarchy",
+    "name": "Flat type hierarchy",
+    "description": "Dominant heading and body roles are separated by less than 1.25× at every step, leaving the size hierarchy flat. Add at least one stronger size step.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/industrie/infrastrutture/index.html",
+    "line": 0,
+    "snippet": "Role sizes: h3 16px, body 17px, h2 17px (largest adjacent step 1.06:1; target 1.25:1; weight separates headings from body text)",
+    "advisory": true
+  },
+  {
+    "antipattern": "repeating-stripes-gradient",
+    "name": "Repeating-gradient stripes",
+    "description": "Repeating-gradient stripes used as surface decoration are a recurring generated-UI signature. Reach for a deliberate texture or leave the surface plain.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/industrie/infrastrutture/index.html",
+    "line": 0,
+    "snippet": "repeating-gradient decorative stripes",
+    "advisory": true
+  },
+  {
+    "antipattern": "codex-grid-background",
+    "name": "Decorative grid-line background",
+    "description": "A decorative grid or line-field background drawn with hairline linear-gradient layers tiled by a fixed pixel cell is a recurring generated-UI signature. Reserve grid overlays for actual canvas, map, blueprint, or measurement surfaces; elsewhere use product structure or a plain surface.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/industrie/infrastrutture/index.html",
+    "line": 0,
+    "snippet": "two-axis grid-line gradient background",
+    "advisory": true
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/contatti/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/contatti/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/contatti/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/contatti/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/contatti/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/contatti/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/contatti/index.html",
+    "line": 1,
+    "snippet": "<section> \"sec\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/contatti/index.html",
+    "line": 1,
+    "snippet": "<section> \"sec\": children flush against border-top on top (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/contatti/index.html",
+    "line": 1,
+    "snippet": "<section> \"sec\": children flush against border-top on top (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/contatti/index.html",
+    "line": 1,
+    "snippet": "<section> \"sec\": children flush against border-top on top (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/contatti/index.html",
+    "line": 1,
+    "snippet": "<div> \"container\": children flush against border-top on top (no inset)"
+  },
+  {
+    "antipattern": "overused-font",
+    "name": "Overused font",
+    "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/contatti/index.html",
+    "line": 0,
+    "snippet": "Primary font: mona sans"
+  },
+  {
+    "antipattern": "flat-type-hierarchy",
+    "name": "Flat type hierarchy",
+    "description": "Dominant heading and body roles are separated by less than 1.25× at every step, leaving the size hierarchy flat. Add at least one stronger size step.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/contatti/index.html",
+    "line": 0,
+    "snippet": "Role sizes: h3 16px, body 17px, h2 17px (largest adjacent step 1.06:1; target 1.25:1; weight separates headings from body text)",
+    "advisory": true
+  },
+  {
+    "antipattern": "repeating-stripes-gradient",
+    "name": "Repeating-gradient stripes",
+    "description": "Repeating-gradient stripes used as surface decoration are a recurring generated-UI signature. Reach for a deliberate texture or leave the surface plain.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/contatti/index.html",
+    "line": 0,
+    "snippet": "repeating-gradient decorative stripes",
+    "advisory": true
+  },
+  {
+    "antipattern": "codex-grid-background",
+    "name": "Decorative grid-line background",
+    "description": "A decorative grid or line-field background drawn with hairline linear-gradient layers tiled by a fixed pixel cell is a recurring generated-UI signature. Reserve grid overlays for actual canvas, map, blueprint, or measurement surfaces; elsewhere use product structure or a plain surface.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/contatti/index.html",
+    "line": 0,
+    "snippet": "two-axis grid-line gradient background",
+    "advisory": true
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/index.html",
+    "line": 1,
+    "snippet": "<div> \"mega\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/index.html",
+    "line": 1,
+    "snippet": "<section> \"sec\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/index.html",
+    "line": 1,
+    "snippet": "<section> \"sec\": children flush against bg on top/bottom (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/index.html",
+    "line": 1,
+    "snippet": "<section> \"sec\": children flush against border-top on top (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/index.html",
+    "line": 1,
+    "snippet": "<section> \"sec\": children flush against border-top on top (no inset)"
+  },
+  {
+    "antipattern": "cramped-padding",
+    "name": "Cramped padding",
+    "description": "Text is too close to the edge of its container. Two shapes: (1) an element with its own text where the space between the rendered text and the border box is too small for the font size, and (2) a wrapper whose children's text lands flush against a visible boundary (border, outline, or non-transparent background) with nothing to inset it. Add at least 8px (ideally 12–16px) of space inside bordered, outlined, or colored containers.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/index.html",
+    "line": 1,
+    "snippet": "<div> \"container\": children flush against border-top on top (no inset)"
+  },
+  {
+    "antipattern": "overused-font",
+    "name": "Overused font",
+    "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/index.html",
+    "line": 0,
+    "snippet": "Primary font: mona sans"
+  },
+  {
+    "antipattern": "flat-type-hierarchy",
+    "name": "Flat type hierarchy",
+    "description": "Dominant heading and body roles are separated by less than 1.25× at every step, leaving the size hierarchy flat. Add at least one stronger size step.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/index.html",
+    "line": 0,
+    "snippet": "Role sizes: h3 16px, body 17px, h2 17px (largest adjacent step 1.06:1; target 1.25:1; weight separates headings from body text)",
+    "advisory": true
+  },
+  {
+    "antipattern": "repeating-stripes-gradient",
+    "name": "Repeating-gradient stripes",
+    "description": "Repeating-gradient stripes used as surface decoration are a recurring generated-UI signature. Reach for a deliberate texture or leave the surface plain.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/index.html",
+    "line": 0,
+    "snippet": "repeating-gradient decorative stripes",
+    "advisory": true
+  },
+  {
+    "antipattern": "codex-grid-background",
+    "name": "Decorative grid-line background",
+    "description": "A decorative grid or line-field background drawn with hairline linear-gradient layers tiled by a fixed pixel cell is a recurring generated-UI signature. Reserve grid overlays for actual canvas, map, blueprint, or measurement surfaces; elsewhere use product structure or a plain surface.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/dist/servizi/index.html",
+    "line": 0,
+    "snippet": "two-axis grid-line gradient background",
+    "advisory": true
+  },
+  {
+    "antipattern": "codex-grid-background",
+    "name": "Decorative grid-line background",
+    "description": "A decorative grid or line-field background drawn with hairline linear-gradient layers tiled by a fixed pixel cell is a recurring generated-UI signature. Reserve grid overlays for actual canvas, map, blueprint, or measurement surfaces; elsewhere use product structure or a plain surface.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/src/styles/home.css",
+    "line": 188,
+    "snippet": "two-axis grid-line gradient background",
+    "advisory": true
+  },
+  {
+    "antipattern": "side-tab",
+    "name": "Side-tab accent border",
+    "description": "A bar down one side of a rounded box. Use a full border, a background tint, or a leading icon or label instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/src/styles/sections.css",
+    "line": 14,
+    "snippet": ".phero::before — absolute 9px pseudo-element stripe (bottom: 0)"
+  },
+  {
+    "antipattern": "codex-grid-background",
+    "name": "Decorative grid-line background",
+    "description": "A decorative grid or line-field background drawn with hairline linear-gradient layers tiled by a fixed pixel cell is a recurring generated-UI signature. Reserve grid overlays for actual canvas, map, blueprint, or measurement surfaces; elsewhere use product structure or a plain surface.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/src/styles/sections.css",
+    "line": 14,
+    "snippet": "two-axis grid-line gradient background",
+    "advisory": true
+  },
+  {
+    "antipattern": "overused-font",
+    "name": "Overused font",
+    "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/src/styles/tokens.css",
+    "line": 8,
+    "snippet": "font-family: 'Mona Sans"
+  },
+  {
+    "antipattern": "overused-font",
+    "name": "Overused font",
+    "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/src/styles/tokens.css",
+    "line": 17,
+    "snippet": "font-family: 'Mona Sans"
+  },
+  {
+    "antipattern": "overused-font",
+    "name": "Overused font",
+    "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "/Users/giuliagrandi/Library/Application Support/Claude/scratch-workspaces/f8ec735e-ae69-45ad-84b9-8510c1827346/e7ed1122-cdce-484a-8d86-ecdf4fbae91f/scratch-2026-11-27-0aa351/one-team-website/src/styles/tokens.css",
+    "line": 26,
+    "snippet": "font-family: 'Mona Sans"
+  }
+]

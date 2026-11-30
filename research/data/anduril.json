@@ -1,0 +1,90 @@
+{
+  "slug": "anduril",
+  "url": "https://www.anduril.com/",
+  "errors": [],
+  "cookie": "/reject/i",
+  "title": "Transforming U.S. Defense Capabilities with Advanced Technology | Anduril",
+  "tech": {
+    "gsap": false,
+    "gsapVersion": null,
+    "scrollTrigger": false,
+    "three": false,
+    "threeRev": null,
+    "lenis": true,
+    "locomotive": false,
+    "react": false,
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "vue": false,
+    "lottie": false,
+    "rive": false,
+    "barba": false,
+    "swup": false,
+    "pixi": false,
+    "spline": false,
+    "canvases": 1,
+    "canvasSizes": [
+      {
+        "w": 2160,
+        "h": 1350
+      }
+    ],
+    "videos": 2,
+    "svgs": 29,
+    "scriptHosts": [
+      "cdn.mxpnl.com",
+      "www.anduril.com",
+      "www.googletagmanager.com"
+    ],
+    "h1": {
+      "font": "HelveticaNowDisplay, Helvetica, Arial, sans-serif",
+      "size": "12px",
+      "lh": "12.6px",
+      "weight": "500",
+      "ls": "0.48px",
+      "text": "@[shortTitle]"
+    },
+    "h2": {
+      "font": "HelveticaNowDisplay, Helvetica, Arial, sans-serif",
+      "size": "40px",
+      "lh": "50px",
+      "weight": "400",
+      "ls": "-0.8px",
+      "text": "@[title]"
+    },
+    "p": {
+      "font": "HelveticaNowDisplay, Helvetica, Arial, sans-serif",
+      "size": "16.8px",
+      "lh": "20.16px",
+      "weight": "400",
+      "ls": "-0.144px",
+      "text": "No results found"
+    },
+    "nav": {
+      "font": "HelveticaNowDisplay, Helvetica, Arial, sans-serif",
+      "size": "15.008px",
+      "lh": "18.0096px",
+      "weight": "400",
+      "ls": "-0.144px",
+      "text": ""
+    },
+    "body": "Times",
+    "fonts": [
+      "Elios 400(u)",
+      "HelveticaNowDisplay 950(u)",
+      "HelveticaNowDisplay 900(u)",
+      "HelveticaNowDisplay 800(u)",
+      "HelveticaNowDisplay 700",
+      "HelveticaNowDisplay 500",
+      "HelveticaNowDisplay 400",
+      "HelveticaNowDisplay 300(u)",
+      "HelveticaNowDisplay 200(u)",
+      "HelveticaNowDisplay 100(u)",
+      "HelveticaNowDisplay 50(u)"
+    ],
+    "docHeight": 5258
+  }
+}

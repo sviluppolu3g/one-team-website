@@ -1,0 +1,71 @@
+{
+  "slug": "studio-freight",
+  "url": "https://studiofreight.com/",
+  "errors": [],
+  "title": "Studio Freight",
+  "tech": {
+    "gsap": false,
+    "gsapVersion": null,
+    "scrollTrigger": false,
+    "three": false,
+    "threeRev": null,
+    "lenis": true,
+    "locomotive": false,
+    "react": false,
+    "next": false,
+    "nuxt": true,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "vue": true,
+    "lottie": false,
+    "rive": false,
+    "barba": false,
+    "swup": false,
+    "pixi": false,
+    "spline": false,
+    "canvases": 0,
+    "canvasSizes": [],
+    "videos": 0,
+    "svgs": 0,
+    "scriptHosts": [
+      "scripts.clarity.ms",
+      "b2bjsstore.s3.us-west-2.amazonaws.com",
+      "www.clarity.ms",
+      "www.googletagmanager.com",
+      "studiofreight.com"
+    ],
+    "h1": {
+      "font": "jjannon-regular",
+      "size": "42px",
+      "lh": "48.72px",
+      "weight": "400",
+      "ls": "normal",
+      "text": "Moving Missions Forward"
+    },
+    "h2": null,
+    "p": {
+      "font": "publico-text-mono-roman",
+      "size": "14px",
+      "lh": "15.68px",
+      "weight": "400",
+      "ls": "0.14px",
+      "text": "Home"
+    },
+    "nav": {
+      "font": "publico-text-mono-roman",
+      "size": "14px",
+      "lh": "15.68px",
+      "weight": "400",
+      "ls": "0.14px",
+      "text": ""
+    },
+    "body": "Times",
+    "fonts": [
+      "publico-text-mono-roman normal",
+      "publico-text-mono-semibold normal",
+      "jjannon-regular normal"
+    ],
+    "docHeight": 900
+  }
+}

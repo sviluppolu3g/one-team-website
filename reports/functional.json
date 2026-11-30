@@ -1,0 +1,57 @@
+[
+ {
+  "name": "Ricerca: sinonimo \"manutenzione\" trova il servizio CMMS/EAM",
+  "ok": true,
+  "detail": "24 risultati, primo /servizi/asset-management/gestione-della-manutenzione-degli-asset-cmms-eam"
+ },
+ {
+  "name": "Ricerca: acronimo \"PDM\" e stato senza risultati",
+  "ok": true,
+  "detail": "ok"
+ },
+ {
+  "name": "Mega menu Servizi: hover apre, cambio macroarea aggiorna il pannello",
+  "ok": true,
+  "detail": "/servizi/gis/analisi-dei-processi-e-dei-sistemi-gis"
+ },
+ {
+  "name": "Mega menu: tastiera (Tab, Freccia giù, Esc)",
+  "ok": true,
+  "detail": "ok"
+ },
+ {
+  "name": "Configuratore: percorso completo e contesto nel modulo contatti",
+  "ok": true,
+  "detail": "/servizi/asset-management/consulenza-e-integrazione-dei-sistemi | /servizi/asset-management/gestione-della-manutenzione-degli-asset-cmms-eam | /servizi/system-integration-sviluppo | /servizi/asset-management"
+ },
+ {
+  "name": "Contatti: contesto di provenienza, validazione, nessun invio simulato",
+  "ok": true,
+  "detail": "contesto \"Scan to BIM — Confrontati con un esperto di Scan to BIM\""
+ },
+ {
+  "name": "Menu mobile: apertura, livelli, navigazione",
+  "ok": true,
+  "detail": "6 servizi GIS"
+ },
+ {
+  "name": "Home: tab esigenze da tastiera",
+  "ok": true,
+  "detail": "ok"
+ },
+ {
+  "name": "Diagramma System Integration: selezione nodo",
+  "ok": true,
+  "detail": "ERP: collegato a System Integration e a EAM, Data platform, Applicazioni Enterprise."
+ },
+ {
+  "name": "Accesso diretto e refresh di un URL profondo",
+  "ok": true,
+  "detail": "ok"
+ },
+ {
+  "name": "Filtri archivio news",
+  "ok": true,
+  "detail": "10 articoli GIS"
+ }
+]

@@ -1,0 +1,61 @@
+<!doctype html><meta charset="utf-8"><title>layout_alternative_tecnologie_servizi_si</title>
+<h2 class="sr-only">Tre proposte di layout per i blocchi Tecnologie e ambiti applicativi e Servizi di System Integration e sviluppo, nella sezione System Integration della Home.</h2>
+<style>
+.opt{background:var(--surface-2);border:0.5px solid var(--border);border-radius:12px;padding:1rem 1.25rem;margin:0 0 14px}
+.opt.rec{border:2px solid var(--border-accent)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 10px}
+.hd p{margin:0;font-weight:500;font-size:15px}
+.tag{background:var(--bg-accent);color:var(--text-accent);font-size:12px;padding:3px 10px;border-radius:var(--radius)}
+.mock{background:var(--bg-neutral);border-radius:8px;padding:12px}
+.lbl{font-size:11px;color:var(--text-secondary);margin:0 0 6px}
+.c{background:var(--surface-2);border:0.5px solid var(--border-strong);border-radius:6px;padding:8px;font-size:12px}
+.c b{font-weight:500;display:block;margin-bottom:3px}
+.ln{height:4px;border-radius:2px;background:var(--border-strong);margin:3px 0}
+.desc{font-size:13px;color:var(--text-secondary);margin:10px 0 8px;line-height:1.55}
+</style>
+
+<div class="opt rec">
+  <div class="hd"><p>A · Schede collegate al diagramma</p><span class="tag">Consigliata</span></div>
+  <div class="mock">
+    <p class="lbl">Diagramma System Integration (sopra)</p>
+    <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px">
+      <div class="c"><b>Intelligenza Artificiale</b><div class="ln"></div><div class="ln" style="width:70%"></div><span style="font-size:11px;color:var(--text-accent)">accende nodo AI</span></div>
+      <div class="c"><b>Digital Twin</b><div class="ln"></div><div class="ln" style="width:60%"></div><span style="font-size:11px;color:var(--text-accent)">accende Digital Twin</span></div>
+      <div class="c"><b>System Integration</b><div class="ln"></div><div class="ln" style="width:75%"></div><span style="font-size:11px;color:var(--text-accent)">accende l'hub</span></div>
+      <div class="c"><b>Applicazioni Web Enterprise</b><div class="ln"></div><div class="ln" style="width:55%"></div><span style="font-size:11px;color:var(--text-accent)">accende App Enterprise</span></div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px"><p class="lbl" style="margin:0">Tecnologie e ambiti applicativi</p><p class="lbl" style="margin:0">Servizi di System Integration e sviluppo</p></div>
+  </div>
+  <p class="desc">Quattro schede in una riga, raggruppate sotto i due titoli. Passando sopra una scheda si accende il nodo corrispondente nel diagramma, quindi testo e grafica si spiegano a vicenda. Ogni scheda porta alla pagina del servizio.</p>
+  <button onclick="sendPrompt('Procedi con il layout A: schede collegate al diagramma per Tecnologie e ambiti applicativi e Servizi di System Integration e sviluppo')">Usa il layout A ↗</button>
+</div>
+
+<div class="opt">
+  <div class="hd"><p>B · Matrice tecnica 2×2</p></div>
+  <div class="mock">
+    <div style="display:grid;grid-template-columns:110px 1fr 1fr;border-top:0.5px solid var(--border-strong)">
+      <p class="lbl" style="padding:8px 6px 8px 0;margin:0;border-bottom:0.5px solid var(--border-strong)">Tecnologie e ambiti</p>
+      <div class="c" style="border:0;border-left:0.5px solid var(--border-strong);border-bottom:0.5px solid var(--border-strong);border-radius:0;background:transparent"><b>Intelligenza Artificiale</b><div class="ln"></div></div>
+      <div class="c" style="border:0;border-left:0.5px solid var(--border-strong);border-bottom:0.5px solid var(--border-strong);border-radius:0;background:transparent"><b>Digital Twin</b><div class="ln"></div></div>
+      <p class="lbl" style="padding:8px 6px 8px 0;margin:0;border-bottom:0.5px solid var(--border-strong)">Servizi SI e sviluppo</p>
+      <div class="c" style="border:0;border-left:0.5px solid var(--border-strong);border-bottom:0.5px solid var(--border-strong);border-radius:0;background:transparent"><b>System Integration</b><div class="ln"></div></div>
+      <div class="c" style="border:0;border-left:0.5px solid var(--border-strong);border-bottom:0.5px solid var(--border-strong);border-radius:0;background:transparent"><b>Applicazioni Web Enterprise</b><div class="ln"></div></div>
+    </div>
+  </div>
+  <p class="desc">Una griglia a filetti sottili, come un cartiglio tecnico: i due titoli diventano le etichette delle righe e le quattro voci i quadranti. Molto ordinata e leggibile, meno scenografica.</p>
+  <button onclick="sendPrompt('Procedi con il layout B: matrice tecnica 2x2 per Tecnologie e ambiti applicativi e Servizi di System Integration e sviluppo')">Usa il layout B ↗</button>
+</div>
+
+<div class="opt">
+  <div class="hd"><p>C · Righe grandi come l'indice dei servizi</p></div>
+  <div class="mock">
+    <p class="lbl">Tecnologie e ambiti applicativi</p>
+    <div style="display:flex;justify-content:space-between;align-items:center;border-top:0.5px solid var(--border-strong);padding:7px 0;font-size:14px;font-weight:500">Intelligenza Artificiale <i class="ti ti-arrow-right" aria-hidden="true"></i></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;border-top:0.5px solid var(--border-strong);padding:7px 0;font-size:14px;font-weight:500">Digital Twin <i class="ti ti-arrow-right" aria-hidden="true"></i></div>
+    <p class="lbl" style="margin-top:8px">Servizi di System Integration e sviluppo</p>
+    <div style="display:flex;justify-content:space-between;align-items:center;border-top:0.5px solid var(--border-strong);padding:7px 0;font-size:14px;font-weight:500">System Integration <i class="ti ti-arrow-right" aria-hidden="true"></i></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;border-top:0.5px solid var(--border-strong);border-bottom:0.5px solid var(--border-strong);padding:7px 0;font-size:14px;font-weight:500">Applicazioni Web Enterprise <i class="ti ti-arrow-right" aria-hidden="true"></i></div>
+  </div>
+  <p class="desc">Nomi grandi su righe a tutta larghezza, con la descrizione che si apre al passaggio del mouse, come l'indice "Servizi per la digitalizzazione". Coerente con il resto della Home, ma ripete un pattern già usato.</p>
+  <button onclick="sendPrompt('Procedi con il layout C: righe grandi come indice per Tecnologie e ambiti applicativi e Servizi di System Integration e sviluppo')">Usa il layout C ↗</button>
+</div>

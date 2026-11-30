@@ -1,0 +1,10 @@
+---
+// Una pagina statica reale per ogni voce del PDF (tranne la Home, in index.astro).
+import Interior from '../templates/Interior.astro';
+import { pages } from '../lib/content';
+export function getStaticPaths() {
+  return pages.filter((p) => p.route !== '/').map((p) => ({ params: { slug: p.route.slice(1) }, props: { page: p } }));
+}
+const { page } = Astro.props;
+---
+<Interior page={page} />

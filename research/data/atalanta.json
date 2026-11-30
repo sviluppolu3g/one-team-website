@@ -1,0 +1,76 @@
+{
+  "slug": "atalanta",
+  "url": "https://www.atalanta.tech/",
+  "errors": [],
+  "title": "Home | Atalanta",
+  "tech": {
+    "gsap": false,
+    "gsapVersion": null,
+    "scrollTrigger": false,
+    "three": false,
+    "threeRev": null,
+    "lenis": false,
+    "locomotive": false,
+    "react": false,
+    "next": false,
+    "nuxt": false,
+    "astro": true,
+    "webflow": false,
+    "framer": false,
+    "vue": false,
+    "lottie": false,
+    "rive": false,
+    "barba": false,
+    "swup": false,
+    "pixi": false,
+    "spline": false,
+    "canvases": 0,
+    "canvasSizes": [],
+    "videos": 0,
+    "svgs": 30,
+    "scriptHosts": [
+      "www.atalanta.tech",
+      "www.gstatic.com"
+    ],
+    "h1": {
+      "font": "FKAktual, sans-serif",
+      "size": "64px",
+      "lh": "70.4px",
+      "weight": "300",
+      "ls": "-2%",
+      "text": "Provably correct decision-making for the world’s most important missions."
+    },
+    "h2": {
+      "font": "FKAktual, sans-serif",
+      "size": "12px",
+      "lh": "14.4px",
+      "weight": "500",
+      "ls": "3%",
+      "text": "THE PROBLEM"
+    },
+    "p": {
+      "font": "MDLorien, serif",
+      "size": "14px",
+      "lh": "17.5px",
+      "weight": "400",
+      "ls": "normal",
+      "text": "View more"
+    },
+    "nav": {
+      "font": "MDLorien, serif",
+      "size": "16px",
+      "lh": "21.6px",
+      "weight": "400",
+      "ls": "normal",
+      "text": ""
+    },
+    "body": "MDLorien, serif",
+    "fonts": [
+      "FKAktual 300",
+      "FKAktual 400(u)",
+      "FKAktual 500",
+      "MDLorien 400"
+    ],
+    "docHeight": 8486
+  }
+}

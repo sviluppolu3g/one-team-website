@@ -1,0 +1,9 @@
+{
+ "base": "http://localhost:4500",
+ "widths": [
+  1440,
+  390
+ ],
+ "checked": 202,
+ "issues": []
+}

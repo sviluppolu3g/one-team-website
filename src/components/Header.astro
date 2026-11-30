@@ -1,0 +1,134 @@
+---
+// Header compatto con mega menu. Servizi: due pannelli (macroaree a sinistra, servizi a destra).
+// Funziona con mouse (hover intent), tastiera (frecce, Esc, Tab), touch (tap) e su mobile (drawer a livelli).
+import { navigation, asset } from '../lib/content';
+import Icon from './Icon.astro';
+interface Props { current: string; overHero?: boolean }
+const { current, overHero = false } = Astro.props;
+const nav = navigation();
+const logo = asset('brand.logo') ?? { src: '/assets/brand/one-team-logo.png', alt: 'One Team', width: 600, height: 170 };
+const isIn = (href: string) => current === href || current.startsWith(href + '/') || (href === '/one-team/chi-siamo' && current.startsWith('/one-team'));
+const servizi = nav[0];
+---
+<header class:list={['site-header', { 'over-hero': overHero }]} data-header>
+  <div class="hdr-bar container">
+    <a class="hdr-logo" href="/" aria-label="One Team — Home">
+      <img src={logo.src} alt="One Team" width="150" height="42" decoding="async" fetchpriority="high" />
+    </a>
+
+    <nav class="hdr-nav" aria-label="Menu principale">
+      <ul role="list" class="hdr-menu">
+        {nav.map((g, gi) => (
+          <li class="hdr-item">
+            <button class:list={['hdr-trigger', { 'is-current': isIn(g.href) }]} type="button" aria-expanded="false" aria-controls={`mega-${gi}`} data-trigger={gi}>
+              {g.label}<Icon name="chevron" size={14} />
+            </button>
+          </li>
+        ))}
+      </ul>
+    </nav>
+
+    <div class="hdr-actions">
+      <button class="hdr-search" type="button" data-search-open aria-label="Cerca nel sito" aria-haspopup="dialog">
+        <Icon name="search" size={20} /><span class="hdr-search-label">Cerca</span><kbd class="hdr-kbd" aria-hidden="true">/</kbd>
+      </button>
+      <a class="btn btn-primary btn-compact hdr-cta" href="/contatti">Contatti</a>
+      <button class="hdr-burger" type="button" aria-expanded="false" aria-controls="mobile-nav" data-burger aria-label="Apri il menu">
+        <Icon name="menu" size={24} />
+      </button>
+    </div>
+  </div>
+
+  <!-- Pannelli mega menu (desktop) -->
+  <div class="mega-wrap" data-mega-wrap>
+    {nav.map((g, gi) => (
+      <div class="mega" id={`mega-${gi}`} data-panel={gi} hidden>
+        <div class="container mega-inner">
+          {gi === 0 ? (
+            <div class="mega-services" data-services>
+              <ul role="list" class="mega-areas" aria-label="Macroaree dei servizi">
+                {servizi.children.map((m, mi) => (
+                  <li>
+                    <a href={m.href} class="mega-area" data-area={mi} aria-current={isIn(m.href) ? 'page' : undefined}>
+                      <span>{m.label}</span><Icon name="arrow" size={16} />
+                    </a>
+                  </li>
+                ))}
+                <li class="mega-areas-all"><a href="/servizi" class="mega-link-strong">Tutti i servizi<Icon name="arrow" size={16} /></a></li>
+              </ul>
+              <div class="mega-detail">
+                {servizi.children.map((m, mi) => (
+                  <div class="mega-sub" data-sub={mi} hidden={mi !== 0}>
+                    <a class="mega-sub-head" href={m.href}>{m.label}<Icon name="arrow" size={18} /></a>
+                    <ul role="list" class="mega-sub-list" data-count={m.children?.length}>
+                      {m.children?.map((c) => (<li><a href={c.href} aria-current={current === c.href ? 'page' : undefined}>{c.label}</a></li>))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            </div>
+          ) : (
+            <div class="mega-cols" data-cols={g.children.filter((c) => c.children?.length).length ? 'grouped' : 'flat'}>
+              <a class="mega-hub" href={g.href}><span>{g.label}</span><Icon name="arrow" size={18} /></a>
+              <div class="mega-groups">
+                {g.children.some((c) => c.children?.length) ? (
+                  <>
+                    {g.children.filter((c) => c.children?.length).map((c) => (
+                      <div class="mega-group">
+                        <a class="mega-group-head" href={c.href}>{c.label}</a>
+                        <ul role="list" class="mega-list mega-list-2">{c.children!.map((k) => (<li><a href={k.href} aria-current={current === k.href ? 'page' : undefined}>{k.label}</a></li>))}</ul>
+                      </div>
+                    ))}
+                    <div class="mega-group">
+                      <ul role="list" class="mega-list mega-list-strong">{g.children.filter((c) => !c.children?.length).map((k) => (<li><a href={k.href} aria-current={current === k.href ? 'page' : undefined}>{k.label}</a></li>))}</ul>
+                    </div>
+                  </>
+                ) : (
+                  <ul role="list" class="mega-list mega-list-strong mega-list-grid">{g.children.map((k) => (<li><a href={k.href} aria-current={current === k.href ? 'page' : undefined}>{k.label}<Icon name="arrow" size={16} /></a></li>))}</ul>
+                )}
+              </div>
+            </div>
+          )}
+        </div>
+      </div>
+    ))}
+  </div>
+
+  <!-- Navigazione mobile: drawer a livelli -->
+  <div class="mnav" id="mobile-nav" data-mnav hidden>
+    <div class="mnav-level" data-level="root">
+      <ul role="list" class="mnav-list">
+        {nav.map((g, gi) => (
+          <li><button type="button" class="mnav-row" data-open-level={`l-${gi}`}>{g.label}<Icon name="arrow" size={18} /></button></li>
+        ))}
+        <li><a class="mnav-row" href="/contatti">Contatti<Icon name="arrow" size={18} /></a></li>
+      </ul>
+      <button class="mnav-search" type="button" data-search-open><Icon name="search" size={20} />Cerca nel sito</button>
+    </div>
+    {nav.map((g, gi) => (
+      <div class="mnav-level" data-level={`l-${gi}`} hidden>
+        <button type="button" class="mnav-back" data-back="root"><Icon name="back" size={18} />Menu</button>
+        <a class="mnav-title" href={g.href}>{g.label}<Icon name="arrow" size={20} /></a>
+        <ul role="list" class="mnav-list">
+          {g.children.map((c, ci) => (
+            <li>{c.children?.length ? (
+              <button type="button" class="mnav-row" data-open-level={`l-${gi}-${ci}`}>{c.label}<Icon name="arrow" size={18} /></button>
+            ) : (<a class="mnav-row" href={c.href}>{c.label}</a>)}</li>
+          ))}
+        </ul>
+      </div>
+    ))}
+    {nav.map((g, gi) => g.children.map((c, ci) => c.children?.length ? (
+      <div class="mnav-level" data-level={`l-${gi}-${ci}`} hidden>
+        <button type="button" class="mnav-back" data-back={`l-${gi}`}><Icon name="back" size={18} />{g.label}</button>
+        <a class="mnav-title" href={c.href}>{c.label}<Icon name="arrow" size={20} /></a>
+        <ul role="list" class="mnav-list">{c.children.map((k) => (<li><a class="mnav-row" href={k.href}>{k.label}</a></li>))}</ul>
+      </div>
+    ) : null))}
+  </div>
+</header>
+
+<script>
+  import { initHeader } from '../motion/header';
+  initHeader();
+</script>

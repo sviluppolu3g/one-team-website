@@ -1,0 +1,87 @@
+{
+  "slug": "locomotive",
+  "url": "https://locomotive.ca/en",
+  "errors": [],
+  "title": "Locomotive | Montreal web agency",
+  "tech": {
+    "gsap": false,
+    "gsapVersion": null,
+    "scrollTrigger": false,
+    "three": true,
+    "threeRev": "165",
+    "lenis": true,
+    "locomotive": true,
+    "react": false,
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "vue": false,
+    "lottie": false,
+    "rive": false,
+    "barba": false,
+    "swup": false,
+    "pixi": false,
+    "spline": false,
+    "canvases": 2,
+    "canvasSizes": [
+      {
+        "w": 440,
+        "h": 616
+      },
+      {
+        "w": 440,
+        "h": 586
+      }
+    ],
+    "videos": 1,
+    "svgs": 0,
+    "scriptHosts": [
+      "www.gstatic.com",
+      "matomo.locomotive.ca",
+      "www.google.com",
+      "www.googletagmanager.com",
+      "locomotive.ca"
+    ],
+    "h1": {
+      "font": "LocomotiveNew, -apple-system, \"system-ui\", \"avenir next\", avenir, \"segoe ui\", \"helvetica neue\", helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+      "size": "70px",
+      "lh": "77px",
+      "weight": "400",
+      "ls": "normal",
+      "text": "🔶 Locomotive®\nDigital-first Design Agency🍺🔞"
+    },
+    "h2": {
+      "font": "HelveticaNowDisplay, -apple-system, \"system-ui\", \"avenir next\", avenir, \"segoe ui\", \"helvetica neue\", helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+      "size": "26px",
+      "lh": "31.2px",
+      "weight": "400",
+      "ls": "normal",
+      "text": "Featured work"
+    },
+    "p": {
+      "font": "HelveticaNowDisplay, -apple-system, \"system-ui\", \"avenir next\", avenir, \"segoe ui\", \"helvetica neue\", helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+      "size": "26px",
+      "lh": "31.2px",
+      "weight": "400",
+      "ls": "normal",
+      "text": "Seven Years\nRunning\n2018-2024"
+    },
+    "nav": {
+      "font": "HelveticaNowDisplay, -apple-system, \"system-ui\", \"avenir next\", avenir, \"segoe ui\", \"helvetica neue\", helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+      "size": "26px",
+      "lh": "31.2px",
+      "weight": "400",
+      "ls": "normal",
+      "text": "Locomotive®"
+    },
+    "body": "HelveticaNowDisplay, -apple-system, \"system-ui\", \"avenir next\", avenir, \"segoe ui\", \"helvetica neue\", helvetica, Cantarell, Ubuntu, roboto, noto, arial, sans-serif",
+    "fonts": [
+      "HelveticaNowDisplay 400",
+      "LocomotiveNew 400",
+      "swiper-icons 400(u)"
+    ],
+    "docHeight": 6598
+  }
+}

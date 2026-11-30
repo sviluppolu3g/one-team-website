@@ -1,0 +1,27 @@
+---
+// Eventi reali (sito attuale). Futuri: data, modalità, argomento, iscrizione. Conclusi: archivio compatto.
+import Icon from './Icon.astro';
+interface Props { items: any[]; when: 'future' | 'past'; limit?: number }
+const { items, when, limit } = Astro.props;
+const today = new Date().toISOString().slice(0, 10);
+const list = items.filter((e) => e.date && (when === 'future' ? e.date >= today : e.date < today))
+  .sort((a, b) => (when === 'future' ? a.date.localeCompare(b.date) : b.date.localeCompare(a.date))).slice(0, limit ?? 99);
+const day = (d: string) => new Date(d).toLocaleDateString('it-IT', { day: '2-digit' });
+const mon = (d: string) => new Date(d).toLocaleDateString('it-IT', { month: 'short', year: 'numeric' });
+---
+{list.length ? (
+  <ul class:list={['events', `events-${when}`]} role="list" data-reveal="stagger">
+    {list.map((e) => (
+      <li class="event">
+        <time class="event-date tnum" datetime={e.date}><span class="event-day">{day(e.date)}</span><span class="event-mon">{mon(e.date)}</span></time>
+        <div class="event-body">
+          <h3 class="event-title">{e.title}</h3>
+          <p class="event-meta t-small">{[e.mode, e.location].filter(Boolean).join(' · ')}</p>
+        </div>
+        <a class="btn btn-link event-link" href={e.url} target="_blank" rel="noopener"><span>{when === 'future' ? 'Scheda e iscrizione' : 'Scheda evento'}</span><Icon name="external" /></a>
+      </li>
+    ))}
+  </ul>
+) : (
+  <p class="empty">{when === 'future' ? 'Non ci sono eventi in programma in questo momento.' : 'Nessun appuntamento in archivio.'}</p>
+)}

@@ -1,0 +1,81 @@
+{
+  "slug": "immersive-garden",
+  "url": "https://immersive-g.com/",
+  "errors": [],
+  "title": "Immersive Garden",
+  "tech": {
+    "gsap": false,
+    "gsapVersion": null,
+    "scrollTrigger": false,
+    "three": true,
+    "threeRev": "151",
+    "lenis": false,
+    "locomotive": false,
+    "react": false,
+    "next": false,
+    "nuxt": true,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "vue": true,
+    "lottie": false,
+    "rive": false,
+    "barba": false,
+    "swup": false,
+    "pixi": false,
+    "spline": false,
+    "canvases": 12,
+    "canvasSizes": [
+      {
+        "w": 1440,
+        "h": 900
+      },
+      {
+        "w": 360,
+        "h": 360
+      },
+      {
+        "w": 360,
+        "h": 360
+      }
+    ],
+    "videos": 0,
+    "svgs": 2,
+    "scriptHosts": [
+      "www.googletagmanager.com",
+      "immersive-g.com"
+    ],
+    "h1": {
+      "font": "PSTimes, serif",
+      "size": "56px",
+      "lh": "61.6px",
+      "weight": "400",
+      "ls": "normal",
+      "text": ""
+    },
+    "h2": null,
+    "p": {
+      "font": "PSTimes, serif",
+      "size": "36px",
+      "lh": "43.2px",
+      "weight": "400",
+      "ls": "normal",
+      "text": "Explore our collaboration with Louis Vuitton on VIA, showcasing the Maison's Web 3 vision "
+    },
+    "nav": {
+      "font": "HelveticaNeueRegular, sans-serif",
+      "size": "14px",
+      "lh": "15.4px",
+      "weight": "400",
+      "ls": "normal",
+      "text": "Menu"
+    },
+    "body": "sans-serif",
+    "fonts": [
+      "PSTimes 400",
+      "HelveticaNeueRegular 400",
+      "HelveticaNeueLight 400(u)"
+    ],
+    "docHeight": 900
+  }
+}

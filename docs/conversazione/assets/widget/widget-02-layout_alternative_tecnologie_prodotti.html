@@ -1,0 +1,72 @@
+<!doctype html><meta charset="utf-8"><title>layout_alternative_tecnologie_prodotti</title>
+<h2 class="sr-only">Tre proposte di layout per i blocchi Tecnologie e Prodotti One Team in evidenza nella Home.</h2>
+<style>
+.opt{background:var(--surface-2);border:0.5px solid var(--border);border-radius:12px;padding:1rem 1.25rem;margin:0 0 14px}
+.opt.rec{border:2px solid var(--border-accent)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 10px}
+.hd p{margin:0;font-weight:500;font-size:15px}
+.tag{background:var(--bg-accent);color:var(--text-accent);font-size:12px;padding:3px 10px;border-radius:var(--radius)}
+.mock{background:var(--bg-neutral);border-radius:8px;padding:12px}
+.lbl{font-size:11px;color:var(--text-secondary);margin:0 0 6px}
+.logo{background:var(--surface-2);border:0.5px solid var(--border-strong);border-radius:6px;height:44px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:500;color:var(--text-secondary)}
+.card{background:var(--surface-2);border:0.5px solid var(--border-strong);border-radius:6px;padding:10px;font-size:12px}
+.card b{display:block;font-weight:500;font-size:13px;margin:6px 0 2px}
+.mk{width:28px;height:18px;border-radius:3px;background:var(--bg-accent)}
+.desc{font-size:13px;color:var(--text-secondary);margin:10px 0 8px;line-height:1.55}
+</style>
+
+<div class="opt rec">
+  <div class="hd"><p>A · Due fasce distinte: partner e prodotti propri</p><span class="tag">Consigliata</span></div>
+  <div class="mock">
+    <p class="lbl">Tecnologie — fascia di loghi a tutta larghezza</p>
+    <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:12px">
+      <div class="logo">Autodesk</div><div class="logo">Esri</div><div class="logo">Accruent</div><div class="logo">Tecnologie IT</div>
+    </div>
+    <p class="lbl">Prodotti One Team in evidenza — tre schede grandi</p>
+    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px">
+      <div class="card"><div class="mk"></div><b>BIP</b>BIM Data Validation</div>
+      <div class="card"><div class="mk"></div><b>Geomaster</b>WebGIS per dati territoriali</div>
+      <div class="card"><div class="mk"></div><b>Forma Reflect</b>Backup Autodesk Forma</div>
+    </div>
+    <p class="lbl" style="margin:8px 0 0;text-align:right">Scopri tutti i prodotti One Team →</p>
+  </div>
+  <p class="desc">Le piattaforme dei partner diventano una fascia di loghi della stessa altezza (oggi sono piccoli e disomogenei). I prodotti One Team diventano tre schede grandi affiancate, con logo, nome e funzione. La distinzione tra tecnologie dei partner e prodotti propri, chiesta dal brief, si legge subito.</p>
+  <button onclick="sendPrompt('Procedi con il layout A per Tecnologie e Prodotti One Team in evidenza: fascia loghi partner a tutta larghezza e tre schede prodotto grandi')">Usa il layout A ↗</button>
+</div>
+
+<div class="opt">
+  <div class="hd"><p>B · Ecosistema a livelli</p></div>
+  <div class="mock">
+    <p class="lbl">Prodotti One Team (livello superiore)</p>
+    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px">
+      <div class="card" style="text-align:center"><b style="margin:0">BIP</b></div>
+      <div class="card" style="text-align:center"><b style="margin:0">Geomaster</b></div>
+      <div class="card" style="text-align:center"><b style="margin:0">Forma Reflect</b></div>
+    </div>
+    <svg viewBox="0 0 600 40" width="100%" height="40" aria-hidden="true"><g fill="none" stroke="var(--border-stronger)" stroke-width="1" stroke-dasharray="3 4"><path d="M100 0 L75 40"/><path d="M300 0 L225 40"/><path d="M500 0 L75 40"/></g></svg>
+    <p class="lbl">Piattaforme tecnologiche (base)</p>
+    <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px">
+      <div class="logo">Autodesk</div><div class="logo">Esri</div><div class="logo">Accruent</div><div class="logo">Tecnologie IT</div>
+    </div>
+  </div>
+  <p class="desc">I prodotti One Team stanno "sopra" le piattaforme su cui lavorano, uniti da linee tratteggiate: BIP e Forma Reflect su Autodesk, Geomaster su Esri. Racconta che i prodotti estendono le tecnologie dei partner. È la più originale, ma va gestita con cura su mobile.</p>
+  <button onclick="sendPrompt('Procedi con il layout B per Tecnologie e Prodotti One Team in evidenza: ecosistema a livelli con prodotti collegati alle piattaforme')">Usa il layout B ↗</button>
+</div>
+
+<div class="opt">
+  <div class="hd"><p>C · Prodotti protagonisti, tecnologie a lato</p></div>
+  <div class="mock" style="display:grid;grid-template-columns:2fr 1fr;gap:10px">
+    <div>
+      <p class="lbl">Prodotti One Team in evidenza</p>
+      <div class="card" style="margin-bottom:6px;display:flex;gap:10px;align-items:center"><div class="mk" style="width:44px;height:30px"></div><div><b style="margin:0">BIP</b>BIM Data Validation</div></div>
+      <div class="card" style="margin-bottom:6px;display:flex;gap:10px;align-items:center"><div class="mk" style="width:44px;height:30px"></div><div><b style="margin:0">Geomaster</b>WebGIS</div></div>
+      <div class="card" style="display:flex;gap:10px;align-items:center"><div class="mk" style="width:44px;height:30px"></div><div><b style="margin:0">Forma Reflect</b>Backup Forma</div></div>
+    </div>
+    <div>
+      <p class="lbl">Tecnologie</p>
+      <div style="display:grid;gap:6px"><div class="logo">Autodesk</div><div class="logo">Esri</div><div class="logo">Accruent</div><div class="logo">Tecnologie IT</div></div>
+    </div>
+  </div>
+  <p class="desc">Si inverte l'ordine: i prodotti One Team, che sono l'elemento distintivo, occupano due terzi della larghezza in schede orizzontali grandi. Le tecnologie dei partner diventano una colonna di loghi uniformi a destra.</p>
+  <button onclick="sendPrompt('Procedi con il layout C per Tecnologie e Prodotti One Team in evidenza: prodotti protagonisti a sinistra, colonna loghi tecnologie a destra')">Usa il layout C ↗</button>
+</div>

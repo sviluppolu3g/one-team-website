@@ -1,0 +1,33 @@
+---
+// Indice visuale delle pagine figlie per le pagine elenco (Prodotti One Team, Progetti europei).
+// Usa loghi/icone reali quando esistono; altrimenti una composizione tipografica (nessun placeholder).
+import Icon from './Icon.astro';
+import { byRoute, asset, type Page } from '../lib/content';
+interface Props { page: Page }
+const { page } = Astro.props;
+const kids = page.children.map((r) => byRoute[r]).filter(Boolean);
+const ICON: Record<string, string> = {
+  bip: 'product.bip.icon', geomaster: 'product.geomaster.icon', 'forma-reflect': 'product.formaReflect.icon', planmaster: 'product.planmaster.icon',
+  'vault-catalog': 'product.vaultCatalog.icon', transmittal: 'product.transmittal.icon', 'crete-valley': 'project.creteValley.logo',
+};
+---
+<section class="child-index surface-alt" aria-label={page.navLabel}>
+  <div class="container">
+    <ul role="list" class="child-grid" data-reveal="stagger">
+      {kids.map((k) => {
+        const ic = ICON[k.slug] ? asset(ICON[k.slug]) : undefined;
+        const [name, claim] = k.h1.split(' – ');
+        return (
+          <li>
+            <a class="child-card" href={k.route}>
+              <span class="child-mark">{ic ? <img src={ic.src} alt="" width="56" height="56" loading="lazy" /> : <span class="child-mono" aria-hidden="true">{name.slice(0, 2)}</span>}</span>
+              <span class="child-name">{name}</span>
+              {claim && <span class="child-claim">{claim}</span>}
+              <Icon name="arrow" size={18} class="child-go" />
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+  </div>
+</section>

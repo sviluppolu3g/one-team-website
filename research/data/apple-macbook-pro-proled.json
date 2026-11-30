@@ -1,0 +1,105 @@
+{
+  "slug": "apple-macbook-pro-proled",
+  "url": "https://www.apple.com/macbook-pro/proled-xdr-display/",
+  "errors": [],
+  "title": "MacBook Pro with PROLED XDR Display - Apple",
+  "tech": {
+    "gsap": false,
+    "gsapVersion": null,
+    "scrollTrigger": false,
+    "three": false,
+    "threeRev": null,
+    "lenis": false,
+    "locomotive": false,
+    "react": false,
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "vue": false,
+    "lottie": false,
+    "rive": false,
+    "barba": false,
+    "swup": false,
+    "pixi": false,
+    "spline": false,
+    "canvases": 2,
+    "canvasSizes": [
+      {
+        "w": 1180,
+        "h": 415
+      },
+      {
+        "w": 1440,
+        "h": 1500
+      }
+    ],
+    "videos": 13,
+    "svgs": 169,
+    "scriptHosts": [
+      "www.apple.com"
+    ],
+    "h1": {
+      "font": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "size": "32px",
+      "lh": "36px",
+      "weight": "600",
+      "ls": "0.128px",
+      "text": "MacBook Pro with PROLED XDR Display"
+    },
+    "h2": {
+      "font": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "size": "12px",
+      "lh": "16.0005px",
+      "weight": "400",
+      "ls": "-0.12px",
+      "text": ""
+    },
+    "p": {
+      "font": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "size": "14px",
+      "lh": "20.0003px",
+      "weight": "400",
+      "ls": "-0.224px",
+      "text": "Lease a new Mac with low monthly payments for 24 or 36 months and upgrade at the end of yo"
+    },
+    "nav": {
+      "font": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+      "size": "17px",
+      "lh": "21.0012px",
+      "weight": "600",
+      "ls": "-0.374px",
+      "text": "Apple"
+    },
+    "body": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "fonts": [
+      "Apple Legacy Chevron 100(u)",
+      "Apple Icons 100 normal(u)",
+      "Apple Legacy Chevron 200(u)",
+      "Apple Icons 200 normal(u)",
+      "Apple Legacy Chevron 300(u)",
+      "Apple Icons 300 normal(u)",
+      "Apple Legacy Chevron 400(u)",
+      "Apple Icons 400 normal(u)",
+      "Apple Legacy Chevron 500(u)",
+      "Apple Icons 500 normal(u)",
+      "Apple Legacy Chevron 600(u)",
+      "Apple Icons 600 normal(u)",
+      "Apple Legacy Chevron 700(u)",
+      "Apple Icons 700 normal(u)",
+      "Apple Legacy Chevron 800(u)",
+      "Apple Icons 800 normal(u)",
+      "Apple Legacy Chevron 900(u)",
+      "Apple Icons 900 normal(u)",
+      "SF Pro Display 100(u)",
+      "SF Pro Display 200(u)",
+      "SF Pro Display 300(u)",
+      "SF Pro Display 400",
+      "SF Pro Display 400(u)",
+      "SF Pro Display 500",
+      "SF Pro Display 500(u)"
+    ],
+    "docHeight": 39450
+  }
+}

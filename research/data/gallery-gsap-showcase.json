@@ -1,0 +1,1115 @@
+{
+ "url": "https://gsap.com/showcase/",
+ "status": 200,
+ "title": "GSAP Showcase",
+ "links": [
+  {
+   "t": "Showcase",
+   "h": "https://gsap.com/showcase/"
+  },
+  {
+   "t": "Community",
+   "h": "https://gsap.com/community/"
+  },
+  {
+   "t": "Learn GSAP",
+   "h": "https://gsap.com/resources/"
+  },
+  {
+   "t": "Docs",
+   "h": "https://gsap.com/docs/v3"
+  },
+  {
+   "t": "Demos",
+   "h": "https://demos.gsap.com/"
+  },
+  {
+   "t": "Notification Settings",
+   "h": "https://gsap.com/community/notifications/options"
+  },
+  {
+   "t": "View All",
+   "h": "https://gsap.com/community/notifications/"
+  },
+  {
+   "t": "Compose new",
+   "h": "https://gsap.com/community/messenger/compose"
+  },
+  {
+   "t": "Go to Inbox",
+   "h": "https://gsap.com/community/messenger"
+  },
+  {
+   "t": "My Account",
+   "h": "https://gsap.com/community/account-dashboard"
+  },
+  {
+   "t": "Dashboard",
+   "h": "https://gsap.com/community/account-dashboard"
+  },
+  {
+   "t": "Account Settings",
+   "h": "https://gsap.com/community/settings"
+  },
+  {
+   "t": "Logout",
+   "h": "https://gsap.com/community/logout/?csrfKey=7f004969173220ed854b9b0327199a60"
+  },
+  {
+   "t": "Get GSAP",
+   "h": "https://gsap.com/docs/v3/Installation"
+  },
+  {
+   "t": "Core",
+   "h": "https://gsap.com/core/"
+  },
+  {
+   "t": "Scroll",
+   "h": "https://gsap.com/scroll/"
+  },
+  {
+   "t": "SVG",
+   "h": "https://gsap.com/svg/"
+  },
+  {
+   "t": "UI",
+   "h": "https://gsap.com/ui/"
+  },
+  {
+   "t": "Text",
+   "h": "https://gsap.com/text/"
+  },
+  {
+   "t": "About",
+   "h": "https://gsap.com/pricing/"
+  },
+  {
+   "t": "Showcase",
+   "h": "https://gsap.com/showcase/"
+  },
+  {
+   "t": "Community",
+   "h": "https://gsap.com/community/"
+  },
+  {
+   "t": "Learn GSAP",
+   "h": "https://gsap.com/resources/"
+  },
+  {
+   "t": "Docs",
+   "h": "https://gsap.com/docs/v3/"
+  },
+  {
+   "t": "Dashboard",
+   "h": "https://gsap.com/community/account-dashboard"
+  },
+  {
+   "t": "Account Settings",
+   "h": "https://gsap.com/community/settings"
+  },
+  {
+   "t": "Logout",
+   "h": "https://gsap.com/community/logout/?csrfKey=7f004969173220ed854b9b0327199a60"
+  },
+  {
+   "t": "Messages",
+   "h": "https://gsap.com/community/messenger/"
+  },
+  {
+   "t": "Notifications",
+   "h": "https://gsap.com/community/notifications/"
+  },
+  {
+   "t": "Forgot your password?",
+   "h": "https://gsap.com/community/lostpassword/"
+  },
+  {
+   "t": "Create an Account",
+   "h": "https://gsap.com/community/register"
+  },
+  {
+   "t": "CodePen",
+   "h": "https://codepen.io/GreenSock"
+  },
+  {
+   "t": "GitHub",
+   "h": "https://github.com/greensock/GreenSock-JS/"
+  },
+  {
+   "t": "Facebook",
+   "h": "https://www.facebook.com/greensock/"
+  },
+  {
+   "t": "LinkedIn",
+   "h": "https://www.linkedin.com/company/greensock"
+  },
+  {
+   "t": "x",
+   "h": "https://www.twitter.com/greensock/"
+  },
+  {
+   "t": "FORMAT",
+   "h": "https://format.obys.agency/"
+  },
+  {
+   "t": "GSAP Showreel 2025",
+   "h": "https://youtu.be/rOs-TFUeuSg?si=typmb3kinZRc8O2E"
+  },
+  {
+   "t": "Autopilot",
+   "h": "https://launch.joinautopilot.com/"
+  },
+  {
+   "t": "Butter",
+   "h": "https://www.butter.video/"
+  },
+  {
+   "t": "Yevgeniya Grab",
+   "h": "https://www.eugeniagrab.com/"
+  },
+  {
+   "t": "The Whoopsies",
+   "h": "https://thewhoopsies.co.uk/"
+  },
+  {
+   "t": "Obys",
+   "h": "https://obys.agency/"
+  },
+  {
+   "t": "View all Showreels",
+   "h": "https://youtube.com/playlist?list=PLLLrVKlAVicLCG0u8WkwLueVU40z0U456&si=FtIszRBdaARjuaAA"
+  },
+  {
+   "t": "OFF+BRAND.",
+   "h": "https://itsoffbrand.com/"
+  },
+  {
+   "t": "ToyFight",
+   "h": "https://toyfight.co/"
+  },
+  {
+   "t": "Max Milkin",
+   "h": "https://maxmilkin.com/"
+  },
+  {
+   "t": "Olha Lazarieva",
+   "h": "https://olhalazarieva.com/"
+  },
+  {
+   "t": "SUBMIT YOUR SITE TO THE SHOWCASE ✦ SUBMIT YOUR SITE TO THE SHOWCASE ✦ SUBMIT YOU",
+   "h": "https://gsap.com/showcase-submission/"
+  },
+  {
+   "t": "Site of the Day MorphSVG SplitText ScrambleText CustomEase +3",
+   "h": "http://jobenetuk.dev/"
+  },
+  {
+   "t": "JoBen'Etuk",
+   "h": "http://jobenetuk.dev/"
+  },
+  {
+   "t": "Etuk, Josiah Benjamin",
+   "h": "http://jobenetuk.dev/"
+  },
+  {
+   "t": "Adebisi Victor",
+   "h": "https://adebisi.design/"
+  },
+  {
+   "t": "Site of the Day ScrollTrigger ScrollSmoother Observer Flip ScrambleText useGSAP ",
+   "h": "https://madebyigor.com/"
+  },
+  {
+   "t": "Made By Igor",
+   "h": "https://madebyigor.com/"
+  },
+  {
+   "t": "Made By Igor",
+   "h": "https://madebyigor.com/"
+  },
+  {
+   "t": "Site of the Day ScrollTrigger ScrollSmoother Draggable SplitText ScrollTo +4",
+   "h": "https://www.quangdinh.im/"
+  },
+  {
+   "t": "Better Call Quang - Portfolio Ver.02",
+   "h": "https://www.quangdinh.im/"
+  },
+  {
+   "t": "Quang Nguyen",
+   "h": "https://www.quangdinh.im/"
+  },
+  {
+   "t": "Site of the Week ScrollTrigger Observer +1",
+   "h": "https://format.obys.agency/"
+  },
+  {
+   "t": "FORMAT",
+   "h": "https://format.obys.agency/"
+  },
+  {
+   "t": "Obys",
+   "h": "https://obys.agency/"
+  },
+  {
+   "t": "Site of the Day GSAP Core",
+   "h": "https://aiu.is/"
+  },
+  {
+   "t": "AI Ui(s)",
+   "h": "https://aiu.is/"
+  },
+  {
+   "t": "Federico",
+   "h": "https://federic.ooo/"
+  },
+  {
+   "t": "Site of the Day ScrollTrigger SplitText +1",
+   "h": "https://ttm.supply/"
+  },
+  {
+   "t": "TTM - Templates That Move",
+   "h": "https://ttm.supply/"
+  },
+  {
+   "t": "Mees Verberne",
+   "h": "https://meesverberne.com/"
+  },
+  {
+   "t": "Ronald de Groot",
+   "h": "https://ronalddegroot.com/"
+  },
+  {
+   "t": "ScrollTrigger MorphSVG SplitText ScrollTo +3",
+   "h": "https://www.umohsg.com/"
+  },
+  {
+   "t": "Portfolio | Umoh Samuel",
+   "h": "https://www.umohsg.com/"
+  },
+  {
+   "t": "Samuel Umoh",
+   "h": "https://www.umohsg.com/"
+  },
+  {
+   "t": "ScrollTrigger SplitText Text ScrambleText useGSAP +4",
+   "h": "https://niceunderground.xyz/"
+  },
+  {
+   "t": "niceunderground",
+   "h": "https://niceunderground.xyz/"
+  },
+  {
+   "t": "niceunderground",
+   "h": "https://niceunderground.xyz/"
+  },
+  {
+   "t": "Draggable",
+   "h": "https://pixidimworld-portfolio.vercel.app/"
+  },
+  {
+   "t": "The Two way portfolio",
+   "h": "https://pixidimworld-portfolio.vercel.app/"
+  },
+  {
+   "t": "ScrollTrigger",
+   "h": "https://www.nuvoraweb.com/"
+  },
+  {
+   "t": "Nuvora",
+   "h": "https://www.nuvoraweb.com/"
+  },
+  {
+   "t": "Michael Ståhl",
+   "h": "https://www.linkedin.com/in/michaelsteehl/"
+  },
+  {
+   "t": "ScrollTrigger MorphSVG SplitText CustomEase ScrollTo useGSAP +5",
+   "h": "https://nicecrate.com/"
+  },
+  {
+   "t": "NiceCrate",
+   "h": "https://nicecrate.com/"
+  },
+  {
+   "t": "NiceCrate",
+   "h": "https://nicecrate.com/"
+  },
+  {
+   "t": "ScrollTrigger ScrollSmoother Observer SplitText Text useGSAP +5",
+   "h": "http://crz.studio/"
+  },
+  {
+   "t": "CRZ.STUDIO 2027",
+   "h": "http://crz.studio/"
+  },
+  {
+   "t": "Cesar Cruz",
+   "h": "http://crz.studio/"
+  },
+  {
+   "t": "Site of the Day ScrollTrigger Flip useGSAP +2",
+   "h": "https://yachty.ayoniyi.dev/"
+  },
+  {
+   "t": "Yachty Fan Site",
+   "h": "https://yachty.ayoniyi.dev/"
+  },
+  {
+   "t": "Ayo Niyi",
+   "h": "https://hire.ayoniyi.dev/"
+  },
+  {
+   "t": "Site of the Day GSAP Core",
+   "h": "https://davesocozy.com/"
+  },
+  {
+   "t": "Davesocozy: a walk-in art shop",
+   "h": "https://davesocozy.com/"
+  },
+  {
+   "t": "Davesocozy (David Bara)",
+   "h": "https://www.instagram.com/davesocozy"
+  },
+  {
+   "t": "Site of the Day ScrollTrigger Observer Draggable +2",
+   "h": "https://www.yanniceberthault.com/"
+  },
+  {
+   "t": "Yannice Berthault — Portfolio",
+   "h": "https://www.yanniceberthault.com/"
+  },
+  {
+   "t": "Yannice Berthault",
+   "h": "https://gsap.com/showcase/www.yanniceberthault.com"
+  },
+  {
+   "t": "Site of the Week ScrollTrigger Draggable SplitText Inertia CustomEase +4",
+   "h": "https://launch.joinautopilot.com/"
+  },
+  {
+   "t": "Autopilot",
+   "h": "https://launch.joinautopilot.com/"
+  },
+  {
+   "t": "OFF+BRAND.",
+   "h": "https://itsoffbrand.com/"
+  },
+  {
+   "t": "Site of the Day ScrollTrigger SplitText CustomEase useGSAP +3",
+   "h": "https://buckssauce.com/"
+  },
+  {
+   "t": "Bucks Sauce",
+   "h": "https://buckssauce.com/"
+  },
+  {
+   "t": "Buzzworthy Studio",
+   "h": "https://buzzworthystudio.com/"
+  },
+  {
+   "t": "Juraj Molnár",
+   "h": "https://jurajmolnar.com/"
+  },
+  {
+   "t": "ScrollTrigger Observer Flip SplitText CustomEase +4",
+   "h": "https://108.supply/"
+  },
+  {
+   "t": "108 Supply",
+   "h": "https://108.supply/"
+  },
+  {
+   "t": "Ariel Jędrzejczak",
+   "h": "https://arieljedrzejczak.com/"
+  },
+  {
+   "t": "ScrollTrigger",
+   "h": "https://sandrabamboo.com/"
+  },
+  {
+   "t": "Sandra Bamboo",
+   "h": "https://sandrabamboo.com/"
+  },
+  {
+   "t": "Sandra Bamboo",
+   "h": "https://sandrabamboo.com/"
+  },
+  {
+   "t": "ScrollTrigger",
+   "h": "https://c-na.dev/"
+  },
+  {
+   "t": "Retro Portfolio",
+   "h": "https://c-na.dev/"
+  },
+  {
+   "t": "Sina Gholizadeh",
+   "h": "https://c-na.dev/"
+  },
+  {
+   "t": "ScrollTrigger Draggable SplitText useGSAP +3",
+   "h": "https://freeagency.ai/"
+  },
+  {
+   "t": "Free Agency",
+   "h": "https://freeagency.ai/"
+  },
+  {
+   "t": "Brianna Skiffington",
+   "h": "https://freeagency.ai/"
+  },
+  {
+   "t": "Andrii",
+   "h": "https://freeagency.ai/"
+  },
+  {
+   "t": "ScrollTrigger",
+   "h": "https://www.tovmach.com/"
+  },
+  {
+   "t": "Tovmach Web Studio",
+   "h": "https://www.tovmach.com/"
+  },
+  {
+   "t": "Michael Tovmach",
+   "h": "https://www.tovmach.com/"
+  },
+  {
+   "t": "ScrollTrigger ScrollSmoother SplitText ScrollTo +3",
+   "h": "https://hornedhare.com/"
+  },
+  {
+   "t": "Horned Hare | The Mongrel of all whiskeys®",
+   "h": "https://hornedhare.com/"
+  },
+  {
+   "t": "Yeva Tykhonova",
+   "h": "https://changers.studio/"
+  },
+  {
+   "t": "Nik Roytman",
+   "h": "https://changers.studio/"
+  },
+  {
+   "t": "SplitText CustomEase useGSAP +2",
+   "h": "https://theinfinitycastle.site/"
+  },
+  {
+   "t": "Infinity Castle (無限城)",
+   "h": "https://theinfinitycastle.site/"
+  },
+  {
+   "t": "ScrollTrigger MorphSVG Draggable Flip SplitText Inertia CustomEase +6",
+   "h": "https://thunder-buns.com/"
+  },
+  {
+   "t": "Thunderbuns",
+   "h": "https://thunder-buns.com/"
+  },
+  {
+   "t": "Studio Kogel",
+   "h": "https://studiokogel.com/"
+  },
+  {
+   "t": "Droowlen",
+   "h": "https://www.droowlen.com/"
+  },
+  {
+   "t": "ScrollTrigger Flip SplitText CustomEase +3",
+   "h": "https://www.patricktischendorf.de/"
+  },
+  {
+   "t": "Patrick Tischendorf",
+   "h": "https://www.patricktischendorf.de/"
+  },
+  {
+   "t": "Patrick Tischendorf",
+   "h": "https://www.patricktischendorf.de/"
+  },
+  {
+   "t": "ScrollTrigger CustomEase ScrollTo +2",
+   "h": "https://getfactura.app/"
+  },
+  {
+   "t": "Factura",
+   "h": "https://getfactura.app/"
+  },
+  {
+   "t": "Ernest Asanov",
+   "h": "https://www.linkedin.com/in/ernestasanov/"
+  },
+  {
+   "t": "MorphSVG Flip SplitText ScrambleText +3",
+   "h": "https://kovalseo.com/"
+  },
+  {
+   "t": "Koval SEO Console",
+   "h": "https://kovalseo.com/"
+  },
+  {
+   "t": "Specia1ne",
+   "h": "https://specia1ne.com/"
+  },
+  {
+   "t": "Koval Web",
+   "h": "https://kovalweb.com/"
+  },
+  {
+   "t": "ScrollTrigger Observer Flip SplitText +3",
+   "h": "https://www.firstchair.app/"
+  },
+  {
+   "t": "First Chair: AI-Powered Interior Design Brand Identity",
+   "h": "https://www.firstchair.app/"
+  },
+  {
+   "t": "Konpo Studio",
+   "h": "https://www.konpo.studio/"
+  },
+  {
+   "t": "ScrollTrigger SplitText +1",
+   "h": "https://www.oussamaaz.dev/"
+  },
+  {
+   "t": "Creative web developer portfolio",
+   "h": "https://www.oussamaaz.dev/"
+  },
+  {
+   "t": "Oussama hadda",
+   "h": "https://www.oussamaaz.dev/"
+  },
+  {
+   "t": "ScrollTrigger Draggable Flip SplitText Inertia CustomEase +5",
+   "h": "https://digitalmakers.nl/"
+  },
+  {
+   "t": "Digitalmakers",
+   "h": "https://digitalmakers.nl/"
+  },
+  {
+   "t": "Digitalmakers",
+   "h": "https://digitalmakers.nl/"
+  },
+  {
+   "t": "ScrollTrigger",
+   "h": "https://theinfinitysocks.com/"
+  },
+  {
+   "t": "Infinity Socks",
+   "h": "https://theinfinitysocks.com/"
+  },
+  {
+   "t": "Georgi Tsonev",
+   "h": "https://dimes.design/"
+  },
+  {
+   "t": "ScrollTrigger",
+   "h": "https://attwa.me/"
+  },
+  {
+   "t": "Mohamed Atwa, Senior Product Designer",
+   "h": "https://attwa.me/"
+  },
+  {
+   "t": "Mohamed Atwa",
+   "h": "https://attwa.me/"
+  },
+  {
+   "t": "ScrollTrigger Observer Draggable SplitText Inertia CustomEase +5",
+   "h": "https://www.hannastina.is/"
+  },
+  {
+   "t": "Hanna Stína Interior Architecture",
+   "h": "https://www.hannastina.is/"
+  },
+  {
+   "t": "Óliver Máni Samúelsson",
+   "h": "https://kommakomma.is/"
+  },
+  {
+   "t": "Freyr Elí Sveinbjörnsson",
+   "h": "https://kommakomma.is/"
+  },
+  {
+   "t": "ScrollTrigger SplitText Text ScrambleText useGSAP +4",
+   "h": "https://gsap.com/showcase/www.withzane.com"
+  },
+  {
+   "t": "ZANE - Independent Designer And Developer",
+   "h": "https://gsap.com/showcase/www.withzane.com"
+  },
+  {
+   "t": "Thokozani Mavuso",
+   "h": "https://gsap.com/showcase/www.withzane.com"
+  },
+  {
+   "t": "ScrollTrigger ScrollSmoother Inertia +2",
+   "h": "https://smilepp.pictures/"
+  },
+  {
+   "t": "SmilePP Portfolio",
+   "h": "https://smilepp.pictures/"
+  },
+  {
+   "t": "ReframeHK",
+   "h": "https://reframehk.com/"
+  },
+  {
+   "t": "ScrollTrigger ScrollSmoother SplitText ScrollTo +3",
+   "h": "https://mvplogistics.eu/en/main-en/"
+  },
+  {
+   "t": "M.V.P. Trans-logistics",
+   "h": "https://mvplogistics.eu/en/main-en/"
+  },
+  {
+   "t": "Yeva Tykhonova",
+   "h": "https://changers.studio/"
+  },
+  {
+   "t": "Nik Roytman",
+   "h": "https://changers.studio/"
+  },
+  {
+   "t": "Site of the Day GSAP Core",
+   "h": "https://au-rel.io/"
+  },
+  {
+   "t": "Au-rel.io — Always on the Run",
+   "h": "https://au-rel.io/"
+  },
+  {
+   "t": "Andrea Aurelio Napoli",
+   "h": "https://au-rel.io/"
+  },
+  {
+   "t": "Site of the Day ScrollTrigger useGSAP +1",
+   "h": "https://quynh.moe/"
+  },
+  {
+   "t": "Quynh - Folio",
+   "h": "https://quynh.moe/"
+  },
+  {
+   "t": "Quynh",
+   "h": "https://quynh.moe/"
+  },
+  {
+   "t": "Site of the Day ScrollTrigger",
+   "h": "https://effepinnastudio.com/en/"
+  },
+  {
+   "t": "Effepinna Studio",
+   "h": "https://effepinnastudio.com/en/"
+  },
+  {
+   "t": "Fabio Pinna",
+   "h": "https://effepinnastudio.com/en/"
+  },
+  {
+   "t": "Site of the Week ScrollTrigger Draggable SplitText CustomEase useGSAP +4",
+   "h": "https://www.butter.video/"
+  },
+  {
+   "t": "Butter",
+   "h": "https://www.butter.video/"
+  },
+  {
+   "t": "ToyFight",
+   "h": "https://toyfight.co/"
+  },
+  {
+   "t": "Site of the Day ScrollTrigger SplitText CustomEase +2",
+   "h": "https://mms.inherited.band/"
+  },
+  {
+   "t": "INHERITED – ME, MYSELF & SAM (EP DEBUT)",
+   "h": "https://mms.inherited.band/"
+  },
+  {
+   "t": "Eder Anaya",
+   "h": "https://ederanaya.me/"
+  },
+  {
+   "t": "Adrien Lamy",
+   "h": "https://adrienlamy.fr/"
+  },
+  {
+   "t": "Site of the Day ScrollTrigger ScrollSmoother DrawSVG SplitText +3",
+   "h": "https://tiralechat.hu/en/"
+  },
+  {
+   "t": "Tira le Chat - Tattoo Artist Website",
+   "h": "https://tiralechat.hu/en/"
+  },
+  {
+   "t": "Daniel Kiss",
+   "h": "https://danielkiss.hu/"
+  },
+  {
+   "t": "ScrollTrigger",
+   "h": "https://kissbranding.co.uk/"
+  },
+  {
+   "t": "Kiss",
+   "h": "https://kissbranding.co.uk/"
+  },
+  {
+   "t": "Beaucoup",
+   "h": "https://beaucoup.studio/en/"
+  },
+  {
+   "t": "ScrollTrigger MotionPath SplitText ScrollTo useGSAP +4",
+   "h": "https://www.itsasidejob.com/"
+  },
+  {
+   "t": "Sidejob",
+   "h": "https://www.itsasidejob.com/"
+  },
+  {
+   "t": "Josh Chant",
+   "h": "https://www.joshchant.com/"
+  },
+  {
+   "t": "Observer MotionPath Draggable +2",
+   "h": "https://pixidimworld-camp.vercel.app/"
+  },
+  {
+   "t": "THE PIXIDIMWORLD GAME CAMP",
+   "h": "https://pixidimworld-camp.vercel.app/"
+  },
+  {
+   "t": "Donald Imhanwa",
+   "h": "https://pixidimworld-portfolio.vercel.app/"
+  },
+  {
+   "t": "misha kiiatkin",
+   "h": "https://mesq.me/"
+  },
+  {
+   "t": "ScrollTrigger CustomEase +1",
+   "h": "https://www.neuroformtech.com/"
+  },
+  {
+   "t": "Neuroform",
+   "h": "https://www.neuroformtech.com/"
+  },
+  {
+   "t": "Qream Design Agency",
+   "h": "https://theqream.com/"
+  },
+  {
+   "t": "ScrollTrigger Draggable SplitText Inertia CustomEase +4",
+   "h": "https://www.thelonelypixel.co.uk/"
+  },
+  {
+   "t": "The Lonely Pixel",
+   "h": "https://www.thelonelypixel.co.uk/"
+  },
+  {
+   "t": "Chris Robinson",
+   "h": "https://www.thelonelypixel.co.uk/"
+  },
+  {
+   "t": "GSAP Core",
+   "h": "https://keltic.undreamstudio.com/"
+  },
+  {
+   "t": "KELTIC",
+   "h": "https://keltic.undreamstudio.com/"
+  },
+  {
+   "t": "Gaurav Mali",
+   "h": "https://www.instagram.com/gauravmali_26_official/"
+  },
+  {
+   "t": "useGSAP",
+   "h": "https://oopsweb.co/"
+  },
+  {
+   "t": "oops! web studio",
+   "h": "https://oopsweb.co/"
+  },
+  {
+   "t": "Pranav Goswami",
+   "h": "https://pranavpuri.com/"
+  },
+  {
+   "t": "ScrollTrigger ScrollSmoother MorphSVG MotionPath SplitText Text +5",
+   "h": "https://tabletales.crz.studio/"
+  },
+  {
+   "t": "Table Tales",
+   "h": "https://tabletales.crz.studio/"
+  },
+  {
+   "t": "CRZ.STUDIO",
+   "h": "https://www.crz.studio/"
+  },
+  {
+   "t": "ScrollTrigger Flip SplitText ScrambleText CustomEase +4",
+   "h": "https://andreshunger.com/"
+  },
+  {
+   "t": "Andres Hunger — Break it!",
+   "h": "https://andreshunger.com/"
+  },
+  {
+   "t": "Andres Hunger",
+   "h": "https://andreshunger.com/"
+  },
+  {
+   "t": "SplitText CustomEase +1",
+   "h": "https://reframehk.com/"
+  },
+  {
+   "t": "ReframeHK",
+   "h": "https://reframehk.com/"
+  },
+  {
+   "t": "ReframeHK",
+   "h": "https://reframehk.com/"
+  },
+  {
+   "t": "ScrollTrigger SplitText +1",
+   "h": "https://booleansequence.niceunderground.xyz/"
+  },
+  {
+   "t": "booleanSequence",
+   "h": "https://booleansequence.niceunderground.xyz/"
+  },
+  {
+   "t": "niceunderground",
+   "h": "https://niceunderground.xyz/"
+  },
+  {
+   "t": "All the GSAP tools",
+   "h": "https://vault.hyperiux.com/"
+  },
+  {
+   "t": "Hyperiux Vault",
+   "h": "https://vault.hyperiux.com/"
+  },
+  {
+   "t": "Hyperiux Immersion Labs",
+   "h": "https://hyperiux.com/"
+  },
+  {
+   "t": "ScrollTrigger Observer DrawSVG ScrambleText CustomEase +4",
+   "h": "https://loop-brake.pl/"
+  },
+  {
+   "t": "Loop Brake",
+   "h": "https://loop-brake.pl/"
+  },
+  {
+   "t": "Cyprian Nowak",
+   "h": "https://cyprianowak.pl/"
+  },
+  {
+   "t": "ScrollTrigger SplitText CustomEase +2",
+   "h": "https://partner.clleancode.com/"
+  },
+  {
+   "t": "Clleancode - Partnership",
+   "h": "https://partner.clleancode.com/"
+  },
+  {
+   "t": "Clleancode",
+   "h": "https://clleancode.com/"
+  },
+  {
+   "t": "Site of the Day GSAP Core",
+   "h": "https://byholm.co/"
+  },
+  {
+   "t": "HOLM",
+   "h": "https://byholm.co/"
+  },
+  {
+   "t": "Canberk Polat",
+   "h": "https://byholm.co/"
+  },
+  {
+   "t": "Site of the Day ScrollTrigger SplitText ScrollTo +2",
+   "h": "https://derivamusic.com/welcome"
+  },
+  {
+   "t": "Deriva",
+   "h": "https://derivamusic.com/welcome"
+  },
+  {
+   "t": "Rodolfo Gallucci",
+   "h": "https://rodolfogallucci.it/"
+  },
+  {
+   "t": "Site of the Day ScrollTrigger ScrollSmoother SplitText ScrollTo useGSAP +4",
+   "h": "https://relevovinco.com/"
+  },
+  {
+   "t": "Relevo & Vinco",
+   "h": "https://relevovinco.com/"
+  },
+  {
+   "t": "GSAP",
+   "h": "https://gsap.com/"
+  },
+  {
+   "t": "Core",
+   "h": "https://gsap.com/core/"
+  },
+  {
+   "t": "Docs",
+   "h": "https://gsap.com/docs/v3"
+  },
+  {
+   "t": "All Plugins",
+   "h": "https://gsap.com/docs/v3/Plugins/"
+  },
+  {
+   "t": "Scroll",
+   "h": "https://gsap.com/scroll/"
+  },
+  {
+   "t": "ScrollTrigger",
+   "h": "https://gsap.com/docs/v3/Plugins/ScrollTrigger"
+  },
+  {
+   "t": "ScrollSmoother",
+   "h": "https://gsap.com/docs/v3/Plugins/ScrollSmoother"
+  },
+  {
+   "t": "ScrollTo",
+   "h": "https://gsap.com/docs/v3/Plugins/ScrollToPlugin"
+  },
+  {
+   "t": "SVG",
+   "h": "https://gsap.com/svg/"
+  },
+  {
+   "t": "DrawSVG",
+   "h": "https://gsap.com/docs/v3/Plugins/DrawSVGPlugin"
+  },
+  {
+   "t": "MorphSVG",
+   "h": "https://gsap.com/docs/v3/Plugins/MorphSVGPlugin"
+  },
+  {
+   "t": "MotionPath",
+   "h": "https://gsap.com/docs/v3/Plugins/MotionPathPlugin"
+  },
+  {
+   "t": "MotionPathHelper",
+   "h": "https://gsap.com/docs/v3/Plugins/MotionPathHelper"
+  },
+  {
+   "t": "UI",
+   "h": "https://gsap.com/ui/"
+  },
+  {
+   "t": "Flip",
+   "h": "https://gsap.com/docs/v3/Plugins/Flip"
+  },
+  {
+   "t": "Draggable",
+   "h": "https://gsap.com/docs/v3/Plugins/Draggable"
+  },
+  {
+   "t": "Inertia",
+   "h": "https://gsap.com/docs/v3/Plugins/InertiaPlugin"
+  },
+  {
+   "t": "Observer",
+   "h": "https://gsap.com/docs/v3/Plugins/Observer"
+  },
+  {
+   "t": "Text",
+   "h": "https://gsap.com/text/"
+  },
+  {
+   "t": "SplitText",
+   "h": "https://gsap.com/docs/v3/Plugins/SplitText"
+  },
+  {
+   "t": "ScrambleText",
+   "h": "https://gsap.com/docs/v3/Plugins/ScrambleTextPlugin"
+  },
+  {
+   "t": "Text Replace",
+   "h": "https://gsap.com/docs/v3/Plugins/TextPlugin"
+  },
+  {
+   "t": "Other",
+   "h": "https://gsap.com/text/"
+  },
+  {
+   "t": "Physics2D",
+   "h": "https://gsap.com/docs/v3/Plugins/Physics2DPlugin"
+  },
+  {
+   "t": "PhysicsProps",
+   "h": "https://gsap.com/docs/v3/Plugins/PhysicsPropsPlugin"
+  },
+  {
+   "t": "GSDevTools",
+   "h": "https://gsap.com/docs/v3/Plugins/GSDevTools"
+  },
+  {
+   "t": "Blog",
+   "h": "https://gsap.com/blog/"
+  },
+  {
+   "t": "Showcase",
+   "h": "https://gsap.com/showcase/"
+  },
+  {
+   "t": "Learn GSAP",
+   "h": "https://gsap.com/resources/"
+  },
+  {
+   "t": "GSAP & Webflow",
+   "h": "https://gsap.com/pricing"
+  },
+  {
+   "t": "Contact Us",
+   "h": "https://gsap.com/community/contact/"
+  },
+  {
+   "t": "Forums",
+   "h": "https://gsap.com/community/"
+  },
+  {
+   "t": "Discord",
+   "h": "https://gsap.com/discord/"
+  },
+  {
+   "t": "Codepen",
+   "h": "https://www.codepen.io/GreenSock"
+  },
+  {
+   "t": "LinkedIn",
+   "h": "https://www.linkedin.com/company/greensock"
+  },
+  {
+   "t": "Bluesky",
+   "h": "https://bsky.app/profile/gsap-greensock.bsky.social"
+  },
+  {
+   "t": "GitHub",
+   "h": "https://github.com/greensock/GreenSock-JS"
+  },
+  {
+   "t": "X",
+   "h": "https://www.twitter.com/greensock"
+  },
+  {
+   "t": "Privacy Policy.",
+   "h": "https://gsap.com/community/privacy-policy/"
+  },
+  {
+   "t": "Terms of Use.",
+   "h": "https://gsap.com/community/terms-of-use/"
+  }
+ ]
+}

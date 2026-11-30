@@ -1,0 +1,84 @@
+{
+  "slug": "arup",
+  "url": "https://www.arup.com/",
+  "errors": [],
+  "title": "Arup - Planning, designing, engineering the future - Arup",
+  "tech": {
+    "gsap": false,
+    "gsapVersion": null,
+    "scrollTrigger": false,
+    "three": false,
+    "threeRev": null,
+    "lenis": false,
+    "locomotive": false,
+    "react": false,
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "vue": false,
+    "lottie": false,
+    "rive": false,
+    "barba": false,
+    "swup": false,
+    "pixi": false,
+    "spline": false,
+    "canvases": 0,
+    "canvasSizes": [],
+    "videos": 11,
+    "svgs": 25,
+    "scriptHosts": [
+      "www.googletagmanager.com",
+      "cdn-ukwest.onetrust.com",
+      "js.monitor.azure.com",
+      "www.arup.com",
+      "173-yrh-728.mktoweb.com"
+    ],
+    "h1": {
+      "font": "spectral",
+      "size": "68px",
+      "lh": "74.8px",
+      "weight": "400",
+      "ls": "-4.76px",
+      "text": "Don't shrink the vision, strengthen\nthe plan"
+    },
+    "h2": {
+      "font": "spectral",
+      "size": "68px",
+      "lh": "74.8px",
+      "weight": "400",
+      "ls": "-4.76px",
+      "text": "Designing with nature from the start"
+    },
+    "p": {
+      "font": "spectral",
+      "size": "68px",
+      "lh": "74.8px",
+      "weight": "400",
+      "ls": "-4.76px",
+      "text": "We shape a better world"
+    },
+    "nav": {
+      "font": "system-ui, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\"",
+      "size": "16px",
+      "lh": "18.4px",
+      "weight": "400",
+      "ls": "normal",
+      "text": ""
+    },
+    "body": "system-ui, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\"",
+    "fonts": [
+      "swiper-icons 400(u)",
+      "Spectral 700(u)",
+      "Spectral 800(u)",
+      "Spectral 200(u)",
+      "Spectral 400(u)",
+      "Spectral 300(u)",
+      "Spectral 500(u)",
+      "Spectral 400",
+      "Spectral 600(u)"
+    ],
+    "docHeight": 5841
+  }
+}

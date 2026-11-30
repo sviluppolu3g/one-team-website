@@ -1,0 +1,83 @@
+{
+  "slug": "waabi",
+  "url": "https://waabi.ai/",
+  "errors": [],
+  "cookie": "/reject all/i",
+  "title": "Waabi Self Driving Trucks and Robotaxis",
+  "tech": {
+    "gsap": false,
+    "gsapVersion": null,
+    "scrollTrigger": false,
+    "three": false,
+    "threeRev": null,
+    "lenis": true,
+    "locomotive": false,
+    "react": true,
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "vue": false,
+    "lottie": false,
+    "rive": false,
+    "barba": false,
+    "swup": false,
+    "pixi": false,
+    "spline": false,
+    "canvases": 1,
+    "canvasSizes": [
+      {
+        "w": 1440,
+        "h": 600
+      }
+    ],
+    "videos": 13,
+    "svgs": 17,
+    "scriptHosts": [
+      "waabi.ai",
+      "www.googletagmanager.com"
+    ],
+    "h1": {
+      "font": "Zagma, \"Zagma Fallback\", sans-serif",
+      "size": "150px",
+      "lh": "127.5px",
+      "weight": "400",
+      "ls": "-7.2px",
+      "text": "Built to think.\nBorn to haul."
+    },
+    "h2": {
+      "font": "Zagma, \"Zagma Fallback\", sans-serif",
+      "size": "60px",
+      "lh": "54px",
+      "weight": "400",
+      "ls": "-1.8px",
+      "text": "Unlocking scale in the real world."
+    },
+    "p": {
+      "font": "NeueHaas, \"NeueHaas Fallback\", serif",
+      "size": "12px",
+      "lh": "16.8px",
+      "weight": "500",
+      "ls": "0.24px",
+      "text": "Let's talk autonomous trucking"
+    },
+    "nav": {
+      "font": "Zagma, \"Zagma Fallback\", sans-serif",
+      "size": "10px",
+      "lh": "15px",
+      "weight": "400",
+      "ls": "normal",
+      "text": ""
+    },
+    "body": "Zagma, \"Zagma Fallback\", sans-serif",
+    "fonts": [
+      "Zagma 400",
+      "Zagma 400(u)",
+      "Zagma Fallback normal(u)",
+      "NeueHaas 400",
+      "NeueHaas Fallback normal"
+    ],
+    "docHeight": 11244
+  }
+}

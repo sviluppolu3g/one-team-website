@@ -1,0 +1,24 @@
+---
+// Motion graphic tematica per area (brief §17). Canvas animato con fallback statico (primo frame finale)
+// e descrizione testuale per le tecnologie assistive. Le rappresentazioni sono concettuali.
+interface Props { area: string; level?: 'expressive' | 'editorial'; class?: string }
+const { area, level = 'expressive', class: cls = '' } = Astro.props;
+const LABEL: Record<string, string> = {
+  bim: 'Rappresentazione concettuale: un edificio passa dal rilievo a nuvola di punti al wireframe e al modello informativo.',
+  gis: 'Rappresentazione concettuale: livelli cartografici del territorio che si separano e si ricompongono.',
+  manufacturing: 'Rappresentazione concettuale: un componente meccanico in vista esplosa.',
+  asset: 'Rappresentazione concettuale: il ciclo di vita di un asset collegato a documenti, manutenzione e sensori.',
+  integration: 'Rappresentazione concettuale: piattaforme diverse collegate da flussi di dati.',
+  it: 'Rappresentazione concettuale: un’infrastruttura di rete con dati protetti.',
+  training: 'Rappresentazione concettuale: percorsi di competenza che si sviluppano per livelli.',
+  certification: 'Rappresentazione concettuale: profili professionali verificati secondo requisiti.',
+};
+---
+<figure class:list={['area-graphic', `area-${area}`, `level-${level}`, cls]} data-area-graphic={area} data-level={level}>
+  <canvas aria-hidden="true"></canvas>
+  <figcaption class="sr-only">{LABEL[area] ?? LABEL.integration}</figcaption>
+</figure>
+<script>
+  import { mountAreaGraphics } from '../motion/area-graphics';
+  mountAreaGraphics();
+</script>

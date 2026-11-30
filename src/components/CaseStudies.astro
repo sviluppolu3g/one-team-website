@@ -1,0 +1,34 @@
+---
+// Archivio Case Study reali. Filtri solo sui valori che hanno risultati (indicazione del PDF).
+import Icon from './Icon.astro';
+import Img from './Img.astro';
+interface Props { items: any[]; limit?: number; filters?: boolean }
+const { items, limit, filters = true } = Astro.props;
+const list = [...items].sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '')).slice(0, limit ?? items.length);
+const cats = [...new Set(list.map((c) => c.category).filter(Boolean))];
+---
+<div class="cases" data-filter-root="cases">
+  {filters && cats.length > 1 && (
+    <div class="filters" role="group" aria-label="Filtra per ambito">
+      <button type="button" class="chip" aria-pressed="true" data-filter="*">Tutti</button>
+      {cats.map((c) => (<button type="button" class="chip" aria-pressed="false" data-filter={c}>{c}</button>))}
+    </div>
+  )}
+  <ul class="case-list" role="list" data-reveal="stagger">
+    {list.map((c) => (
+      <li class="case" data-topic={c.category}>
+        <a class="case-link" href={c.url} target="_blank" rel="noopener">
+          {c.image ? <Img src={c.image} alt="" width={640} height={400} class="case-img" /> : <span class="case-img case-img-empty" aria-hidden="true"></span>}
+          <span class="case-meta">{c.category}{c.date && <> · <time datetime={c.date}>{new Date(c.date).getFullYear()}</time></>}</span>
+          <span class="case-title">{c.title}</span>
+          <span class="case-go" aria-hidden="true"><Icon name="external" size={16} /></span>
+        </a>
+      </li>
+    ))}
+  </ul>
+  <p class="empty" data-empty hidden>Nessun case study per l’ambito selezionato.</p>
+</div>
+<script>
+  import { initFilters } from '../motion/filters';
+  initFilters();
+</script>

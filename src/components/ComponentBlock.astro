@@ -1,0 +1,84 @@
+---
+// Realizza i blocchi "(componente)" del PDF: indicazioni progettuali che diventano componenti, non testo.
+import { dynamic, byRoute, type Page } from '../lib/content';
+import { industryMatrix, industryByName, euProjects } from '../lib/matrix';
+import { namesFromComponent } from '../lib/compose';
+import Icon from './Icon.astro';
+import ArticleList from './ArticleList.astro';
+import EventList from './EventList.astro';
+import CaseStudies from './CaseStudies.astro';
+import ContactForm from './ContactForm.astro';
+import Needs from './Needs.astro';
+interface Props { text: string; page: Page }
+const { text, page } = Astro.props;
+const kind =
+  /^Servizi per il settore/.test(text) ? 'industry-services' :
+  /^Industrie correlate/.test(text) ? 'related-industries' :
+  /^Progetti europei correlati/.test(text) ? 'eu-projects' :
+  /^Archivio dinamico dei Case Study/.test(text) ? 'case-studies' :
+  /^Archivio unico degli articoli/.test(text) ? 'articles-all' :
+  /^Vista dell.archivio articoli filtrata sul tema (\w+)/.test(text) ? 'articles-topic' :
+  /^Elenco dinamico degli eventi futuri/.test(text) ? 'events-future' :
+  /^Archivio degli appuntamenti conclusi/.test(text) ? 'events-past' :
+  /^Elenco dinamico delle posizioni aperte/.test(text) ? 'jobs' :
+  /^Modulo contatti/.test(text) ? 'contact-form' :
+  /^Voci per esigenza/.test(text) ? 'needs' : 'rule';
+const topic = text.match(/filtrata sul tema (\w+)/)?.[1];
+const matrix = kind === 'industry-services' ? industryMatrix(page) : null;
+const related = kind === 'related-industries' ? namesFromComponent(text).map(industryByName).filter(Boolean) as Page[] : [];
+const jobs = dynamic.jobs ?? [];
+---
+{kind === 'industry-services' && matrix && (
+  <div class="matrix" data-reveal>
+    <h3 class="t-h3 matrix-title">Servizi per il settore</h3>
+    <div class="matrix-grid">
+      {matrix.groups.map((g) => (
+        <div class="matrix-col">
+          <a class="matrix-area" href={g.area.route}>{g.area.navLabel}<Icon name="arrow" size={16} /></a>
+          {g.services.length > 0 && <ul role="list">{g.services.map((s) => (<li><a href={s.route}>{s.navLabel}</a></li>))}</ul>}
+        </div>
+      ))}
+      {(matrix.products.length > 0 || matrix.technologies.length > 0) && (
+        <div class="matrix-col matrix-col-products">
+          <span class="matrix-area matrix-area-static">Prodotti e tecnologie</span>
+          <ul role="list">{[...matrix.products, ...matrix.technologies].map((s) => (<li><a href={s.route}>{s.title.split(' – ')[0]}</a></li>))}</ul>
+        </div>
+      )}
+    </div>
+  </div>
+)}
+
+{kind === 'related-industries' && related.length > 0 && (
+  <nav class="related-ind" aria-label="Industrie correlate" data-reveal>
+    <h3 class="t-h3">Industrie correlate</h3>
+    <ul role="list">{related.map((p) => (<li><a href={p.route} class="related-ind-link"><span>{p.navLabel}</span><Icon name="arrow" /></a></li>))}</ul>
+  </nav>
+)}
+
+{kind === 'eu-projects' && (
+  <ul class="eu-mini" role="list" data-reveal="stagger">
+    {euProjects().map((p) => (<li><a href={p.route}><strong>{p.title}</strong><span>{p.h1.split(' – ')[1] ?? ''}</span><Icon name="arrow" /></a></li>))}
+  </ul>
+)}
+
+{kind === 'case-studies' && <CaseStudies items={dynamic.caseStudies} />}
+{kind === 'articles-all' && <ArticleList items={dynamic.news} filters />}
+{kind === 'articles-topic' && <ArticleList items={dynamic.news.filter((n: any) => (n.category === topic) || (n.tags ?? []).includes(topic))} />}
+{kind === 'events-future' && <EventList items={dynamic.events} when="future" />}
+{kind === 'events-past' && <EventList items={dynamic.events} when="past" />}
+{kind === 'jobs' && (
+  jobs.length ? (
+    <ul class="jobs" role="list" data-reveal="stagger">
+      {jobs.map((j: any) => (
+        <li class="job">
+          <h3 class="t-h3">{j.title}</h3>
+          <p class="t-small t-muted"><Icon name="pin" size={15} /> {j.location}</p>
+          {j.excerpt && <p>{j.excerpt}</p>}
+          <a class="btn btn-link" href={j.url} target="_blank" rel="noopener"><span>Scheda della selezione</span><Icon name="external" /></a>
+        </li>
+      ))}
+    </ul>
+  ) : (<p><a href="#candidatura-spontanea">Candidatura spontanea</a></p>)
+)}
+{kind === 'contact-form' && <ContactForm />}
+{kind === 'needs' && <Needs />}

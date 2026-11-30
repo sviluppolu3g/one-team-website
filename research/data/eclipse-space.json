@@ -1,0 +1,83 @@
+{
+  "slug": "eclipse-space",
+  "url": "https://www.eclipse.space/",
+  "errors": [],
+  "title": "Eclipse Space | Own Your Satellite Constellation",
+  "tech": {
+    "gsap": true,
+    "gsapVersion": "3.15.0",
+    "scrollTrigger": true,
+    "three": false,
+    "threeRev": null,
+    "lenis": true,
+    "locomotive": false,
+    "react": false,
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "webflow": true,
+    "framer": false,
+    "vue": false,
+    "lottie": false,
+    "rive": false,
+    "barba": false,
+    "swup": false,
+    "pixi": false,
+    "spline": false,
+    "canvases": 2,
+    "canvasSizes": [
+      {
+        "w": 230,
+        "h": 263
+      },
+      {
+        "w": 2,
+        "h": 2
+      }
+    ],
+    "videos": 3,
+    "svgs": 11,
+    "scriptHosts": [
+      "cdn.intellimize.co",
+      "plausible.io",
+      "d3e54v103j8qbb.cloudfront.net",
+      "cdn.prod.website-files.com",
+      "cdn.jsdelivr.net"
+    ],
+    "h1": null,
+    "h2": {
+      "font": "\"Eclipsespace Display\", Arial, sans-serif",
+      "size": "129.6px",
+      "lh": "138.672px",
+      "weight": "400",
+      "ls": "normal",
+      "text": "FOR ANYONE\nWITH A MISSI\nO\nN\nTO RUN.\nECLIPSE BUILDS\nTHE SYSTEM.\n\n\nYOU OWN IT."
+    },
+    "p": {
+      "font": "\"Gt Mechanik Poly\", Arial, sans-serif",
+      "size": "28px",
+      "lh": "33.88px",
+      "weight": "700",
+      "ls": "normal",
+      "text": "Space infrastructure is finally within reach."
+    },
+    "nav": {
+      "font": "Gortonperfectedvf, Arial, sans-serif",
+      "size": "12px",
+      "lh": "18px",
+      "weight": "500",
+      "ls": "normal",
+      "text": "SOLUTION"
+    },
+    "body": "\"Gt Mechanik Poly\", Arial, sans-serif",
+    "fonts": [
+      "webflow-icons normal(u)",
+      "Gortonperfectedvf 100 700",
+      "Eclipsespace Display 400",
+      "Gt Mechanik Poly 700",
+      "Gt Mechanik Poly 500",
+      "Gt Mechanik Poly 400"
+    ],
+    "docHeight": 8488
+  }
+}

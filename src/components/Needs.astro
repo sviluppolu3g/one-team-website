@@ -1,0 +1,67 @@
+---
+// Voci per esigenza + configuratore. Senza JS: ogni esigenza è un collegamento al servizio principale.
+// Con JS: percorso in 4 passi (processo, tecnologie, settore, obiettivo) → servizi suggeriti con motivazione.
+import { NEEDS, TECHS, SECTORS, GOALS } from '../lib/configurator';
+import { byRoute } from '../lib/content';
+import Icon from './Icon.astro';
+interface Props { compact?: boolean }
+const { compact = false } = Astro.props;
+const primary = (n: (typeof NEEDS)[number]) => Object.entries(n.services).sort((a, b) => b[1] - a[1])[0][0];
+const titles = Object.fromEntries(Object.values(byRoute).map((p) => [p.route, p.title.split(' – ')[0]]));
+const opts = {
+  needs: NEEDS.map((n) => ({ id: n.id, label: n.label })), techs: TECHS.map((t) => ({ id: t.id, label: t.label })),
+  sectors: SECTORS.map((s) => ({ id: s.id, label: s.label })), goals: GOALS.map((g) => ({ id: g.id, label: g.label })),
+};
+const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+---
+<div class:list={['cfg', { 'cfg-compact': compact }]} id="configuratore" data-cfg data-titles={JSON.stringify(titles)}>
+  <ol class="cfg-steps" aria-label="Passaggi del configuratore" hidden data-cfg-steps>
+    <li data-step-dot="0">Processo</li><li data-step-dot="1">Tecnologie</li><li data-step-dot="2">Settore</li><li data-step-dot="3">Obiettivo</li>
+  </ol>
+
+  <!-- Passo 1 (visibile anche senza JS come elenco di esigenze collegate) -->
+  <fieldset class="cfg-step" data-step="0">
+    <legend class="cfg-q">Il processo da migliorare</legend>
+    <p class="cfg-hint t-small t-muted" data-js-only hidden>Puoi indicare più esigenze.</p>
+    <ul class="cfg-options cfg-needs" role="list">
+      {NEEDS.map((n) => (
+        <li>
+          <a class="cfg-need-link" href={primary(n)} data-nojs><span>{cap(n.label)}</span><Icon name="arrow" size={16} /></a>
+          <label class="cfg-opt" hidden data-js-only><input type="checkbox" name="needs" value={n.id} /><span>{cap(n.label)}</span></label>
+        </li>
+      ))}
+    </ul>
+  </fieldset>
+  <fieldset class="cfg-step" data-step="1" hidden>
+    <legend class="cfg-q">Le tecnologie che utilizzi</legend>
+    <ul class="cfg-options cfg-chips" role="list">{TECHS.map((t) => (<li><label class="cfg-chip"><input type="checkbox" name="techs" value={t.id} /><span>{t.label}</span></label></li>))}</ul>
+  </fieldset>
+  <fieldset class="cfg-step" data-step="2" hidden>
+    <legend class="cfg-q">Il settore</legend>
+    <ul class="cfg-options cfg-chips" role="list">{SECTORS.map((s) => (<li><label class="cfg-chip"><input type="radio" name="sector" value={s.id} /><span>{s.label}</span></label></li>))}</ul>
+  </fieldset>
+  <fieldset class="cfg-step" data-step="3" hidden>
+    <legend class="cfg-q">L’obiettivo del progetto</legend>
+    <ul class="cfg-options cfg-chips" role="list">{GOALS.map((g) => (<li><label class="cfg-chip"><input type="radio" name="goal" value={g.id} /><span>{g.label}</span></label></li>))}</ul>
+  </fieldset>
+
+  <div class="cfg-nav" hidden data-cfg-nav>
+    <button type="button" class="btn btn-link" data-cfg-back hidden><Icon name="back" /><span>Indietro</span></button>
+    <p class="cfg-count t-small t-muted" aria-live="polite" data-cfg-count></p>
+    <button type="button" class="btn btn-primary" data-cfg-next><span>Avanti</span><Icon name="arrow" /></button>
+  </div>
+
+  <div class="cfg-result" data-cfg-result hidden tabindex="-1" aria-live="polite">
+    <h3 class="t-h3 cfg-result-title">Aree di competenza più pertinenti</h3>
+    <ol class="cfg-recs" role="list" data-cfg-recs></ol>
+    <p class="cfg-sector" data-cfg-sector hidden></p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="/contatti?configuratore=1" data-cfg-contact><span>Parla con un esperto</span><Icon name="arrow" /></a>
+      <button type="button" class="btn btn-secondary" data-cfg-restart><span>Ricomincia</span></button>
+    </div>
+  </div>
+</div>
+<script>
+  import { initConfigurator } from '../motion/configurator';
+  initConfigurator();
+</script>

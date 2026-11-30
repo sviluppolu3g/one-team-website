@@ -1,0 +1,92 @@
+{
+  "slug": "mapbox",
+  "url": "https://www.mapbox.com/",
+  "errors": [],
+  "cookie": "/necessary only/i",
+  "title": "Mapbox | Maps, Navigation, Search, and Data",
+  "tech": {
+    "gsap": true,
+    "gsapVersion": "3.13.0",
+    "scrollTrigger": true,
+    "three": false,
+    "threeRev": null,
+    "lenis": false,
+    "locomotive": false,
+    "react": false,
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "webflow": true,
+    "framer": false,
+    "vue": false,
+    "lottie": false,
+    "rive": false,
+    "barba": false,
+    "swup": false,
+    "pixi": false,
+    "spline": false,
+    "canvases": 0,
+    "canvasSizes": [],
+    "videos": 2,
+    "svgs": 69,
+    "scriptHosts": [
+      "snap.licdn.com",
+      "us-assets.i.posthog.com",
+      "static-assets.mapbox.com",
+      "cdn.cookielaw.org",
+      "www.googletagmanager.com",
+      "grow.clearbitjs.com",
+      "cdn.weglot.com",
+      "cdnjs.cloudflare.com",
+      "cdn.jsdelivr.net",
+      "d3e54v103j8qbb.cloudfront.net",
+      "cdn.prod.website-files.com"
+    ],
+    "h1": {
+      "font": "\"Cera pro\", \"Trebuchet MS\", sans-serif",
+      "size": "56px",
+      "lh": "70px",
+      "weight": "700",
+      "ls": "-0.56px",
+      "text": "Build agents, apps, and vehicles that understand the physical world"
+    },
+    "h2": {
+      "font": "\"Cera pro\", \"Trebuchet MS\", sans-serif",
+      "size": "56px",
+      "lh": "70px",
+      "weight": "700",
+      "ls": "-0.56px",
+      "text": ""
+    },
+    "p": {
+      "font": "\"Cera Pro\", Inter, -apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+      "size": "17px",
+      "lh": "26.35px",
+      "weight": "400",
+      "ls": "normal",
+      "text": ""
+    },
+    "nav": {
+      "font": "\"Cera pro\", \"Trebuchet MS\", sans-serif",
+      "size": "16px",
+      "lh": "25.6px",
+      "weight": "400",
+      "ls": "normal",
+      "text": ""
+    },
+    "body": "\"Cera pro\", \"Trebuchet MS\", sans-serif",
+    "fonts": [
+      "webflow-icons 400(u)",
+      "Cera pro 400",
+      "Cera pro 400(u)",
+      "Cera pro 500",
+      "Cera pro 500(u)",
+      "Cera pro 700",
+      "Cera pro 700(u)",
+      "Cera Pro 300(u)",
+      "Open Sans 400(u)",
+      "Open Sans 700(u)"
+    ],
+    "docHeight": 15522
+  }
+}

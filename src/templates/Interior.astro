@@ -1,0 +1,46 @@
+---
+// Template per tutte le pagine interne. Le varianti (hub, macroarea, servizio, industria, prodotto, tecnologia,
+// progetto europeo, archivio, istituzionale, contatti) cambiano hero, navigazione locale, superfici e chiusura.
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Section from '../components/Section.astro';
+import LocalNav from '../components/LocalNav.astro';
+import ClosingBand from '../components/ClosingBand.astro';
+import ChildIndex from '../components/ChildIndex.astro';
+import { splitSections, asset, byRoute, type Page } from '../lib/content';
+import { shapeOf } from '../lib/compose';
+import { HERO_IMAGE, HERO_LOGO, SECTION_IMAGE } from '../lib/visuals';
+interface Props { page: Page }
+const { page } = Astro.props;
+const { intro, sections } = splitSections(page);
+const imageKey = HERO_IMAGE[page.route];
+const logoKey = HERO_LOGO[page.route];
+const visual = imageKey && asset(imageKey) ? 'image' : logoKey && asset(logoKey) && ['technology'].includes(page.template) ? 'logo' : 'graphic';
+const figAsset = SECTION_IMAGE[page.route] ? asset(SECTION_IMAGE[page.route]) : undefined;
+const figIndex = figAsset ? sections.findIndex((s) => shapeOf(s).layout === 'editorial') : -1;
+// navigazione locale: figli (hub/macroarea/elenco) oppure fratelli (pagina di dettaglio)
+const showChildren = ['hub', 'service-area', 'listing'].includes(page.template) && page.children.length > 0;
+const parent = page.parent ? byRoute[page.parent] : undefined;
+const siblings = !showChildren && parent && parent.children.length > 1 ? parent : undefined;
+const jsonld: Record<string, unknown>[] = [];
+const site = Astro.site!.origin;
+if (page.template === 'service' || page.template === 'service-area' || page.template === 'certification') {
+  jsonld.push({ '@context': 'https://schema.org', '@type': 'Service', name: page.h1, description: page.seo.description, url: site + page.route, provider: { '@type': 'Organization', name: 'One Team S.p.A.', url: site + '/' }, areaServed: 'IT' });
+}
+if (page.template === 'product') {
+  jsonld.push({ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: page.title, description: page.seo.description, url: site + page.route, applicationCategory: 'BusinessApplication', publisher: { '@type': 'Organization', name: 'One Team S.p.A.' } });
+}
+const tight = page.template === 'service' || page.template === 'certification';
+---
+<Base page={page} jsonld={jsonld} bodyClass={`tpl-${page.template}`}>
+  <PageHero page={page} intro={intro} visual={visual} imageKey={imageKey} logoKey={logoKey} />
+  {showChildren && <LocalNav page={page} />}
+  <div class:list={['page-body', { 'page-body-tight': tight }]}>
+    {sections.map((s, i) => (
+      <Section section={s} page={page} index={i} total={sections.length} figure={i === figIndex ? figAsset : undefined} />
+    ))}
+  </div>
+  {page.template === 'listing' && <ChildIndex page={page} />}
+  {siblings && <LocalNav page={siblings} current={page.route} variant="siblings" />}
+  <ClosingBand page={page} />
+</Base>

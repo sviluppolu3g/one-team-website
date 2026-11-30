@@ -1,0 +1,26 @@
+---
+// Navigazione locale orizzontale (non una sidebar): figli di una pagina o pagine sorelle.
+import Icon from './Icon.astro';
+import { byRoute, type Page } from '../lib/content';
+interface Props { page: Page; current?: string; variant?: 'children' | 'siblings' }
+const { page, current, variant = 'children' } = Astro.props;
+const items = page.children.map((r) => byRoute[r]).filter(Boolean);
+---
+{variant === 'children' ? (
+  <nav class="localnav" aria-label={`Pagine di ${page.navLabel}`}>
+    <div class="container">
+      <ul role="list" class="localnav-list">
+        {items.map((p) => (<li><a href={p.route}>{p.title.split(' – ')[0]}</a></li>))}
+      </ul>
+    </div>
+  </nav>
+) : (
+  <nav class="siblings surface-alt" aria-labelledby="siblings-h">
+    <div class="container siblings-grid">
+      <h2 id="siblings-h" class="siblings-head"><a href={page.route}>{page.navLabel}<Icon name="arrow" size={20} /></a></h2>
+      <ul role="list" class="siblings-list">
+        {items.map((p) => (<li><a href={p.route} aria-current={p.route === current ? 'page' : undefined}>{p.title.split(' – ')[0]}</a></li>))}
+      </ul>
+    </div>
+  </nav>
+)}

@@ -1,0 +1,65 @@
+{
+  "slug": "obys",
+  "url": "https://obys.agency/",
+  "errors": [],
+  "title": "Obys Agency",
+  "tech": {
+    "gsap": false,
+    "gsapVersion": null,
+    "scrollTrigger": false,
+    "three": false,
+    "threeRev": null,
+    "lenis": false,
+    "locomotive": false,
+    "react": false,
+    "next": false,
+    "nuxt": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "vue": false,
+    "lottie": false,
+    "rive": false,
+    "barba": false,
+    "swup": false,
+    "pixi": false,
+    "spline": false,
+    "canvases": 1,
+    "canvasSizes": [
+      {
+        "w": 1440,
+        "h": 900
+      }
+    ],
+    "videos": 0,
+    "svgs": 2,
+    "scriptHosts": [
+      "www.googletagmanager.com",
+      "obys.agency"
+    ],
+    "h1": null,
+    "h2": null,
+    "p": {
+      "font": "Obys, serif",
+      "size": "11px",
+      "lh": "13.2px",
+      "weight": "400",
+      "ls": "-0.11px",
+      "text": "The studio is shaped by people who care\ndeeply about design and the process behind.\nEach p"
+    },
+    "nav": {
+      "font": "Obys, serif",
+      "size": "11px",
+      "lh": "13.2px",
+      "weight": "400",
+      "ls": "-0.11px",
+      "text": ""
+    },
+    "body": "Obys, serif",
+    "fonts": [
+      "Obys 400",
+      "ObysSans4 normal"
+    ],
+    "docHeight": 900
+  }
+}

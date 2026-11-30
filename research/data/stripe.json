@@ -1,0 +1,84 @@
+{
+  "slug": "stripe",
+  "url": "https://stripe.com/",
+  "errors": [],
+  "cookie": "/rifiuta/i",
+  "title": "Stripe | L'infrastruttura finanziaria per aumentare i tuoi ricavi",
+  "tech": {
+    "gsap": false,
+    "gsapVersion": null,
+    "scrollTrigger": false,
+    "three": true,
+    "threeRev": "178",
+    "lenis": false,
+    "locomotive": false,
+    "react": true,
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "vue": false,
+    "lottie": false,
+    "rive": false,
+    "barba": false,
+    "swup": false,
+    "pixi": false,
+    "spline": false,
+    "canvases": 2,
+    "canvasSizes": [
+      {
+        "w": 1392,
+        "h": 761
+      },
+      {
+        "w": 300,
+        "h": 150
+      }
+    ],
+    "videos": 0,
+    "svgs": 195,
+    "scriptHosts": [
+      "b.stripecdn.com",
+      "stripe.com"
+    ],
+    "h1": {
+      "font": "sohne-var, \"SF Pro Display\", sans-serif",
+      "size": "44px",
+      "lh": "50.6px",
+      "weight": "300",
+      "ls": "-0.88px",
+      "text": "L'infrastruttura finanziaria per aumentare i tuoi ricavi Accetta pagamenti, offri servizi "
+    },
+    "h2": {
+      "font": "sohne-var, \"SF Pro Display\", sans-serif",
+      "size": "32px",
+      "lh": "35.2px",
+      "weight": "300",
+      "ls": "-0.64px",
+      "text": "Soluzioni flessibili per ogni modello di business."
+    },
+    "p": {
+      "font": "sohne-var, \"SF Pro Display\", sans-serif",
+      "size": "14px",
+      "lh": "19.6px",
+      "weight": "300",
+      "ls": "normal",
+      "text": "OpenRouter fa ora parte di Stripe. Accedi ai tuoi carichi di lavoro di IA, proteggili e ge"
+    },
+    "nav": {
+      "font": "sohne-var, \"SF Pro Display\", sans-serif",
+      "size": "16px",
+      "lh": "normal",
+      "weight": "400",
+      "ls": "normal",
+      "text": ""
+    },
+    "body": "sohne-var, \"SF Pro Display\", sans-serif",
+    "fonts": [
+      "sohne-var 1 1000",
+      "SourceCodePro 500"
+    ],
+    "docHeight": 15072
+  }
+}

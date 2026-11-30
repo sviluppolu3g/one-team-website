@@ -1,0 +1,74 @@
+{
+  "slug": "kindle-energy",
+  "url": "https://www.kindle-energy.com/",
+  "errors": [
+    "goto page.goto: net::ERR_ABORTED at https://www.kindle-energy.com/",
+    "goto page.goto: net::ERR_ABORTED at https://www.kindle-energy.com/"
+  ],
+  "title": "Kindle Energy",
+  "tech": {
+    "gsap": false,
+    "gsapVersion": null,
+    "scrollTrigger": false,
+    "three": false,
+    "threeRev": null,
+    "lenis": false,
+    "locomotive": false,
+    "react": true,
+    "next": true,
+    "nuxt": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "vue": false,
+    "lottie": false,
+    "rive": false,
+    "barba": false,
+    "swup": false,
+    "pixi": false,
+    "spline": false,
+    "canvases": 0,
+    "canvasSizes": [],
+    "videos": 4,
+    "svgs": 22,
+    "scriptHosts": [
+      "kindle-energy.com",
+      "www.googletagmanager.com"
+    ],
+    "h1": null,
+    "h2": {
+      "font": "nbInternational, \"nbInternational Fallback\", system-ui, sans-serif",
+      "size": "50px",
+      "lh": "45px",
+      "weight": "300",
+      "ls": "-0.5px",
+      "text": "Designed from experience"
+    },
+    "p": {
+      "font": "nbInternational, \"nbInternational Fallback\", system-ui, sans-serif",
+      "size": "80px",
+      "lh": "72px",
+      "weight": "300",
+      "ls": "-4px",
+      "text": "Powering progress with reliable, dispatchable energy"
+    },
+    "nav": {
+      "font": "nbInternational, \"nbInternational Fallback\", system-ui, sans-serif",
+      "size": "16px",
+      "lh": "24px",
+      "weight": "400",
+      "ls": "normal",
+      "text": ""
+    },
+    "body": "nbInternational, \"nbInternational Fallback\", system-ui, sans-serif",
+    "fonts": [
+      "nbInternational 300",
+      "nbInternational 400",
+      "nbInternational 700(u)",
+      "nbInternational Fallback normal",
+      "nbInternationalMono 400",
+      "nbInternationalMono Fallback normal"
+    ],
+    "docHeight": 24324
+  }
+}
