@@ -433,3 +433,8 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 @keyframes neonHum { 0%, 46%, 52%, 100% { opacity: var(--text, 1); } 47% { opacity: calc(var(--text, 1) * 0.72); } 48% { opacity: var(--text, 1); } 50% { opacity: calc(var(--text, 1) * 0.85); } }
 /* testo sotto il titolo leggermente più piccolo */
 .hhero.is-pinned .hhero-intro p { font-size: calc(var(--fs-lead) * 0.88); }
+
+/* Sezione sotto l'hero: su fondo bianco (anche nel tema scuro), testo più vicino al titolo, sezione più bassa */
+.hvalue { padding-block: clamp(4.5rem, 3rem + 5vw, 8rem); }
+.hvalue-body { margin-top: clamp(1.25rem, 1rem + 1vw, 2rem); }
+[data-theme='dark'] .hvalue { background: #fff; color-scheme: light; --navy-900: #041e42; --ink: #152334; --text: #152334; --text-muted: #44566d; --line: #d5dde8; --blue-600: #005bc4; --blue-400: #368ef5; --link: #005bc4; color: var(--text); }
