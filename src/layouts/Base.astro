@@ -63,6 +63,8 @@ const structured = [route === '/' ? org : null, route === '/' ? website : null, 
   {structured.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
 </head>
 <body class={bodyClass}>
+  <!-- Luci "mesh" in movimento (solo tema scuro, vedi theme-dark.css) -->
+  <div class="mesh-bg" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
   <a class="skip-link" href="#contenuto">Vai al contenuto</a>
   <Header current={route} overHero={overHero} />
   <main id="contenuto" tabindex="-1">

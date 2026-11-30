@@ -35,17 +35,27 @@
 }
 /* Fondo unico + punti luce "mesh": le sfumature stanno sul body (scorrono con la pagina);
    sezioni, hero e card sono trasparenti, così il fondo è lo stesso ovunque. */
-[data-theme='dark'] body {
-  color: var(--text);
-  background-color: var(--theme-bg);
-  background-image:
-    radial-gradient(ellipse 900px 640px at 88% 3%, rgba(56, 120, 220, 0.22), transparent 70%),
-    radial-gradient(ellipse 820px 620px at 6% 17%, rgba(46, 104, 200, 0.16), transparent 70%),
-    radial-gradient(ellipse 980px 700px at 96% 34%, rgba(70, 140, 235, 0.15), transparent 70%),
-    radial-gradient(ellipse 760px 600px at 10% 52%, rgba(56, 120, 220, 0.17), transparent 70%),
-    radial-gradient(ellipse 900px 660px at 80% 69%, rgba(46, 104, 200, 0.15), transparent 70%),
-    radial-gradient(ellipse 860px 640px at 18% 86%, rgba(70, 140, 235, 0.15), transparent 70%);
-  background-repeat: no-repeat;
+[data-theme='dark'] body { color: var(--text); background-color: var(--theme-bg); }
+
+/* Luci "mesh" in movimento: strato fisso dietro i contenuti, 5 aloni che si spostano lentamente.
+   Solo transform/opacity (fluido a 60fps); fermi con "riduci movimento". */
+.mesh-bg { display: none; }
+[data-theme='dark'] .mesh-bg { display: block; position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+[data-theme='dark'] .mesh-bg span { position: absolute; width: 62vmax; height: 62vmax; border-radius: 50%; will-change: transform; animation: mesh-drift 26s ease-in-out infinite alternate; }
+[data-theme='dark'] .mesh-bg span:nth-child(1) { top: -22vmax; right: -14vmax; background: radial-gradient(circle, rgba(64, 132, 240, 0.42), transparent 65%); }
+[data-theme='dark'] .mesh-bg span:nth-child(2) { top: 18vh; left: -24vmax; background: radial-gradient(circle, rgba(40, 96, 210, 0.40), transparent 65%); animation-duration: 32s; animation-name: mesh-drift-2; }
+[data-theme='dark'] .mesh-bg span:nth-child(3) { bottom: -30vmax; right: 4vw; background: radial-gradient(circle, rgba(88, 150, 245, 0.32), transparent 65%); animation-duration: 38s; }
+[data-theme='dark'] .mesh-bg span:nth-child(4) { top: 30vh; left: 30vw; width: 44vmax; height: 44vmax; background: radial-gradient(circle, rgba(70, 120, 230, 0.24), transparent 65%); animation-duration: 29s; animation-name: mesh-drift-2; }
+[data-theme='dark'] .mesh-bg span:nth-child(5) { bottom: -18vmax; left: -10vmax; width: 50vmax; height: 50vmax; background: radial-gradient(circle, rgba(30, 110, 220, 0.34), transparent 65%); animation-duration: 35s; }
+@keyframes mesh-drift { 0% { transform: translate3d(0, 0, 0) scale(1); } 50% { transform: translate3d(-12vw, 10vh, 0) scale(1.15); } 100% { transform: translate3d(8vw, -6vh, 0) scale(0.9); } }
+@keyframes mesh-drift-2 { 0% { transform: translate3d(0, 0, 0) scale(1); } 50% { transform: translate3d(14vw, -8vh, 0) scale(0.88); } 100% { transform: translate3d(-6vw, 12vh, 0) scale(1.12); } }
+@media (prefers-reduced-motion: reduce) { [data-theme='dark'] .mesh-bg span { animation: none; } }
+
+/* Cursore a cerchio (al posto di freccia e manina) sui dispositivi con mouse */
+@media (hover: hover) and (pointer: fine) {
+  [data-theme='dark'] { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Ccircle cx='12' cy='12' r='9' fill='none' stroke='%23ffffff' stroke-width='1.5'/%3E%3Ccircle cx='12' cy='12' r='1.6' fill='%23ffffff'/%3E%3C/svg%3E") 12 12, auto; }
+  [data-theme='dark'] :is(a, button, [role='button'], summary, label, select, .chip, [data-search-open], .choice input, .cfg-chip input, .check input) { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Ccircle cx='20' cy='20' r='17' fill='rgba(127,182,248,0.22)' stroke='%237fb6f8' stroke-width='1.5'/%3E%3C/svg%3E") 20 20, pointer; }
+  [data-theme='dark'] :is(input:not([type='checkbox']):not([type='radio']), textarea) { cursor: text; }
 }
 [data-theme='dark'] .surface-light,
 [data-theme='dark'] .surface-alt,
