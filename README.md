@@ -78,4 +78,4 @@ PERFORMANCE-REPORT.md · REDIRECT-MAPPING.csv · FINAL-REVIEW.md · SKILLS-SETUP
    (la seconda volta riapri quello esistente dalla stessa scheda).
 2. Attendi l'installazione: il sito parte da solo e si apre l'anteprima (porta 4321, privata). Se non si apre, scheda **Ports** → icona del globo.
 3. Per le modifiche con Claude usa il progetto su claude.ai: ogni modifica viene salvata su GitHub (`main`) e il Codespace la scarica alla riapertura
-   (oppure nel terminale: `git pull`).
+   in automatico: ogni 15 secondi controlla GitHub e l'anteprima si ricarica da sola (`.devcontainer/sync.sh`).

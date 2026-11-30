@@ -25,3 +25,4 @@ Prosegui fino al completamento dell'intero progetto nel rispetto delle istruzion
   All'inizio `git pull`; dopo ogni modifica verificata, commit e push su `main`, così ogni computer vede l'ultima versione.
 - Anteprima per l'utente: GitHub Codespaces (`.devcontainer/`). All'apertura installa le dipendenze, aggiorna da `main`
   e avvia `astro dev` sulla porta 4321 (porta privata, visibile solo all'utente). Non è una pubblicazione del sito.
+  `.devcontainer/sync.sh` scarica da `main` ogni 15 s (solo se non ci sono modifiche locali): quindi fare sempre push su `main`.
