@@ -41,7 +41,7 @@ export class Stage {
   }
   // linea disegnata parzialmente (t 0..1) — per animazioni di tracciamento
   lineT(a, b, t, color, width = 1, alpha = 1) { if (t <= 0) return; const e = [lerp(a[0], b[0], t), lerp(a[1], b[1], t), lerp(a[2], b[2], t)]; this.line(a, e, color, width, alpha); }
-  poly(pts, fill, stroke, width = 1, alpha = 1) { this.flush(); const { ctx } = this; ctx.globalAlpha = alpha; ctx.beginPath(); pts.forEach((q, i) => { const P = this.p(...q); i ? ctx.lineTo(P[0], P[1]) : ctx.moveTo(P[0], P[1]); }); ctx.closePath(); if (fill) { ctx.fillStyle = fill; ctx.fill(); } if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = width; ctx.stroke(); } ctx.globalAlpha = 1; }
+  poly(pts, fill, stroke, width = 1, alpha = 1) { if (fill && DARK) fill = fill.replace(/rgba\((255,\s*255,\s*255|234,\s*242,\s*252),/, 'rgba(1,25,58,'); this.flush(); const { ctx } = this; ctx.globalAlpha = alpha; ctx.beginPath(); pts.forEach((q, i) => { const P = this.p(...q); i ? ctx.lineTo(P[0], P[1]) : ctx.moveTo(P[0], P[1]); }); ctx.closePath(); if (fill) { ctx.fillStyle = fill; ctx.fill(); } if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = width; ctx.stroke(); } ctx.globalAlpha = 1; }
   dot(q, r, color, alpha = 1) { this.flush(); const { ctx } = this; const P = this.p(...q); ctx.globalAlpha = alpha; ctx.fillStyle = color; ctx.beginPath(); ctx.arc(P[0], P[1], r * P[3], 0, TAU); ctx.fill(); ctx.globalAlpha = 1; return P; }
   ring(q, r, color, width = 1, alpha = 1) { this.flush(); const { ctx } = this; const P = this.p(...q); ctx.globalAlpha = alpha; ctx.strokeStyle = color; ctx.lineWidth = width; ctx.beginPath(); ctx.arc(P[0], P[1], r * P[3], 0, TAU); ctx.stroke(); ctx.globalAlpha = 1; return P; }
   label(q, text, color, size = 11, align = 'left', dx = 8, dy = 4, alpha = 1) { this.flush(); const { ctx } = this; const P = this.p(...q); ctx.globalAlpha = alpha; ctx.fillStyle = color; ctx.font = `500 ${size}px "Mona Sans Mono", ui-monospace, monospace`; ctx.textAlign = align; ctx.fillText(text, P[0] + dx, P[1] + dy); ctx.globalAlpha = 1; return P; }
@@ -78,9 +78,11 @@ export function run(canvas, draw, { duration = 0, loop = false, stage = null } =
   return kick;
 }
 
+const DARK = typeof document !== 'undefined' && document.documentElement.dataset.theme === 'dark';
 export const C = { navy: '#041e42', blue7: '#103c80', blue6: '#005bc4', blue4: '#368ef5', blue3: '#7fb6f8', blue2: '#bcd8fb', ice: '#eaf2fc', grey: '#8a9bb0', line: '#c9d6e6' };
 
-// Tema scuro di prova (html[data-theme="dark"]): i tratti a inchiostro navy diventano chiari.
-if (typeof document !== 'undefined' && document.documentElement.dataset.theme === 'dark') {
-  Object.assign(C, { navy: '#f2f6fc', blue7: '#bcd8fb', blue6: '#7fb6f8', blue4: '#7fb6f8', blue3: '#bcd8fb', blue2: '#2a4c7d', ice: '#0a2c5c', grey: '#6f86a6', line: '#2a4470' });
+// Tema scuro di prova (html[data-theme="dark"]): i tratti a inchiostro navy diventano chiari,
+// i piani bianchi/ghiaccio dei disegni prendono il blu di fondo (#01193a).
+if (DARK) {
+  Object.assign(C, { navy: '#f2f6fc', blue7: '#bcd8fb', blue6: '#7fb6f8', blue4: '#7fb6f8', blue3: '#bcd8fb', blue2: '#2a4c7d', ice: '#01193a', grey: '#6f86a6', line: '#2a4470' });
 }

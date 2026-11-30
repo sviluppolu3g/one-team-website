@@ -2,73 +2,108 @@
    TEMA SCURO DI PROVA (richiesta LU3G, 30/11/2026)
    Si attiva con data-theme="dark" su <html> in src/layouts/Base.astro.
    Per tornare al tema chiaro basta togliere quell'attributo: questo file non ha effetto.
+   Regole LU3G: un solo blu di fondo (#01193a) per tutte le sezioni, nessuna fascia più chiara o più scura;
+   le card hanno lo stesso fondo del sito e si distinguono solo per il bordo (stroke).
    ========================================================================== */
 :root[data-theme='dark'] {
   color-scheme: dark;
+  --theme-bg: #01193a;
+  --card-stroke: rgba(160, 190, 230, 0.28);
+  --card-stroke-hover: var(--blue-300);
+
+  /* tutti i fondi = un solo blu */
+  --bg: var(--theme-bg);
+  --bg-alt: var(--theme-bg);
+  --bg-ice: var(--theme-bg);
+  --dark-bg: var(--theme-bg);
+  --navy-950: var(--theme-bg);
+  --navy-800: var(--theme-bg);
+  --blue-100: var(--theme-bg);
+  --grey-50: var(--theme-bg);
+  --grey-100: var(--theme-bg);
+
   /* il navy del logo, usato per titoli e testi forti, diventa il colore chiaro */
   --navy-900: #f2f6fc;
   --ink: #f2f6fc;
-  --white: #ffffff;
-  --bg: #031630;
-  --bg-alt: #062042;
-  --bg-ice: #0a2c5c;
-  --blue-100: #0d3166;
-  --grey-50: #062042;
-  --grey-100: #0b2a55;
-  --grey-200: #1c3a66;
   --text: #f2f6fc;
   --text-muted: #a9bdd8;
+  --grey-200: var(--card-stroke);
   --line: rgba(160, 190, 230, 0.18);
-  --line-strong: rgba(160, 190, 230, 0.34);
+  --line-strong: var(--card-stroke);
   --link: var(--blue-300);
   --blue-600: #4f9cf7;
-  /* le sezioni già scure restano sul navy istituzionale */
-  --dark-bg: #041e42;
 }
-[data-theme='dark'] body { background: var(--bg); color: var(--text); }
+[data-theme='dark'] body,
+[data-theme='dark'] .surface-light,
+[data-theme='dark'] .surface-alt,
+[data-theme='dark'] .surface-ice,
+[data-theme='dark'] .surface-dark,
+[data-theme='dark'] .surface-deep { background: var(--theme-bg); color: var(--text); }
 
-/* fondi che usavano il navy (ora chiaro) */
-[data-theme='dark'] .hcar-card,
-[data-theme='dark'] .hind-tile a,
-[data-theme='dark'] .hnews-event,
-[data-theme='dark'] .cfg-rec a::before,
-[data-theme='dark'] .skip-link { background: #041e42; }
-[data-theme='dark'] .btn-on-dark { --btn-bg: #fff; --btn-fg: #041e42; }
-[data-theme='dark'] .btn-on-dark:hover { --btn-bg: var(--blue-200); }
-[data-theme='dark'] .btn-primary { --btn-fg: #fff; }
-
-/* fondi bianchi fissi → superfici scure */
-[data-theme='dark'] .site-header { background: rgba(3, 22, 48, 0.94); }
+/* fasce e pannelli: stesso blu, nessuna sfumatura */
+[data-theme='dark'] .hhero,
+[data-theme='dark'] .phero,
 [data-theme='dark'] .site-header.mega-open,
 [data-theme='dark'] .mega,
 [data-theme='dark'] .mnav,
 [data-theme='dark'] .search-panel,
-[data-theme='dark'] .localnav { background: #031630; }
-[data-theme='dark'] .hcar-arrow,
+[data-theme='dark'] .localnav { background: var(--theme-bg); }
+[data-theme='dark'] .site-header { background: rgba(1, 25, 58, 0.94); }
+[data-theme='dark'] .hhero-areas { background: rgba(1, 25, 58, 0.86); }
+[data-theme='dark'] .sid-node { background: rgba(1, 25, 58, 0.9); }
+
+/* CARD: fondo uguale al sito + bordo */
+[data-theme='dark'] .hcar-card,
+[data-theme='dark'] .hnews-event,
 [data-theme='dark'] .hres-plate,
-[data-theme='dark'] .htech-tile,
+[data-theme='dark'] .htech-card,
 [data-theme='dark'] .child-card,
 [data-theme='dark'] .job,
 [data-theme='dark'] .cfg,
+[data-theme='dark'] .location-cta,
+[data-theme='dark'] .cform-context,
+[data-theme='dark'] .phero-logo-plate { background: var(--theme-bg); border: 1px solid var(--card-stroke); color: var(--text); }
+[data-theme='dark'] .htech-logos { background: var(--card-stroke); border-color: var(--card-stroke); }
+[data-theme='dark'] .htech-tile { background: var(--theme-bg); color: var(--text); }
+[data-theme='dark'] .hcar-card:hover,
+[data-theme='dark'] .hnews-event:hover,
+[data-theme='dark'] .hres-plate:hover,
+[data-theme='dark'] .htech-card:hover,
+[data-theme='dark'] .child-card:hover { background: var(--theme-bg); border-color: var(--card-stroke-hover); }
+[data-theme='dark'] .htech-tile:hover { background: var(--theme-bg); }
+[data-theme='dark'] .htech-tile:hover .htech-label { color: var(--blue-300); }
+[data-theme='dark'] .htech-card-go,
+[data-theme='dark'] .hcar-arrow { background: var(--theme-bg); color: var(--blue-300); border: 1px solid var(--card-stroke); }
+[data-theme='dark'] .htech-card:hover .htech-card-go { background: var(--blue-300); color: var(--theme-bg); }
+[data-theme='dark'] .hind-tile a { background: var(--theme-bg); }
+
+/* campi del form */
 [data-theme='dark'] .field input,
 [data-theme='dark'] .field textarea,
-[data-theme='dark'] .field select { background: #062042; color: var(--text); }
-[data-theme='dark'] .htech-card-go { background: #031630; color: var(--blue-300); }
-[data-theme='dark'] .htech-card:hover { background: #0d3166; border-color: var(--blue-300); }
+[data-theme='dark'] .field select,
+[data-theme='dark'] .mnav-search { background: var(--theme-bg); color: var(--text); border-color: var(--card-stroke); }
 
-/* loghi a inchiostro scuro → bianchi */
+/* stati selezionati (prima navy pieno) */
+[data-theme='dark'] .chip[aria-pressed='true'],
+[data-theme='dark'] .choice input:checked + span,
+[data-theme='dark'] .cfg-chip input:checked + span { background: var(--blue-300); color: var(--theme-bg); border-color: var(--blue-300); }
+[data-theme='dark'] .cfg-rec a::before { background: var(--blue-300); color: var(--theme-bg); }
+[data-theme='dark'] .skip-link { background: #fff; color: var(--theme-bg); }
+
+/* bottoni */
+[data-theme='dark'] .btn-on-dark { --btn-bg: #fff; --btn-fg: var(--theme-bg); }
+[data-theme='dark'] .btn-on-dark:hover { --btn-bg: var(--blue-200); }
+[data-theme='dark'] .btn-primary { --btn-fg: #fff; }
+[data-theme='dark'] .hhero-ctas .btn-secondary { background: transparent; }
+[data-theme='dark'] .hdr-search { background: transparent; }
+[data-theme='dark'] .hdr-kbd { background: transparent; color: var(--text-muted); border-color: var(--card-stroke); }
+
+/* loghi a inchiostro scuro → bianchi (anche quelli con fondo bianco, grazie a "screen") */
 [data-theme='dark'] .hdr-logo img,
 [data-theme='dark'] .footer-logo img,
+[data-theme='dark'] .phero-logo,
 [data-theme='dark'] .htech-logo img,
 [data-theme='dark'] .htech-card-mark img,
 [data-theme='dark'] .hpartners-marquee img { filter: grayscale(1) invert(1) contrast(1.15); mix-blend-mode: screen; }
-/* (invertiti + "screen": il fondo bianco dei loghi non trasparenti scompare, il segno scuro diventa bianco) */
-[data-theme='dark'] .hdr-search { background: rgba(255, 255, 255, 0.06); }
-[data-theme='dark'] .hdr-kbd { background: transparent; color: var(--text-muted); border-color: var(--line-strong); }
-
-/* hero della Home e delle pagine interne: sfumatura scura al posto del bianco */
-[data-theme='dark'] .hhero,
-[data-theme='dark'] .phero { background: linear-gradient(180deg, #031630 0%, #031630 55%, #062042 100%); }
-[data-theme='dark'] .phero-logo { filter: grayscale(1) invert(1) contrast(1.15); mix-blend-mode: screen; }
-[data-theme='dark'] .hhero-ctas .btn-secondary { background: rgba(255, 255, 255, 0.04); }
-[data-theme='dark'] .hhero-areas { background: rgba(3, 22, 48, 0.82); }
+[data-theme='dark'] .hind-tile a:not(:has(.hind-img)) { background: var(--theme-bg); border: 1px solid var(--card-stroke); }
+[data-theme='dark'] .case-img-empty { background: var(--theme-bg); border: 1px solid var(--card-stroke); }
