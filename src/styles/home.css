@@ -352,3 +352,12 @@ html.hero-logo-docked .hhero.is-pinned .hhero-biglogo { opacity: 0; }
 .hhero.is-pinned .hhero-grid > :nth-child(2) { transform: translateY(calc((1 - var(--text, 0)) * 40px)); }
 .hhero.is-pinned .hhero-grid > :nth-child(3), .hhero.is-pinned .hhero-areas { transform: translateY(calc((1 - var(--text, 0)) * 52px)); }
 .hhero.is-pinned:focus-within .hhero-grid > *, .hhero.is-pinned:focus-within .hhero-areas { opacity: 1; transform: none; }
+
+/* Logo animato della hero: globo che ruota + lettere che compaiono una alla volta (richiesta LU3G, 30/11) */
+.hhero.is-pinned .hhero-biglogo { aspect-ratio: 600 / 170; }
+.hhero-biglogo > span { position: absolute; inset: 0; background: var(--logo-src) 0 0 / 100% 100% no-repeat; }
+.hhero-biglogo .bl-globe { clip-path: inset(0 73% 0 0); transform-origin: 13.9% 49%; animation: bl-spin 5.5s linear infinite; }
+.hhero-biglogo .bl-letter { clip-path: inset(0 var(--b) 0 var(--a)); opacity: 0; transform: translateY(22%); animation: bl-letter 700ms cubic-bezier(0.22, 1, 0.36, 1) forwards; animation-delay: calc(500ms + var(--n) * 110ms); }
+@keyframes bl-spin { from { transform: perspective(900px) rotateY(0deg); } to { transform: perspective(900px) rotateY(360deg); } }
+@keyframes bl-letter { to { opacity: 1; transform: none; } }
+html.hero-logo-docked .hhero-biglogo .bl-globe { animation-play-state: paused; }

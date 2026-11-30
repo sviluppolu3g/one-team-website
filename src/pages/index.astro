@@ -81,7 +81,14 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
     <!-- Entrata scenografica (desktop, richiesta LU3G 30/11): logo grande al centro → vola nell'header,
          la scena si costruisce al centro e va a destra, poi compare il testo. Pilotata dallo scroll in home.ts. -->
     <div class="hhero-stage">
-    <img class="hhero-biglogo" src={brandLogo.src} alt="" aria-hidden="true" width={brandLogo.width} height={brandLogo.height} decoding="async" />
+    <!-- Logo animato: lo stesso file ufficiale, ritagliato in livelli (globo + 7 lettere) con clip-path:
+         il globo ruota, "one team" compare lettera per lettera. Colonne misurate sul PNG @2x (600×170). -->
+    <div class="hhero-biglogo" aria-hidden="true" style={`--logo-src: url(${brandLogo.src})`}>
+      <span class="bl-globe"></span>
+      {[[189, 239], [243, 288], [294, 341], [376, 410], [412, 459], [463, 506], [514, 588]].map(([a, b], i) => (
+        <span class="bl-letter" style={`--a: ${((a - 0.5) / 6).toFixed(3)}%; --b: ${(100 - (b + 1.5) / 6).toFixed(3)}%; --n: ${i}`}></span>
+      ))}
+    </div>
     <canvas class="hhero-scene" aria-hidden="true" data-hero-scene></canvas>
     <div class="container hhero-grid">
       <h1 id="hhero-h" class="t-display hhero-title">{page.h1}</h1>
