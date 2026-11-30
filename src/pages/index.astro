@@ -130,9 +130,6 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
             );
           })}
         </ol>
-        <div class="hservices-preview" aria-hidden="true">
-          {serviceGroups.map((g, i) => (<div class="hsvc-panel" data-panel-idx={i} hidden={i !== 0}><AreaGraphic area={AREA_KEYS[g.heading!] ?? 'integration'} /></div>))}
-        </div>
       </div>
     </div>
   </section>

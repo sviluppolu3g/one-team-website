@@ -308,3 +308,13 @@
 .hind-name .icon { width: 32px; height: 32px; }
 .hind-tile a::after { background: linear-gradient(180deg, rgba(2, 15, 36, 0) 30%, rgba(2, 15, 36, 0.9) 100%); }
 @media (max-width: 960px) { .hind-mosaic { grid-auto-rows: 300px; } }
+
+/* Servizi: senza immagini a destra, elenco a tutta larghezza (richiesta LU3G, 30/11) */
+.hservices-grid { grid-template-columns: minmax(0, 1fr); }
+.hsvc-desc { max-width: 72ch; }
+
+/* Industrie: immagini con layer scuro che si schiarisce al passaggio del mouse (richiesta LU3G, 30/11) */
+.hind-tile a::before { content: ''; position: absolute; inset: 0; z-index: 1; background: rgba(4, 25, 56, 0.62); transition: opacity 500ms var(--ease-out); pointer-events: none; }
+.hind-tile a:hover::before, .hind-tile a:focus-visible::before { opacity: 0; }
+.hind-tile a::after { z-index: 1; }
+.hind-img img { opacity: 1; }
