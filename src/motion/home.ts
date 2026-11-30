@@ -40,16 +40,19 @@ export function initHome() {
       const c = cl((p - 0.01) / 0.15);
       heroSec.style.setProperty('--compose', c.toFixed(4));
       const x0 = fly.off * (1 - ease(c));
-      // 2) solo a logo completo sale in alto a sinistra nell'header, sempre seguendo lo scroll
-      const f = seg(p, 0.17, 0.33);
-      const x = x0 + (fly.dx - x0) * f;
-      big.style.transform = `translate(calc(-50% + ${x.toFixed(1)}px), calc(-50% + ${(fly.dy * f).toFixed(1)}px)) scale(${(1 + (fly.k - 1) * f).toFixed(4)})`;
-      heroSec.style.setProperty('--logo', f.toFixed(4));
-      buildP = cl((p - 0.3) / 0.34); // la scena si costruisce
+      // 2) a logo completo si ingrandisce verso chi guarda, come se uscisse dallo schermo (seguendo lo scroll),
+      //    poi ricompare nell'header in alto a sinistra
+      const z = cl((p - 0.17) / 0.15);
+      const zi = z * z * z; // accelera: parte piano e poi "esce" velocemente
+      big.style.transform = `translate(calc(-50% + ${x0.toFixed(1)}px), -50%) scale(${(1 + 9 * zi).toFixed(4)})`;
+      big.style.opacity = String(cl(1 - (z - 0.55) / 0.45));
+      heroSec.style.setProperty('--logo', z.toFixed(4));
+      const f = z;
+      buildP = cl((p - 0.34) / 0.3); // la scena si costruisce
       heroSec.style.setProperty('--build', buildP.toFixed(4));
       heroSec.style.setProperty('--move', seg(p, 0.64, 0.82).toFixed(4)); // scena → in trasparenza sotto il testo
       heroSec.style.setProperty('--text', seg(p, 0.74, 0.95).toFixed(4)); // compare il testo
-      document.documentElement.classList.toggle('hero-logo-docked', f >= 0.999);
+      document.documentElement.classList.toggle('hero-logo-docked', f >= 0.97);
     };
     addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
     addEventListener('resize', () => { measure(); upd(); });

@@ -399,3 +399,7 @@ html.hero-logo-docked .hhero-biglogo .bl-globe { animation-play-state: paused; }
 @keyframes ctaSway { from { transform: translateY(0); } to { transform: translateY(14px); } }
 @keyframes ctaFlow { 0% { stroke-dashoffset: 2400; opacity: 0; } 8% { opacity: 1; } 85% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
 @keyframes ctaPulse { 0% { transform: scale(0.6); opacity: 0.7; } 100% { transform: scale(2.6); opacity: 0; } }
+/* il logo dell'header compare con una breve dissolvenza/zoom quando quello grande è "uscito" dallo schermo */
+.tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform: scale(0.82); transform-origin: 0 50%; transition: opacity 450ms var(--ease-out), transform 600ms var(--ease-out); }
+html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform: none; }
+@media (prefers-reduced-motion: reduce) { .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transition: none; } }
