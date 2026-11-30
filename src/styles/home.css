@@ -470,3 +470,5 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 .hind-img img { filter: grayscale(1) contrast(1.18) brightness(1.04); }
 .hind-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, #0a3a86 0%, #1f6fe0 60%, #4f9cf7 100%); mix-blend-mode: color; pointer-events: none; }
 .hind-img::before { content: ''; position: absolute; inset: 0; z-index: 1; background: #5f9ff0; mix-blend-mode: multiply; opacity: 0.75; pointer-events: none; }
+/* il mosaico chiude la sezione Industrie: nessuna banda bianca sotto, la sezione successiva parte subito */
+.hind { padding-bottom: 0; }
