@@ -156,3 +156,5 @@
 [data-theme='dark'] .article-source .icon { color: var(--blue-300); }
 [data-theme='dark'] .chip { background: transparent; color: var(--text); border-color: var(--card-stroke); }
 [data-theme='dark'] .chip:hover { background: transparent; border-color: var(--blue-300); color: var(--blue-300); }
+/* Linea orizzontale che separa il footer dalla sezione sopra */
+[data-theme='dark'] .site-footer { border-top: 1px solid var(--card-stroke); }

@@ -382,3 +382,20 @@ html.hero-logo-docked .hhero-biglogo .bl-globe { animation-play-state: paused; }
 /* Card news: data piccola accanto alla categoria, titolo protagonista */
 .hnews-list .hcard { grid-template-rows: auto 1fr auto; }
 .hnews-list .hcard .hnews-event-title { font-size: clamp(1.15rem, 0.95rem + 0.4vw, 1.32rem); font-weight: 620; line-height: 1.28; letter-spacing: -0.012em; margin-top: 0.5rem; padding-right: 0; }
+
+/* CTA finale: testo e bottone sotto il titolo, a sinistra */
+.hcta-body { grid-column: 1 / span 7; max-width: 62ch; }
+@media (max-width: 960px) { .hcta-body { grid-column: 1 / -1; } }
+/* Elemento grafico animato: dopo il tracciamento, le linee ondeggiano piano,
+   impulsi di luce scorrono lungo i percorsi e il nodo centrale pulsa. Solo transform/opacity/dashoffset. */
+.hcta-flow { stroke: var(--blue-200, #bcd8fb); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 90 2310; stroke-dashoffset: 2400; opacity: 0; }
+.hcta-ring { transform-box: fill-box; transform-origin: center; }
+@media (prefers-reduced-motion: no-preference) {
+  .hcta.is-in .hcta-path { animation: ctaDraw 2.4s var(--ease-out) both, ctaSway 9s ease-in-out infinite alternate; animation-delay: var(--d), calc(2.4s + var(--d)); }
+  .hcta.is-in .hcta-flow { animation: ctaFlow var(--fd) linear infinite; animation-delay: calc(2.6s + var(--f)); }
+  .hcta.is-in .hcta-ring { animation: ctaPulse 3.2s var(--ease-out) infinite; animation-delay: 2.4s; }
+  .hcta.is-in .hcta-ring-2 { animation-delay: 4s; }
+}
+@keyframes ctaSway { from { transform: translateY(0); } to { transform: translateY(14px); } }
+@keyframes ctaFlow { 0% { stroke-dashoffset: 2400; opacity: 0; } 8% { opacity: 1; } 85% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+@keyframes ctaPulse { 0% { transform: scale(0.6); opacity: 0.7; } 100% { transform: scale(2.6); opacity: 0; } }
