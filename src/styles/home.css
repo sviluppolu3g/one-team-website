@@ -348,7 +348,7 @@
 html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { opacity: 1; }
 html.hero-logo-docked .hhero.is-pinned .hhero-biglogo { opacity: 0; }
 /* la scena resta al centro (più in basso, per non tagliare i nodi in alto); quando arriva il testo si attenua e resta sotto in trasparenza */
-.hhero.is-pinned .hhero-scene { opacity: min(calc(var(--build, 0) * 6), calc(1 - var(--move, 0) * 0.84)); transform: scale(calc(1 - var(--move, 0) * 0.04)); transform-origin: 50% 60%; will-change: transform, opacity; transition: none; }
+.hhero.is-pinned .hhero-scene { opacity: min(calc(var(--build, 0) * 6), calc(1 - var(--move, 0) * 0.6)); transform: scale(calc(1 - var(--move, 0) * 0.04)); transform-origin: 50% 60%; will-change: transform, opacity; transition: none; }
 /* testo centrato sopra la scena */
 .hhero.is-pinned .hhero-grid { align-self: center; padding-top: var(--header-h); text-align: center; justify-items: center; }
 .hhero.is-pinned .hhero-title { grid-column: 1 / -1; max-width: 16ch; margin-inline: auto; text-wrap: balance; }
@@ -403,3 +403,6 @@ html.hero-logo-docked .hhero-biglogo .bl-globe { animation-play-state: paused; }
 .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform: scale(0.82); transform-origin: 0 50%; transition: opacity 450ms var(--ease-out), transform 600ms var(--ease-out); }
 html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform: none; }
 @media (prefers-reduced-motion: reduce) { .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transition: none; } }
+/* Titolo hero: più grande, su due righe, solo contorno bianco */
+.hhero.is-pinned .hhero-title { max-width: none; font-size: clamp(3rem, 1rem + 5vw, 6.5rem); line-height: 1; text-wrap: balance; color: transparent; -webkit-text-stroke: 1.5px #fff; paint-order: stroke; }
+@supports not (-webkit-text-stroke: 1px #fff) { .hhero.is-pinned .hhero-title { color: #fff; } }
