@@ -1,6 +1,6 @@
 // @ts-nocheck
 // Sfondo "Progetti di ricerca & Innovazione": un globo di nodi collegati che riprende il simbolo del logo One Team
-// (sfera di connessioni) e lo trasforma in un knowledge graph. Si traccia all'ingresso, ruota lentamente, poi si ferma.
+// (sfera di connessioni) e lo trasforma in un knowledge graph. Si traccia all'ingresso e poi ruota di continuo su se stesso.
 import { Stage, run, C, seq, easeOut, lerp, TAU, clamp } from '../engine';
 
 export default function research(canvas: HTMLCanvasElement, pinned = false) {
@@ -25,7 +25,7 @@ export default function research(canvas: HTMLCanvasElement, pinned = false) {
   run(canvas, (t, reduce) => {
     s.begin();
     const k = easeOut(seq(t, 0, 2.2));
-    const a = reduce ? 0.6 : 0.6 + t * 0.07; // rotazione lenta sull'asse verticale
+    const a = reduce ? 0.6 : 0.6 + t * 0.12; // rotazione continua sull'asse verticale
     const P = base.map((p) => rot(p, a));
     // meridiani e parallelo, come nel simbolo del logo
     const M = 64;
@@ -61,5 +61,5 @@ export default function research(canvas: HTMLCanvasElement, pinned = false) {
         s.dot(q, 2.6, C.blue4, 0.9);
       });
     }
-  }, { duration: 14, stage: s });
+  }, { duration: 14, loop: true, stage: s }); // loop: ruota sempre (si ferma solo fuori schermo)
 }
