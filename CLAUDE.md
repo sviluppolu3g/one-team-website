@@ -17,3 +17,11 @@ Prosegui fino al completamento dell'intero progetto nel rispetto delle istruzion
   Estrazione: `node tools/extract-pdf.mjs materials/One-Team-Testi-del-sito-unificati.pdf research/pdf`
   Parsing: `node tools/parse-content.mjs` → `content/pages.json` + `SITEMAP.json`.
 - I testi delle pagine vivono solo in `content/pages.json` (generato dal PDF). Non scrivere testi nei componenti.
+
+## Lavoro da qualsiasi computer (dal 30/11/2026)
+- La versione ufficiale è il repository GitHub privato `sviluppolu3g/one-team-website`, ramo `main`.
+  La cartella sul Mac non è più la fonte: se si lavora lì, prima fare un clone/pull del repository.
+- Sessioni Claude nel cloud: Node e git sono disponibili normalmente (le note sopra su `~/.local/node` valgono solo per il Mac).
+  All'inizio `git pull`; dopo ogni modifica verificata, commit e push su `main`, così ogni computer vede l'ultima versione.
+- Anteprima per l'utente: GitHub Codespaces (`.devcontainer/`). All'apertura installa le dipendenze, aggiorna da `main`
+  e avvia `astro dev` sulla porta 4321 (porta privata, visibile solo all'utente). Non è una pubblicazione del sito.

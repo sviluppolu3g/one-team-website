@@ -1,0 +1,14 @@
+{
+  "name": "One Team — sito (anteprima)",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "postCreateCommand": "npm ci --no-audit --no-fund",
+  "postAttachCommand": "git pull --ff-only || true; ASTRO_TELEMETRY_DISABLED=1 npx astro dev --host 0.0.0.0 --port 4321",
+  "forwardPorts": [4321],
+  "portsAttributes": {
+    "4321": { "label": "Sito One Team", "onAutoForward": "openPreview" }
+  },
+  "customizations": {
+    "vscode": { "extensions": ["astro-build.astro-vscode"] },
+    "codespaces": { "openFiles": ["PROJECT-STATUS.md"] }
+  }
+}

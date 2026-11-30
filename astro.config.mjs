@@ -10,6 +10,8 @@ export default defineConfig({
   vite: {
     server: {
       fs: { allow: ['.'] },
+      // anteprima da GitHub Codespaces (lavoro da qualsiasi computer)
+      allowedHosts: ['.app.github.dev'],
       // non sorvegliare cartelle di lavoro pesanti (screenshot, build, ricerca): avvio rapido del server di sviluppo
       watch: { ignored: ['**/dist/**', '**/dist-prod/**', '**/research/**', '**/reports/**', '**/tools/**', '**/prototypes/**', '**/materials/**', '**/docs/**', '**/tests/**', '**/public/assets/**'] },
     },

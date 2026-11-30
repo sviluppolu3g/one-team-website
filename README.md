@@ -72,3 +72,10 @@ node tools/qa-browser.mjs http://localhost:4500 1440,390 && node tests/functiona
 Documentazione: PROJECT-BRIEF.md · PROJECT-STATUS.md · DESIGN.md · MOTION-SYSTEM.md · CREATIVE-RESEARCH.md ·
 CONTENT-INVENTORY.md · ASSET-INVENTORY.md · CONTENT-VALIDATION.md · QA-REPORT.md · SEO-REPORT.md ·
 PERFORMANCE-REPORT.md · REDIRECT-MAPPING.csv · FINAL-REVIEW.md · SKILLS-SETUP.md
+
+## Lavorare da qualsiasi computer
+1. Apri https://github.com/sviluppolu3g/one-team-website → bottone verde **Code** → scheda **Codespaces** → **Create codespace on main**
+   (la seconda volta riapri quello esistente dalla stessa scheda).
+2. Attendi l'installazione: il sito parte da solo e si apre l'anteprima (porta 4321, privata). Se non si apre, scheda **Ports** → icona del globo.
+3. Per le modifiche con Claude usa il progetto su claude.ai: ogni modifica viene salvata su GitHub (`main`) e il Codespace la scarica alla riapertura
+   (oppure nel terminale: `git pull`).
