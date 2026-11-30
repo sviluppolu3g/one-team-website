@@ -318,3 +318,11 @@
 .hind-tile a:hover::before, .hind-tile a:focus-visible::before { opacity: 0; }
 .hind-tile a::after { z-index: 1; }
 .hind-img img { opacity: 1; }
+
+/* Ricerca & Innovazione — scroll agganciato (desktop, senza "riduci movimento"; classe aggiunta da home.ts) */
+.hres.is-pinned { height: 240vh; padding-block: 0; overflow: visible; }
+.hres.is-pinned .hres-stage { position: sticky; top: var(--header-h); height: calc(100vh - var(--header-h)); display: flex; align-items: center; overflow: hidden; }
+.hres.is-pinned .hres-stage > .container { position: relative; z-index: 1; width: 100%; }
+.hres.is-pinned .hres-bg { inset: 0; width: 100%; height: 100%; transform: translateX(calc(var(--g, 0) * 26%)) scale(calc(1 - var(--g, 0) * 0.3)); transform-origin: 50% 50%; will-change: transform; }
+.hres.is-pinned .hres-copy { opacity: var(--t, 0); transform: translateX(calc((1 - var(--t, 0)) * -56px)); will-change: transform, opacity; }
+.hres.is-pinned:focus-within .hres-copy { opacity: 1; transform: none; }

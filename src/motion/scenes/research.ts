@@ -3,9 +3,10 @@
 // (sfera di connessioni) e lo trasforma in un knowledge graph. Si traccia all'ingresso, ruota lentamente, poi si ferma.
 import { Stage, run, C, seq, easeOut, lerp, TAU, clamp } from '../engine';
 
-export default function research(canvas: HTMLCanvasElement) {
-  const s = new Stage(canvas, { yaw: 0, pitch: 0.18, dist: 2600, scale: 1.25 });
-  s.cx = 0.56; s.cy = 0.5;
+export default function research(canvas: HTMLCanvasElement, pinned = false) {
+  // pinned: il canvas occupa tutta la sezione e il globo è disegnato grande al centro (il CSS lo sposta e lo riduce)
+  const s = new Stage(canvas, { yaw: 0, pitch: 0.18, dist: 2600, scale: pinned ? 1.15 : 1.25 });
+  s.cx = pinned ? 0.5 : 0.56; s.cy = 0.5;
   s.pointer(canvas.closest('section') || canvas.parentElement, 0.08);
   const R = 300;
   // nodi distribuiti sulla sfera (spirale di Fibonacci)

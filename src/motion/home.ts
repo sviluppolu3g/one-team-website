@@ -96,9 +96,28 @@ const resBg = document.querySelector<HTMLCanvasElement>('[data-research-bg]');
 if (resBg && matchMedia('(min-width: 961px)').matches) {
   const io = new IntersectionObserver(async ([e]) => {
     if (!e.isIntersecting) return; io.disconnect();
-    (await import('./scenes/research')).default(resBg); resBg.classList.add('is-live');
+    (await import('./scenes/research')).default(resBg, resBg.closest('.hres')?.classList.contains('is-pinned')); resBg.classList.add('is-live');
   }, { rootMargin: '200px' });
   io.observe(resBg);
+
+  // Scroll "agganciato": globo grande al centro → piccolo a destra, poi compare il testo.
+  // Lo scroll resta naturale (nessun hijacking): la sezione è solo più alta e il contenuto è sticky.
+  const sec = resBg.closest<HTMLElement>('.hres');
+  if (sec && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    sec.classList.add('is-pinned');
+    const ease = (x: number) => 1 - Math.pow(1 - x, 3);
+    const cl = (x: number) => Math.min(1, Math.max(0, x));
+    let ticking = false;
+    const upd = () => {
+      ticking = false;
+      const r = sec.getBoundingClientRect();
+      const p = cl(-r.top / Math.max(1, sec.offsetHeight - innerHeight));
+      sec.style.setProperty('--g', ease(cl((p - 0.08) / 0.55)).toFixed(4));
+      sec.style.setProperty('--t', ease(cl((p - 0.38) / 0.4)).toFixed(4));
+    };
+    addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
+    addEventListener('resize', upd); upd();
+  }
 }
 
 // Loghi partner: pausa fuori dal viewport (oltre a :hover nel CSS)

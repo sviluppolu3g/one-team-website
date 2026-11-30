@@ -259,12 +259,16 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
   <!-- RICERCA E INNOVAZIONE -->
   <section class="hres surface-ice" aria-labelledby="hres-h">
     <!-- sfondo: globo di nodi collegati (dal simbolo del logo), decorativo -->
+    <!-- su desktop la sezione resta "agganciata" mentre si scorre: il globo parte grande al centro,
+         poi si rimpicciolisce verso destra e compare il testo (src/motion/home.ts, richiesta LU3G 30/11) -->
+    <div class="hres-stage">
     <canvas class="hres-bg" aria-hidden="true" data-research-bg></canvas>
     <div class="container grid-12">
       <div class="hres-copy">
-        <h2 id="hres-h" class="t-h2 hsec-title" data-reveal>{sResearch.heading}</h2>
+        <h2 id="hres-h" class="t-h2 hsec-title">{sResearch.heading}</h2>
         {research.filter((g) => g.heading).map((g) => (<><h3 class="t-h3 hres-sub">{g.heading}</h3><Flow blocks={g.blocks} context={ctx} /></>))}
       </div>
+    </div>
     </div>
   </section>
 
