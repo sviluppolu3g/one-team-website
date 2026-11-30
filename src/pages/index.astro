@@ -64,6 +64,7 @@ const newsBefore = groupByH3(sNews.blocks)[0];
 const TECH_LOGO: Record<string, string> = { Autodesk: 'badge.autodeskPlatinum', Esri: 'badge.esriGold', Accruent: 'partner.accruent' };
 const PROD_LOGO: Record<string, string> = { BIP: 'product.bip.logo', Geomaster: 'product.geomaster.logo', 'Forma Reflect': 'product.formaReflect.icon' };
 // loghi con margini ritagliati (tools/trim-logos.mjs) per una lettura uniforme nella fascia a scorrimento
+const brandLogo = asset('brand.logo') ?? { src: '/assets/brand/one-team-logo.png', width: 600, height: 170 };
 const partners = ['autodeskplatinum', 'esrigold', 'accruent', 'leica', 'hp', 'lenovo', 'unity', 'bluebeam', 'transoft', 'syneto', 'sketchup', 'factorial'].map((k) => 'marquee.' + k).map((k) => asset(k)).filter(Boolean);
 const eu = ['/progetti-innovazione/progetti-europei/ecofact', '/progetti-innovazione/progetti-europei/integrates'].map((r) => byRoute[r]);
 const facts = (p: any) => ((p.blocks.find((b: any) => b.type === 'list')?.items ?? []) as any[]).map((i) => i.text.split(' · ')).filter((x) => x.length === 2 && /Programma|Periodo|Grant/.test(x[0]));
@@ -76,7 +77,11 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
 ---
 <Base page={page} overHero bodyClass="tpl-home">
   <!-- HERO -->
-  <section class="hhero" aria-labelledby="hhero-h">
+  <section class="hhero" aria-labelledby="hhero-h" data-hero>
+    <!-- Entrata scenografica (desktop, richiesta LU3G 30/11): logo grande al centro → vola nell'header,
+         la scena si costruisce al centro e va a destra, poi compare il testo. Pilotata dallo scroll in home.ts. -->
+    <div class="hhero-stage">
+    <img class="hhero-biglogo" src={brandLogo.src} alt="" aria-hidden="true" width={brandLogo.width} height={brandLogo.height} decoding="async" />
     <canvas class="hhero-scene" aria-hidden="true" data-hero-scene></canvas>
     <div class="container hhero-grid">
       <h1 id="hhero-h" class="t-display hhero-title">{page.h1}</h1>
@@ -97,6 +102,7 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
         </ul>
       </div>
     </nav>
+    </div>
   </section>
 
   <!-- VALORE: blocco editoriale tipografico con linea che si traccia durante lo scroll -->

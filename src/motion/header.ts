@@ -16,7 +16,8 @@ export function initHeader() {
     header.classList.toggle('is-scrolled', y > 8);
     const goingDown = y > lastY + 4, goingUp = y < lastY - 4;
     if (open < 0 && !document.body.classList.contains('mnav-open')) {
-      if (goingDown && y > 280) header.classList.add('is-hidden');
+      const hold = +(header.dataset.holdUntil || 0); // la hero scenografica tiene l'header visibile
+      if (goingDown && y > 280 && y > hold) header.classList.add('is-hidden');
       else if (goingUp || y < 280) header.classList.remove('is-hidden');
     }
     lastY = y;

@@ -1,10 +1,50 @@
 // Home: scena della hero, indice servizi con anteprima, selettore esigenze (tab accessibili).
 export function initHome() {
   const canvas = document.querySelector<HTMLCanvasElement>('[data-hero-scene]');
+  const heroSec = document.querySelector<HTMLElement>('[data-hero]');
+  // Entrata scenografica: solo desktop e senza "riduci movimento"
+  const pinHero = !!heroSec && matchMedia('(min-width: 961px)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let buildP = 0; // 0..1: avanzamento della costruzione della scena, dallo scroll
+  if (pinHero && heroSec) {
+    heroSec.classList.add('is-pinned');
+    const header = document.querySelector<HTMLElement>('[data-header]');
+    const big = heroSec.querySelector<HTMLElement>('.hhero-biglogo')!;
+    const cl = (x: number) => Math.min(1, Math.max(0, x));
+    const ease = (x: number) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+    const seg = (p: number, a: number, b: number) => ease(cl((p - a) / (b - a)));
+    let fly = { dx: 0, dy: 0, k: 1 };
+    const measure = () => {
+      const target = document.querySelector<HTMLElement>('.hdr-logo img');
+      big.style.transform = 'translate(-50%, -50%)';
+      const b = big.getBoundingClientRect(); const t = target?.getBoundingClientRect();
+      if (t && b.width) fly = { dx: t.left + t.width / 2 - (b.left + b.width / 2), dy: t.top + t.height / 2 - (b.top + b.height / 2), k: t.height / b.height };
+      if (header) header.dataset.holdUntil = String(heroSec.offsetTop + heroSec.offsetHeight - innerHeight);
+    };
+    let ticking = false;
+    const upd = () => {
+      ticking = false;
+      const r = heroSec.getBoundingClientRect();
+      const p = cl(-r.top / Math.max(1, heroSec.offsetHeight - innerHeight));
+      const f = seg(p, 0.02, 0.24); // logo → header
+      big.style.transform = `translate(calc(-50% + ${(fly.dx * f).toFixed(1)}px), calc(-50% + ${(fly.dy * f).toFixed(1)}px)) scale(${(1 + (fly.k - 1) * f).toFixed(4)})`;
+      heroSec.style.setProperty('--logo', f.toFixed(4));
+      buildP = cl((p - 0.2) / 0.38); // la scena si costruisce
+      heroSec.style.setProperty('--build', buildP.toFixed(4));
+      heroSec.style.setProperty('--move', seg(p, 0.56, 0.78).toFixed(4)); // scena → destra
+      heroSec.style.setProperty('--text', seg(p, 0.72, 0.94).toFixed(4)); // compare il testo
+      document.documentElement.classList.toggle('hero-logo-docked', f >= 0.999);
+    };
+    addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
+    addEventListener('resize', () => { measure(); upd(); });
+    measure(); upd();
+  }
   if (canvas) {
+    let doneAt = -1;
+    // tempo della scena: durante l'entrata segue lo scroll (0 → 4,6 s di costruzione), poi scorre normale
+    const time = (t: number) => { if (buildP < 1) { doneAt = -1; return buildP * 4.6; } if (doneAt < 0) doneAt = t; return 4.6 + (t - doneAt); };
     const start = async () => {
       await document.fonts?.load('500 11px "Mona Sans Mono"').catch(() => {});
-      (await import('./scenes/hero')).default(canvas);
+      (await import('./scenes/hero')).default(canvas, pinHero ? { pinned: true, time } : {});
       canvas.classList.add('is-live');
     };
     // dopo il primo paint: il testo della hero (LCP) non aspetta la scena

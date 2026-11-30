@@ -4,10 +4,12 @@
 // accendono e confluiscono nel nodo di System Integration. Su mobile la scena è più compatta.
 import { Stage, run, C, seq, easeOut, lerp, mulberry, TAU, clamp } from '../engine';
 
-export default function hero(canvas: HTMLCanvasElement) {
+export default function hero(canvas: HTMLCanvasElement, opts: { pinned?: boolean; time?: (t: number) => number } = {}) {
+  // pinned: entrata scenografica, la scena è disegnata al centro (il CSS la sposta a destra) e il tempo
+  // di costruzione è pilotato dallo scroll tramite opts.time.
   const mobile = () => canvas.clientWidth < 760;
   const s = new Stage(canvas, { yaw: -0.72, pitch: 0.5, dist: 2200, scale: 0.8 });
-  const place = () => { if (mobile()) { s.cx = 0.52; s.cy = 0.62; s.scale = 1.08; } else { s.cx = 0.72; s.cy = 0.64; s.scale = 0.8; } s.resize(); };
+  const place = () => { if (mobile()) { s.cx = 0.52; s.cy = 0.62; s.scale = 1.08; } else if (opts.pinned) { s.cx = 0.5; s.cy = 0.6; s.scale = 0.92; } else { s.cx = 0.72; s.cy = 0.64; s.scale = 0.8; } s.resize(); };
   place(); new ResizeObserver(place).observe(canvas);
   s.pointer(canvas.closest('section') || canvas.parentElement, 0.07);
   const rnd = mulberry(7);
@@ -21,7 +23,8 @@ export default function hero(canvas: HTMLCanvasElement) {
   const hub = { id: 'System Integration', p: [-120, 520, 40] };
   const arcPt = (a, b, u, lift = 60) => [lerp(a[0], b[0], u), lerp(a[1], b[1], u) + Math.sin(u * Math.PI) * lift, lerp(a[2], b[2], u)];
 
-  run(canvas, (t, reduce) => {
+  run(canvas, (t0, reduce) => {
+    const t = opts.time ? opts.time(t0) : t0;
     s.begin();
     const small = mobile();
     const ga = easeOut(seq(t, 0, 1.2));
@@ -62,5 +65,5 @@ export default function hero(canvas: HTMLCanvasElement) {
       if (ta >= 1 && !reduce) for (let q = 0; q < 2; q++) { const u = (t * 0.22 + i * 0.17 + q * 0.5) % 1; s.dot(arcPt(n.p, hub.p, (i + q) % 2 ? u : 1 - u), 2.6, C.blue6, 0.95); }
     });
     [[0, 1], [0, 4], [2, 5], [3, 1], [2, 4]].forEach(([a, b], i) => { const tl = easeOut(seq(t, 3.6 + i * 0.1, 4.4 + i * 0.1)); if (tl <= 0) return; for (let j = 0; j < 24 * tl; j += 2) s.line(arcPt(nodes[a].p, nodes[b].p, j / 24, 20), arcPt(nodes[a].p, nodes[b].p, (j + 1) / 24, 20), C.blue3, 1, 0.55); });
-  }, { duration: 16, stage: s });
+  }, { duration: 16, loop: !!opts.pinned, stage: s });
 }
