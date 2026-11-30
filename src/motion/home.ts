@@ -26,15 +26,19 @@ export function initHome() {
       ticking = false;
       const r = heroSec.getBoundingClientRect();
       const p = cl(-r.top / Math.max(1, heroSec.offsetHeight - innerHeight));
-      const f = seg(p, 0.05, 0.27); // logo → header
-      const x = fly.off + (fly.dx - fly.off) * f;
+      // 1) le lettere si compongono al centro (il logo scivola da "globo al centro" a "logo al centro")
+      const c = cl((p - 0.01) / 0.15);
+      heroSec.style.setProperty('--compose', c.toFixed(4));
+      const x0 = fly.off * (1 - ease(c));
+      // 2) solo a logo completo sale in alto a sinistra nell'header, sempre seguendo lo scroll
+      const f = seg(p, 0.17, 0.33);
+      const x = x0 + (fly.dx - x0) * f;
       big.style.transform = `translate(calc(-50% + ${x.toFixed(1)}px), calc(-50% + ${(fly.dy * f).toFixed(1)}px)) scale(${(1 + (fly.k - 1) * f).toFixed(4)})`;
-      heroSec.style.setProperty('--compose', cl((p - 0.01) / 0.2).toFixed(4)); // le lettere si compongono
       heroSec.style.setProperty('--logo', f.toFixed(4));
-      buildP = cl((p - 0.2) / 0.38); // la scena si costruisce
+      buildP = cl((p - 0.3) / 0.34); // la scena si costruisce
       heroSec.style.setProperty('--build', buildP.toFixed(4));
-      heroSec.style.setProperty('--move', seg(p, 0.56, 0.78).toFixed(4)); // scena → destra
-      heroSec.style.setProperty('--text', seg(p, 0.72, 0.94).toFixed(4)); // compare il testo
+      heroSec.style.setProperty('--move', seg(p, 0.64, 0.82).toFixed(4)); // scena → in trasparenza sotto il testo
+      heroSec.style.setProperty('--text', seg(p, 0.74, 0.95).toFixed(4)); // compare il testo
       document.documentElement.classList.toggle('hero-logo-docked', f >= 0.999);
     };
     addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });

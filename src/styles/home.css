@@ -348,7 +348,7 @@
 html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { opacity: 1; }
 html.hero-logo-docked .hhero.is-pinned .hhero-biglogo { opacity: 0; }
 /* la scena resta al centro (più in basso, per non tagliare i nodi in alto); quando arriva il testo si attenua e resta sotto in trasparenza */
-.hhero.is-pinned .hhero-scene { opacity: min(calc(var(--build, 0) * 6), calc(1 - var(--move, 0) * 0.68)); transform: scale(calc(1 - var(--move, 0) * 0.06)); transform-origin: 50% 60%; will-change: transform, opacity; transition: none; }
+.hhero.is-pinned .hhero-scene { opacity: min(calc(var(--build, 0) * 6), calc(1 - var(--move, 0) * 0.84)); transform: scale(calc(1 - var(--move, 0) * 0.04)); transform-origin: 50% 60%; will-change: transform, opacity; transition: none; }
 /* testo centrato sopra la scena */
 .hhero.is-pinned .hhero-grid { align-self: center; padding-top: var(--header-h); text-align: center; justify-items: center; }
 .hhero.is-pinned .hhero-title { grid-column: 1 / -1; max-width: 16ch; margin-inline: auto; text-wrap: balance; }
