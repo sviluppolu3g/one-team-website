@@ -361,3 +361,7 @@ html.hero-logo-docked .hhero.is-pinned .hhero-biglogo { opacity: 0; }
 @keyframes bl-spin { from { transform: perspective(900px) rotateY(0deg); } to { transform: perspective(900px) rotateY(360deg); } }
 @keyframes bl-letter { to { opacity: 1; transform: none; } }
 html.hero-logo-docked .hhero-biglogo .bl-globe { animation-play-state: paused; }
+/* globo 3D al posto del globo piatto durante l'entrata (il logo ufficiale resta nell'header) */
+.bl-globe3d { display: none; }
+.hhero.is-pinned .hhero-biglogo .bl-globe { display: none; }
+.hhero.is-pinned .hhero-biglogo .bl-globe3d { display: block; position: absolute; left: 0; top: 0; width: 27%; height: 100%; }

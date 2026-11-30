@@ -85,6 +85,7 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
          il globo ruota, "one team" compare lettera per lettera. Colonne misurate sul PNG @2x (600×170). -->
     <div class="hhero-biglogo" aria-hidden="true" style={`--logo-src: url(${brandLogo.src})`}>
       <span class="bl-globe"></span>
+      <canvas class="bl-globe3d" data-globe3d></canvas>
       {[[189, 239], [243, 288], [294, 341], [376, 410], [412, 459], [463, 506], [514, 588]].map(([a, b], i) => (
         <span class="bl-letter" style={`--a: ${((a - 0.5) / 6).toFixed(3)}%; --b: ${(100 - (b + 1.5) / 6).toFixed(3)}%; --n: ${i}`}></span>
       ))}

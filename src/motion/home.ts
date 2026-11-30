@@ -38,6 +38,48 @@ export function initHome() {
     addEventListener('resize', () => { measure(); upd(); });
     measure(); upd();
   }
+  // Globo 3D del logo (entrata della hero): sfera a fil di ferro con meridiani, paralleli e nodi come nel simbolo,
+  // ruota su se stessa sull'asse verticale. Il logo ufficiale resta nell'header.
+  const g3 = heroSec?.querySelector<HTMLCanvasElement>('[data-globe3d]');
+  if (pinHero && g3) {
+    const ctx = g3.getContext('2d')!;
+    const ink = getComputedStyle(document.documentElement).getPropertyValue('--navy-900').trim() || '#041e42';
+    let W = 0, H = 0, dpr = 1;
+    const size = () => { dpr = Math.min(2, devicePixelRatio || 1); W = g3.clientWidth; H = g3.clientHeight; g3.width = W * dpr; g3.height = H * dpr; };
+    new ResizeObserver(size).observe(g3); size();
+    const TAU = Math.PI * 2, tilt = 0.32;
+    const proj = (x: number, y: number, z: number, a: number) => { // rotazione Y (a) + inclinazione X (tilt)
+      const x1 = x * Math.cos(a) + z * Math.sin(a), z1 = -x * Math.sin(a) + z * Math.cos(a);
+      const y2 = y * Math.cos(tilt) - z1 * Math.sin(tilt), z2 = y * Math.sin(tilt) + z1 * Math.cos(tilt);
+      return [x1, y2, z2];
+    };
+    const curve = (pt: (u: number) => number[], a: number, R: number, cx: number, cy: number, lw: number) => {
+      const N = 72; let prev: number[] | null = null;
+      for (let i = 0; i <= N; i++) {
+        const [x, y, z] = proj(...(pt((i / N) * TAU) as [number, number, number]), a);
+        const q = [cx + x * R, cy - y * R, z];
+        if (prev) { ctx.globalAlpha = (prev[2] + q[2]) / 2 > 0 ? 0.28 : 1; ctx.lineWidth = lw; ctx.beginPath(); ctx.moveTo(prev[0], prev[1]); ctx.lineTo(q[0], q[1]); ctx.stroke(); }
+        prev = q;
+      }
+    };
+    const draw = (now: number) => {
+      const a = (now / 1000) * (TAU / 7); // un giro ogni 7 s
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+      ctx.strokeStyle = ink; ctx.fillStyle = ink; ctx.lineCap = 'round';
+      const R = H * 0.415, cx = W * 0.515, cy = H * 0.491, lw = Math.max(1, H * 0.016);
+      ctx.globalAlpha = 1; ctx.lineWidth = lw; ctx.beginPath(); ctx.arc(cx, cy, R, 0, TAU); ctx.stroke(); // contorno
+      for (const m of [0, Math.PI / 3, (2 * Math.PI) / 3]) curve((u) => [Math.cos(u) * Math.cos(m), Math.sin(u), Math.cos(u) * Math.sin(m)], a, R, cx, cy, lw * 0.9);
+      for (const lat of [-0.42, 0.18, 0.62]) { const r = Math.cos(lat), y = Math.sin(lat); curve((u) => [Math.cos(u) * r, y, Math.sin(u) * r], a, R, cx, cy, lw * 0.9); }
+      // nodi agli incroci tra meridiani e paralleli
+      for (const m of [0, Math.PI / 3, (2 * Math.PI) / 3]) for (const lat of [0.18, 0.62, -0.42]) for (const side of [0, Math.PI]) {
+        const [x, y, z] = proj(Math.cos(lat) * Math.cos(m + side), Math.sin(lat), Math.cos(lat) * Math.sin(m + side), a);
+        ctx.globalAlpha = z > 0 ? 0.3 : 1; ctx.beginPath(); ctx.arc(cx + x * R, cy - y * R, lw * 1.7, 0, TAU); ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+      if (!document.documentElement.classList.contains('hero-logo-docked')) requestAnimationFrame(draw); else setTimeout(() => requestAnimationFrame(draw), 300);
+    };
+    requestAnimationFrame(draw);
+  }
   if (canvas) {
     let doneAt = -1;
     // tempo della scena: durante l'entrata segue lo scroll (0 → 4,6 s di costruzione), poi scorre normale
