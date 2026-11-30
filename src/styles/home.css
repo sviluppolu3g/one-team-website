@@ -448,3 +448,16 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 .hsvc-link:hover .hsvc-idx, .hsvc-link:focus-visible .hsvc-idx { color: var(--blue-300, var(--blue-600)); }
 .hsvc.is-active:not(:hover) .hsvc-name { color: var(--navy-900); transform: none; }
 @media (max-width: 760px) { .hsvc-link { grid-template-columns: 2.6rem minmax(0, 1fr) auto; } .hsvc-idx { font-size: 0.8rem; padding-top: 0.6em; } }
+
+/* Sezione "La soluzione parte dai processi": su fondo bianco (anche nel tema scuro), layout invariato */
+[data-theme='dark'] .hprocess { background: #fff; color-scheme: light; --navy-900: #041e42; --ink: #152334; --text: #152334; --text-muted: #44566d; --line: #d5dde8; --line-strong: #b9c6d6; --card-stroke: #c9d5e3; --card-stroke-hover: #005bc4; --blue-600: #005bc4; --blue-400: #368ef5; --blue-100: #eaf2fc; --link: #005bc4; color: var(--text); }
+[data-theme='dark'] .hprocess .surface-dark { --text: #152334; --text-muted: #44566d; --line: #d5dde8; --line-strong: #b9c6d6; --link: #005bc4; color: var(--text); }
+[data-theme='dark'] .hprocess .hcar-card { background: #fff; border-color: var(--card-stroke); }
+[data-theme='dark'] .hprocess .hcar-card:hover { background: #fff; border-color: var(--card-stroke-hover); }
+[data-theme='dark'] .hprocess .hcar-title { color: var(--navy-900); }
+[data-theme='dark'] .hprocess .btn-secondary { --btn-fg: var(--navy-900); --btn-line: var(--line-strong); --btn-bg: transparent; }
+[data-theme='dark'] .hprocess .btn-secondary:hover { --btn-bg: var(--blue-100); --btn-line: var(--blue-600); }
+[data-theme='dark'] .hprocess .hcar-arrow { background: #fff; color: var(--navy-900); border-color: var(--line-strong); }
+[data-theme='dark'] .hprocess .hcar-arrow:hover:not(:disabled) { background: var(--blue-100); border-color: var(--blue-600); }
+[data-theme='dark'] .hprocess .hsec-title { color: var(--navy-900); }
+[data-theme='dark'] .hprocess :focus-visible { outline-color: var(--blue-600); }
