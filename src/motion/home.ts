@@ -12,12 +12,13 @@ export function initHome() {
     const cl = (x: number) => Math.min(1, Math.max(0, x));
     const ease = (x: number) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
     const seg = (p: number, a: number, b: number) => ease(cl((p - a) / (b - a)));
-    let fly = { dx: 0, dy: 0, k: 1 };
+    let fly = { dx: 0, dy: 0, k: 1, off: 0 };
     const measure = () => {
       const target = document.querySelector<HTMLElement>('.hdr-logo img');
       big.style.transform = 'translate(-50%, -50%)';
       const b = big.getBoundingClientRect(); const t = target?.getBoundingClientRect();
-      if (t && b.width) fly = { dx: t.left + t.width / 2 - (b.left + b.width / 2), dy: t.top + t.height / 2 - (b.top + b.height / 2), k: t.height / b.height };
+      // off: all'inizio il logo è spostato a destra così che il globo (13,9% della larghezza) sia al centro dello schermo
+      if (t && b.width) fly = { dx: t.left + t.width / 2 - (b.left + b.width / 2), dy: t.top + t.height / 2 - (b.top + b.height / 2), k: t.height / b.height, off: b.width * (0.5 - 0.139) };
       if (header) header.dataset.holdUntil = String(heroSec.offsetTop + heroSec.offsetHeight - innerHeight);
     };
     let ticking = false;
@@ -25,8 +26,10 @@ export function initHome() {
       ticking = false;
       const r = heroSec.getBoundingClientRect();
       const p = cl(-r.top / Math.max(1, heroSec.offsetHeight - innerHeight));
-      const f = seg(p, 0.02, 0.24); // logo → header
-      big.style.transform = `translate(calc(-50% + ${(fly.dx * f).toFixed(1)}px), calc(-50% + ${(fly.dy * f).toFixed(1)}px)) scale(${(1 + (fly.k - 1) * f).toFixed(4)})`;
+      const f = seg(p, 0.05, 0.27); // logo → header
+      const x = fly.off + (fly.dx - fly.off) * f;
+      big.style.transform = `translate(calc(-50% + ${x.toFixed(1)}px), calc(-50% + ${(fly.dy * f).toFixed(1)}px)) scale(${(1 + (fly.k - 1) * f).toFixed(4)})`;
+      heroSec.style.setProperty('--compose', cl((p - 0.01) / 0.2).toFixed(4)); // le lettere si compongono
       heroSec.style.setProperty('--logo', f.toFixed(4));
       buildP = cl((p - 0.2) / 0.38); // la scena si costruisce
       heroSec.style.setProperty('--build', buildP.toFixed(4));

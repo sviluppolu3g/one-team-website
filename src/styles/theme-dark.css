@@ -124,7 +124,7 @@
 
 /* loghi a inchiostro scuro → bianchi (anche quelli con fondo bianco, grazie a "screen") */
 [data-theme='dark'] .hdr-logo img,
-[data-theme='dark'] .hhero-biglogo > span,
+[data-theme='dark'] .hhero-biglogo > .bl-globe,
 [data-theme='dark'] .footer-logo img,
 [data-theme='dark'] .phero-logo,
 [data-theme='dark'] .htech-logo img,

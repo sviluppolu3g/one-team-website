@@ -357,9 +357,9 @@ html.hero-logo-docked .hhero.is-pinned .hhero-biglogo { opacity: 0; }
 .hhero.is-pinned .hhero-biglogo { aspect-ratio: 600 / 170; }
 .hhero-biglogo > span { position: absolute; inset: 0; background: var(--logo-src) 0 0 / 100% 100% no-repeat; }
 .hhero-biglogo .bl-globe { clip-path: inset(0 73% 0 0); transform-origin: 13.9% 49%; animation: bl-spin 5.5s linear infinite; }
-.hhero-biglogo .bl-letter { clip-path: inset(0 var(--b) 0 var(--a)); opacity: 0; transform: translateY(22%); animation: bl-letter 700ms cubic-bezier(0.22, 1, 0.36, 1) forwards; animation-delay: calc(500ms + var(--n) * 110ms); }
+/* lettere: solo contorno (ricavato dal PNG ufficiale) e composte dallo scroll una alla volta (--compose da home.ts) */
+.hhero-biglogo .bl-letter { --k: clamp(0, calc(var(--compose, 0) * 8 - var(--n)), 1); background-image: var(--wordmark-outline); clip-path: inset(0 var(--b) 0 var(--a)); opacity: var(--k); transform: translateY(calc((1 - var(--k)) * 30%)); }
 @keyframes bl-spin { from { transform: perspective(900px) rotateY(0deg); } to { transform: perspective(900px) rotateY(360deg); } }
-@keyframes bl-letter { to { opacity: 1; transform: none; } }
 html.hero-logo-docked .hhero-biglogo .bl-globe { animation-play-state: paused; }
 /* globo 3D al posto del globo piatto durante l'entrata (il logo ufficiale resta nell'header) */
 .bl-globe3d { display: none; }

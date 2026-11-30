@@ -11,6 +11,8 @@ import AreaGraphic from '../components/AreaGraphic.astro';
 import SiDiagram from '../components/SiDiagram.astro';
 import { byRoute, splitSections, groupByH3, asset, dynamic, AREA_KEYS, type Block } from '../lib/content';
 import { HERO_IMAGE } from '../lib/visuals';
+// contorno della scritta del logo, ricavato dal PNG ufficiale @2x (tools: vedi commit) — importato da Vite
+import wordmarkOutline from '../assets/brand/one-team-wordmark-outline@4x.png?url';
 
 const page = byRoute['/'];
 const { intro, sections } = splitSections(page);
@@ -83,7 +85,7 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
     <div class="hhero-stage">
     <!-- Logo animato: lo stesso file ufficiale, ritagliato in livelli (globo + 7 lettere) con clip-path:
          il globo ruota, "one team" compare lettera per lettera. Colonne misurate sul PNG @2x (600×170). -->
-    <div class="hhero-biglogo" aria-hidden="true" style={`--logo-src: url(${brandLogo.src})`}>
+    <div class="hhero-biglogo" aria-hidden="true" style={`--logo-src: url(${brandLogo.src}); --wordmark-outline: url(${wordmarkOutline})`}>
       <span class="bl-globe"></span>
       <canvas class="bl-globe3d" data-globe3d></canvas>
       {[[189, 239], [243, 288], [294, 341], [376, 410], [412, 459], [463, 506], [514, 588]].map(([a, b], i) => (
