@@ -79,3 +79,8 @@ export function run(canvas, draw, { duration = 0, loop = false, stage = null } =
 }
 
 export const C = { navy: '#041e42', blue7: '#103c80', blue6: '#005bc4', blue4: '#368ef5', blue3: '#7fb6f8', blue2: '#bcd8fb', ice: '#eaf2fc', grey: '#8a9bb0', line: '#c9d6e6' };
+
+// Tema scuro di prova (html[data-theme="dark"]): i tratti a inchiostro navy diventano chiari.
+if (typeof document !== 'undefined' && document.documentElement.dataset.theme === 'dark') {
+  Object.assign(C, { navy: '#f2f6fc', blue7: '#bcd8fb', blue6: '#7fb6f8', blue4: '#7fb6f8', blue3: '#bcd8fb', blue2: '#2a4c7d', ice: '#0a2c5c', grey: '#6f86a6', line: '#2a4470' });
+}
