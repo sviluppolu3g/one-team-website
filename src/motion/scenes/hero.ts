@@ -9,7 +9,7 @@ export default function hero(canvas: HTMLCanvasElement, opts: { pinned?: boolean
   // di costruzione è pilotato dallo scroll tramite opts.time.
   const mobile = () => canvas.clientWidth < 760;
   const s = new Stage(canvas, { yaw: -0.72, pitch: 0.5, dist: 2200, scale: 0.8 });
-  const place = () => { if (mobile()) { s.cx = 0.52; s.cy = 0.62; s.scale = 1.08; } else if (opts.pinned) { s.cx = 0.5; s.cy = 0.6; s.scale = 0.92; } else { s.cx = 0.72; s.cy = 0.64; s.scale = 0.8; } s.resize(); };
+  const place = () => { if (mobile()) { s.cx = 0.52; s.cy = 0.62; s.scale = 1.08; } else if (opts.pinned) { s.cx = 0.5; s.cy = 0.72; s.scale = 0.84; } else { s.cx = 0.72; s.cy = 0.64; s.scale = 0.8; } s.resize(); };
   place(); new ResizeObserver(place).observe(canvas);
   s.pointer(canvas.closest('section') || canvas.parentElement, 0.07);
   const rnd = mulberry(7);

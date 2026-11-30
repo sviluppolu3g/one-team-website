@@ -347,7 +347,13 @@
 .tpl-home:has(.hhero.is-pinned) .hdr-logo img { opacity: 0; }
 html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { opacity: 1; }
 html.hero-logo-docked .hhero.is-pinned .hhero-biglogo { opacity: 0; }
-.hhero.is-pinned .hhero-scene { opacity: min(1, calc(var(--build, 0) * 6)); transform: translateX(calc(var(--move, 0) * 22%)) scale(calc(1.1 - var(--move, 0) * 0.23)); transform-origin: 50% 60%; will-change: transform; }
+/* la scena resta al centro (più in basso, per non tagliare i nodi in alto); quando arriva il testo si attenua e resta sotto in trasparenza */
+.hhero.is-pinned .hhero-scene { opacity: min(calc(var(--build, 0) * 6), calc(1 - var(--move, 0) * 0.68)); transform: scale(calc(1 - var(--move, 0) * 0.06)); transform-origin: 50% 60%; will-change: transform, opacity; transition: none; }
+/* testo centrato sopra la scena */
+.hhero.is-pinned .hhero-grid { align-self: center; padding-top: var(--header-h); text-align: center; justify-items: center; }
+.hhero.is-pinned .hhero-title { grid-column: 1 / -1; max-width: 16ch; margin-inline: auto; text-wrap: balance; }
+.hhero.is-pinned .hhero-intro { grid-column: 3 / span 8; max-width: 62ch; margin-inline: auto; }
+.hhero.is-pinned .hhero-ctas { grid-column: 1 / -1; justify-content: center; }
 .hhero.is-pinned .hhero-grid > *, .hhero.is-pinned .hhero-areas { opacity: var(--text, 0); transform: translateY(calc((1 - var(--text, 0)) * 28px)); }
 .hhero.is-pinned .hhero-grid > :nth-child(2) { transform: translateY(calc((1 - var(--text, 0)) * 40px)); }
 .hhero.is-pinned .hhero-grid > :nth-child(3), .hhero.is-pinned .hhero-areas { transform: translateY(calc((1 - var(--text, 0)) * 52px)); }
