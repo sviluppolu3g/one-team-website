@@ -237,8 +237,8 @@
 
 /* Tecnologie e prodotti: titolo a 80px, testo sotto il titolo a sinistra (richiesta LU3G) */
 .htech .hsec-head { align-items: start; }
-.htech .hsec-head .hsec-title { grid-column: 1 / span 8; font-size: clamp(2.3rem, 1.2rem + 4.6vw, 5rem); line-height: 1; font-stretch: 114%; letter-spacing: -0.04em; font-weight: 580; max-width: 15ch; }
-.htech .hsec-head .hsec-intro { grid-column: 1 / span 6; grid-row: 2; }
+.htech .hsec-head .hsec-title { grid-column: 1 / -1; font-size: clamp(2.3rem, 1.2rem + 4.6vw, 5rem); line-height: 1; font-stretch: 114%; letter-spacing: -0.04em; font-weight: 580; max-width: none; text-wrap: balance; }
+.htech .hsec-head .hsec-intro { grid-column: 1 / span 8; grid-row: 2; text-wrap: balance; }
 
 /* Layout A: fascia loghi partner (altezza uniforme) + tre schede prodotto */
 .htech-band + .htech-band { margin-top: var(--s-9); }
