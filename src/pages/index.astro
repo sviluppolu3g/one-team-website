@@ -342,8 +342,7 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
         <ul role="list" class="article-list hnews-list" data-reveal="stagger">
           {latest.map((n) => (
             <li class="article"><a href={n.url} target="_blank" rel="noopener" class="hnews-event hcard">
-              <span class="hnews-event-k">{n.category}</span>
-              <time datetime={n.date} class="hnews-event-date tnum">{fmt(n.date)}</time>
+              <span class="hnews-event-k">{n.category} · <time datetime={n.date} class="tnum">{fmt(n.date)}</time></span>
               <span class="hnews-event-title">{n.title}</span>
               <span class="hnews-event-mode">{n.source}</span>
               <Icon name="external" size={18} />

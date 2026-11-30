@@ -379,3 +379,6 @@ html.hero-logo-docked .hhero-biglogo .bl-globe { animation-play-state: paused; }
 .hcard .hnews-event-title { padding-right: 0; }
 .hcard .hnews-event-mode { align-self: end; }
 .hnews-event .hnews-event-title { padding-right: 0; }
+/* Card news: data piccola accanto alla categoria, titolo protagonista */
+.hnews-list .hcard { grid-template-rows: auto 1fr auto; }
+.hnews-list .hcard .hnews-event-title { font-size: clamp(1.15rem, 0.95rem + 0.4vw, 1.32rem); font-weight: 620; line-height: 1.28; letter-spacing: -0.012em; margin-top: 0.5rem; padding-right: 0; }
