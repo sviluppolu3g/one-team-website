@@ -540,3 +540,23 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 .hcases { padding-block: var(--section-y) calc(var(--section-y) * 0.35); }
 .hpartners { padding-block: calc(var(--section-y) * 0.35); }
 .hnews { padding-block: calc(var(--section-y) * 0.35) var(--section-y); }
+
+/* Ricerca & Innovazione: il contenuto agganciato deve stare sempre nello schermo (titolo e bottone non tagliati) */
+.hres.is-pinned .hres-stage > .container { padding-block: clamp(1rem, 3vh, 2.5rem); }
+.hres.is-pinned .hsec-title { font-size: min(clamp(2.3rem, 1.2rem + 4.6vw, 5rem), 9vh); }
+.hres.is-pinned .hres-sub { margin-top: min(var(--s-6), 3vh); margin-bottom: min(var(--s-4), 1.6vh); font-size: min(1.5rem, 3.2vh); }
+.hres.is-pinned .hres-copy p { font-size: min(1rem, 2.15vh); line-height: 1.55; }
+.hres.is-pinned .hres-copy .flow-btns { margin-top: min(var(--s-6), 3.2vh); }
+/* schermi bassi: niente aggancio, la sezione scorre normalmente con tutto il testo visibile */
+@media (max-height: 620px) {
+  .hres.is-pinned { height: auto; padding-block: var(--section-y); overflow: hidden; }
+  .hres.is-pinned .hres-stage { position: relative; top: 0; height: auto; }
+  .hres.is-pinned .hres-copy { opacity: 1; transform: none; }
+  .hres.is-pinned .hres-bg { transform: translateX(26%) scale(0.7); }
+}
+/* case history / partner / news ancora più compatte */
+.hcases { padding-block: calc(var(--section-y) * 0.8) calc(var(--section-y) * 0.2); }
+.hpartners { padding-block: calc(var(--section-y) * 0.2); }
+.hnews { padding-block: calc(var(--section-y) * 0.2) calc(var(--section-y) * 0.8); }
+:is(.hcases, .hnews) .hsec-head { margin-bottom: clamp(1.75rem, 1.2rem + 1.5vw, 2.75rem); }
+.hpartners-marquee { margin-top: clamp(1.5rem, 1rem + 1.5vw, 2.5rem); }
