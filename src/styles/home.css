@@ -482,3 +482,6 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 /* Titolo hero: niente contorno né neon, testo pieno bianco in peso light (come le voci dei Servizi) */
 .hhero.is-pinned .hhero-title { color: #fff; -webkit-text-stroke: 0; filter: none; text-shadow: none; font-weight: 300; font-stretch: 105%; letter-spacing: -0.035em; animation: none; opacity: var(--text, 0); }
 .hhero.is-pinned:focus-within .hhero-title { opacity: 1; }
+/* bordo che scorre: nelle sezioni bianche il bordo resta grigio, la linea è blu con testa azzurra */
+[data-theme='dark'] .hprocess .hcar-card:hover { border-color: var(--card-stroke); }
+[data-theme='dark'] :is(.hprocess, .hvalue, .hind) { --trace-head: #7fb6f8; }

@@ -158,3 +158,23 @@
 [data-theme='dark'] .chip:hover { background: transparent; border-color: var(--blue-300); color: var(--blue-300); }
 /* Linea orizzontale che separa il footer dalla sezione sopra */
 [data-theme='dark'] .site-footer { border-top: 1px solid var(--card-stroke); }
+
+/* CARD hover: una linea che percorre tutto il bordo (al posto del cambio colore uniforme).
+   ::after = anello largo 1px; conic-gradient rivela il bordo da 0 a 360° seguendo --trace. */
+@property --trace { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+[data-theme='dark'] :is(.hcar-card, .hnews-event, .hres-plate, .htech-card, .child-card) { position: relative; isolation: isolate; }
+[data-theme='dark'] :is(.hcar-card, .hnews-event, .hres-plate, .htech-card, .child-card)::after {
+  content: ''; position: absolute; inset: -1px; z-index: 2; pointer-events: none; border-radius: inherit; padding: 1px;
+  background: conic-gradient(from -90deg at 50% 50%, var(--card-stroke-hover) 0deg, var(--card-stroke-hover) calc(var(--trace) - 14deg), var(--trace-head, #fff) var(--trace), transparent var(--trace));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  --trace: 0deg; opacity: 0;
+  transition: --trace 0s linear 0.35s, opacity 0.35s ease;
+}
+[data-theme='dark'] :is(.hcar-card, .hnews-event, .hres-plate, .htech-card, .child-card):is(:hover, :focus-visible)::after {
+  --trace: 374deg; opacity: 1; transition: --trace 1.1s cubic-bezier(0.4, 0, 0.3, 1), opacity 0.1s ease;
+}
+[data-theme='dark'] :is(.hcar-card, .hnews-event, .hres-plate, .htech-card, .child-card):hover { border-color: var(--card-stroke); }
+@media (prefers-reduced-motion: reduce) {
+  [data-theme='dark'] :is(.hcar-card, .hnews-event, .hres-plate, .htech-card, .child-card)::after { transition: opacity 0.2s ease !important; --trace: 374deg; }
+}
