@@ -46,6 +46,11 @@ functional: 11/11 · Lighthouse: Performance 98–100, Accessibility 100, Best p
 ## Prossima attività concreta
 Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo richiedere a One Team i materiali mancanti.
 
+## Anteprima di revisione (dal 01/12/2026)
+- Link fisso: https://one-team-website.netlify.app/ (Netlify, account Sviluppo LU3G, visibilità Public: chi ha il link la vede).
+- Si ricostruisce da sola a ogni push su `main` (`netlify.toml`); esclusa dai motori di ricerca (noindex + robots.txt di staging).
+- Non è il sito ufficiale: oneteam.it non è toccato. Il link 4321 del Codespace dava 404 dai browser esterni.
+
 ## Impedimenti
 - Git non disponibile (mancano i Command Line Tools di Apple): nessun repository locale né checkpoint Git. Installabili con
   `xcode-select --install` (richiede l'utente).
