@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Livelli di navigazione — proposta 2: l'accento vive nei bottoni.
+   Livelli di navigazione — proposta 3: accento delicato nei bottoni (vetro scuro e alone, nessun riempimento pieno, angoli come il sito).
    Industrie = Synth Magenta · Servizi = Electric Cobalt · Prodotti = Toxic Amber.
    Neutri: Void Black #06070A, Titanium Fog #AEB6C2, Holographic Pearl #F5F7FF.
    Contrasto: cobalto con testo bianco (5.1:1); magenta e ambra con testo Void Black (5.9:1 e 8.5:1).
@@ -14,47 +14,52 @@
 [data-level='servizi']   { --lv: var(--lv-svc); --lv-on: var(--lv-svc-on); --lv-ink: var(--lv-svc-ink); --lv-tint: var(--lv-svc-tint); }
 [data-level='prodotti']  { --lv: var(--lv-prd); --lv-on: var(--lv-prd-on); --lv-ink: var(--lv-prd-ink); --lv-tint: var(--lv-prd-tint); }
 
-/* Bottone pieno di categoria: tinta piena, riflesso in alto, alone colorato al passaggio */
+/* Bottone di categoria: vetro scuro, filo colorato sottile, alone tenue che sale dal basso (come i campioni dell'ispirazione).
+   Angoli: quelli attuali del sito (var(--radius-s)). Nessun riempimento pieno. */
+.btn.lv-btn, .btn.lv-glass, .btn.lv-neutral, .lv-round { isolation: isolate; overflow: hidden; border-radius: var(--radius-s); }
 .btn.lv-btn {
-  --btn-bg: var(--lv); --btn-fg: var(--lv-on); --btn-line: transparent;
-  background: linear-gradient(180deg, rgba(255,255,255,0.22), rgba(255,255,255,0) 55%), var(--lv);
-  box-shadow: inset 0 1px 0 rgba(255,255,255,0.35), 0 0 0 0 transparent;
-  border-radius: 999px; padding-inline: 1.35rem 1.1rem;
-}
-.btn.lv-btn:hover, .btn.lv-btn:focus-visible {
-  box-shadow: inset 0 1px 0 rgba(255,255,255,0.45), 0 0 0 1px var(--lv), 0 8px 28px -6px color-mix(in srgb, var(--lv) 70%, transparent);
-  transform: translateY(-1px);
-}
-
-/* Bottone "vetro": fondo scuro traslucido, bordo e testo nella tinta (come i campioni dell'ispirazione) */
-.btn.lv-glass {
-  --btn-fg: var(--lv-tint); --btn-line: color-mix(in srgb, var(--lv) 55%, transparent);
+  --btn-fg: var(--pearl); --btn-line: color-mix(in srgb, var(--lv) 42%, transparent);
   background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.01)), rgba(6,7,10,0.55);
-  backdrop-filter: blur(8px); border-radius: 999px; padding-inline: 1.35rem 1.1rem;
 }
-.btn.lv-glass:hover, .btn.lv-glass:focus-visible {
-  --btn-fg: #fff; --btn-line: var(--lv);
-  box-shadow: inset 0 0 0 1px var(--lv), 0 0 24px -4px color-mix(in srgb, var(--lv) 65%, transparent), inset 0 0 18px -8px var(--lv);
+.btn.lv-btn::before, .lv-round::before {
+  content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(90% 120% at 50% 130%, color-mix(in srgb, var(--lv) 45%, transparent), transparent 70%);
+  opacity: 0.75; transition: opacity var(--dur-2) var(--ease-out);
 }
-/* Su fondo bianco il "vetro" diventa un contorno con testo nella tinta scura */
-.lv-on-light .btn.lv-glass { --btn-fg: var(--lv-ink); --btn-line: color-mix(in srgb, var(--lv) 60%, #fff); background: #fff; backdrop-filter: none; }
-.lv-on-light .btn.lv-glass:hover { --btn-fg: var(--lv-ink); box-shadow: inset 0 0 0 1px var(--lv), 0 6px 22px -8px color-mix(in srgb, var(--lv) 60%, transparent); }
+.btn.lv-btn .icon { color: var(--lv-tint); }
+.btn.lv-btn:hover, .btn.lv-btn:focus-visible { --btn-line: color-mix(in srgb, var(--lv) 75%, transparent); box-shadow: inset 0 0 0 1px var(--btn-line), 0 0 22px -10px var(--lv); }
+.btn.lv-btn:hover::before, .btn.lv-btn:focus-visible::before, a:hover > .lv-round::before { opacity: 1; }
 
-/* Bottone tondo con freccia (card, menu) */
+/* Bottone secondario: solo il filo, la tinta compare nella freccia */
+.btn.lv-glass { --btn-fg: var(--pearl); --btn-line: rgba(174,182,194,0.35); background: transparent; }
+.btn.lv-glass .icon { color: var(--lv-tint); }
+.btn.lv-glass:hover, .btn.lv-glass:focus-visible { --btn-line: color-mix(in srgb, var(--lv) 60%, transparent); --btn-bg: rgba(255,255,255,0.03); }
+
+/* Freccia quadrata (card, elenchi) */
 .lv-round {
-  display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; flex: none;
-  background: linear-gradient(180deg, rgba(255,255,255,0.22), rgba(255,255,255,0) 55%), var(--lv); color: var(--lv-on);
-  box-shadow: inset 0 1px 0 rgba(255,255,255,0.35);
+  position: relative; display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; flex: none; color: var(--lv-tint);
+  background: rgba(6,7,10,0.5); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--lv) 40%, transparent);
   transition: box-shadow var(--dur-2) var(--ease-out), transform var(--dur-2) var(--ease-out);
 }
-a:hover > .lv-round, a:focus-visible > .lv-round, .lv-round:hover { transform: translateX(3px); box-shadow: inset 0 1px 0 rgba(255,255,255,0.45), 0 6px 22px -6px color-mix(in srgb, var(--lv) 75%, transparent); }
+a:hover > .lv-round, a:focus-visible > .lv-round { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--lv) 75%, transparent), 0 0 18px -8px var(--lv); }
+a:hover > .lv-round .icon { transform: translateX(2px); transition: transform var(--dur-2) var(--ease-out); }
 
-/* Puntino di categoria: unico altro segno colorato ammesso, piccolo */
+/* Su bianco: fondo bianco, filo tenue nella tinta, alone pastello, testo scuro */
+.lv-on-light .btn.lv-btn { --btn-fg: #06070a; --btn-line: color-mix(in srgb, var(--lv) 38%, #fff); background: #fff; }
+.lv-on-light .btn.lv-btn::before, .lv-on-light .lv-round::before { background: radial-gradient(90% 120% at 50% 130%, color-mix(in srgb, var(--lv) 22%, transparent), transparent 70%); }
+.lv-on-light .btn.lv-btn .icon, .lv-on-light .btn.lv-glass .icon, .lv-on-light .lv-round { color: var(--lv-ink); }
+.lv-on-light .btn.lv-btn:hover { --btn-line: color-mix(in srgb, var(--lv) 70%, #fff); box-shadow: inset 0 0 0 1px var(--btn-line), 0 6px 20px -12px var(--lv); }
+.lv-on-light .btn.lv-glass { --btn-fg: #06070a; --btn-line: #d5dde8; }
+.lv-on-light .btn.lv-glass:hover { --btn-line: color-mix(in srgb, var(--lv) 55%, #fff); --btn-bg: #fff; }
+.lv-on-light .lv-round { background: #fff; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--lv) 38%, #fff); }
+.lv-on-light a:hover > .lv-round { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--lv) 70%, #fff), 0 6px 18px -10px var(--lv); }
+
+/* Puntino di categoria */
 .lv-dot { display: inline-block; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--lv); flex: none; }
 
-/* Bottone neutro (contatti): Holographic Pearl */
-.btn.lv-neutral { --btn-bg: var(--pearl); --btn-fg: var(--void); --btn-line: transparent; border-radius: 999px; padding-inline: 1.35rem 1.1rem; }
-.btn.lv-neutral:hover { --btn-bg: #fff; box-shadow: 0 8px 26px -10px rgba(245,247,255,0.6); }
-.lv-on-light .btn.lv-neutral { --btn-bg: var(--void); --btn-fg: var(--pearl); }
+/* Bottone neutro (contatti): stesso vetro, senza tinta */
+.btn.lv-neutral { --btn-fg: var(--pearl); --btn-line: rgba(174,182,194,0.35); background: rgba(6,7,10,0.35); }
+.btn.lv-neutral:hover { --btn-line: rgba(245,247,255,0.7); }
+.lv-on-light .btn.lv-neutral { --btn-fg: #06070a; --btn-line: #d5dde8; background: #fff; }
 
 @media (prefers-reduced-motion: reduce) { .btn.lv-btn:hover, .lv-round { transform: none !important; } }

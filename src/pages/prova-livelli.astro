@@ -25,7 +25,7 @@ const NEU = [['Void Black', '#06070A'], ['Titanium Fog', '#AEB6C2'], ['Holograph
     <!-- 1. Palette -->
     <section class="pl-void">
       <div class="container">
-        <p class="pl-note">Pagina di prova — proposta 2: il colore di categoria vive nei bottoni (non pubblica)</p>
+        <p class="pl-note">Pagina di prova — proposta 3: accento delicato nei bottoni (non pubblica)</p>
         <ul role="list" class="pl-swatches">
           {LV.map((l) => (
             <li class="pl-sw" data-level={l.id}>
@@ -146,7 +146,7 @@ const NEU = [['Void Black', '#06070A'], ['Titanium Fog', '#AEB6C2'], ['Holograph
   .pl-h { font-size: 1.6rem; font-weight: 300; font-stretch: 105%; letter-spacing: -0.02em; margin: 3.5rem 0 1.5rem; }
   .pl-blue .pl-h:first-child, .pl-white .pl-h:first-child { margin-top: 0; }
   .pl-swatches { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; margin: 0; padding: 0; }
-  .pl-sw { position: relative; overflow: hidden; display: grid; align-content: end; gap: 0.35rem; min-height: 340px; padding: 1.75rem; border-radius: 22px;
+  .pl-sw { position: relative; overflow: hidden; display: grid; align-content: end; gap: 0.35rem; min-height: 340px; padding: 1.75rem; border-radius: var(--radius-m);
     background: linear-gradient(180deg, rgba(255,255,255,0.07), rgba(255,255,255,0.015)), #0b0d12; border: 1px solid rgba(174,182,194,0.18); }
   .pl-sw-glow { position: absolute; inset: auto -20% 35% -20%; height: 70%; background: radial-gradient(closest-side, color-mix(in srgb, var(--lv) 70%, transparent), transparent); filter: blur(30px); opacity: 0.55; pointer-events: none; }
   .pl-sw > :not(.pl-sw-glow) { position: relative; }
