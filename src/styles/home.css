@@ -476,3 +476,6 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 .hsi .btn-on-dark { --btn-bg: transparent; --btn-fg: #fff; --btn-line: rgba(188, 216, 251, 0.6); }
 .hsi .btn-on-dark:hover { --btn-bg: rgba(188, 216, 251, 0.1); --btn-line: var(--blue-300); }
 @media (max-width: 700px) { .sid-node { transform: translateY(14px); font-size: 0.72rem; } }
+/* Hero: i due paragrafi introduttivi su due righe ciascuno (blocco più largo) */
+.hhero.is-pinned .hhero-intro { grid-column: 1 / -1; width: min(100%, 50rem); max-width: none; }
+.hhero.is-pinned .hhero-intro p { max-width: none; text-wrap: balance; }
