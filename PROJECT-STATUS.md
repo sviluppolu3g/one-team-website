@@ -69,3 +69,10 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
   - rieseguire build, validate-content, qa-browser, test funzionali (riscrivere il test "tab esigenze" per il carosello) e Lighthouse;
   - aggiornare QA/PERFORMANCE/FINAL-REVIEW.
 - Documentazione integrale della conversazione: `docs/conversazione/README.md` (+ zip in `docs/`).
+
+## Livelli di navigazione con accento nei bottoni (01/12/2026)
+- Approvato dal cliente sulla pagina di prova `/prova-livelli` (noindex).
+- Regola: il colore di un bottone dice dove porta. Industrie = magenta #FF2FA3, Servizi = cobalto #3D5AFE, Prodotti = ambra #FF8A1E.
+- Stile delicato: vetro scuro con filo sottile e alone tenue nella tinta (su bianco: fondo bianco, filo e alone pastello). Angoli come il resto del sito.
+- Implementazione: `src/lib/levels.ts` (levelOf), `src/components/Button.astro` (classe `lv-btn` + `data-level`), `src/styles/levels.css` (importato in Base).
+- Restano neutri: bottoni di contatto, link testuali, link esterni, header.

@@ -1,6 +1,7 @@
 ---
 // Bottone/link d'azione. Le destinazioni arrivano da INTERNAL-LINKING (blocchi "button" del PDF).
 import Icon from './Icon.astro';
+import { levelOf } from '../lib/levels';
 interface Props { href?: string | null; label: string; variant?: 'primary' | 'secondary' | 'link' | 'on-dark'; linkType?: string; context?: string; class?: string; type?: 'button' | 'submit' }
 const { href, label, variant = 'secondary', linkType = 'internal', context, class: cls = '', type } = Astro.props;
 let url = href ?? undefined;
@@ -8,13 +9,16 @@ const external = linkType === 'external' || linkType === 'external-maps' || (url
 // i bottoni "contatto" portano il titolo della pagina di provenienza
 if (url && linkType === 'contact' && context) url = `/contatti?da=${encodeURIComponent(context)}&richiesta=${encodeURIComponent(label)}&p=${encodeURIComponent(Astro.url.pathname.replace(/\/$/, '') || '/')}`;
 const isDoc = linkType === 'document';
+// accento di categoria (solo bottoni veri, non i link testuali): vetro con filo e alone nella tinta della destinazione
+const level = variant !== 'link' && linkType !== 'contact' && !external ? levelOf(url) : undefined;
+const lv = level ? 'lv-btn' : '';
 ---
 {type ? (
   <button type={type} class={`btn btn-${variant} ${cls}`}><span>{label}</span><Icon name="arrow" /></button>
 ) : isDoc || !url ? (
   <span class={`btn btn-${variant} btn-pending ${cls}`} aria-disabled="true" title="Collegamento da fornire">{label}</span>
 ) : (
-  <a class={`btn btn-${variant} ${cls}`} href={url} {...(external ? { target: '_blank', rel: 'noopener' } : {})}>
+  <a class={`btn btn-${variant} ${lv} ${cls}`} data-level={level} href={url} {...(external ? { target: '_blank', rel: 'noopener' } : {})}>
     <span>{label}</span>{external ? <Icon name="external" /> : <Icon name="arrow" />}
     {external && <span class="sr-only"> (si apre in una nuova finestra)</span>}
   </a>
