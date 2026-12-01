@@ -6,9 +6,8 @@
 #   FTP_PROTOCOL  — facoltativo: ftps (default) oppure ftp
 name: Anteprima demo2026
 
+# Avvio solo manuale (bottone "Run workflow" o API): Claude lo lancia una volta al termine di ogni richiesta, non a ogni commit.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 concurrency:

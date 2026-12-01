@@ -83,4 +83,4 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
 
 ## 01/12/2026 — anteprima su oneteam.it/demo2026 (Netlify in pausa per crediti esauriti)
 - `tools/rebase-dist.mjs`: copia `dist` in `dist-demo` aggiungendo `/demo2026` ai soli collegamenti interni del nuovo sito; aggiunge `.htaccess` con `X-Robots-Tag: noindex`. Verificato in locale (nessun link senza prefisso, nessun file mancante, nessun errore JS).
-- `.github/workflows/deploy-demo.yml`: a ogni push su `main` costruisce e carica via FTP(S) nella cartella dell'account FTP limitato. Si attiva quando LU3G imposta i Secrets FTP_HOST, FTP_USER, FTP_PASSWORD (facoltativi FTP_DIR, FTP_PROTOCOL). Il sito attuale di oneteam.it non viene toccato.
+- `.github/workflows/deploy-demo.yml`: avvio manuale (Claude lo lancia una volta a fine richiesta, non a ogni commit); costruisce e carica via FTP(S) nella cartella dell'account FTP limitato. Si attiva quando LU3G imposta i Secrets FTP_HOST, FTP_USER, FTP_PASSWORD (facoltativi FTP_DIR, FTP_PROTOCOL). Il sito attuale di oneteam.it non viene toccato.
