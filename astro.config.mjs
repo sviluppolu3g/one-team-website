@@ -11,7 +11,7 @@ export default defineConfig({
     server: {
       fs: { allow: ['.'] },
       // anteprima da GitHub Codespaces (lavoro da qualsiasi computer)
-      allowedHosts: ['.app.github.dev'],
+      allowedHosts: ['.app.github.dev', '.trycloudflare.com'],
       // non sorvegliare cartelle di lavoro pesanti (screenshot, build, ricerca): avvio rapido del server di sviluppo
       watch: { ignored: ['**/dist/**', '**/dist-prod/**', '**/research/**', '**/reports/**', '**/tools/**', '**/prototypes/**', '**/materials/**', '**/docs/**', '**/tests/**', '**/public/assets/**'] },
     },
