@@ -565,3 +565,7 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 :is(.hind, .hpartners, .hnews) { position: relative; }
 :is(.hind, .hpartners, .hnews)::before { content: ''; position: absolute; top: 0; left: max(var(--gutter), calc((100% - var(--container)) / 2 + var(--gutter))); right: max(var(--gutter), calc((100% - var(--container)) / 2 + var(--gutter))); height: 1px; background: #d5dde8; pointer-events: none; z-index: 1; }
 .hind { padding-top: var(--section-y-tight); }
+/* processi + competenze (sezioni bianche in alto) più compatte */
+.hprocess { padding-block: calc(var(--section-y) * 0.65) calc(var(--section-y) * 0.4); }
+.hind { padding-top: calc(var(--section-y) * 0.4); }
+.hind .hind-head { margin-bottom: clamp(1.75rem, 1.2rem + 1.5vw, 2.75rem); }
