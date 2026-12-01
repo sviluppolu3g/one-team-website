@@ -479,3 +479,6 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 /* Hero: i due paragrafi introduttivi su due righe ciascuno (blocco più largo) */
 .hhero.is-pinned .hhero-intro { grid-column: 1 / -1; width: min(100%, 50rem); max-width: none; }
 .hhero.is-pinned .hhero-intro p { max-width: none; text-wrap: balance; }
+/* Titolo hero: niente contorno né neon, testo pieno bianco in peso light (come le voci dei Servizi) */
+.hhero.is-pinned .hhero-title { color: #fff; -webkit-text-stroke: 0; filter: none; text-shadow: none; font-weight: 300; font-stretch: 105%; letter-spacing: -0.035em; animation: none; opacity: var(--text, 0); }
+.hhero.is-pinned:focus-within .hhero-title { opacity: 1; }
