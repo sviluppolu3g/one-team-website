@@ -1,0 +1,51 @@
+# Anteprima di revisione su https://www.oneteam.it/demo2026 (cartella dedicata sul server Plesk di LU3G).
+# Carica SOLO il nuovo sito nella cartella dell'account FTP limitato: il sito attuale di oneteam.it non viene toccato.
+# Secrets del repository (Settings → Secrets and variables → Actions):
+#   FTP_HOST, FTP_USER, FTP_PASSWORD  — obbligatori (account FTP limitato alla cartella demo2026)
+#   FTP_DIR       — facoltativo: cartella remota, default "./" (la radice dell'account limitato)
+#   FTP_PROTOCOL  — facoltativo: ftps (default) oppure ftp
+name: Anteprima demo2026
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-demo
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      HAS_FTP: ${{ secrets.FTP_HOST != '' && secrets.FTP_USER != '' && secrets.FTP_PASSWORD != '' }}
+    steps:
+      - name: Credenziali FTP mancanti
+        if: env.HAS_FTP != 'true'
+        run: echo "::notice::Secrets FTP non ancora impostati: pubblicazione saltata."
+      - uses: actions/checkout@v4
+        if: env.HAS_FTP == 'true'
+      - uses: actions/setup-node@v4
+        if: env.HAS_FTP == 'true'
+        with:
+          node-version: 22
+          cache: npm
+      - name: Build
+        if: env.HAS_FTP == 'true'
+        env:
+          PUBLIC_STAGING: 'true'
+        run: |
+          npm ci
+          npm run build
+          node tools/rebase-dist.mjs /demo2026 dist dist-demo
+      - name: Carica in demo2026
+        if: env.HAS_FTP == 'true'
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_HOST }}
+          username: ${{ secrets.FTP_USER }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ${{ secrets.FTP_PROTOCOL || 'ftps' }}
+          local-dir: ./dist-demo/
+          server-dir: ${{ secrets.FTP_DIR || './' }}

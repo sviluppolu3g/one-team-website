@@ -80,3 +80,7 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
 - Header e hero bianchi (header del sito chiaro sopra le sezioni bianche, blu sulle sezioni blu), card dei servizi animate, titoli light.
 - Introduzione bianca; indice servizi su blu come in Home; "Parti dal problema" a carosello su bianco (servizi collegati dalla tabella del configuratore); configuratore su blu con sfondo animato; Competenze integrate a carosello con le immagini delle Industrie; "Non sai ancora…" con 3 card; chiusura separata con riga e divisorio verticale.
 - `src/motion/home.ts`: il carosello ora gestisce più caroselli nella stessa pagina.
+
+## 01/12/2026 — anteprima su oneteam.it/demo2026 (Netlify in pausa per crediti esauriti)
+- `tools/rebase-dist.mjs`: copia `dist` in `dist-demo` aggiungendo `/demo2026` ai soli collegamenti interni del nuovo sito; aggiunge `.htaccess` con `X-Robots-Tag: noindex`. Verificato in locale (nessun link senza prefisso, nessun file mancante, nessun errore JS).
+- `.github/workflows/deploy-demo.yml`: a ogni push su `main` costruisce e carica via FTP(S) nella cartella dell'account FTP limitato. Si attiva quando LU3G imposta i Secrets FTP_HOST, FTP_USER, FTP_PASSWORD (facoltativi FTP_DIR, FTP_PROTOCOL). Il sito attuale di oneteam.it non viene toccato.

@@ -7,3 +7,4 @@ dist/
 .env.*
 docs/*.zip
 _export-github.tgz
+dist-demo/
