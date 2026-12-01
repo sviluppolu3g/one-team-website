@@ -585,3 +585,10 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 
 /* Titoli di sezione in light come il titolo dell'hero (stessa dimensione di prima) */
 :is(.hsec-title, .hsi-title, .hvalue-title, .hcta-title) { font-weight: 300 !important; font-stretch: 105% !important; letter-spacing: -0.035em !important; }
+
+/* Mosaico Industrie: titoli light e bottone di rimando nel colore della categoria (01/12) */
+.hind-name { font-weight: 300 !important; font-stretch: 105% !important; letter-spacing: -0.035em !important; align-items: flex-end; }
+.hind .hind-tile .lv-round.hind-go { width: 3.25rem; height: 3.25rem; background: rgba(6, 7, 10, 0.55); color: var(--lv-tint); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--lv) 55%, transparent); backdrop-filter: blur(6px); }
+.hind .hind-tile .lv-round.hind-go::before { background: radial-gradient(90% 120% at 50% 130%, color-mix(in srgb, var(--lv) 50%, transparent), transparent 70%); }
+.hind .hind-tile .lv-round.hind-go .icon { width: 22px; height: 22px; }
+.hind .hind-tile a:is(:hover, :focus-visible) .lv-round.hind-go { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--lv) 85%, transparent), 0 0 24px -8px var(--lv); }
