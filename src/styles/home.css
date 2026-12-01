@@ -525,3 +525,18 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 [data-theme='dark'] .htech .htech-logos > li + li { border-left: 0; }
 [data-theme='dark'] .htech .htech-tile { border: 1px solid var(--card-stroke); border-radius: var(--radius-m); }
 [data-theme='dark'] .htech .htech-tile:hover { background: #fff; border-color: var(--card-stroke); }
+
+/* ---------- Case history, partner e news: tutte su bianco, più compatte ---------- */
+[data-theme='dark'] :is(.hcases, .hpartners, .hnews) { background: #fff; color-scheme: light; --navy-900: #041e42; --ink: #152334; --text: #152334; --text-muted: #44566d; --dark-muted: #5d6f86; --line: #d5dde8; --line-strong: #b9c6d6; --card-stroke: #c9d5e3; --card-stroke-hover: #005bc4; --blue-600: #005bc4; --blue-400: #368ef5; --blue-300: #005bc4; --blue-100: #eaf2fc; --link: #005bc4; --trace-head: #7fb6f8; color: var(--text); }
+[data-theme='dark'] :is(.hcases, .hpartners, .hnews) .hsec-title { color: var(--navy-900); }
+[data-theme='dark'] :is(.hcases, .hnews) .hnews-event { background: #fff; color: var(--text); }
+[data-theme='dark'] :is(.hcases, .hnews) .hnews-event-title, [data-theme='dark'] :is(.hcases, .hnews) .hnews-event-date { color: var(--navy-900); }
+[data-theme='dark'] :is(.hcases, .hnews) .hnews-event:hover .hnews-event-title { color: #005bc4; }
+[data-theme='dark'] .hpartners-marquee img { filter: none; mix-blend-mode: normal; }
+[data-theme='dark'] :is(.hcases, .hpartners, .hnews) .btn-secondary { --btn-fg: var(--navy-900); --btn-line: var(--line-strong); --btn-bg: transparent; }
+[data-theme='dark'] :is(.hcases, .hpartners, .hnews) .btn-secondary:hover { --btn-bg: var(--blue-100); --btn-line: var(--blue-600); }
+[data-theme='dark'] .hnews .chip { color: var(--navy-900); border-color: var(--line-strong); background: transparent; }
+[data-theme='dark'] .hnews .chip:hover { border-color: #005bc4; color: #005bc4; }
+.hcases { padding-block: var(--section-y) calc(var(--section-y) * 0.35); }
+.hpartners { padding-block: calc(var(--section-y) * 0.35); }
+.hnews { padding-block: calc(var(--section-y) * 0.35) var(--section-y); }
