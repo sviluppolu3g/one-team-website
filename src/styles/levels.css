@@ -1,0 +1,24 @@
+/* Livelli di navigazione: Industrie (verde acqua, quadrato), Servizi (blu, cerchio), Prodotti (ambra, rombo).
+   Gli accenti sono segnali (etichette, filetti, bordo che scorre, indici), mai sfondi.
+   Contrasti verificati: testo ≥ 4,5:1, segni grafici ≥ 3:1, su bianco e su blu #041938. */
+:root {
+  --lv-ind-mark: #1ba39c; --lv-ind-text: #0b6f6a; --lv-ind-dark: #5fd3c9;
+  --lv-svc-mark: #368ef5; --lv-svc-text: #005bc4; --lv-svc-dark: #7fb6f8;
+  --lv-prd-mark: #c97a10; --lv-prd-text: #a85e0b; --lv-prd-dark: #f7c26b;
+}
+[data-level='industrie'] { --lv-mark: var(--lv-ind-mark); --lv-text: var(--lv-ind-text); --lv-dark: var(--lv-ind-dark); }
+[data-level='servizi'] { --lv-mark: var(--lv-svc-mark); --lv-text: var(--lv-svc-text); --lv-dark: var(--lv-svc-dark); }
+[data-level='prodotti'] { --lv-mark: var(--lv-prd-mark); --lv-text: var(--lv-prd-text); --lv-dark: var(--lv-prd-dark); }
+/* su fondo scuro il colore di testo diventa la variante chiara */
+.lv-on-dark [data-level], [data-level].lv-on-dark { --lv-text: var(--lv-dark); --lv-mark: var(--lv-dark); }
+
+/* etichetta di livello: segno + nome */
+.lv-tag { display: inline-flex; align-items: center; gap: 0.55em; font-size: 0.82rem; font-weight: 600; letter-spacing: 0.02em; color: var(--lv-text); }
+.lv-shape { flex: none; width: 0.62em; height: 0.62em; background: var(--lv-mark); }
+[data-level='industrie'] .lv-shape { border-radius: 1px; }
+[data-level='servizi'] .lv-shape { border-radius: 50%; }
+[data-level='prodotti'] .lv-shape { transform: rotate(45deg) scale(0.88); border-radius: 1px; }
+/* filetto di livello sotto un titolo */
+.lv-rule { display: block; width: 3.5rem; height: 3px; background: var(--lv-mark); margin-top: 1.1rem; }
+/* card: la linea che scorre sul bordo prende il colore del livello */
+[data-theme='dark'] [data-level] { --card-stroke-hover: var(--lv-mark); }
