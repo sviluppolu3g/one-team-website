@@ -520,3 +520,8 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 [data-theme='dark'] .htech .htech-card:hover .htech-card-go { background: var(--blue-600); color: #fff; border-color: var(--blue-600); }
 [data-theme='dark'] .htech .btn-secondary { --btn-fg: var(--navy-900); --btn-line: var(--line-strong); --btn-bg: transparent; }
 [data-theme='dark'] .htech .btn-secondary:hover { --btn-bg: var(--blue-100); --btn-line: var(--blue-600); }
+/* card Tecnologie separate, con bordo e la stessa linea che scorre al passaggio del mouse */
+[data-theme='dark'] .htech .htech-logos { gap: var(--col-gap); background: transparent; border: 0; }
+[data-theme='dark'] .htech .htech-logos > li + li { border-left: 0; }
+[data-theme='dark'] .htech .htech-tile { border: 1px solid var(--card-stroke); border-radius: var(--radius-m); }
+[data-theme='dark'] .htech .htech-tile:hover { background: #fff; border-color: var(--card-stroke); }
