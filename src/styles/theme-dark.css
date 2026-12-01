@@ -164,7 +164,7 @@
 @property --trace { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
 [data-theme='dark'] :is(.hcar-card, .hnews-event, .hres-plate, .htech-card, .child-card) { position: relative; isolation: isolate; }
 [data-theme='dark'] :is(.hcar-card, .hnews-event, .hres-plate, .htech-card, .child-card)::after {
-  content: ''; position: absolute; inset: -1px; z-index: 2; pointer-events: none; border-radius: inherit; padding: 1px;
+  content: ''; position: absolute; inset: -1px; z-index: 2; pointer-events: none; border-radius: inherit; padding: 2px;
   background: conic-gradient(from -90deg at 50% 50%, var(--card-stroke-hover) 0deg, var(--card-stroke-hover) calc(var(--trace) - 14deg), var(--trace-head, #fff) var(--trace), transparent var(--trace));
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
   mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
