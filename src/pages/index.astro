@@ -239,6 +239,8 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
 
   <!-- SYSTEM INTEGRATION: sezione distintiva, diagramma interattivo -->
   <section class="hsi surface-dark surface-deep" aria-labelledby="hsi-h">
+    <!-- parte alta su bianco: titolo, testo e grafica -->
+    <div class="hsi-top">
     <div class="container">
       <div class="grid-12 hsi-head">
         <!-- a sinistra titolo + bottone; a destra il testo introduttivo, allineato in alto al titolo -->
@@ -249,6 +251,11 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
         <div class="hsi-intro" data-reveal>{P(siGroups[0].blocks).map((p, i) => <p class:list={{ 't-lead': i === 0 }}>{p.text}</p>)}</div>
       </div>
       <SiDiagram />
+    </div>
+    </div>
+    <!-- parte bassa su blu: indice di tecnologie/ambiti e servizi -->
+    <div class="hsi-bottom">
+    <div class="container">
       <!-- Layout "indice" (scelto da LU3G): righe grandi, descrizione che si apre su hover/focus; sempre visibile su touch -->
       <div class="hsi-index">
         {siGroups.slice(1).map((g) => (
@@ -268,6 +275,7 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
           </div>
         ))}
       </div>
+    </div>
     </div>
   </section>
 

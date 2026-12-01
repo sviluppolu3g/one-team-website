@@ -485,3 +485,24 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 /* bordo che scorre: nelle sezioni bianche il bordo resta grigio, la linea è blu con testa azzurra */
 [data-theme='dark'] .hprocess .hcar-card:hover { border-color: var(--card-stroke); }
 [data-theme='dark'] :is(.hprocess, .hvalue, .hind) { --trace-head: #7fb6f8; }
+
+/* ---------- System Integration: parte alta (titolo, testo, grafica) su bianco, indice sotto sul blu ---------- */
+.hsi { padding-block: 0; }
+.hsi-top { padding-block: var(--section-y) calc(var(--section-y) * 0.85); }
+.hsi-bottom { padding-block: calc(var(--section-y) * 0.8) calc(var(--section-y) * 0.35); }
+.hsi-bottom .hsi-index { margin-top: 0; }
+[data-theme='dark'] .hsi-top { background: #fff; color-scheme: light; --navy-900: #041e42; --navy-950: #021431; --ink: #152334; --text: #152334; --text-muted: #44566d; --line: #d5dde8; --dark-text: #44566d; --dark-muted: #5d6f86; --blue-600: #005bc4; --blue-400: #368ef5; --blue-300: #005bc4; --link: #005bc4; color: #152334; }
+[data-theme='dark'] .hsi-top .hsi-title { color: var(--navy-900); }
+[data-theme='dark'] .hsi-top .hsi-intro p { color: var(--text-muted); }
+[data-theme='dark'] .hsi-top .hsi-intro p.t-lead { color: var(--text); }
+[data-theme='dark'] .hsi-top .btn-on-dark { --btn-bg: transparent; --btn-fg: var(--navy-900); --btn-line: #9fb2c9; }
+[data-theme='dark'] .hsi-top .btn-on-dark:hover { --btn-bg: #eaf2fc; --btn-fg: var(--navy-900); --btn-line: #005bc4; }
+[data-theme='dark'] .hsi-top .sid { color: #1d4f8f; }
+[data-theme='dark'] .hsi-top .sid-hub-core { fill: #041e42; }
+[data-theme='dark'] .hsi-top .sid-hub-ring2 { fill: rgba(54, 142, 245, 0.1); }
+[data-theme='dark'] .hsi-top .sid-hub-label { color: var(--navy-900); }
+[data-theme='dark'] .hsi-top .sid-node { background: #fff; border-color: #b9c6d6; color: #152334; }
+[data-theme='dark'] .hsi-top .sid-node:hover, [data-theme='dark'] .hsi-top .sid-node.is-active { background: #005bc4; border-color: #005bc4; color: #fff; }
+[data-theme='dark'] .hsi-top .sid-node.is-linked { border-color: #005bc4; color: #041e42; }
+[data-theme='dark'] .hsi-top .sid-node[aria-pressed='true'] { box-shadow: 0 0 0 3px rgba(0, 91, 196, 0.22); }
+[data-theme='dark'] .hsi-top .sid-status { color: var(--text-muted); }
