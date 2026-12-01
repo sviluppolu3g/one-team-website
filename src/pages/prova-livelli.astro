@@ -1,120 +1,189 @@
 ---
-// Pagina di prova (uso interno, noindex): sistema di colori per i tre livelli di navigazione.
-// Nessun testo nuovo: nomi e titoli vengono da content/pages.json; le uniche scritte proprie sono didascalie tecniche di revisione.
+// Pagina di prova (uso interno, noindex): proposta 2 — accento di categoria nei bottoni.
+// Nessun testo nuovo: nomi, titoli ed etichette dei bottoni vengono da content/pages.json
+// (B() fallisce la build se un'etichetta non esiste nel PDF). Le sole scritte proprie sono didascalie tecniche.
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import { pages } from '../lib/content';
 import '../styles/levels.css';
 const by = (r: string) => pages.find((p: any) => p.route === r)!;
 const kids = (r: string) => pages.filter((p: any) => p.route.startsWith(r + '/') && p.route.split('/').length === 3);
+const B = (t: string) => {
+  for (const p of pages as any[]) for (const b of p.blocks) if (b.type === 'button' && b.text === t) return { text: b.text, href: b.href };
+  throw new Error('Etichetta non presente nel PDF: ' + t);
+};
 const LV = [
-  { id: 'industrie', root: by('/industrie'), items: kids('/industrie') },
-  { id: 'servizi', root: by('/servizi'), items: kids('/servizi') },
-  { id: 'prodotti', root: by('/prodotti'), items: kids('/prodotti') },
+  { id: 'industrie', hex: '#FF2FA3', name: 'Synth Magenta', root: by('/industrie'), items: kids('/industrie'), main: B('Scopri le Industrie'), alt: B('Trova la soluzione adatta'), sample: by('/industrie/infrastrutture') },
+  { id: 'servizi', hex: '#3D5AFE', name: 'Electric Cobalt', root: by('/servizi'), items: kids('/servizi'), main: B('Scopri i servizi'), alt: B('Scopri i servizi GIS'), sample: by('/servizi/gis') },
+  { id: 'prodotti', hex: '#FF8A1E', name: 'Toxic Amber', root: by('/prodotti'), items: kids('/prodotti'), main: B('Scopri i Prodotti'), alt: B('Scopri tutti i prodotti One Team'), sample: by('/prodotti/esri') },
 ];
-const sample = { industrie: by('/industrie/infrastrutture'), servizi: by('/servizi/gis'), prodotti: by('/prodotti/esri') } as Record<string, any>;
-const Tag = (id: string) => LV.find((l) => l.id === id)!.root.navLabel;
+const talk = B('Parla con un esperto');
+const NEU = [['Void Black', '#06070A'], ['Titanium Fog', '#AEB6C2'], ['Holographic Pearl', '#F5F7FF']];
 ---
 <Base title="Prova livelli · One Team (uso interno)" description="Pagina di prova interna." route="/prova-livelli" noindex>
   <div class="pl">
-    <section class="pl-white">
+    <!-- 1. Palette -->
+    <section class="pl-void">
       <div class="container">
-        <p class="pl-note">Pagina di prova — colori di accento per i tre livelli (non pubblica)</p>
-        <ul role="list" class="pl-legend">
+        <p class="pl-note">Pagina di prova — proposta 2: il colore di categoria vive nei bottoni (non pubblica)</p>
+        <ul role="list" class="pl-swatches">
           {LV.map((l) => (
-            <li data-level={l.id}>
-              <span class="pl-sw"></span>
-              <span class="lv-tag"><span class="lv-shape"></span>{l.root.navLabel}</span>
+            <li class="pl-sw" data-level={l.id}>
+              <span class="pl-sw-glow"></span>
+              <span class="pl-sw-cat">{l.root.navLabel}</span>
+              <span class="pl-sw-name">{l.name}</span>
+              <span class="pl-sw-hex">{l.hex}</span>
+              <a class="btn lv-btn" href={l.main.href}>{l.main.text}<Icon name="arrow" size={18} /></a>
             </li>
           ))}
         </ul>
-
-        <h2 class="pl-h">Menu</h2>
-        <div class="pl-menu">
-          {LV.map((l) => (
-            <div class="pl-col" data-level={l.id}>
-              <p class="pl-col-h"><span class="lv-shape"></span>{l.root.navLabel}</p>
-              <ul role="list">{l.items.map((p: any) => <li><a href={p.route}>{p.navLabel}</a></li>)}</ul>
-            </div>
-          ))}
-        </div>
-
-        <h2 class="pl-h">Card</h2>
-        <ul role="list" class="pl-cards">
-          {LV.map((l) => (
-            <li><a class="htech-card pl-card" data-level={l.id} href={sample[l.id].route}>
-              <span class="lv-tag"><span class="lv-shape"></span>{Tag(l.id)}</span>
-              <span class="pl-card-t">{sample[l.id].navLabel}</span>
-              <span class="pl-card-s">{sample[l.id].h1}</span>
-              <Icon name="arrow" size={20} class="pl-card-go" />
-            </a></li>
-          ))}
+        <ul role="list" class="pl-neutrals">
+          {NEU.map(([n, h]) => <li><span style={`background:${h}`}></span>{n} <code>{h}</code></li>)}
         </ul>
-
-        <h2 class="pl-h">Collegamenti in fondo a una pagina Industria</h2>
-        <div class="pl-related">
-          <div data-level="servizi"><p class="lv-tag"><span class="lv-shape"></span>{Tag('servizi')}</p>
-            <ul role="list">{['/servizi/gis', '/servizi/bim', '/servizi/asset-management'].map((r) => <li><a href={r}>{by(r).navLabel}<Icon name="arrow" size={16} /></a></li>)}</ul></div>
-          <div data-level="prodotti"><p class="lv-tag"><span class="lv-shape"></span>{Tag('prodotti')}</p>
-            <ul role="list">{['/prodotti/esri', '/prodotti/autodesk', '/prodotti/accruent'].map((r) => <li><a href={r}>{by(r).navLabel}<Icon name="arrow" size={16} /></a></li>)}</ul></div>
-        </div>
       </div>
     </section>
 
-    <section class="pl-dark lv-on-dark">
+    <!-- 2. Hero su blu: titolo neutro, solo il bottone porta la categoria -->
+    <section class="pl-blue">
       <div class="container">
-        <h2 class="pl-h">Hero delle pagine interne (su blu)</h2>
+        <h2 class="pl-h">Hero delle pagine interne</h2>
         <div class="pl-heroes">
           {LV.map((l) => (
             <div class="pl-hero" data-level={l.id}>
-              <p class="lv-tag"><span class="lv-shape"></span>{l.root.navLabel}</p>
-              <p class="pl-hero-t">{sample[l.id].h1}</p>
-              <span class="lv-rule"></span>
+              <p class="pl-eyebrow"><span class="lv-dot"></span>{l.root.navLabel}</p>
+              <p class="pl-hero-t">{l.sample.h1}</p>
+              <div class="pl-ctas">
+                <a class="btn lv-btn" href={l.alt.href ?? l.root.route}>{l.alt.text}<Icon name="arrow" size={18} /></a>
+                <a class="btn lv-neutral" href={talk.href}>{talk.text}<Icon name="arrow" size={18} /></a>
+              </div>
             </div>
           ))}
         </div>
+
+        <h2 class="pl-h">Set di bottoni su blu</h2>
+        <div class="pl-sets">
+          {LV.map((l) => (
+            <div class="pl-set" data-level={l.id}>
+              <p class="pl-set-h">{l.root.navLabel}</p>
+              <a class="btn lv-btn" href={l.main.href}>{l.main.text}<Icon name="arrow" size={18} /></a>
+              <a class="btn lv-glass" href={l.alt.href ?? l.root.route}>{l.alt.text}<Icon name="arrow" size={18} /></a>
+              <a class="lv-round" href={l.root.route} aria-label={l.root.navLabel}><Icon name="arrow" size={18} /></a>
+            </div>
+          ))}
+        </div>
+
         <h2 class="pl-h">Card su blu</h2>
         <ul role="list" class="pl-cards">
           {LV.map((l) => (
-            <li><a class="htech-card pl-card" data-level={l.id} href={sample[l.id].route}>
-              <span class="lv-tag"><span class="lv-shape"></span>{Tag(l.id)}</span>
-              <span class="pl-card-t">{sample[l.id].navLabel}</span>
-              <span class="pl-card-s">{sample[l.id].h1}</span>
-              <Icon name="arrow" size={20} class="pl-card-go" />
+            <li><a class="pl-card" data-level={l.id} href={l.sample.route}>
+              <span class="pl-eyebrow"><span class="lv-dot"></span>{l.root.navLabel}</span>
+              <span class="pl-card-t">{l.sample.navLabel}</span>
+              <span class="pl-card-s">{l.sample.h1}</span>
+              <span class="lv-round pl-card-go"><Icon name="arrow" size={18} /></span>
             </a></li>
           ))}
         </ul>
+      </div>
+    </section>
+
+    <!-- 3. Su bianco -->
+    <section class="pl-white lv-on-light">
+      <div class="container">
+        <h2 class="pl-h">Menu: voci neutre, bottone di categoria in fondo</h2>
+        <div class="pl-menu">
+          {LV.map((l) => (
+            <div class="pl-col" data-level={l.id}>
+              <p class="pl-col-h"><span class="lv-dot"></span>{l.root.navLabel}</p>
+              <ul role="list">{l.items.map((p: any) => <li><a href={p.route}>{p.navLabel}</a></li>)}</ul>
+              <a class="btn lv-btn" href={l.main.href}>{l.main.text}<Icon name="arrow" size={18} /></a>
+            </div>
+          ))}
+        </div>
+
+        <h2 class="pl-h">Set di bottoni su bianco</h2>
+        <div class="pl-sets">
+          {LV.map((l) => (
+            <div class="pl-set" data-level={l.id}>
+              <p class="pl-set-h">{l.root.navLabel}</p>
+              <a class="btn lv-btn" href={l.main.href}>{l.main.text}<Icon name="arrow" size={18} /></a>
+              <a class="btn lv-glass" href={l.alt.href ?? l.root.route}>{l.alt.text}<Icon name="arrow" size={18} /></a>
+              <a class="lv-round" href={l.root.route} aria-label={l.root.navLabel}><Icon name="arrow" size={18} /></a>
+            </div>
+          ))}
+        </div>
+
+        <h2 class="pl-h">Card su bianco</h2>
+        <ul role="list" class="pl-cards">
+          {LV.map((l) => (
+            <li><a class="pl-card" data-level={l.id} href={l.sample.route}>
+              <span class="pl-eyebrow"><span class="lv-dot"></span>{l.root.navLabel}</span>
+              <span class="pl-card-t">{l.sample.navLabel}</span>
+              <span class="pl-card-s">{l.sample.h1}</span>
+              <span class="lv-round pl-card-go"><Icon name="arrow" size={18} /></span>
+            </a></li>
+          ))}
+        </ul>
+
+        <h2 class="pl-h">Fondo di una pagina Industria: rimandi agli altri livelli</h2>
+        <div class="pl-related">
+          {LV.filter((l) => l.id !== 'industrie').map((l) => (
+            <div data-level={l.id}>
+              <p class="pl-col-h"><span class="lv-dot"></span>{l.root.navLabel}</p>
+              <ul role="list">{l.items.slice(0, 3).map((p: any) => <li><a href={p.route}>{p.navLabel}<span class="lv-round"><Icon name="arrow" size={16} /></span></a></li>)}</ul>
+              <a class="btn lv-glass" href={l.main.href}>{l.main.text}<Icon name="arrow" size={18} /></a>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   </div>
 </Base>
 <style is:global>
-  .pl-white { background: #fff; color: #152334; padding-block: 5rem 4rem; --card-stroke: #c9d5e3; --text: #152334; --text-muted: #44566d; --navy-900: #041e42; --trace-head: #ffffff; }
-  .pl-dark { padding-block: 4rem 6rem; }
-  .pl-note { font-size: 0.85rem; color: #5d6f86; margin-bottom: 2rem; }
-  .pl-h { font-size: 1.6rem; font-weight: 300; font-stretch: 105%; letter-spacing: -0.02em; margin: 3.5rem 0 1.25rem; }
-  .pl-legend { display: flex; flex-wrap: wrap; gap: 2.5rem; margin: 0; padding: 0; }
-  .pl-legend li { display: grid; gap: 0.75rem; }
-  .pl-sw { width: 9rem; height: 0.5rem; background: var(--lv-mark); }
-  .pl-legend .lv-tag { font-size: 1.05rem; }
-  .pl-menu { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; padding: 2rem; border: 1px solid #d5dde8; }
-  .pl-col-h { display: flex; align-items: center; gap: 0.6rem; font-weight: 640; color: #041e42; padding-bottom: 0.8rem; margin-bottom: 0.8rem; border-bottom: 2px solid var(--lv-mark); }
-  .pl-col ul { margin: 0; padding: 0; display: grid; gap: 0.15rem; }
-  .pl-col a { display: block; padding: 0.35rem 0; color: #152334; text-decoration: none; font-size: 0.95rem; }
-  .pl-col a:hover { color: var(--lv-text); }
+  .pl-void { background: #06070a; color: #f5f7ff; padding-block: 5rem 4rem; }
+  .pl-blue { padding-block: 4rem 5rem; }
+  .pl-white { background: #fff; color: #152334; padding-block: 4rem 6rem; --text: #152334; --text-muted: #44566d; --navy-900: #041e42; }
+  .pl-note { font-size: 0.85rem; color: #aeb6c2; margin-bottom: 2.5rem; }
+  .pl-h { font-size: 1.6rem; font-weight: 300; font-stretch: 105%; letter-spacing: -0.02em; margin: 3.5rem 0 1.5rem; }
+  .pl-blue .pl-h:first-child, .pl-white .pl-h:first-child { margin-top: 0; }
+  .pl-swatches { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; margin: 0; padding: 0; }
+  .pl-sw { position: relative; overflow: hidden; display: grid; align-content: end; gap: 0.35rem; min-height: 340px; padding: 1.75rem; border-radius: 22px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.07), rgba(255,255,255,0.015)), #0b0d12; border: 1px solid rgba(174,182,194,0.18); }
+  .pl-sw-glow { position: absolute; inset: auto -20% 35% -20%; height: 70%; background: radial-gradient(closest-side, color-mix(in srgb, var(--lv) 70%, transparent), transparent); filter: blur(30px); opacity: 0.55; pointer-events: none; }
+  .pl-sw > :not(.pl-sw-glow) { position: relative; }
+  .pl-sw-cat { font-size: 2.2rem; font-weight: 300; font-stretch: 105%; letter-spacing: -0.03em; }
+  .pl-sw-name { color: #aeb6c2; font-size: 0.95rem; }
+  .pl-sw-hex { font-family: ui-monospace, monospace; font-size: 0.8rem; color: #aeb6c2; margin-bottom: 1.25rem; }
+  .pl-sw .btn { justify-self: start; }
+  .pl-neutrals { display: flex; flex-wrap: wrap; gap: 2rem; margin: 2rem 0 0; padding: 0; list-style: none; color: #aeb6c2; font-size: 0.9rem; }
+  .pl-neutrals li { display: flex; align-items: center; gap: 0.6rem; }
+  .pl-neutrals span { width: 1.4rem; height: 1.4rem; border-radius: 6px; border: 1px solid rgba(174,182,194,0.35); }
+  .pl-neutrals code { font-size: 0.8rem; }
+  .pl-eyebrow { display: inline-flex; align-items: center; gap: 0.55rem; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: inherit; opacity: 0.85; }
+  .pl-heroes { display: grid; gap: 3.5rem; }
+  .pl-hero-t { font-size: clamp(2rem, 1.2rem + 3vw, 3.6rem); font-weight: 300; font-stretch: 105%; letter-spacing: -0.035em; line-height: 1.05; color: #fff; margin: 0.8rem 0 1.6rem; max-width: 22ch; }
+  .pl-ctas { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  .pl-sets { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+  .pl-set { display: grid; justify-items: start; gap: 0.85rem; }
+  .pl-set-h { font-size: 0.85rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; opacity: 0.7; }
   .pl-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--col-gap); margin: 0; padding: 0; }
-  .pl-card { position: relative; display: flex; flex-direction: column; gap: 0.6rem; min-height: 240px; height: 100%; padding: 1.75rem; background: transparent; border: 1px solid var(--card-stroke); border-radius: var(--radius-m); text-decoration: none; color: var(--text); }
-  .pl-white .pl-card { background: #fff; }
+  .pl-card { position: relative; display: flex; flex-direction: column; gap: 0.6rem; min-height: 240px; height: 100%; padding: 1.75rem; border: 1px solid var(--card-stroke); border-radius: var(--radius-m); text-decoration: none; color: var(--text); transition: border-color 0.3s; }
+  .pl-card:hover { border-color: rgba(255,255,255,0.45); }
+  .pl-white .pl-card { background: #fff; border-color: #c9d5e3; }
+  .pl-white .pl-card:hover { border-color: #8798ae; }
   .pl-card-t { margin-top: auto; font-size: 1.8rem; font-weight: 300; font-stretch: 105%; letter-spacing: -0.03em; color: var(--navy-900); }
-  .pl-dark .pl-card-t { color: #fff; }
+  .pl-blue .pl-card-t { color: #fff; }
   .pl-card-s { color: var(--text-muted); max-width: 32ch; }
-  .pl-card-go { position: absolute; right: 1.5rem; top: 1.5rem; color: var(--lv-text); }
-  .pl-related { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
-  .pl-related ul { margin: 0.75rem 0 0; padding: 0; border-top: 1px solid #d5dde8; }
-  .pl-related a { display: flex; justify-content: space-between; align-items: center; padding: 0.9rem 0; border-bottom: 1px solid #d5dde8; color: #152334; text-decoration: none; font-size: 1.15rem; }
-  .pl-related a:hover { color: var(--lv-text); }
-  .pl-related a .icon { color: var(--lv-mark); }
-  .pl-heroes { display: grid; gap: 3rem; }
-  .pl-hero-t { font-size: clamp(2rem, 1.2rem + 3vw, 3.8rem); font-weight: 300; font-stretch: 105%; letter-spacing: -0.035em; line-height: 1.04; color: #fff; margin-top: 0.9rem; max-width: 22ch; }
-  @media (max-width: 860px) { .pl-menu, .pl-cards, .pl-related { grid-template-columns: 1fr; } }
+  .pl-card-go { position: absolute; right: 1.5rem; top: 1.5rem; }
+  .pl-menu { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem; padding: 2rem; border: 1px solid #d5dde8; border-radius: var(--radius-m); }
+  .pl-col { display: flex; flex-direction: column; }
+  .pl-col-h { display: flex; align-items: center; gap: 0.6rem; font-weight: 640; color: #041e42; padding-bottom: 0.8rem; margin-bottom: 0.6rem; border-bottom: 1px solid #d5dde8; }
+  .pl-col ul { margin: 0 0 1.5rem; padding: 0; display: grid; gap: 0.1rem; }
+  .pl-col a:not(.btn) { display: block; padding: 0.35rem 0; color: #152334; text-decoration: none; font-size: 0.95rem; }
+  .pl-col a:not(.btn):hover { color: #041e42; text-decoration: underline; text-underline-offset: 3px; }
+  .pl-col .btn { margin-top: auto; align-self: start; }
+  .pl-related { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem; }
+  .pl-related ul { margin: 0 0 1.5rem; padding: 0; }
+  .pl-related li a { display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 0; border-bottom: 1px solid #d5dde8; color: #152334; text-decoration: none; font-size: 1.15rem; }
+  .pl-related .lv-round { width: 2.25rem; height: 2.25rem; }
+  @media (max-width: 860px) { .pl-swatches, .pl-sets, .pl-menu, .pl-cards, .pl-related { grid-template-columns: 1fr; } .pl-sw { min-height: 260px; } }
 </style>

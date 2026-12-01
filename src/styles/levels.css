@@ -1,24 +1,60 @@
-/* Livelli di navigazione: Industrie (verde acqua, quadrato), Servizi (blu, cerchio), Prodotti (ambra, rombo).
-   Gli accenti sono segnali (etichette, filetti, bordo che scorre, indici), mai sfondi.
-   Contrasti verificati: testo ≥ 4,5:1, segni grafici ≥ 3:1, su bianco e su blu #041938. */
+/* ==========================================================================
+   Livelli di navigazione — proposta 2: l'accento vive nei bottoni.
+   Industrie = Synth Magenta · Servizi = Electric Cobalt · Prodotti = Toxic Amber.
+   Neutri: Void Black #06070A, Titanium Fog #AEB6C2, Holographic Pearl #F5F7FF.
+   Contrasto: cobalto con testo bianco (5.1:1); magenta e ambra con testo Void Black (5.9:1 e 8.5:1).
+   ========================================================================== */
 :root {
-  --lv-ind-mark: #1ba39c; --lv-ind-text: #0b6f6a; --lv-ind-dark: #5fd3c9;
-  --lv-svc-mark: #368ef5; --lv-svc-text: #005bc4; --lv-svc-dark: #7fb6f8;
-  --lv-prd-mark: #c97a10; --lv-prd-text: #a85e0b; --lv-prd-dark: #f7c26b;
+  --void: #06070a; --fog: #aeb6c2; --pearl: #f5f7ff;
+  --lv-ind: #ff2fa3; --lv-ind-on: #06070a; --lv-ind-ink: #c8137d; --lv-ind-tint: #ff7cc4;
+  --lv-svc: #3d5afe; --lv-svc-on: #ffffff; --lv-svc-ink: #2f49e6; --lv-svc-tint: #8a9bff;
+  --lv-prd: #ff8a1e; --lv-prd-on: #06070a; --lv-prd-ink: #b35406; --lv-prd-tint: #ffb26b;
 }
-[data-level='industrie'] { --lv-mark: var(--lv-ind-mark); --lv-text: var(--lv-ind-text); --lv-dark: var(--lv-ind-dark); }
-[data-level='servizi'] { --lv-mark: var(--lv-svc-mark); --lv-text: var(--lv-svc-text); --lv-dark: var(--lv-svc-dark); }
-[data-level='prodotti'] { --lv-mark: var(--lv-prd-mark); --lv-text: var(--lv-prd-text); --lv-dark: var(--lv-prd-dark); }
-/* su fondo scuro il colore di testo diventa la variante chiara */
-.lv-on-dark [data-level], [data-level].lv-on-dark { --lv-text: var(--lv-dark); --lv-mark: var(--lv-dark); }
+[data-level='industrie'] { --lv: var(--lv-ind); --lv-on: var(--lv-ind-on); --lv-ink: var(--lv-ind-ink); --lv-tint: var(--lv-ind-tint); }
+[data-level='servizi']   { --lv: var(--lv-svc); --lv-on: var(--lv-svc-on); --lv-ink: var(--lv-svc-ink); --lv-tint: var(--lv-svc-tint); }
+[data-level='prodotti']  { --lv: var(--lv-prd); --lv-on: var(--lv-prd-on); --lv-ink: var(--lv-prd-ink); --lv-tint: var(--lv-prd-tint); }
 
-/* etichetta di livello: segno + nome */
-.lv-tag { display: inline-flex; align-items: center; gap: 0.55em; font-size: 0.82rem; font-weight: 600; letter-spacing: 0.02em; color: var(--lv-text); }
-.lv-shape { flex: none; width: 0.62em; height: 0.62em; background: var(--lv-mark); }
-[data-level='industrie'] .lv-shape { border-radius: 1px; }
-[data-level='servizi'] .lv-shape { border-radius: 50%; }
-[data-level='prodotti'] .lv-shape { transform: rotate(45deg) scale(0.88); border-radius: 1px; }
-/* filetto di livello sotto un titolo */
-.lv-rule { display: block; width: 3.5rem; height: 3px; background: var(--lv-mark); margin-top: 1.1rem; }
-/* card: la linea che scorre sul bordo prende il colore del livello */
-[data-theme='dark'] [data-level] { --card-stroke-hover: var(--lv-mark); }
+/* Bottone pieno di categoria: tinta piena, riflesso in alto, alone colorato al passaggio */
+.btn.lv-btn {
+  --btn-bg: var(--lv); --btn-fg: var(--lv-on); --btn-line: transparent;
+  background: linear-gradient(180deg, rgba(255,255,255,0.22), rgba(255,255,255,0) 55%), var(--lv);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.35), 0 0 0 0 transparent;
+  border-radius: 999px; padding-inline: 1.35rem 1.1rem;
+}
+.btn.lv-btn:hover, .btn.lv-btn:focus-visible {
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.45), 0 0 0 1px var(--lv), 0 8px 28px -6px color-mix(in srgb, var(--lv) 70%, transparent);
+  transform: translateY(-1px);
+}
+
+/* Bottone "vetro": fondo scuro traslucido, bordo e testo nella tinta (come i campioni dell'ispirazione) */
+.btn.lv-glass {
+  --btn-fg: var(--lv-tint); --btn-line: color-mix(in srgb, var(--lv) 55%, transparent);
+  background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.01)), rgba(6,7,10,0.55);
+  backdrop-filter: blur(8px); border-radius: 999px; padding-inline: 1.35rem 1.1rem;
+}
+.btn.lv-glass:hover, .btn.lv-glass:focus-visible {
+  --btn-fg: #fff; --btn-line: var(--lv);
+  box-shadow: inset 0 0 0 1px var(--lv), 0 0 24px -4px color-mix(in srgb, var(--lv) 65%, transparent), inset 0 0 18px -8px var(--lv);
+}
+/* Su fondo bianco il "vetro" diventa un contorno con testo nella tinta scura */
+.lv-on-light .btn.lv-glass { --btn-fg: var(--lv-ink); --btn-line: color-mix(in srgb, var(--lv) 60%, #fff); background: #fff; backdrop-filter: none; }
+.lv-on-light .btn.lv-glass:hover { --btn-fg: var(--lv-ink); box-shadow: inset 0 0 0 1px var(--lv), 0 6px 22px -8px color-mix(in srgb, var(--lv) 60%, transparent); }
+
+/* Bottone tondo con freccia (card, menu) */
+.lv-round {
+  display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; flex: none;
+  background: linear-gradient(180deg, rgba(255,255,255,0.22), rgba(255,255,255,0) 55%), var(--lv); color: var(--lv-on);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.35);
+  transition: box-shadow var(--dur-2) var(--ease-out), transform var(--dur-2) var(--ease-out);
+}
+a:hover > .lv-round, a:focus-visible > .lv-round, .lv-round:hover { transform: translateX(3px); box-shadow: inset 0 1px 0 rgba(255,255,255,0.45), 0 6px 22px -6px color-mix(in srgb, var(--lv) 75%, transparent); }
+
+/* Puntino di categoria: unico altro segno colorato ammesso, piccolo */
+.lv-dot { display: inline-block; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--lv); flex: none; }
+
+/* Bottone neutro (contatti): Holographic Pearl */
+.btn.lv-neutral { --btn-bg: var(--pearl); --btn-fg: var(--void); --btn-line: transparent; border-radius: 999px; padding-inline: 1.35rem 1.1rem; }
+.btn.lv-neutral:hover { --btn-bg: #fff; box-shadow: 0 8px 26px -10px rgba(245,247,255,0.6); }
+.lv-on-light .btn.lv-neutral { --btn-bg: var(--void); --btn-fg: var(--pearl); }
+
+@media (prefers-reduced-motion: reduce) { .btn.lv-btn:hover, .lv-round { transform: none !important; } }
