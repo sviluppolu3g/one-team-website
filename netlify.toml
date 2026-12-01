@@ -1,0 +1,15 @@
+# Anteprima di revisione (non è il sito pubblico oneteam.it).
+# Netlify ricostruisce il sito a ogni push su main.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+  ASTRO_TELEMETRY_DISABLED = "1"
+  PUBLIC_STAGING = "true"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
