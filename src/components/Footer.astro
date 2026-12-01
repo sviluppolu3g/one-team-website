@@ -1,8 +1,9 @@
 ---
-// Footer: contatti dalla pagina Contatti del PDF (p100) e alberatura completa.
+// Footer: contatti della sede (forniti da LU3G il 01/12) e alberatura di Servizi, Prodotti, Industrie.
 import { navigation, asset } from '../lib/content';
 import Icon from './Icon.astro';
-const nav = navigation();
+// solo Servizi, Prodotti e Industrie (richiesta LU3G, 01/12)
+const nav = ['/servizi', '/prodotti', '/industrie'].map((h) => navigation().find((g) => g.href === h)).filter(Boolean) as ReturnType<typeof navigation>;
 const logo = asset('brand.logoWhite') ?? asset('brand.logo') ?? { src: '/assets/brand/one-team-logo.png' };
 const isWhite = !!asset('brand.logoWhite');
 const year = new Date().getFullYear();
@@ -13,10 +14,11 @@ const year = new Date().getFullYear();
     <div class="footer-id">
       <a href="/" class="footer-logo" aria-label="One Team — Home"><img src={logo.src} alt="One Team" width="170" height="48" class:list={{ 'logo-invert': !isWhite }} loading="lazy" /></a>
       <address class="footer-address">
-        <strong>One Team S.p.A.</strong><br />
-        Via Winckelmann, 1<br />20146 Milano<br />
-        <a href="tel:+390247719331" class="tnum">Tel. 02 47719331</a><br />
-        <a href="mailto:oneteam@oneteam.it">oneteam@oneteam.it</a>
+        <strong>Sede Legale e Direzione Generale</strong><br />
+        Via Winckelmann, 1 – 20146 Milano (MI)<br />
+        <a href="tel:+390247719331" class="tnum">Tel. 02 47719331</a> – <span class="tnum">Fax. 02 47719332</span><br />
+        <a href="mailto:oneteam@oneteam.it">oneteam@oneteam.it</a><br />
+        <a href="mailto:oneteamspa@legalmail.it">oneteamspa@legalmail.it</a>
       </address>
       <div class="footer-ctas">
         <a class="btn btn-on-dark" href="/contatti"><span>Contatti</span><Icon name="arrow" /></a>

@@ -11,7 +11,6 @@ import AreaGraphic from '../components/AreaGraphic.astro';
 import SiDiagram from '../components/SiDiagram.astro';
 import { byRoute, splitSections, groupByH3, asset, dynamic, AREA_KEYS, type Block } from '../lib/content';
 import { HERO_IMAGE } from '../lib/visuals';
-import { levelOf } from '../lib/levels';
 // contorno della scritta del logo, ricavato dal PNG ufficiale @2x (tools: vedi commit) — importato da Vite
 import wordmarkOutline from '../assets/brand/one-team-wordmark-outline@4x.png?url';
 
@@ -192,7 +191,7 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
       <div class="hprocess-head">
         <h2 id="hprocess-h" class="t-h2 hsec-title" data-reveal>{sProcess.heading}</h2>
         {P(sProcess.blocks).map((p) => <p class="t-lead hprocess-lead">{p.text}</p>)}
-        <a class="btn btn-secondary lv-btn hprocess-cfg" data-level="servizi" href="/servizi#configuratore"><span>{byRoute['/servizi'].blocks.find((b: any) => b.type === 'button' && /servizio adatto/.test(b.text))?.text}</span><Icon name="arrow" /></a>
+        <a class="btn btn-secondary hprocess-cfg" href="/servizi#configuratore"><span>{byRoute['/servizi'].blocks.find((b: any) => b.type === 'button' && /servizio adatto/.test(b.text))?.text}</span><Icon name="arrow" /></a>
       </div>
       <!-- Carosello manuale (frecce, trascinamento, swipe, tastiera): una card per esigenza con i servizi collegati come bottoni -->
       <div class="hneeds" data-carousel role="region" aria-roledescription="carosello" aria-label={sProcess.heading!}>
@@ -202,7 +201,7 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
               <p class="hcar-title">{n.text}</p>
               <ul role="list" class="hcar-btns">
                 {NEED_LINKS[i].map((r) => byRoute[r] && (
-                  <li><a class="btn btn-secondary lv-btn hcar-btn" data-level={levelOf(r)} href={r}><span>{byRoute[r].title.split(' – ')[0]}</span><Icon name="arrow" size={16} /></a></li>
+                  <li><a class="btn btn-secondary hcar-btn" href={r}><span>{byRoute[r].title.split(' – ')[0]}</span><Icon name="arrow" size={16} /></a></li>
                 ))}
               </ul>
             </li>
@@ -229,9 +228,9 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
     <ul role="list" class="hind-mosaic" data-reveal="stagger">
         {industryBtns.map((b: any, i: number) => { const a = indImg[b.href] ? asset(indImg[b.href]!) : undefined; return (
           <li class={`hind-tile hind-tile-${i}`}>
-            <a href={b.href} data-level={levelOf(b.href)}>
+            <a href={b.href}>
               {a && <Img src={a.src} alt="" width={a.width} height={a.height} class="hind-img" sizes="(max-width: 760px) 100vw, 60vw" />}
-              <span class="hind-name"><span class="hind-name-t">{b.text}</span><span class="lv-round hind-go" aria-hidden="true"><Icon name="arrow" size={22} /></span></span>
+              <span class="hind-name"><span class="hind-name-t">{b.text}</span><Icon name="arrow" size={20} /></span>
             </a>
           </li>
         ); })}
