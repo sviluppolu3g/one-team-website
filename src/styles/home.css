@@ -506,3 +506,17 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 [data-theme='dark'] .hsi-top .sid-node.is-linked { border-color: #005bc4; color: #041e42; }
 [data-theme='dark'] .hsi-top .sid-node[aria-pressed='true'] { box-shadow: 0 0 0 3px rgba(0, 91, 196, 0.22); }
 [data-theme='dark'] .hsi-top .sid-status { color: var(--text-muted); }
+
+/* ---------- Tecnologie e prodotti su fondo bianco (loghi nei colori originali) ---------- */
+[data-theme='dark'] .htech { background: #fff; color-scheme: light; --navy-900: #041e42; --ink: #152334; --text: #152334; --text-muted: #44566d; --line: #d5dde8; --line-strong: #b9c6d6; --card-stroke: #c9d5e3; --card-stroke-hover: #005bc4; --blue-600: #005bc4; --blue-400: #368ef5; --blue-300: #005bc4; --blue-100: #eaf2fc; --link: #005bc4; --trace-head: #7fb6f8; color: var(--text); }
+[data-theme='dark'] .htech .hsec-title, [data-theme='dark'] .htech .htech-sub { color: var(--navy-900); }
+[data-theme='dark'] .htech .hsec-intro { color: var(--text-muted); }
+[data-theme='dark'] .htech .htech-logo img, [data-theme='dark'] .htech .htech-card-mark img { filter: none; mix-blend-mode: normal; }
+[data-theme='dark'] .htech .htech-tile { background: #fff; color: var(--navy-900); }
+[data-theme='dark'] .htech .htech-tile:hover { background: var(--blue-100); }
+[data-theme='dark'] .htech .htech-tile:hover .htech-label { color: var(--blue-600); }
+[data-theme='dark'] .htech .htech-card { background: #fff; color: var(--text); }
+[data-theme='dark'] .htech .htech-card-go { background: #fff; color: var(--navy-900); border-color: var(--line-strong); }
+[data-theme='dark'] .htech .htech-card:hover .htech-card-go { background: var(--blue-600); color: #fff; border-color: var(--blue-600); }
+[data-theme='dark'] .htech .btn-secondary { --btn-fg: var(--navy-900); --btn-line: var(--line-strong); --btn-bg: transparent; }
+[data-theme='dark'] .htech .btn-secondary:hover { --btn-bg: var(--blue-100); --btn-line: var(--blue-600); }
