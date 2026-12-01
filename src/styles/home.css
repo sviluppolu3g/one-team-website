@@ -582,3 +582,6 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 .htech-card { min-height: 240px; }
 .htech-card-mark { margin-bottom: clamp(1.5rem, 1rem + 1.5vw, 3rem); }
 .htech-tile { min-height: 170px; }
+
+/* Titoli di sezione in light come il titolo dell'hero (stessa dimensione di prima) */
+:is(.hsec-title, .hsi-title, .hvalue-title, .hcta-title) { font-weight: 300 !important; font-stretch: 105% !important; letter-spacing: -0.035em !important; }
