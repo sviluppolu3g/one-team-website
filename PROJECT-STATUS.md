@@ -74,3 +74,9 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
 - Su richiesta LU3G i bottoni tornano ai colori di prima (niente accento per Industrie/Servizi/Prodotti). Resta solo la pagina di prova `/prova-livelli` (noindex) con `src/styles/levels.css`.
 - Home, mosaico Industrie: titoli in light (senza colore di categoria).
 - Footer: solo colonne Servizi, Prodotti, Industrie; contatti della Sede Legale e Direzione Generale forniti da LU3G (indirizzo, tel., fax, e-mail, PEC).
+
+## 01/12/2026 — pagina Servizi ridisegnata (template dedicato)
+- `src/templates/ServiziHub.astro` + `src/styles/servizi-hub.css` (usato solo per `/servizi`, da `[...slug].astro`). Riusa le classi della Home (indice servizi, carosello).
+- Header e hero bianchi (header del sito chiaro sopra le sezioni bianche, blu sulle sezioni blu), card dei servizi animate, titoli light.
+- Introduzione bianca; indice servizi su blu come in Home; "Parti dal problema" a carosello su bianco (servizi collegati dalla tabella del configuratore); configuratore su blu con sfondo animato; Competenze integrate a carosello con le immagini delle Industrie; "Non sai ancora…" con 3 card; chiusura separata con riga e divisorio verticale.
+- `src/motion/home.ts`: il carosello ora gestisce più caroselli nella stessa pagina.

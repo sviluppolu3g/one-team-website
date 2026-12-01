@@ -162,8 +162,7 @@ if (marquee) {
 }
 
 // Carosello delle esigenze: frecce, trascinamento col mouse, swipe nativo, tastiera (frecce sulla traccia)
-const car = document.querySelector<HTMLElement>('[data-carousel]');
-if (car) {
+document.querySelectorAll<HTMLElement>('[data-carousel]').forEach((car) => {
   const track = car.querySelector<HTMLElement>('[data-car-track]')!;
   const prev = car.querySelector<HTMLButtonElement>('[data-car-prev]')!;
   const next = car.querySelector<HTMLButtonElement>('[data-car-next]')!;
@@ -191,7 +190,7 @@ if (car) {
   addEventListener('pointerup', () => { if (!down) return; down = false; if (moved) { track.classList.remove('is-dragging'); const i = Math.round(track.scrollLeft / step()); track.scrollTo({ left: i * step(), behavior: 'smooth' }); } });
   track.addEventListener('click', (e) => { if (moved) { e.preventDefault(); moved = false; } }, true);
   addEventListener('resize', update); update();
-}
+});
 
 // Sfondo della sezione ricerca: caricato solo quando entra in viewport (desktop)
 const resBg = document.querySelector<HTMLCanvasElement>('[data-research-bg]');

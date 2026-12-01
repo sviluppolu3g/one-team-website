@@ -1,0 +1,216 @@
+---
+// Pagina "Servizi" (hub): composizione dedicata, stessa impostazione della Home (richiesta LU3G 01/12).
+// Tutti i testi arrivano dal PDF (content/pages.json): qui si decide solo la rappresentazione.
+import Base from '../layouts/Base.astro';
+import '../styles/home.css';
+import '../styles/servizi-hub.css';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import Flow from '../components/Flow.astro';
+import Button from '../components/Button.astro';
+import Icon from '../components/Icon.astro';
+import Img from '../components/Img.astro';
+import Needs from '../components/Needs.astro';
+import ClosingBand from '../components/ClosingBand.astro';
+import { splitSections, groupByH3, byRoute, asset, type Page, type Block } from '../lib/content';
+import { NEEDS } from '../lib/configurator';
+import { HERO_IMAGE } from '../lib/visuals';
+interface Props { page: Page }
+const { page } = Astro.props;
+const { intro, sections } = splitSections(page);
+const sec = (start: string) => sections.find((s) => s.heading!.startsWith(start))!;
+const P = (bs: Block[]) => bs.filter((b) => b.type === 'p') as { text: string }[];
+const B = (bs: Block[]) => bs.filter((b) => b.type === 'button') as any[];
+const L = (bs: Block[]) => ((bs.find((b) => b.type === 'list') as any)?.items ?? []) as { text: string }[];
+const ctx = page.title;
+const heroP = intro.filter((b) => b.type !== 'button');
+const heroB = B(intro);
+
+const sIntro = sec('Dalle esigenze');
+const sServ = sec('I servizi');
+const sProb = sec('Parti dal problema');
+const sInd = sec('Competenze integrate');
+const sTech = sec('Tecnologie, prodotti');
+
+// servizi: un gruppo H3 per macroarea, con la destinazione dal bottone del PDF
+const services = groupByH3(sServ.blocks).filter((g) => g.heading).map((g) => ({ name: g.heading!, desc: P(g.blocks), href: B(g.blocks)[0]?.href ?? '/servizi' }));
+
+// esigenze → servizi collegati (stessa tabella del configuratore, i 3 con punteggio più alto)
+const needs = L(sProb.blocks).map((it) => {
+  const n = NEEDS.find((x) => x.label === it.text);
+  const routes = n ? Object.entries(n.services).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([r]) => r) : [];
+  return { text: it.text, routes: routes.filter((r) => byRoute[r]) };
+});
+const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+
+// industrie: voci dell'elenco → pagina e immagine usate in Home
+const industries = L(sInd.blocks).map((it) => {
+  const r = byRoute['/industrie'].children.find((c) => byRoute[c].navLabel === it.text || byRoute[c].title.startsWith(it.text));
+  const key = r ? HERO_IMAGE[r] ?? (r.includes('ricerca') ? 'industry.ricerca.hero' : undefined) : undefined;
+  return { text: it.text, href: r ?? '/industrie', img: key ? asset(key) : undefined };
+});
+
+// tecnologie: paragrafi + sottoblocco "Non sai ancora…" con i 3 bottoni come card
+const techGroups = groupByH3(sTech.blocks);
+const techLead = techGroups[0];
+const unsure = techGroups.find((g) => g.heading?.startsWith('Non sai'));
+const choiceCards = [...B(techLead.blocks), ...B(unsure?.blocks ?? [])];
+const destTitle = (href: string) => { const r = href.split(/[?#]/)[0]; return byRoute[r]?.navLabel; };
+---
+<Base page={page} bodyClass="tpl-hub tpl-servizi">
+  <!-- HEADER BIANCO + card dei servizi -->
+  <section class="sh-hero" data-hdr-light aria-labelledby="sh-h1">
+    <div class="container">
+      <Breadcrumb page={page} />
+      <div class="sh-hero-grid">
+        <h1 id="sh-h1" class="sh-h1">{page.h1}</h1>
+        <div class="sh-hero-copy">
+          <Flow blocks={heroP} context={ctx} lead />
+          <div class="btn-row sh-ctas">{heroB.map((b, i) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant={i === 0 ? 'primary' : 'secondary'} />)}</div>
+        </div>
+      </div>
+      <ul role="list" class="sh-cards" aria-label={sServ.heading!}>
+        {services.map((s, i) => (
+          <li style={`--i:${i}`}><a class="sh-card" href={s.href}>
+            <span class="sh-card-idx tnum">{String(i + 1).padStart(2, '0')}</span>
+            <span class="sh-card-name">{s.name}</span>
+            <span class="sh-card-desc">{s.desc[0]?.text}</span>
+            <Icon name="arrow" size={20} class="sh-card-go" />
+          </a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- BLOCCO SOTTO L'HEADER, bianco -->
+  <section class="sh-intro" data-hdr-light aria-labelledby="sh-intro-h">
+    <div class="container grid-12">
+      <h2 id="sh-intro-h" class="sh-title">{sIntro.heading}</h2>
+      <div class="sh-intro-body"><Flow blocks={sIntro.blocks} context={ctx} lead /></div>
+    </div>
+  </section>
+
+  <!-- SERVIZI, blu, impostazione della Home -->
+  <section class="hservices sh-services" aria-labelledby="sh-serv-h">
+    <div class="container">
+      <h2 id="sh-serv-h" class="t-h2 hsec-title">{sServ.heading}</h2>
+      <div class="hservices-grid" data-services-index>
+        <ol role="list" class="hservices-list">
+          {services.map((s, i) => (
+            <li class="hsvc" data-idx={i}>
+              <a href={s.href} class="hsvc-link">
+                <span class="hsvc-idx tnum" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+                <span class="hsvc-name">{s.name}</span>
+                <span class="hsvc-desc">{s.desc.map((p) => p.text).join(' ')}</span>
+                <Icon name="arrow" size={22} class="hsvc-go" />
+              </a>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTI DAL PROBLEMA: carosello su bianco -->
+  <section class="hprocess sh-problem" data-hdr-light aria-labelledby="sh-prob-h">
+    <div class="container grid-12">
+      <div class="hprocess-head">
+        <h2 id="sh-prob-h" class="t-h2 hsec-title">{sProb.heading}</h2>
+        {P(sProb.blocks).map((p) => <p class="t-lead hprocess-lead">{p.text}</p>)}
+      </div>
+      <div class="hneeds" data-carousel role="region" aria-roledescription="carosello" aria-label={sProb.heading!}>
+        <ul role="list" class="hcar-track" data-car-track tabindex="0" aria-label={sProb.heading!}>
+          {needs.map((n, i) => (
+            <li class="hcar-card surface-dark" role="group" aria-roledescription="scheda" aria-label={`${i + 1} di ${needs.length}`}>
+              <p class="hcar-title">{cap(n.text)}</p>
+              <ul role="list" class="hcar-btns">
+                {n.routes.map((r) => (<li><a class="btn btn-secondary hcar-btn" href={r}><span>{byRoute[r].title.split(' – ')[0]}</span><Icon name="arrow" size={16} /></a></li>))}
+              </ul>
+            </li>
+          ))}
+        </ul>
+        <div class="hcar-nav">
+          <button type="button" class="hcar-arrow" data-car-prev aria-label="Precedente"><Icon name="back" size={20} /></button>
+          <button type="button" class="hcar-arrow" data-car-next aria-label="Successiva"><Icon name="arrow" size={20} /></button>
+          <span class="hcar-count tnum" data-car-count aria-live="polite">1 / {needs.length}</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONFIGURATORE: blu con sfondo animato -->
+  <section class="sh-cfg" aria-label={sProb.heading!}>
+    <div class="sh-cfg-bg" aria-hidden="true"><span></span><span></span><span></span><i></i></div>
+    <div class="container"><Needs /></div>
+  </section>
+
+  <!-- COMPETENZE INTEGRATE: carosello di card con immagini -->
+  <section class="hprocess sh-ind" data-hdr-light aria-labelledby="sh-ind-h">
+    <div class="container grid-12">
+      <div class="hprocess-head">
+        <h2 id="sh-ind-h" class="t-h2 hsec-title">{sInd.heading}</h2>
+        {P(sInd.blocks).map((p) => <p class="t-lead hprocess-lead">{p.text}</p>)}
+        {B(sInd.blocks).map((b) => <div class="hprocess-cfg"><Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} /></div>)}
+      </div>
+      <div class="hneeds" data-carousel role="region" aria-roledescription="carosello" aria-label={sInd.heading!}>
+        <ul role="list" class="hcar-track sh-ind-track" data-car-track tabindex="0" aria-label={sInd.heading!}>
+          {industries.map((it, i) => (
+            <li class="sh-ind-card" role="group" aria-roledescription="scheda" aria-label={`${i + 1} di ${industries.length}`}>
+              <a href={it.href}>
+                {it.img && <Img src={it.img.src} alt="" width={it.img.width} height={it.img.height} class="sh-ind-img" sizes="340px" />}
+                <span class="sh-ind-name">{it.text}</span>
+                <Icon name="arrow" size={22} class="sh-ind-go" />
+              </a>
+            </li>
+          ))}
+        </ul>
+        <div class="hcar-nav">
+          <button type="button" class="hcar-arrow" data-car-prev aria-label="Precedente"><Icon name="back" size={20} /></button>
+          <button type="button" class="hcar-arrow" data-car-next aria-label="Successiva"><Icon name="arrow" size={20} /></button>
+          <span class="hcar-count tnum" data-car-count aria-live="polite">1 / {industries.length}</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECNOLOGIE + "Non sai ancora…": i 3 bottoni diventano 3 card -->
+  <section class="sh-tech" aria-labelledby="sh-tech-h">
+    <div class="container">
+      <div class="grid-12 sh-tech-head">
+        <h2 id="sh-tech-h" class="sh-title">{sTech.heading}</h2>
+        <div class="sh-tech-body">{P(techLead.blocks).map((p, i) => <p class:list={{ 't-lead': i === 0 }}>{p.text}</p>)}</div>
+      </div>
+      {unsure && (
+        <div class="grid-12 sh-unsure">
+          <h3 class="sh-unsure-h">{unsure.heading}</h3>
+          <div class="sh-unsure-body">{P(unsure.blocks).map((p) => <p>{p.text}</p>)}</div>
+        </div>
+      )}
+      <ul role="list" class="sh-choices">
+        {choiceCards.map((b) => (
+          <li><a class="htech-card sh-choice" href={b.linkType === 'contact' ? `/contatti?da=${encodeURIComponent(ctx)}&richiesta=${encodeURIComponent(b.text)}&p=%2Fservizi` : b.href}>
+            {destTitle(b.href ?? '') && <span class="sh-choice-eyebrow">{destTitle(b.href ?? '')}</span>}
+            <span class="sh-choice-t">{b.text}</span>
+            <span class="htech-card-go"><Icon name="arrow" size={20} /></span>
+          </a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <ClosingBand page={page} />
+</Base>
+<script>
+  import { initHome } from '../motion/home';
+  initHome();
+  // header chiaro mentre sotto c'è una sezione bianca
+  const header = document.querySelector<HTMLElement>('[data-header]');
+  const zones = [...document.querySelectorAll<HTMLElement>('[data-hdr-light]')];
+  if (header && zones.length) {
+    const check = () => {
+      const y = header.offsetHeight + 2;
+      header.classList.toggle('hdr-light', zones.some((z) => { const r = z.getBoundingClientRect(); return r.top <= y && r.bottom > y; }));
+    };
+    addEventListener('scroll', () => requestAnimationFrame(check), { passive: true });
+    addEventListener('resize', check); check();
+  }
+</script>
