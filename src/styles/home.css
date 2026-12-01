@@ -570,3 +570,15 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 .hind { padding-top: calc(var(--section-y) * 0.4); }
 .hind .hind-head { margin-bottom: clamp(1.75rem, 1.2rem + 1.5vw, 2.75rem); }
 :is(.hind, .hpartners, .hnews)::before { left: 0; right: 0; }
+/* tecnologie e prodotti, blocco case/partner/news e CTA contatti più compatti */
+.htech { padding-block: calc(var(--section-y) * 0.6); }
+.htech .hsec-head { margin-bottom: clamp(1.75rem, 1.2rem + 1.5vw, 2.75rem); }
+.htech-band + .htech-band { margin-top: clamp(2.5rem, 2rem + 2vw, 4rem); }
+.htech-sub { margin-bottom: var(--s-4); }
+.hcases { padding-top: calc(var(--section-y) * 0.55); }
+.hnews { padding-bottom: calc(var(--section-y) * 0.55); }
+.hcases .hcard, .hnews .hcard { min-height: 12.5rem; }
+.hcta { padding-block: clamp(3.5rem, 2.5rem + 4vw, 6.5rem); }
+.htech-card { min-height: 240px; }
+.htech-card-mark { margin-bottom: clamp(1.5rem, 1rem + 1.5vw, 3rem); }
+.htech-tile { min-height: 170px; }
