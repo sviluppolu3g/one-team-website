@@ -111,4 +111,5 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
 - Menu a tendina: nessuna macroarea evidenziata all'apertura, solo al passaggio/focus.
 - Servizi: spazi ridotti sopra elenco servizi e "Parti dal problema"; configuratore rimosso (`#configuratore` ora è il carosello delle esigenze);
   "Tecnologie, prodotti e sviluppo custom" su bianco con "Scopri i Prodotti" e card dei 5 prodotti; "Non sai ancora…" blu con titolo grande e fasci; tolta la ClosingBand.
+- Tolti i bottoni verso il configuratore ("Trova la soluzione adatta" / "Trova il servizio adatto") in home e Servizi (scelta LU3G).
 - Corretto: il fondo bianco dei servizi in home non si applica più alla pagina Servizi (blu come richiesto).

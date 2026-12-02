@@ -21,7 +21,7 @@ const B = (bs: Block[]) => bs.filter((b) => b.type === 'button') as any[];
 const L = (bs: Block[]) => ((bs.find((b) => b.type === 'list') as any)?.items ?? []) as { text: string }[];
 const ctx = page.title;
 const heroP = intro.filter((b) => b.type !== 'button');
-const heroB = B(intro);
+const heroB = B(intro).filter((b) => !b.href?.includes("#configuratore"));
 
 const sIntro = sec('Dalle esigenze');
 const sServ = sec('I servizi');
@@ -52,7 +52,7 @@ const techGroups = groupByH3(sTech.blocks);
 const techLead = techGroups[0];
 const unsure = techGroups.find((g) => g.heading?.startsWith('Non sai'));
 const prodBtn = B(techLead.blocks);
-const choiceCards = B(unsure?.blocks ?? []);
+const choiceCards = B(unsure?.blocks ?? []).filter((b) => !b.href?.includes("#configuratore")); // configuratore e relativi bottoni rimossi (LU3G 02/12)
 // richiamo ai prodotti: le pagine figlie di /prodotti, con i loghi già usati in Home
 const PROD_LOGO: Record<string, string> = { '/prodotti/autodesk': 'badge.autodeskPlatinum', '/prodotti/esri': 'badge.esriGold', '/prodotti/accruent': 'partner.accruent' };
 const products = byRoute['/prodotti'].children.map((r) => ({ href: r, name: byRoute[r].navLabel ?? byRoute[r].title, logo: PROD_LOGO[r] ? asset(PROD_LOGO[r]) : undefined }));
@@ -113,7 +113,7 @@ const destTitle = (href: string) => { const r = href.split(/[?#]/)[0]; return by
   </section>
 
   <!-- PARTI DAL PROBLEMA: carosello su bianco -->
-  <section class="hprocess sh-problem" id="configuratore" data-hdr-light aria-labelledby="sh-prob-h">
+  <section class="hprocess sh-problem" data-hdr-light aria-labelledby="sh-prob-h">
     <div class="container grid-12">
       <div class="hprocess-head">
         <h2 id="sh-prob-h" class="t-h2 hsec-title">{sProb.heading}</h2>

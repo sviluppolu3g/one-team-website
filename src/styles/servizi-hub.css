@@ -155,3 +155,6 @@
 .sh-prod-logos .htech-word { font-size: clamp(1.2rem, 1rem + 0.5vw, 1.5rem); line-height: 1.1; }
 .tpl-servizi .sh-ind { padding-bottom: clamp(1.5rem, 1rem + 1.5vw, 2.5rem); }
 .sh-prod-logos .htech-word { text-align: center; }
+.sh-unsure-sec .sh-choices { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.sh-unsure-sec .sh-choices > li:only-child { grid-column: 2; }
+@media (max-width: 960px) { .sh-unsure-sec .sh-choices > li:only-child { grid-column: 1; } }

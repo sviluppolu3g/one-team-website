@@ -160,7 +160,6 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
       <div class="hprocess-head">
         <h2 id="hprocess-h" class="t-h2 hsec-title" data-reveal>{sProcess.heading}</h2>
         {P(sProcess.blocks).map((p) => <p class="t-lead hprocess-lead">{p.text}</p>)}
-        <a class="btn btn-secondary hprocess-cfg" href="/servizi#configuratore"><span>{byRoute['/servizi'].blocks.find((b: any) => b.type === 'button' && /servizio adatto/.test(b.text))?.text}</span><Icon name="arrow" /></a>
       </div>
       <!-- Carosello manuale (frecce, trascinamento, swipe, tastiera): una card per esigenza con i servizi collegati come bottoni -->
       <div class="hneeds" data-carousel role="region" aria-roledescription="carosello" aria-label={sProcess.heading!}>
