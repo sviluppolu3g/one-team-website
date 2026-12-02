@@ -44,7 +44,7 @@ export function initHome() {
       const x0 = fly.off * (1 - ease(c));
       // 2) a logo completo si ingrandisce verso chi guarda, come se uscisse dallo schermo (seguendo lo scroll),
       //    poi ricompare nell'header in alto a sinistra
-      heroSec.style.setProperty('--fill', cl((p - 0.16) / 0.07).toFixed(4)); // le lettere si colorano di bianco
+      heroSec.style.setProperty('--fill', cl((p - 0.13) / 0.1).toFixed(4)); // le lettere si riempiono di bianco dal basso
       const z = cl((p - 0.24) / 0.15);
       const zi = z * z * z; // accelera: parte piano e poi "esce" velocemente
       big.style.transform = `translate(calc(-50% + ${x0.toFixed(1)}px), -50%) scale(${(1 + 9 * zi).toFixed(4)})`;

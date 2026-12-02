@@ -9,6 +9,7 @@ const isWhite = !!asset('brand.logoWhite');
 const year = new Date().getFullYear();
 ---
 <footer class="site-footer surface-dark surface-deep" aria-labelledby="footer-title">
+  {Astro.url.pathname.replace(/\/$/, '') === '' && <canvas class="hrays footer-rays" aria-hidden="true" data-hero-rays></canvas>}
   <h2 id="footer-title" class="sr-only">Informazioni su One Team</h2>
   <div class="container footer-top">
     <div class="footer-id">

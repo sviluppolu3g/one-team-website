@@ -93,3 +93,14 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
 - Blocco servizi su fondo bianco.
 - Mosaico industrie: immagini a colori (tolti filtro duotone e velo blu, resta solo la sfumatura in basso per leggere i titoli).
 - System integration: tolti i titoli "Tecnologie e ambiti applicativi" e "Servizi di System Integration"; 4 card come quelle dei prodotti.
+
+## 02/12/2026 — Homepage, seconda tornata
+- Fasci di luce: un solo motore (`src/motion/rays.ts`) in coordinate di viewport, disegnato da più canvas `data-hero-rays`
+  (hero, blocco valore, ricerca, CTA finale, footer solo in home): i fasci passano da una sezione all'altra senza stacco
+  e scorrono sotto la banda delle macroaree (banda semitrasparente con sfocatura).
+- Logo in apertura: il bianco riempie le lettere dal basso verso l'alto (clip-path pilotato da `--fill`).
+- "La soluzione parte dai processi" più vicina ai servizi (padding ridotti).
+- 4 card System Integration su fondo bianco, stile card su bianco (bordo sottile, traccia blu al passaggio).
+- CTA finale: rimossa la grafica a linee, al suo posto i fasci che proseguono nel footer.
+- Cursore: su fondi chiari diventa blu scuro (`src/motion/cursor.ts` + `.cursor-on-light` in theme-dark.css), su tutte le pagine.
+- In sospeso: sostituzione immagini industrie con foto reali (proposta all'utente).

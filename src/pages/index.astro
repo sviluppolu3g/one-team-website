@@ -120,7 +120,7 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
 
   <!-- VALORE: blocco editoriale tipografico con linea che si traccia durante lo scroll -->
   <section class="hvalue" aria-labelledby="hvalue-h" data-scroll-line>
-    <canvas class="hvalue-rays" aria-hidden="true" data-hero-rays></canvas>
+    <canvas class="hvalue-rays hrays" aria-hidden="true" data-hero-rays></canvas>
     <div class="container grid-12 hvalue-grid">
       <span class="hvalue-line" aria-hidden="true"><span class="hvalue-dot"></span></span>
       <h2 id="hvalue-h" class="hvalue-title" data-reveal>{sValue.heading}</h2>
@@ -283,6 +283,7 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
          poi si rimpicciolisce verso destra e compare il testo (src/motion/home.ts, richiesta LU3G 30/11) -->
     <div class="hres-stage">
     <canvas class="hres-bg" aria-hidden="true" data-research-bg></canvas>
+    <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
     <div class="container grid-12">
       <div class="hres-copy">
         <h2 id="hres-h" class="t-h2 hsec-title">{sResearch.heading}</h2>
@@ -370,14 +371,8 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
   <!-- CTA FINALE -->
   {closing && (
     <section class="hcta surface-dark surface-deep" aria-labelledby="hcta-h">
-      <svg class="hcta-lines" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <g fill="none" stroke="currentColor" stroke-width="1">
-          {Array.from({ length: 9 }, (_, i) => <path d={`M-20 ${420 - i * 14} C 360 ${420 - i * 14}, 520 ${150 + i * 10}, 760 ${150 + i * 10} S 1180 ${430 - i * 16}, 1460 ${430 - i * 16}`} opacity={0.15 + i * 0.07} class="hcta-path" style={`--d:${i * 0.25}s`} />)}
-          {/* impulsi luminosi che scorrono lungo le linee (animazione continua) */}
-          {Array.from({ length: 9 }, (_, i) => i % 2 === 0 && <path d={`M-20 ${420 - i * 14} C 360 ${420 - i * 14}, 520 ${150 + i * 10}, 760 ${150 + i * 10} S 1180 ${430 - i * 16}, 1460 ${430 - i * 16}`} class="hcta-flow" style={`--f:${(i * 1.7) % 6}s; --fd:${7 + (i % 3) * 1.5}s`} />)}
-          <circle cx="760" cy="150" r="5" fill="currentColor" class="hcta-core" /><circle cx="760" cy="150" r="16" opacity=".5" class="hcta-ring" /><circle cx="760" cy="150" r="30" opacity=".25" class="hcta-ring hcta-ring-2" />
-        </g>
-      </svg>
+      {/* grafica a linee rimossa (richiesta LU3G 02/12): i fasci di luce proseguono qui e nel footer */}
+      <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
       <div class="container hcta-grid">
         <h3 id="hcta-h" class="t-display hcta-title" data-reveal>{closing.heading}</h3>
         <div class="hcta-body" data-reveal>

@@ -178,3 +178,9 @@
 @media (prefers-reduced-motion: reduce) {
   [data-theme='dark'] :is(.hcar-card, .hnews-event, .hres-plate, .htech-card, .htech-tile, .child-card, .sh-card)::after { transition: opacity 0.2s ease !important; --trace: 374deg; }
 }
+/* Sulle zone chiare il cursore diventa blu scuro (classe da src/motion/cursor.ts, richiesta LU3G 02/12) */
+@media (hover: hover) and (pointer: fine) {
+  .cursor-on-light[data-theme='dark'], .cursor-on-light [data-theme='dark'] { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Ccircle cx='12' cy='12' r='9' fill='none' stroke='%23041e42' stroke-width='1.5'/%3E%3Ccircle cx='12' cy='12' r='1.6' fill='%23041e42'/%3E%3C/svg%3E") 12 12, auto; }
+  :is(.cursor-on-light[data-theme='dark'], .cursor-on-light [data-theme='dark']) :is(a, button, [role='button'], summary, label, select, .chip, [data-search-open], .choice input, .cfg-chip input, .check input) { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Ccircle cx='20' cy='20' r='17' fill='rgba(0,91,196,0.12)' stroke='%23005bc4' stroke-width='1.5'/%3E%3C/svg%3E") 20 20, pointer; }
+  :is(.cursor-on-light[data-theme='dark'], .cursor-on-light [data-theme='dark']) :is(input:not([type='checkbox']):not([type='radio']), textarea) { cursor: text; }
+}

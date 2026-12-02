@@ -624,3 +624,30 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 @media (max-width: 1100px) { .hsi-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .hsi-cards { grid-template-columns: 1fr; } }
 .hind-tile a::before { content: none; }
+
+/* ---------- 02/12 (seconda tornata richieste LU3G) ---------- */
+/* Logo in apertura: il bianco "riempie" le lettere dal basso verso l'alto */
+.hhero-biglogo .bl-letter::after { opacity: 1; clip-path: inset(calc((1 - var(--fill, 0)) * 100%) 0 0 0); }
+/* Fasci di luce condivisi (src/motion/rays.ts): stesso livello in tutte le sezioni blu */
+.hrays { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; mix-blend-mode: screen; }
+.hvalue-rays.hrays { z-index: -1; }
+/* la banda in movimento resta sopra i fasci, che le passano sotto */
+[data-theme='dark'] .tpl-home .hhero-areas { background: rgba(3, 18, 44, 0.5); backdrop-filter: blur(10px); z-index: 2; }
+/* ricerca: fasci sopra il globo, sotto il testo */
+.hres, .hres-stage { position: relative; }
+.hres-stage > .container { position: relative; z-index: 1; }
+/* CTA finale e footer: i fasci proseguono senza stacco */
+.hcta-lines { display: none; }
+.hcta > .container { position: relative; z-index: 1; }
+.tpl-home .site-footer { position: relative; isolation: isolate; overflow: hidden; }
+.tpl-home .site-footer > :not(.hrays) { position: relative; z-index: 1; }
+.tpl-home .site-footer > .sr-only { position: absolute; }
+/* "La soluzione parte dai processi" più vicina ai servizi */
+.hprocess { padding-top: calc(var(--section-y-tight) * 0.5); }
+.hservices { padding-bottom: calc(var(--section-y) * 0.55); }
+/* 4 card System Integration su fondo bianco, come le altre card su bianco */
+[data-theme='dark'] .hsi-bottom { background: #fff; color-scheme: light; --navy-900: #041e42; --ink: #152334; --text: #152334; --text-muted: #44566d; --line: #d5dde8; --card-stroke: #c9d5e3; --card-stroke-hover: #005bc4; --trace-head: #7fb6f8; --blue-600: #005bc4; --blue-300: #005bc4; --link: #005bc4; color: var(--text); padding-top: 0; }
+[data-theme='dark'] .hsi-bottom .htech-card { background: #fff; }
+[data-theme='dark'] .hsi-bottom .htech-card:hover { background: #fff; }
+[data-theme='dark'] .hsi-bottom .htech-card-go { color: #005bc4; }
+[data-theme='dark'] .hsi-bottom .htech-card:hover .htech-card-go { background: #005bc4; color: #fff; }
