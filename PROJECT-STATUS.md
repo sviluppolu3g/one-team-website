@@ -104,3 +104,11 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
 - CTA finale: rimossa la grafica a linee, al suo posto i fasci che proseguono nel footer.
 - Cursore: su fondi chiari diventa blu scuro (`src/motion/cursor.ts` + `.cursor-on-light` in theme-dark.css), su tutte le pagine.
 - In sospeso: sostituzione immagini industrie con foto reali (proposta all'utente).
+
+## 02/12/2026 — Card, news, menu, pagina Servizi
+- Home, 4 card SI: etichetta = titolo del gruppo dal PDF ("Tecnologie e ambiti applicativi" / "Servizi di System Integration e sviluppo"), più piccola; titoli ridotti.
+- Home, news: le card sono i 5 filtri (categorie), tolte anteprime articoli ed evento.
+- Menu a tendina: nessuna macroarea evidenziata all'apertura, solo al passaggio/focus.
+- Servizi: spazi ridotti sopra elenco servizi e "Parti dal problema"; configuratore rimosso (`#configuratore` ora è il carosello delle esigenze);
+  "Tecnologie, prodotti e sviluppo custom" su bianco con "Scopri i Prodotti" e card dei 5 prodotti; "Non sai ancora…" blu con titolo grande e fasci; tolta la ClosingBand.
+- Corretto: il fondo bianco dei servizi in home non si applica più alla pagina Servizi (blu come richiesto).

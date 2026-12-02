@@ -607,9 +607,9 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 .hvalue-rays { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; mix-blend-mode: screen; }
 
 /* Servizi su bianco */
-[data-theme='dark'] .hservices { background: #fff; color-scheme: light; --navy-900: #041e42; --ink: #152334; --text: #152334; --text-muted: #44566d; --line: #d5dde8; --line-strong: #c9d5e3; --blue-600: #005bc4; --blue-300: #005bc4; --grey-600: #5d6f86; --link: #005bc4; color: var(--text); }
-[data-theme='dark'] .hservices .hsec-title, [data-theme='dark'] .hservices .hsvc-name { color: #041e42; }
-[data-theme='dark'] .hservices .hsvc-link:hover .hsvc-name, [data-theme='dark'] .hservices .hsvc-link:focus-visible .hsvc-name { color: #005bc4; }
+[data-theme='dark'] .tpl-home .hservices { background: #fff; color-scheme: light; --navy-900: #041e42; --ink: #152334; --text: #152334; --text-muted: #44566d; --line: #d5dde8; --line-strong: #c9d5e3; --blue-600: #005bc4; --blue-300: #005bc4; --grey-600: #5d6f86; --link: #005bc4; color: var(--text); }
+[data-theme='dark'] .tpl-home .hservices .hsec-title, [data-theme='dark'] .tpl-home .hservices .hsvc-name { color: #041e42; }
+[data-theme='dark'] .tpl-home .hservices .hsvc-link:hover .hsvc-name, [data-theme='dark'] .tpl-home .hservices .hsvc-link:focus-visible .hsvc-name { color: #005bc4; }
 
 /* Immagini delle Industrie a colori (tolto il viraggio blu) */
 .hind-img img { filter: none; }
@@ -651,3 +651,15 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 [data-theme='dark'] .hsi-bottom .htech-card:hover { background: #fff; }
 [data-theme='dark'] .hsi-bottom .htech-card-go { color: #005bc4; }
 [data-theme='dark'] .hsi-bottom .htech-card:hover .htech-card-go { background: #005bc4; color: #fff; }
+/* 4 card SI: etichetta del gruppo più piccola, titoli ridotti (richiesta LU3G 02/12) */
+.hsi-card-sub { font-size: 0.7rem; letter-spacing: 0.06em; line-height: 1.35; }
+.hsi-card .htech-card-name { font-size: clamp(1.3rem, 1.1rem + 0.55vw, 1.6rem); }
+/* News: 5 card dei filtri, stile delle card su bianco */
+.hnews-cards { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--col-gap); margin: 0; padding: 0; }
+.hnews-card { min-height: 220px; }
+.hnews-card .htech-card-name { margin-top: auto; font-size: clamp(1.25rem, 1.05rem + 0.6vw, 1.6rem); padding-right: 0; }
+[data-theme='dark'] .hnews .hnews-card { background: #fff; }
+@media (max-width: 1100px) { .hnews-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 700px) { .hnews-cards { grid-template-columns: 1fr; } .hnews-card { min-height: 140px; } }
+.hsi-card .htech-card-name { margin-top: 1.25rem; }
+.hsi-card-sub { min-height: 2.7em; }

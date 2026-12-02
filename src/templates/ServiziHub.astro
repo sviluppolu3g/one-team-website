@@ -9,8 +9,6 @@ import Flow from '../components/Flow.astro';
 import Button from '../components/Button.astro';
 import Icon from '../components/Icon.astro';
 import Img from '../components/Img.astro';
-import Needs from '../components/Needs.astro';
-import ClosingBand from '../components/ClosingBand.astro';
 import { splitSections, groupByH3, byRoute, asset, type Page, type Block } from '../lib/content';
 import { NEEDS } from '../lib/configurator';
 import { HERO_IMAGE } from '../lib/visuals';
@@ -53,7 +51,11 @@ const industries = L(sInd.blocks).map((it) => {
 const techGroups = groupByH3(sTech.blocks);
 const techLead = techGroups[0];
 const unsure = techGroups.find((g) => g.heading?.startsWith('Non sai'));
-const choiceCards = [...B(techLead.blocks), ...B(unsure?.blocks ?? [])];
+const prodBtn = B(techLead.blocks);
+const choiceCards = B(unsure?.blocks ?? []);
+// richiamo ai prodotti: le pagine figlie di /prodotti, con i loghi già usati in Home
+const PROD_LOGO: Record<string, string> = { '/prodotti/autodesk': 'badge.autodeskPlatinum', '/prodotti/esri': 'badge.esriGold', '/prodotti/accruent': 'partner.accruent' };
+const products = byRoute['/prodotti'].children.map((r) => ({ href: r, name: byRoute[r].navLabel ?? byRoute[r].title, logo: PROD_LOGO[r] ? asset(PROD_LOGO[r]) : undefined }));
 const destTitle = (href: string) => { const r = href.split(/[?#]/)[0]; return byRoute[r]?.navLabel; };
 ---
 <Base page={page} bodyClass="tpl-hub tpl-servizi">
@@ -111,7 +113,7 @@ const destTitle = (href: string) => { const r = href.split(/[?#]/)[0]; return by
   </section>
 
   <!-- PARTI DAL PROBLEMA: carosello su bianco -->
-  <section class="hprocess sh-problem" data-hdr-light aria-labelledby="sh-prob-h">
+  <section class="hprocess sh-problem" id="configuratore" data-hdr-light aria-labelledby="sh-prob-h">
     <div class="container grid-12">
       <div class="hprocess-head">
         <h2 id="sh-prob-h" class="t-h2 hsec-title">{sProb.heading}</h2>
@@ -137,11 +139,7 @@ const destTitle = (href: string) => { const r = href.split(/[?#]/)[0]; return by
     </div>
   </section>
 
-  <!-- CONFIGURATORE: blu con sfondo animato -->
-  <section class="sh-cfg" aria-label={sProb.heading!}>
-    <div class="sh-cfg-bg" aria-hidden="true"><span></span><span></span><span></span><i></i></div>
-    <div class="container"><Needs /></div>
-  </section>
+  {/* configuratore rimosso (richiesta LU3G 02/12) */}
 
   <!-- COMPETENZE INTEGRATE: carosello di card con immagini -->
   <section class="hprocess sh-ind" data-hdr-light aria-labelledby="sh-ind-h">
@@ -172,32 +170,48 @@ const destTitle = (href: string) => { const r = href.split(/[?#]/)[0]; return by
     </div>
   </section>
 
-  <!-- TECNOLOGIE + "Non sai ancora…": i 3 bottoni diventano 3 card -->
-  <section class="sh-tech" aria-labelledby="sh-tech-h">
+  <!-- TECNOLOGIE E PRODOTTI: su bianco, con richiamo ai prodotti e bottone verso la pagina Prodotti -->
+  <section class="sh-tech" data-hdr-light aria-labelledby="sh-tech-h">
     <div class="container">
       <div class="grid-12 sh-tech-head">
         <h2 id="sh-tech-h" class="sh-title">{sTech.heading}</h2>
-        <div class="sh-tech-body">{P(techLead.blocks).map((p, i) => <p class:list={{ 't-lead': i === 0 }}>{p.text}</p>)}</div>
-      </div>
-      {unsure && (
-        <div class="grid-12 sh-unsure">
-          <h3 class="sh-unsure-h">{unsure.heading}</h3>
-          <div class="sh-unsure-body">{P(unsure.blocks).map((p) => <p>{p.text}</p>)}</div>
+        <div class="sh-tech-body">
+          {P(techLead.blocks).map((p, i) => <p class:list={{ 't-lead': i === 0 }}>{p.text}</p>)}
+          <div class="sh-tech-cta">{prodBtn.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>
         </div>
-      )}
-      <ul role="list" class="sh-choices">
-        {choiceCards.map((b) => (
-          <li><a class="htech-card sh-choice" href={b.linkType === 'contact' ? `/contatti?da=${encodeURIComponent(ctx)}&richiesta=${encodeURIComponent(b.text)}&p=%2Fservizi` : b.href}>
-            {destTitle(b.href ?? '') && <span class="sh-choice-eyebrow">{destTitle(b.href ?? '')}</span>}
-            <span class="sh-choice-t">{b.text}</span>
-            <span class="htech-card-go"><Icon name="arrow" size={20} /></span>
+      </div>
+      <ul role="list" class="htech-logos sh-prod-logos">
+        {products.map((p) => (
+          <li><a href={p.href} class="htech-tile">
+            <span class="htech-logo">{p.logo ? <img src={p.logo.src} alt={p.name} width={p.logo.width} height={p.logo.height} loading="lazy" /> : <span class="htech-word">{p.name}</span>}</span>
+            <span class="htech-label">{p.name}<Icon name="arrow" size={16} /></span>
           </a></li>
         ))}
       </ul>
     </div>
   </section>
 
-  <ClosingBand page={page} />
+  <!-- "Non sai ancora…": blu, titolo più grande, fasci di luce che seguono il mouse come in Home -->
+  {unsure && (
+    <section class="sh-unsure-sec" aria-labelledby="sh-unsure-h">
+      <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
+      <div class="container">
+        <div class="grid-12 sh-unsure">
+          <h2 id="sh-unsure-h" class="sh-unsure-h">{unsure.heading}</h2>
+          <div class="sh-unsure-body">{P(unsure.blocks).map((p) => <p>{p.text}</p>)}</div>
+        </div>
+        <ul role="list" class="sh-choices">
+          {choiceCards.map((b) => (
+            <li><a class="htech-card sh-choice" href={b.linkType === 'contact' ? `/contatti?da=${encodeURIComponent(ctx)}&richiesta=${encodeURIComponent(b.text)}&p=%2Fservizi` : b.href}>
+              <span class="sh-choice-t">{b.text}</span>
+              <span class="htech-card-go"><Icon name="arrow" size={20} /></span>
+            </a></li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+  {/* blocco contatti prima del footer rimosso (richiesta LU3G 02/12) */}
 </Base>
 <script>
   import { initHome } from '../motion/home';

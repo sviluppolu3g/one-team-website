@@ -121,3 +121,37 @@
 .sh-tech-body p + p, .sh-unsure-body p + p { margin-top: var(--s-4); }
 .sh-choice-t { margin-top: auto; }
 @media (max-width: 960px) { .sh-intro .grid-12, .sh-tech-head, .sh-unsure { row-gap: var(--s-5); } }
+
+/* ---------- 02/12 (richieste LU3G) ---------- */
+/* meno spazio bianco: elenco servizi e "Parti dal problema" più in alto */
+.sh-intro { padding-bottom: clamp(2.5rem, 2rem + 2vw, 4rem); }
+.tpl-servizi .sh-services { padding-top: clamp(3rem, 2rem + 3vw, 5rem); }
+.tpl-servizi .sh-problem { padding-top: clamp(2.5rem, 2rem + 2vw, 4rem); scroll-margin-top: var(--header-h); }
+/* Tecnologie e prodotti: su bianco, con bottone e loghi dei prodotti */
+[data-theme='dark'] .sh-tech { background: #fff; color-scheme: light; --navy-900: #041e42; --ink: #152334; --text: #152334; --text-muted: #44566d; --dark-text: #44566d; --dark-muted: #5d6f86; --line: #d5dde8; --card-stroke: #c9d5e3; --card-stroke-hover: #005bc4; --trace-head: #7fb6f8; --blue-600: #005bc4; --blue-300: #005bc4; --link: #005bc4; color: var(--text); }
+.sh-tech .sh-title { color: var(--navy-900); }
+.sh-tech-body p { color: var(--text-muted); }
+.sh-tech-body .t-lead { color: var(--text); }
+.sh-tech-cta { margin-top: var(--s-6); }
+.sh-prod-logos { margin-top: clamp(2.5rem, 2rem + 2vw, 4rem); grid-template-columns: repeat(5, minmax(0, 1fr)); }
+[data-theme='dark'] .sh-tech .htech-tile .htech-label { color: var(--navy-900); }
+[data-theme='dark'] .sh-tech .htech-word { color: var(--navy-900); }
+@media (max-width: 960px) { .sh-prod-logos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* "Non sai ancora…": blu, titolo più grande, fasci di luce */
+.sh-unsure-sec { position: relative; isolation: isolate; overflow: hidden; padding-block: var(--section-y); }
+.sh-unsure-sec > .container { position: relative; z-index: 1; }
+.sh-unsure-sec .sh-unsure { margin-top: 0; padding-top: 0; border-top: 0; align-items: end; }
+.sh-unsure-sec .sh-unsure-h { grid-column: 1 / span 8; font-size: clamp(2.6rem, 1.4rem + 4.4vw, 5.2rem); line-height: 1; max-width: 16ch; }
+.sh-unsure-sec .sh-unsure-body { grid-column: 9 / -1; }
+.sh-unsure-sec .sh-choices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 960px) { .sh-unsure-sec .sh-unsure-h, .sh-unsure-sec .sh-unsure-body { grid-column: 1 / -1; } .sh-unsure-sec .sh-choices { grid-template-columns: 1fr; } }
+[data-theme='dark'] .sh-tech .htech-logo img { filter: none; mix-blend-mode: normal; }
+[data-theme='dark'] .sh-tech .htech-logos { gap: var(--col-gap); background: transparent; border: 0; }
+[data-theme='dark'] .sh-tech .htech-logos > li + li { border-left: 0; }
+[data-theme='dark'] .sh-tech .htech-tile { background: #fff; color: var(--navy-900); border: 1px solid var(--card-stroke); border-radius: var(--radius-m); }
+[data-theme='dark'] .sh-tech .htech-tile:hover { background: #fff; border-color: var(--card-stroke); }
+[data-theme='dark'] .sh-tech .htech-tile:hover .htech-label { color: var(--blue-600); }
+.sh-tech { padding-top: clamp(2rem, 1.5rem + 2vw, 3.5rem); }
+.sh-prod-logos .htech-word { font-size: clamp(1.2rem, 1rem + 0.5vw, 1.5rem); line-height: 1.1; }
+.tpl-servizi .sh-ind { padding-bottom: clamp(1.5rem, 1rem + 1.5vw, 2.5rem); }
+.sh-prod-logos .htech-word { text-align: center; }

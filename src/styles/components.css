@@ -69,8 +69,8 @@
 .mega-areas { margin: 0; border-right: 1px solid var(--line); padding-right: var(--s-5); }
 .mega-area { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.62rem 0.75rem; margin-left: -0.75rem; border-radius: var(--radius-s); color: var(--navy-900); text-decoration: none; font-size: 1.02rem; font-weight: 560; letter-spacing: -0.01em; transition: background var(--dur-1), color var(--dur-1); }
 .mega-area .icon { opacity: 0; transform: translateX(-4px); transition: opacity var(--dur-2), transform var(--dur-2) var(--ease-out); }
-.mega-area.is-active, .mega-area:hover { background: var(--blue-100); color: var(--blue-700); }
-.mega-area.is-active .icon, .mega-area:hover .icon { opacity: 1; transform: none; }
+.mega-area:hover, .mega-area:focus-visible { background: var(--blue-100); color: var(--blue-700); } /* nessuna voce evidenziata all'apertura: solo al passaggio (richiesta LU3G 02/12) */
+.mega-area:hover .icon, .mega-area:focus-visible .icon { opacity: 1; transform: none; }
 .mega-areas-all { margin-top: var(--s-4); padding-top: var(--s-4); border-top: 1px solid var(--line); }
 .mega-link-strong { display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 600; text-decoration: none; color: var(--blue-600); }
 .mega-detail { padding-left: var(--s-4); min-height: 300px; }

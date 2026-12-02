@@ -227,9 +227,9 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
     <div class="container">
       <!-- 4 card (richiesta LU3G 02/12): titoli dei due gruppi rimossi, stessa impostazione delle card Prodotti -->
       <ul role="list" class="htech-cards hsi-cards" data-reveal="stagger">
-        {siGroups.slice(1).flatMap((g) => L(g.blocks)).map((it: any) => (
+        {siGroups.slice(1).flatMap((g) => L(g.blocks).map((it: any) => ({ ...it, group: g.heading }))).map((it: any) => (
           <li><a href={SI_LINKS[it.text] ?? '/servizi/system-integration-sviluppo'} class="htech-card hsi-card">
-            {it.desc?.length > 1 && <span class="hsi-card-sub">{it.desc[0]}</span>}
+            {it.group && <span class="hsi-card-sub">{it.group}</span>}
             <span class="htech-card-name">{it.text}</span>
             <span class="htech-card-claim">{it.desc?.[it.desc.length - 1]}</span>
             <span class="htech-card-go"><Icon name="arrow" size={20} /></span>
@@ -340,30 +340,17 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
         <h2 id="hnews-h" class="t-h2 hsec-title" data-reveal>{sNews.heading}</h2>
         <div class="hsec-intro">
           {P(newsBefore.blocks).map((p) => <p class="t-lead">{p.text}</p>)}
-          <ul role="list" class="hnews-cats">{newsList.map((n) => (<li><a class="chip" href={NEWS_ROUTE[n.text] ?? '/risorse'}>{n.text}</a></li>))}</ul>
         </div>
       </div>
-      <div class="hnews-grid">
-        <ul role="list" class="article-list hnews-list" data-reveal="stagger">
-          {latest.map((n) => (
-            <li class="article"><a href={n.url} target="_blank" rel="noopener" class="hnews-event hcard">
-              <span class="hnews-event-k">{n.category} · <time datetime={n.date} class="tnum">{fmt(n.date)}</time></span>
-              <span class="hnews-event-title">{n.title}</span>
-              <span class="hnews-event-mode">{n.source}</span>
-              <Icon name="external" size={18} />
-            </a></li>
-          ))}
-        </ul>
-        {nextEvent && (
-          <a class="hnews-event" href={nextEvent.url} target="_blank" rel="noopener">
-            <span class="hnews-event-k">Eventi e webinar</span>
-            <time datetime={nextEvent.date} class="hnews-event-date tnum">{fmt(nextEvent.date)}</time>
-            <span class="hnews-event-title">{nextEvent.title}</span>
-            <span class="hnews-event-mode">{nextEvent.mode}</span>
-            <Icon name="external" size={18} />
-          </a>
-        )}
-      </div>
+      {/* le card sono i 5 filtri delle news (richiesta LU3G 02/12): tolte le anteprime degli articoli */}
+      <ul role="list" class="htech-cards hnews-cards" data-reveal="stagger">
+        {newsList.map((n) => (
+          <li><a href={NEWS_ROUTE[n.text] ?? '/risorse'} class="htech-card hnews-card">
+            <span class="htech-card-name">{n.text}</span>
+            <span class="htech-card-go"><Icon name="arrow" size={20} /></span>
+          </a></li>
+        ))}
+      </ul>
       {/* bottone "News e Approfondimenti" rimosso su richiesta LU3G: le categorie qui sopra portano già agli archivi */}
     </div>
   </section>
