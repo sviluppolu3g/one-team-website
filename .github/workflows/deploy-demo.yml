@@ -31,6 +31,7 @@ jobs:
           H: ${{ secrets.FTP_HOST }}
         run: |
           for p in 21 990 22; do if timeout 8 bash -c "</dev/tcp/$H/$p" 2>/dev/null; then echo "porta $p: aperta"; else echo "porta $p: chiusa o filtrata"; fi; done
+          echo "Certificato FTPS: $(echo | timeout 10 openssl s_client -starttls ftp -connect "$H:21" 2>/dev/null | openssl x509 -noout -subject -ext subjectAltName 2>/dev/null | tr '\n' ' ')"
           echo "IP risolto: $(getent hosts "$H" | awk '{print $1}' | head -1 | sed 's/\.[0-9]*$/.x/')"
       - uses: actions/checkout@v4
         if: steps.ftp.outputs.ok == 'true'
