@@ -3,7 +3,6 @@
 # Secrets del repository (Settings → Secrets and variables → Actions):
 #   FTP_HOST, FTP_USER, FTP_PASSWORD  — obbligatori (account FTP limitato alla cartella demo2026)
 #   FTP_DIR       — facoltativo: cartella remota, default "./" (la radice dell'account limitato)
-#   FTP_PROTOCOL  — facoltativo: ftps (default) oppure ftp
 name: Anteprima demo2026
 
 # Avvio solo manuale (bottone "Run workflow" o API): Claude lo lancia una volta al termine di ogni richiesta, non a ogni commit.
@@ -48,13 +47,14 @@ jobs:
           npm ci
           npm run build
           node tools/rebase-dist.mjs /demo2026 dist dist-demo
-      - name: Carica in demo2026
+      - name: Carica in demo2026 (FTPS con lftp)
         if: steps.ftp.outputs.ok == 'true'
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
-        with:
-          server: ${{ secrets.FTP_HOST }}
-          username: ${{ secrets.FTP_USER }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ${{ secrets.FTP_PROTOCOL || 'ftps' }}
-          local-dir: ./dist-demo/
-          server-dir: ${{ secrets.FTP_DIR || './' }}
+        env:
+          H: ${{ secrets.FTP_HOST }}
+          U: ${{ secrets.FTP_USER }}
+          P: ${{ secrets.FTP_PASSWORD }}
+          D: ${{ secrets.FTP_DIR || '.' }}
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y lftp > /dev/null
+          # FTPS con verifica del certificato; carica solo nella cartella dell'account FTP limitato, nessuna cancellazione sul server
+          lftp -u "$U","$P" "$H" -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; set net:timeout 30; set net:max-retries 3; set ftp:passive-mode true; mirror --reverse --parallel=4 --verbose=1 dist-demo/ $D; bye"
