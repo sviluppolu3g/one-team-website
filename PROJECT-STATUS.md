@@ -46,7 +46,7 @@ functional: 11/11 · Lighthouse: Performance 98–100, Accessibility 100, Best p
 ## Prossima attività concreta
 Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo richiedere a One Team i materiali mancanti.
 
-## Anteprima di revisione (dal 01/12/2026)
+## Anteprima di revisione (dal 01/12/2026) — dal 02/12 la versione aggiornata è su https://www.oneteam.it/demo2026 (Netlify in pausa)
 - Link fisso: https://one-team-website.netlify.app/ (Netlify, account Sviluppo LU3G, visibilità Public: chi ha il link la vede).
 - Si ricostruisce da sola a ogni push su `main` (`netlify.toml`); esclusa dai motori di ricerca (noindex + robots.txt di staging).
 - Non è il sito ufficiale: oneteam.it non è toccato. Il link 4321 del Codespace dava 404 dai browser esterni.
@@ -84,3 +84,4 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
 ## 01/12/2026 — anteprima su oneteam.it/demo2026 (Netlify in pausa per crediti esauriti)
 - `tools/rebase-dist.mjs`: copia `dist` in `dist-demo` aggiungendo `/demo2026` ai soli collegamenti interni del nuovo sito; aggiunge `.htaccess` con `X-Robots-Tag: noindex`. Verificato in locale (nessun link senza prefisso, nessun file mancante, nessun errore JS).
 - `.github/workflows/deploy-demo.yml`: avvio manuale (Claude lo lancia una volta a fine richiesta, non a ogni commit); costruisce e carica via FTP(S) nella cartella dell'account FTP limitato. Si attiva quando LU3G imposta i Secrets FTP_HOST, FTP_USER, FTP_PASSWORD (facoltativi FTP_DIR, FTP_PROTOCOL). Il sito attuale di oneteam.it non viene toccato.
+- 02/12/2026: anteprima ONLINE su https://www.oneteam.it/demo2026 (verificata nel browser: home e /servizi). Caricamento FTPS con lftp verso `shde-4e177.serverlet.com` (nome del certificato), account FTP limitato a `httpdocs/demo2026`. Avvio: `gh api -X POST repos/sviluppolu3g/one-team-website/actions/workflows/deploy-demo.yml/dispatches -f ref=main`, una volta a fine richiesta.
