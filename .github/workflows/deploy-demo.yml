@@ -26,6 +26,13 @@ jobs:
           P: ${{ secrets.FTP_PASSWORD }}
         run: |
           if [ -n "$H" ] && [ -n "$U" ] && [ -n "$P" ]; then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "ok=false" >> "$GITHUB_OUTPUT"; echo "::notice::Secrets FTP non ancora impostati: pubblicazione saltata."; fi
+      - name: Diagnostica connessione (porte 21, 990, 22)
+        if: steps.ftp.outputs.ok == 'true'
+        env:
+          H: ${{ secrets.FTP_HOST }}
+        run: |
+          for p in 21 990 22; do if timeout 8 bash -c "</dev/tcp/$H/$p" 2>/dev/null; then echo "porta $p: aperta"; else echo "porta $p: chiusa o filtrata"; fi; done
+          echo "IP risolto: $(getent hosts "$H" | awk '{print $1}' | head -1 | sed 's/\.[0-9]*$/.x/')"
       - uses: actions/checkout@v4
         if: steps.ftp.outputs.ok == 'true'
       - uses: actions/setup-node@v4
