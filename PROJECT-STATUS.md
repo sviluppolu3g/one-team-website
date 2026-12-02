@@ -127,3 +127,7 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
 - /industrie: tolte card nell'header ed elenco blu; le industrie sono card a 2 colonne con immagine, titolo, descrizione e bottone (testi dal PDF).
 - Effetto immagini (ispirazione lusion.co/projects): `src/motion/warp-cards.ts`, WebGL per card — lente con leggera separazione cromatica
   che segue il mouse, zoom al passaggio, incurvatura in base alla velocità di scroll; fallback all'immagine normale.
+
+## 02/12/2026 — Elenchi blu di servizi e prodotti
+- Fasci di luce (`data-hero-rays`) anche negli elenchi blu di Servizi e delle pagine generali.
+- Prodotti: al passaggio compaiono descrizione e bottoni delle sottocategorie (schede H3 della pagina prodotto con bottone "Scopri…" interno, testi dal PDF).

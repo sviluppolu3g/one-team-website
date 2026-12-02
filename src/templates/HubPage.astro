@@ -33,6 +33,8 @@ const isList = (bs: Block[]) => groupByH3(bs).filter((g) => g.heading).length >=
 const listSec = sections.find((s) => isList(s.blocks));
 // card dell'header: le voci dell'elenco, altrimenti le pagine figlie
 const cards: Item[] = listSec ? itemsOf(listSec.blocks) : page.children.map((r) => ({ name: byRoute[r].navLabel ?? byRoute[r].title, desc: [byRoute[r].seo?.description ?? ''], href: r }));
+// sottocategorie principali di una voce: le schede con bottone "Scopri…" interno alla sua pagina (testi dal PDF)
+const subsOf = (href: string) => { const pg = byRoute[href]; if (!pg) return []; const out: { text: string; href: string }[] = []; groupByH3(pg.blocks).forEach((g) => { const b = B(g.blocks)[0]; if (g.heading && b?.href && b.href.split('#')[0].startsWith(href)) out.push({ text: g.heading, href: b.href }); }); return out; };
 const last = sections[sections.length - 1];
 const middle = sections.slice(0, -1);
 const id = (i: number) => `hub-s${i}`;
@@ -86,17 +88,23 @@ const cols = cards.length === 5 ? 5 : cards.length % 3 === 0 && cards.length <= 
     </section>
   ) : isList(s.blocks) ? (
     <section class="hservices sh-services" aria-labelledby={id(i)}>
+      <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
       <div class="container">
         <h2 id={id(i)} class="t-h2 hsec-title">{s.heading}</h2>
         {P(s.blocks.slice(0, s.blocks.findIndex((b) => b.type === 'h3'))).map((p) => <p class="t-lead hub-list-lead">{p.text}</p>)}
         <ol role="list" class="hservices-list">
           {itemsOf(s.blocks).map((it, k) => (
-            <li class="hsvc"><a href={it.href} class="hsvc-link">
+            <li class="hsvc hub-hsvc"><a href={it.href} class="hsvc-link">
               <span class="hsvc-idx tnum" aria-hidden="true">{String(k + 1).padStart(2, '0')}</span>
               <span class="hsvc-name">{it.name}</span>
               <span class="hsvc-desc">{it.desc.join(' ')}</span>
               <Icon name="arrow" size={22} class="hsvc-go" />
-            </a></li>
+            </a>
+            {subsOf(it.href).length > 0 && (
+              <ul role="list" class="hub-subs" aria-label={it.name}>
+                {subsOf(it.href).map((x) => <li><a class="hub-sub" href={x.href}>{x.text}<Icon name="arrow" size={14} /></a></li>)}
+              </ul>
+            )}</li>
           ))}
         </ol>
       </div>
