@@ -197,17 +197,12 @@ const destTitle = (href: string) => { const r = href.split(/[?#]/)[0]; return by
       <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
       <div class="container">
         <div class="grid-12 sh-unsure">
-          <h2 id="sh-unsure-h" class="sh-unsure-h">{unsure.heading}</h2>
+          <div class="sh-unsure-left">
+            <h2 id="sh-unsure-h" class="sh-unsure-h">{unsure.heading}</h2>
+            <div class="sh-unsure-ctas">{choiceCards.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="on-dark" />)}</div>
+          </div>
           <div class="sh-unsure-body">{P(unsure.blocks).map((p) => <p>{p.text}</p>)}</div>
         </div>
-        <ul role="list" class="sh-choices">
-          {choiceCards.map((b) => (
-            <li><a class="htech-card sh-choice" href={b.linkType === 'contact' ? `/contatti?da=${encodeURIComponent(ctx)}&richiesta=${encodeURIComponent(b.text)}&p=%2Fservizi` : b.href}>
-              <span class="sh-choice-t">{b.text}</span>
-              <span class="htech-card-go"><Icon name="arrow" size={20} /></span>
-            </a></li>
-          ))}
-        </ul>
       </div>
     </section>
   )}

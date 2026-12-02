@@ -175,3 +175,8 @@ html.search-open { overflow: hidden; }
 .footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: var(--s-3); margin-top: var(--s-9); padding-block: var(--s-5); border-top: 1px solid var(--dark-line); color: var(--dark-muted); font-size: 0.85rem; }
 @media (max-width: 1000px) { .footer-top { grid-template-columns: 1fr; } .footer-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .footer-nav { grid-template-columns: 1fr; } }
+/* Fasci di luce nel footer (src/motion/rays.ts): il canvas resta vuoto dove la pagina non li attiva */
+.site-footer { position: relative; isolation: isolate; overflow: hidden; }
+.site-footer > :not(.footer-rays) { position: relative; z-index: 1; }
+.site-footer > .sr-only { position: absolute; }
+.footer-rays { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; mix-blend-mode: screen; }

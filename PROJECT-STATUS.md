@@ -113,3 +113,12 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
   "Tecnologie, prodotti e sviluppo custom" su bianco con "Scopri i Prodotti" e card dei 5 prodotti; "Non sai ancora…" blu con titolo grande e fasci; tolta la ClosingBand.
 - Tolti i bottoni verso il configuratore ("Trova la soluzione adatta" / "Trova il servizio adatto") in home e Servizi (scelta LU3G).
 - Corretto: il fondo bianco dei servizi in home non si applica più alla pagina Servizi (blu come richiesto).
+
+## 02/12/2026 — Pagine generali nello stile Servizi
+- Nuovo template `src/templates/HubPage.astro` per /industrie, /prodotti, /progetti-innovazione, /risorse (collegato in `[...slug].astro`):
+  header bianco con card animate, sezione elenco su blu (H3 ≥ 3), sezioni bianche titolo/testo, ultima sezione blu con titolo grande,
+  bottoni sotto il titolo e fasci di luce che proseguono nel footer.
+- Footer: canvas dei fasci sempre presente (stili in components.css); si anima solo dove la pagina chiama `initRays`.
+- Servizi: "Non sai ancora…" con bottone sotto il titolo e testo allineato in alto; meno spazio tra "Parti dal problema" e "Competenze integrate".
+- Home news: titoli delle card più a sinistra (padding ridotto).
+- One Team: nel PDF non esiste una pagina generale (/one-team): da chiarire con LU3G.

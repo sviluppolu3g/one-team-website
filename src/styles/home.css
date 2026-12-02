@@ -639,9 +639,6 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 /* CTA finale e footer: i fasci proseguono senza stacco */
 .hcta-lines { display: none; }
 .hcta > .container { position: relative; z-index: 1; }
-.tpl-home .site-footer { position: relative; isolation: isolate; overflow: hidden; }
-.tpl-home .site-footer > :not(.hrays) { position: relative; z-index: 1; }
-.tpl-home .site-footer > .sr-only { position: absolute; }
 /* "La soluzione parte dai processi" più vicina ai servizi */
 .hprocess { padding-top: calc(var(--section-y-tight) * 0.5); }
 .hservices { padding-bottom: calc(var(--section-y) * 0.55); }
@@ -663,3 +660,5 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 @media (max-width: 700px) { .hnews-cards { grid-template-columns: 1fr; } .hnews-card { min-height: 140px; } }
 .hsi-card .htech-card-name { margin-top: 1.25rem; }
 .hsi-card-sub { min-height: 2.7em; }
+.hnews-card { padding-left: 1.25rem; padding-right: 1.25rem; }
+.hnews-card .htech-card-go { right: 1.25rem; }
