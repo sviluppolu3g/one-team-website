@@ -9,7 +9,9 @@ import Breadcrumb from '../components/Breadcrumb.astro';
 import Flow from '../components/Flow.astro';
 import Button from '../components/Button.astro';
 import Icon from '../components/Icon.astro';
-import { splitSections, groupByH3, byRoute, type Page, type Block } from '../lib/content';
+import Img from '../components/Img.astro';
+import { splitSections, groupByH3, byRoute, asset, type Page, type Block } from '../lib/content';
+import { HERO_IMAGE } from '../lib/visuals';
 interface Props { page: Page }
 const { page } = Astro.props;
 const { intro, sections } = splitSections(page);
@@ -34,6 +36,9 @@ const cards: Item[] = listSec ? itemsOf(listSec.blocks) : page.children.map((r) 
 const last = sections[sections.length - 1];
 const middle = sections.slice(0, -1);
 const id = (i: number) => `hub-s${i}`;
+// Industrie (richiesta LU3G 02/12): niente card nell'header né elenco blu, le industrie diventano card con immagine
+const imageCards = page.route === '/industrie';
+const imgOf = (r: string) => { const k = HERO_IMAGE[r] ?? (r.includes('ricerca') ? 'industry.ricerca.hero' : undefined); return k ? asset(k) : undefined; };
 const cols = cards.length === 5 ? 5 : cards.length % 3 === 0 && cards.length <= 6 ? 3 : cards.length === 2 ? 3 : 4;
 ---
 <Base page={page} bodyClass="tpl-hub tpl-servizi tpl-hubpage">
@@ -48,7 +53,7 @@ const cols = cards.length === 5 ? 5 : cards.length % 3 === 0 && cards.length <= 
           {heroB.length > 0 && <div class="btn-row sh-ctas">{heroB.map((b, i) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant={i === 0 ? 'primary' : 'secondary'} />)}</div>}
         </div>
       </div>
-      <ul role="list" class="sh-cards" style={`--cols:${cols}`}>
+      {!imageCards && <ul role="list" class="sh-cards" style={`--cols:${cols}`}>
         {cards.map((s, i) => (
           <li style={`--i:${i}`}><a class="sh-card" href={s.href}>
             <span class="sh-card-idx tnum">{String(i + 1).padStart(2, '0')}</span>
@@ -57,11 +62,29 @@ const cols = cards.length === 5 ? 5 : cards.length % 3 === 0 && cards.length <= 
             <Icon name="arrow" size={20} class="sh-card-go" />
           </a></li>
         ))}
-      </ul>
+      </ul>}
     </div>
   </section>
 
-  {middle.map((s, i) => isList(s.blocks) ? (
+  {middle.map((s, i) => isList(s.blocks) && imageCards ? (
+    <section class="sh-intro hub-block hub-ind" data-hdr-light aria-labelledby={id(i)}>
+      <div class="container">
+        <h2 id={id(i)} class="sh-title hub-ind-title">{s.heading}</h2>
+        <ul role="list" class="hub-ind-grid">
+          {groupByH3(s.blocks).filter((g) => g.heading).map((g) => { const b = B(g.blocks)[0]; const im = b ? imgOf(b.href) : undefined; return (
+            <li class="hub-ind-card">
+              <a href={b?.href ?? page.route} class="hub-ind-media" tabindex="-1" aria-hidden="true" data-warp>
+                {im && <Img src={im.src} alt="" width={im.width} height={im.height} sizes="(max-width: 760px) 100vw, 50vw" />}
+              </a>
+              <h3 class="hub-ind-name">{g.heading}</h3>
+              {P(g.blocks).map((p) => <p class="hub-ind-desc">{p.text}</p>)}
+              {b && <div class="hub-ind-cta"><Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" /></div>}
+            </li>
+          ); })}
+        </ul>
+      </div>
+    </section>
+  ) : isList(s.blocks) ? (
     <section class="hservices sh-services" aria-labelledby={id(i)}>
       <div class="container">
         <h2 id={id(i)} class="t-h2 hsec-title">{s.heading}</h2>
@@ -130,6 +153,8 @@ const cols = cards.length === 5 ? 5 : cards.length % 3 === 0 && cards.length <= 
 </Base>
 <script>
   import { initRays } from '../motion/rays';
+  import { initWarpCards } from '../motion/warp-cards';
+  initWarpCards();
   document.querySelectorAll<HTMLCanvasElement>('[data-hero-rays]').forEach((c) => initRays(c));
   // header chiaro mentre sotto c'è una sezione bianca
   const header = document.querySelector<HTMLElement>('[data-header]');

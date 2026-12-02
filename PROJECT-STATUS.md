@@ -122,3 +122,8 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
 - Servizi: "Non sai ancora…" con bottone sotto il titolo e testo allineato in alto; meno spazio tra "Parti dal problema" e "Competenze integrate".
 - Home news: titoli delle card più a sinistra (padding ridotto).
 - One Team: nel PDF non esiste una pagina generale (/one-team): da chiarire con LU3G.
+
+## 02/12/2026 — Industrie come card con immagine
+- /industrie: tolte card nell'header ed elenco blu; le industrie sono card a 2 colonne con immagine, titolo, descrizione e bottone (testi dal PDF).
+- Effetto immagini (ispirazione lusion.co/projects): `src/motion/warp-cards.ts`, WebGL per card — lente con leggera separazione cromatica
+  che segue il mouse, zoom al passaggio, incurvatura in base alla velocità di scroll; fallback all'immagine normale.

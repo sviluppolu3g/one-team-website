@@ -187,3 +187,21 @@
 .tpl-hubpage .sh-services + .sh-unsure-sec > .container { border-top: 1px solid rgba(188, 216, 251, 0.18); padding-top: clamp(3rem, 2rem + 3vw, 5rem); }
 .hub-last-cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)) !important; }
 @media (max-width: 1100px) { .tpl-hubpage .sh-cards[style*='--cols:5'] { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* Industrie: card con immagine "viva" (src/motion/warp-cards.ts), titolo, descrizione e bottone sotto */
+.tpl-hubpage .sh-hero:not(:has(.sh-cards)) { padding-bottom: clamp(2.5rem, 2rem + 2vw, 4rem); }
+.hub-ind { border-top: 1px solid #e3e9f1; }
+.hub-ind-title { margin: 0 0 clamp(2rem, 1.5rem + 2vw, 3.5rem); max-width: 18ch; }
+.hub-ind-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2.5rem, 2rem + 2vw, 4rem) var(--col-gap); margin: 0; padding: 0; }
+.hub-ind-card { display: flex; flex-direction: column; align-items: flex-start; }
+.hub-ind-media { position: relative; display: block; width: 100%; aspect-ratio: 16 / 10; overflow: hidden; border-radius: var(--radius-m); background: #eaf2fc; }
+.hub-ind-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 900ms var(--ease-out); }
+.hub-ind-media:hover img { transform: scale(1.04); }
+.hub-ind-media .warp-canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 400ms ease; }
+.hub-ind-media.is-warp .warp-canvas { opacity: 1; }
+.hub-ind-media.is-warp img { visibility: hidden; }
+.hub-ind-name { margin: var(--s-5) 0 0; color: #041e42; font-size: clamp(1.6rem, 1.2rem + 1.2vw, 2.4rem); font-weight: 300; font-stretch: 105%; letter-spacing: -0.035em; line-height: 1.05; }
+.hub-ind-desc { margin: var(--s-3) 0 0; color: #44566d; max-width: 56ch; }
+.hub-ind-cta { margin-top: var(--s-5); }
+.hub-ind .btn-secondary { --btn-fg: #041e42; --btn-line: #b9c6d6; --btn-bg: transparent; }
+.hub-ind .btn-secondary:hover { --btn-bg: #eaf2fc; --btn-line: #005bc4; }
+@media (max-width: 760px) { .hub-ind-grid { grid-template-columns: 1fr; } }
