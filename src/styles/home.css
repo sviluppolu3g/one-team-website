@@ -594,3 +594,33 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 .hhero.is-pinned .hhero-rays { transform: none; }
 .hhero-rays { z-index: 0; }
 .hhero .hhero-grid, .hhero .hhero-areas { position: relative; z-index: 1; }
+
+/* ===== 02/12 (richieste LU3G) ===== */
+/* Logo dell'apertura: le lettere composte si colorano di bianco, poi il logo si ingrandisce e compare la grafica */
+.hhero-biglogo .bl-letter::after { content: ''; position: absolute; inset: 0; background: var(--logo-src) 0 0 / 100% 100% no-repeat; filter: brightness(0) invert(1); opacity: var(--fill, 0); }
+
+/* "Trasformiamo competenze": in blu come l'apertura, con i fasci di luce che seguono il mouse */
+[data-theme='dark'] .hvalue { background: transparent; color-scheme: dark; --navy-900: #fff; --ink: #fff; --text: #e6eefb; --text-muted: #b7c6dc; --line: rgba(188, 216, 251, 0.22); --blue-600: #7fb6f8; --blue-400: #7fb6f8; --link: #7fb6f8; color: var(--text); position: relative; isolation: isolate; overflow: hidden; }
+[data-theme='dark'] .hvalue .hvalue-title { color: #fff; }
+[data-theme='dark'] .hvalue p { color: var(--text-muted); }
+[data-theme='dark'] .hvalue p.t-lead, [data-theme='dark'] .hvalue .hvalue-body > :first-child { color: var(--text); }
+.hvalue-rays { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; mix-blend-mode: screen; }
+
+/* Servizi su bianco */
+[data-theme='dark'] .hservices { background: #fff; color-scheme: light; --navy-900: #041e42; --ink: #152334; --text: #152334; --text-muted: #44566d; --line: #d5dde8; --line-strong: #c9d5e3; --blue-600: #005bc4; --blue-300: #005bc4; --grey-600: #5d6f86; --link: #005bc4; color: var(--text); }
+[data-theme='dark'] .hservices .hsec-title, [data-theme='dark'] .hservices .hsvc-name { color: #041e42; }
+[data-theme='dark'] .hservices .hsvc-link:hover .hsvc-name, [data-theme='dark'] .hservices .hsvc-link:focus-visible .hsvc-name { color: #005bc4; }
+
+/* Immagini delle Industrie a colori (tolto il viraggio blu) */
+.hind-img img { filter: none; }
+.hind-img::before, .hind-img::after { content: none; }
+
+/* System Integration: 4 card al posto dei due elenchi */
+.hsi-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; padding: 0; }
+.hsi-card { min-height: 280px; }
+.hsi-card .htech-card-name { margin-top: auto; }
+.hsi-card-sub { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--blue-300); padding-right: 3.5rem; }
+.hsi-card .htech-card-claim { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+@media (max-width: 1100px) { .hsi-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .hsi-cards { grid-template-columns: 1fr; } }
+.hind-tile a::before { content: none; }

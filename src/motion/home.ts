@@ -1,8 +1,7 @@
 // Home: scena della hero, indice servizi con anteprima, selettore esigenze (tab accessibili).
 import { initRays } from './rays';
 export function initHome() {
-  const rays = document.querySelector<HTMLCanvasElement>('[data-hero-rays]');
-  if (rays) initRays(rays);
+  document.querySelectorAll<HTMLCanvasElement>('[data-hero-rays]').forEach((c) => initRays(c));
   const canvas = document.querySelector<HTMLCanvasElement>('[data-hero-scene]');
   const heroSec = document.querySelector<HTMLElement>('[data-hero]');
   // Entrata scenografica: solo desktop e senza "riduci movimento"
@@ -45,13 +44,14 @@ export function initHome() {
       const x0 = fly.off * (1 - ease(c));
       // 2) a logo completo si ingrandisce verso chi guarda, come se uscisse dallo schermo (seguendo lo scroll),
       //    poi ricompare nell'header in alto a sinistra
-      const z = cl((p - 0.17) / 0.15);
+      heroSec.style.setProperty('--fill', cl((p - 0.16) / 0.07).toFixed(4)); // le lettere si colorano di bianco
+      const z = cl((p - 0.24) / 0.15);
       const zi = z * z * z; // accelera: parte piano e poi "esce" velocemente
       big.style.transform = `translate(calc(-50% + ${x0.toFixed(1)}px), -50%) scale(${(1 + 9 * zi).toFixed(4)})`;
       big.style.opacity = String(cl(1 - (z - 0.55) / 0.45));
       heroSec.style.setProperty('--logo', z.toFixed(4));
       const f = z;
-      buildP = cl((p - 0.34) / 0.3); // la scena si costruisce
+      buildP = cl((p - 0.4) / 0.26); // la scena si costruisce
       heroSec.style.setProperty('--build', buildP.toFixed(4));
       heroSec.style.setProperty('--move', seg(p, 0.64, 0.82).toFixed(4)); // scena → in trasparenza sotto il testo
       heroSec.style.setProperty('--text', seg(p, 0.74, 0.95).toFixed(4)); // compare il testo

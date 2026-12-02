@@ -85,3 +85,11 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
 - `tools/rebase-dist.mjs`: copia `dist` in `dist-demo` aggiungendo `/demo2026` ai soli collegamenti interni del nuovo sito; aggiunge `.htaccess` con `X-Robots-Tag: noindex`. Verificato in locale (nessun link senza prefisso, nessun file mancante, nessun errore JS).
 - `.github/workflows/deploy-demo.yml`: avvio manuale (Claude lo lancia una volta a fine richiesta, non a ogni commit); costruisce e carica via FTP(S) nella cartella dell'account FTP limitato. Si attiva quando LU3G imposta i Secrets FTP_HOST, FTP_USER, FTP_PASSWORD (facoltativi FTP_DIR, FTP_PROTOCOL). Il sito attuale di oneteam.it non viene toccato.
 - 02/12/2026: anteprima ONLINE su https://www.oneteam.it/demo2026 (verificata nel browser: home e /servizi). Caricamento FTPS con lftp verso `shde-4e177.serverlet.com` (nome del certificato), account FTP limitato a `httpdocs/demo2026`. Avvio: `gh api -X POST repos/sviluppolu3g/one-team-website/actions/workflows/deploy-demo.yml/dispatches -f ref=main`, una volta a fine richiesta.
+
+## 02/12/2026 — Homepage (richieste LU3G)
+- Hero: la scritta "one team" si riempie di bianco (`--fill`), poi zoom e comparsa della grafica (timeline in `src/motion/home.ts`).
+- Blocco "Trasformiamo competenze…" in blu come l'header, con i fasci di luce che seguono il mouse (secondo canvas `data-hero-rays`).
+- Fasci di luce più corti (`src/motion/rays.ts`, LEN 40).
+- Blocco servizi su fondo bianco.
+- Mosaico industrie: immagini a colori (tolti filtro duotone e velo blu, resta solo la sfumatura in basso per leggere i titoli).
+- System integration: tolti i titoli "Tecnologie e ambiti applicativi" e "Servizi di System Integration"; 4 card come quelle dei prodotti.

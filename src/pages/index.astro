@@ -120,6 +120,7 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
 
   <!-- VALORE: blocco editoriale tipografico con linea che si traccia durante lo scroll -->
   <section class="hvalue" aria-labelledby="hvalue-h" data-scroll-line>
+    <canvas class="hvalue-rays" aria-hidden="true" data-hero-rays></canvas>
     <div class="container grid-12 hvalue-grid">
       <span class="hvalue-line" aria-hidden="true"><span class="hvalue-dot"></span></span>
       <h2 id="hvalue-h" class="hvalue-title" data-reveal>{sValue.heading}</h2>
@@ -224,25 +225,17 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
     <!-- parte bassa su blu: indice di tecnologie/ambiti e servizi -->
     <div class="hsi-bottom">
     <div class="container">
-      <!-- Layout "indice" (scelto da LU3G): righe grandi, descrizione che si apre su hover/focus; sempre visibile su touch -->
-      <div class="hsi-index">
-        {siGroups.slice(1).map((g) => (
-          <div class="hsi-group grid-12" data-reveal>
-            <h3 class="t-h3 hsi-group-title">{g.heading}</h3>
-            <ul role="list" class="hsi-rows">
-              {L(g.blocks).map((it: any) => (
-                <li class="hsi-row">
-                  <a href={SI_LINKS[it.text] ?? '/servizi/system-integration-sviluppo'} class="hsi-row-link">
-                    <span class="hsi-row-name">{it.text}</span>
-                    <span class="hsi-row-desc">{(it.desc ?? []).map((d: string, k: number) => <span class:list={{ 'hsi-row-sub': k === 0 && it.desc.length > 1 }}>{d}</span>)}</span>
-                    <Icon name="arrow" size={24} class="hsi-row-go" />
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
+      <!-- 4 card (richiesta LU3G 02/12): titoli dei due gruppi rimossi, stessa impostazione delle card Prodotti -->
+      <ul role="list" class="htech-cards hsi-cards" data-reveal="stagger">
+        {siGroups.slice(1).flatMap((g) => L(g.blocks)).map((it: any) => (
+          <li><a href={SI_LINKS[it.text] ?? '/servizi/system-integration-sviluppo'} class="htech-card hsi-card">
+            {it.desc?.length > 1 && <span class="hsi-card-sub">{it.desc[0]}</span>}
+            <span class="htech-card-name">{it.text}</span>
+            <span class="htech-card-claim">{it.desc?.[it.desc.length - 1]}</span>
+            <span class="htech-card-go"><Icon name="arrow" size={20} /></span>
+          </a></li>
         ))}
-      </div>
+      </ul>
     </div>
     </div>
   </section>

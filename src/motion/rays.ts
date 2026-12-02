@@ -18,7 +18,7 @@ export function initRays(canvas: HTMLCanvasElement) {
 
   // bersaglio (puntatore) e fasci
   const target = { x: W * 0.62, y: H * 0.55 }, pointer = { x: target.x, y: target.y, active: false, last: 0 };
-  const N = 9, LEN = 64;
+  const N = 9, LEN = 40;
   type Beam = { pts: { x: number; y: number }[]; k: number; off: number; hue: number; w: number };
   const beams: Beam[] = Array.from({ length: N }, (_, i) => ({
     pts: Array.from({ length: LEN }, () => ({ x: target.x, y: target.y })),
@@ -79,7 +79,7 @@ export function initRays(canvas: HTMLCanvasElement) {
       head.y += (target.y + sway - head.y) * b.k;
       for (let i = 1; i < b.pts.length; i++) {
         const a = b.pts[i], prev = b.pts[i - 1];
-        a.x += (prev.x - a.x) * 0.22; a.y += (prev.y - a.y) * 0.22;
+        a.x += (prev.x - a.x) * 0.3; a.y += (prev.y - a.y) * 0.3;
       }
       drawBeam(b);
     }
