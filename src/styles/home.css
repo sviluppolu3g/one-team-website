@@ -588,3 +588,9 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 
 /* Mosaico Industrie: titoli light (01/12) */
 .hind-name { font-weight: 300 !important; font-stretch: 105% !important; letter-spacing: -0.035em !important; }
+
+/* Hero: fasci di luce che seguono il mouse (02/12) — sostituiscono il fascio "neon" SVG */
+.hhero-rays { mix-blend-mode: screen; }
+.hhero.is-pinned .hhero-rays { transform: none; }
+.hhero-rays { z-index: 0; }
+.hhero .hhero-grid, .hhero .hhero-areas { position: relative; z-index: 1; }

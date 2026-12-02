@@ -1,5 +1,8 @@
 // Home: scena della hero, indice servizi con anteprima, selettore esigenze (tab accessibili).
+import { initRays } from './rays';
 export function initHome() {
+  const rays = document.querySelector<HTMLCanvasElement>('[data-hero-rays]');
+  if (rays) initRays(rays);
   const canvas = document.querySelector<HTMLCanvasElement>('[data-hero-scene]');
   const heroSec = document.querySelector<HTMLElement>('[data-hero]');
   // Entrata scenografica: solo desktop e senza "riduci movimento"
