@@ -234,7 +234,7 @@
 .hub-ind-media :is(img, canvas) { filter: grayscale(1); transition: filter 500ms var(--ease-out); }
 .hub-ind-grid li:hover .hub-ind-media :is(img, canvas), .hub-ind-media:hover :is(img, canvas), .hub-ind-media:focus-visible :is(img, canvas) { filter: none; }
 .hub-industrie :is(.sh-title, .sh-unsure-h) { font-size: clamp(2.07rem, 1.08rem + 4.14vw, 4.5rem); }
-.hub-industrie .sh-hero-grid { align-items: start; }
+.hub-industrie .sh-hero-grid, .hub-prodotti .sh-hero-grid { align-items: start; }
 .hub-industrie .sh-h1 { max-width: none; text-wrap: wrap; }
 .hub-industrie .sh-hero-copy { padding-top: clamp(0.3rem, 0.1rem + 0.45vw, 0.6rem); }
 .hub-industrie .sh-h1 { font-size: clamp(2.3rem, 1.1rem + 3.9vw, 4.9rem); }

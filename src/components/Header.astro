@@ -1,7 +1,7 @@
 ---
 // Header compatto con mega menu. Servizi: due pannelli (macroaree a sinistra, servizi a destra).
 // Funziona con mouse (hover intent), tastiera (frecce, Esc, Tab), touch (tap) e su mobile (drawer a livelli).
-import { navigation, asset } from '../lib/content';
+import { navigation, asset, byRoute, groupByH3 } from '../lib/content';
 import Icon from './Icon.astro';
 interface Props { current: string; overHero?: boolean }
 const { current, overHero = false } = Astro.props;
@@ -9,6 +9,12 @@ const nav = navigation();
 const logo = asset('brand.logo') ?? { src: '/assets/brand/one-team-logo.png', alt: 'One Team', width: 600, height: 170 };
 const isIn = (href: string) => current === href || current.startsWith(href + '/') || (href === '/one-team/chi-siamo' && current.startsWith('/one-team'));
 const servizi = nav[0];
+// Prodotti: due pannelli come Servizi (richiesta LU3G 03/12). A sinistra prima i Prodotti One Team, poi le tecnologie dei partner;
+// a destra la descrizione della voce presa dalla pagina Prodotti del PDF e, per One Team, l'elenco dei prodotti.
+const prodPage = byRoute['/prodotti'];
+const prodDesc: Record<string, string> = {};
+if (prodPage) for (const g of groupByH3(prodPage.blocks)) { const btn = g.blocks.find((b: any) => b.type === 'button') as any; const p = g.blocks.find((b: any) => b.type === 'p') as any; if (btn?.href && p) prodDesc[btn.href] = p.text; }
+const prodAll = prodPage ? (prodPage.blocks.find((b: any) => b.type === 'button' && b.href === '/prodotti') as any)?.text : undefined;
 ---
 <header class:list={['site-header', { 'over-hero': overHero }]} data-header>
   <div class="hdr-bar container">
@@ -44,7 +50,33 @@ const servizi = nav[0];
     {nav.map((g, gi) => (
       <div class="mega" id={`mega-${gi}`} data-panel={gi} hidden>
         <div class="container mega-inner">
-          {gi === 0 ? (
+          {g.href === '/prodotti' ? (
+            <div class="mega-services mega-products" data-services>
+              <ul role="list" class="mega-areas" aria-label={g.label}>
+                {g.children.map((m, mi) => (
+                  <li class:list={{ 'mega-area-own': !!m.children?.length }}>
+                    <a href={m.href} class="mega-area" data-area={mi} aria-current={isIn(m.href) ? 'page' : undefined}>
+                      <span>{m.label}</span><Icon name="arrow" size={16} />
+                    </a>
+                  </li>
+                ))}
+                {prodAll && <li class="mega-areas-all"><a href="/prodotti" class="mega-link-strong">{prodAll}<Icon name="arrow" size={16} /></a></li>}
+              </ul>
+              <div class="mega-detail">
+                {g.children.map((m, mi) => (
+                  <div class="mega-sub" data-sub={mi} hidden={mi !== 0}>
+                    <a class="mega-sub-head" href={m.href}>{m.label}<Icon name="arrow" size={18} /></a>
+                    {prodDesc[m.href] && <p class="mega-sub-desc">{prodDesc[m.href]}</p>}
+                    {m.children?.length ? (
+                      <ul role="list" class="mega-sub-list" data-count={m.children.length}>
+                        {m.children.map((c) => (<li><a href={c.href} aria-current={current === c.href ? 'page' : undefined}>{c.label}</a></li>))}
+                      </ul>
+                    ) : null}
+                  </div>
+                ))}
+              </div>
+            </div>
+          ) : gi === 0 ? (
             <div class="mega-services" data-services>
               <ul role="list" class="mega-areas" aria-label="Macroaree dei servizi">
                 {servizi.children.map((m, mi) => (
