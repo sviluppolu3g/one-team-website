@@ -102,6 +102,9 @@
 .hcar-title { font-size: clamp(1.15rem, 1rem + 0.5vw, 1.4rem); font-weight: 620; font-stretch: 106%; letter-spacing: -0.015em; line-height: 1.25; color: #fff; max-width: none; text-wrap: balance; }
 .hcar-btns { display: grid; gap: 0.5rem; margin: auto 0 0; padding: 0; }
 .hcar-btn { width: 100%; justify-content: space-between; min-height: 46px; font-size: 0.9rem; padding: 0.6rem 0.9rem; }
+/* card dei caroselli in home: i bottoni restano dentro la card e vanno a capo come prima della regola "testo su una riga" */
+.hcar-btns { grid-template-columns: minmax(0, 1fr); }
+.hcar-btn { white-space: normal; text-align: left; }
 .hcar-nav { display: flex; align-items: center; gap: 0.5rem; margin-top: var(--s-5); }
 .hcar-arrow { width: 48px; height: 48px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--line-strong); border-radius: 50%; background: #fff; color: var(--navy-900); transition: background var(--dur-1), border-color var(--dur-1), opacity var(--dur-2); }
 .hcar-arrow:hover:not(:disabled) { background: var(--blue-100); border-color: var(--blue-600); }
