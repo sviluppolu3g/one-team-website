@@ -73,3 +73,11 @@
 .tpl-area .sa-cta .hcta-title { grid-column: 1 / span 6; grid-row: 1; margin: 0; }
 .tpl-area .sa-cta .hcta-body { grid-column: 8 / -1; grid-row: 1; padding-top: 0.6rem; }
 @media (max-width: 960px) { .tpl-area .sa-cta .hcta-title, .tpl-area .sa-cta .hcta-body { grid-column: 1 / -1; grid-row: auto; } }
+
+/* testi introduttivi ed elenchi puntati del PDF nelle macroaree */
+.sa-list-lead { max-width: 62ch; margin: calc(-1 * clamp(1rem, 0.5rem + 1vw, 2rem)) 0 clamp(2rem, 1.5rem + 1.5vw, 3rem) auto; color: #c9d6e8; font-size: var(--fs-lead); line-height: 1.5; }
+.sa-list-lead p + p { margin-top: var(--s-4); }
+.sa-bullets { margin: var(--s-4) 0 0; padding-left: 1.1em; display: grid; gap: 0.35em; }
+.sa-bullets li::marker { color: var(--blue-300, #7fb6f8); }
+.sa-bullets-item { margin: 0 0 var(--s-5); padding-left: calc(var(--hsvc-indent, 0px) + 1.1em); color: #c9d6e8; }
+.sa-white .sa-bullets { color: #44566d; }

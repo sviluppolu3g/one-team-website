@@ -6,7 +6,7 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
 
 ## Riepilogo
 - Pagine attese: 100 · generate: 100
-- Testi verificati: 2249/2297 (97.91%)
+- Testi verificati: 2269/2297 (98.78%)
 - Pagine con H1 ≠ 1: 0
 - Diciture editoriali visibili: 0
 - Title duplicati: 0
@@ -38,28 +38,6 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
   - voce: proteggere infrastrutture e informazioni
   - voce: sviluppare le competenze dei team
   - button: Trova la soluzione adatta
-- **p033** `/servizi/asset-management`: 1 testi non trovati
-  - p: Per pianificare un intervento servono l’identificativo corretto dell’apparecchiatura, la s
-- **p041** `/servizi/soluzioni-it`: 19 testi non trovati
-  - p: Una strategia IT efficace richiede che tecnologie, sicurezza e assistenza vengano consider
-  - voce: Proteggere dati e sistemi aziendali
-  - voce: Organizzare backup e ripristino delle informazioni
-  - voce: Ridurre il rischio di perdita dei dati
-  - voce: Rafforzare la sicurezza contro malware e altre minacce informatiche
-  - voce: Gestire l’autenticazione e gli accessi alle risorse aziendali
-  - voce: Proteggere gli ambienti di lavoro distribuiti
-  - voce: Monitorare infrastrutture e dispositivi
-  - voce: Fornire assistenza tecnica agli utenti
-  - voce: Gestire hardware e workstation professionali
-  - voce: Supportare la continuità operativa dell’organizzazione
-  - voce: Proteggere dati e informazioni critiche
-  - voce: Ridurre l’impatto di guasti e minacce informatiche
-  - voce: Migliorare la sicurezza della rete e degli accessi
-  - voce: Garantire maggiore continuità operativa
-  - voce: Rendere più semplice la gestione dell’infrastruttura
-  - voce: Ridurre tempi e criticità legati all’assistenza
-  - voce: Supportare utenti e reparti con strumenti adeguati
-  - voce: Adattare servizi e tecnologie alle reali esigenze dell’organizzazione
 - **p064** `/prodotti`: 5 testi non trovati
   - button: Scopri i Prodotti One Team
   - button: Scopri Autodesk
@@ -103,7 +81,7 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
 | p030 | /servizi/manufacturing/gestione-della-manualistica-e-spare-parts | 13/13 | 1 | Manualistica Tecnica e Spare Parts | One Team |
 | p031 | /servizi/manufacturing/stampa-3d | 14/14 | 1 | Stampa 3D e Additive Manufacturing | One Team |
 | p032 | /servizi/manufacturing/implementazione-fusion-operations-e-flexsim | 13/13 | 1 | Gestione e Simulazione dei Processi Produttivi | One Team |
-| p033 | /servizi/asset-management | 23/24 | 1 | Asset Management e Gestione della Manutenzione | One Team |
+| p033 | /servizi/asset-management | 24/24 | 1 | Asset Management e Gestione della Manutenzione | One Team |
 | p034 | /servizi/asset-management/gestione-della-manutenzione-degli-asset-cmms-eam | 16/16 | 1 | Gestione della manutenzione degli asset con software CMMS/EAM | One Team |
 | p035 | /servizi/asset-management/gestione-della-documentazione-tecnica | 19/19 | 1 | Gestione della Documentazione Tecnica | One Team |
 | p036 | /servizi/asset-management/consulenza-e-integrazione-dei-sistemi | 13/13 | 1 | Consulenza e integrazione dei sistemi per l’Asset Management | One Team |
@@ -111,7 +89,7 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
 | p038 | /servizi/system-integration-sviluppo/digital-twin | 22/22 | 1 | Digital Twin | One Team |
 | p039 | /servizi/system-integration-sviluppo/applicazioni-web-enterprise | 21/21 | 1 | Sviluppo Applicazioni Web Enterprise | One Team |
 | p040 | /servizi/system-integration-sviluppo/ai-e-mcp-server | 21/21 | 1 | AI e MCP Server per Sistemi Aziendali | One Team |
-| p041 | /servizi/soluzioni-it | 59/78 | 1 | Soluzioni IT e Cybersecurity per Aziende | One Team |
+| p041 | /servizi/soluzioni-it | 78/78 | 1 | Soluzioni IT e Cybersecurity per Aziende | One Team |
 | p042 | /servizi/soluzioni-it/protezione-del-dato | 90/90 | 1 | Protezione dei Dati Aziendali | One Team |
 | p043 | /servizi/soluzioni-it/cybersecurity | 90/90 | 1 | Cybersecurity e Sicurezza Informatica per Aziende | One Team |
 | p044 | /servizi/soluzioni-it/sicurezza-perimetrale | 84/84 | 1 | Sicurezza Perimetrale e Protezione della Rete | One Team |

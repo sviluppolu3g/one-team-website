@@ -21,6 +21,7 @@ const ctx = page.title;
 const heroP = intro.filter((b) => b.type !== 'button');
 const heroB = B(intro);
 const children = page.children.map((r) => ({ href: r, name: byRoute[r]?.navLabel ?? byRoute[r]?.title ?? r }));
+const L = (bs: Block[]) => bs.filter((b) => b.type === 'list').flatMap((b: any) => b.items.map((it: any) => it.text)) as string[];
 const heads = (bs: Block[]) => groupByH3(bs).filter((g) => g.heading);
 // sezione "elenco servizi": almeno 3 sottotitoli, oppure 2 sottotitoli con un rimando ciascuno
 const isList = (bs: Block[]) => { const h = heads(bs); return h.length >= 3 || (h.length >= 2 && h.every((g) => B(g.blocks).length > 0)); };
@@ -82,6 +83,7 @@ const id = (i: number) => `sa-s${i}`;
         <h2 id={id(i)} class="sh-title sa-title">{s.heading}</h2>
         <div class="sa-intro-body">
           {two(P(s.blocks)).map((t, j) => <p class:list={{ 'sa-p1': j === 0 }}>{t}</p>)}
+          {L(s.blocks).length > 0 && <ul class="sa-bullets">{L(s.blocks).map((t) => <li>{t}</li>)}</ul>}
           {B(s.blocks).length > 0 && <div class="btn-row sh-ctas">{B(s.blocks).map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="on-dark" />)}</div>}
         </div>
       </div>
@@ -91,6 +93,8 @@ const id = (i: number) => `sa-s${i}`;
       <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
       <div class="container">
         <h2 id={id(i)} class="t-h2 hsec-title">{s.heading}</h2>
+        {(() => { const lg = groupByH3(s.blocks).find((g) => !g.heading); return lg && (P(lg.blocks).length > 0 || L(lg.blocks).length > 0) && (
+          <div class="sa-list-lead">{P(lg.blocks).map((p) => <p>{p.text}</p>)}{L(lg.blocks).length > 0 && <ul class="sa-bullets">{L(lg.blocks).map((t) => <li>{t}</li>)}</ul>}</div>); })()}
         <ol role="list" class="hservices-list">
           {heads(s.blocks).map((g, k) => { const bs = B(g.blocks); return (
             <li class="hsvc hub-hsvc"><a href={bs[0]?.href ?? page.route} class="hsvc-link">
@@ -99,6 +103,7 @@ const id = (i: number) => `sa-s${i}`;
               <span class="hsvc-desc">{P(g.blocks).map((p) => p.text).join(' ')}</span>
               <Icon name="arrow" size={22} class="hsvc-go" />
             </a>
+            {L(g.blocks).length > 0 && <ul class="sa-bullets sa-bullets-item">{L(g.blocks).map((t) => <li>{t}</li>)}</ul>}
             {bs.length > 0 && (
               <ul role="list" class="hub-subs" aria-label={g.heading}>
                 {bs.map((b) => <li><a class="hub-sub" href={b.href}>{b.text}<Icon name="arrow" size={14} /></a></li>)}
@@ -115,6 +120,7 @@ const id = (i: number) => `sa-s${i}`;
         <h2 id={id(i)} class="t-display hcta-title">{s.heading}</h2>
         <div class="hcta-body">
           {P(s.blocks).map((p) => <p class="t-lead">{p.text}</p>)}
+          {L(s.blocks).length > 0 && <ul class="sa-bullets">{L(s.blocks).map((t) => <li>{t}</li>)}</ul>}
           <div class="flow-btns btn-row">{B(s.blocks).map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="on-dark" />)}</div>
         </div>
       </div>
@@ -126,6 +132,7 @@ const id = (i: number) => `sa-s${i}`;
           <h2 id={id(i)} class="sh-title sa-title">{s.heading}</h2>
           <div class="sh-intro-body">
             {two(P(lead.blocks)).map((t, j) => <p class:list={{ 't-lead': j === 0 }}>{t}</p>)}
+            {L(lead.blocks).length > 0 && <ul class="sa-bullets">{L(lead.blocks).map((t) => <li>{t}</li>)}</ul>}
             {B(lead.blocks).length > 0 && <div class="btn-row sh-ctas">{B(lead.blocks).map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
           </div>
         </div>
@@ -133,7 +140,7 @@ const id = (i: number) => `sa-s${i}`;
           <div class="sa-sub">
             <div class="sa-sub-head">
               <h3 class="sh-title sa-title sa-sub-h">{g.heading}</h3>
-              <div class="sa-sub-body">{P(g.blocks).map((p) => <p>{p.text}</p>)}</div>
+              <div class="sa-sub-body">{P(g.blocks).map((p) => <p>{p.text}</p>)}{L(g.blocks).length > 0 && <ul class="sa-bullets">{L(g.blocks).map((t) => <li>{t}</li>)}</ul>}</div>
             </div>
             {B(g.blocks).length > 0 && (
             <ul role="list" class="htech-cards hsi-cards sa-cards">
