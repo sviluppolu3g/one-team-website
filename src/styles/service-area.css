@@ -165,3 +165,8 @@
 .tpl-area .sa-car-wide .hcar-btns { margin-top: auto; }
 .tpl-area .sa-car .hcar-btn { white-space: nowrap; font-size: 0.85rem; }
 @media (max-width: 960px) { .tpl-area .sa-car-wide .hcar-track { --card-w: 78%; } .tpl-area .sa-car-wide .hprocess-head > * { grid-column: 1 / -1 !important; } }
+/* 03/12 (7) */
+.sa-hero-copy { padding-top: clamp(0.3rem, 0.1rem + 0.45vw, 0.6rem); }
+.tpl-area .sa-car-wide .hcar-track { align-items: stretch; }
+.tpl-area .sa-car-wide .hcar-nav { display: none; }
+.tpl-area .sa-car .hprocess-head .sh-ctas { margin-top: var(--s-6); }

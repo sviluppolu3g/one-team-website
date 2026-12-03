@@ -171,8 +171,10 @@ const id = (i: number) => `sa-s${i}`;
       </div>
     </section>); }
     if (k === 'car') { const lg = groupByH3(s.blocks).find((g) => !g.heading) ?? { blocks: [] as Block[] }; const hs = heads(s.blocks); const allB = B(s.blocks);
-      const cards = hs.length ? hs.map((g) => ({ title: g.heading!, text: P(g.blocks).map((p) => p.text).join(' '), btns: B(g.blocks) })) : L(lg.blocks).map((t) => ({ title: t, text: '', btns: [] as any[] }));
-      const leadB = hs.length ? allB.filter((b) => !hs.some((g) => g.blocks.includes(b))) : B(lg.blocks); return (
+      // se solo l'ultima card ha un rimando, è un rimando di sezione: va sotto titolo e testo (richiesta LU3G 03/12)
+      const secBtn = hs.length >= 3 && hs.slice(0, -1).every((g) => B(g.blocks).length === 0) && B(hs[hs.length - 1].blocks).length > 0;
+      const cards = hs.length ? hs.map((g, gi) => ({ title: g.heading!, text: P(g.blocks).map((p) => p.text).join(' '), btns: secBtn && gi === hs.length - 1 ? [] : B(g.blocks) })) : L(lg.blocks).map((t) => ({ title: t, text: '', btns: [] as any[] }));
+      const leadB = hs.length ? allB.filter((b) => !hs.some((g) => g.blocks.includes(b)) || (secBtn && hs[hs.length - 1].blocks.includes(b))) : B(lg.blocks); return (
     <section class:list={['hprocess sa-car', { 'sa-car-wide': starts(s.heading, CAR_WIDE[page.route]) }]} data-hdr-light aria-labelledby={id(i)}>
       <div class="container grid-12">
         <div class="hprocess-head">
