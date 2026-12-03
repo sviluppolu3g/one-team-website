@@ -17,4 +17,4 @@ export function getStaticPaths() {
 }
 const { page } = Astro.props;
 ---
-{['/industrie/architettura-e-costruzioni'].includes(page.route) ? <IndustryPage page={page} /> : page.template === 'service-area' ? <ServiceAreaPage page={page} bgKey={AREA_BG[page.route]} /> : page.route === '/servizi' ? <ServiziHub page={page} /> : ['/industrie', '/prodotti', '/progetti-innovazione', '/risorse'].includes(page.route) ? <HubPage page={page} /> : <Interior page={page} />}
+{page.template === 'industry' ? <IndustryPage page={page} /> : page.template === 'service-area' ? <ServiceAreaPage page={page} bgKey={AREA_BG[page.route]} /> : page.route === '/servizi' ? <ServiziHub page={page} /> : ['/industrie', '/prodotti', '/progetti-innovazione', '/risorse'].includes(page.route) ? <HubPage page={page} /> : <Interior page={page} />}

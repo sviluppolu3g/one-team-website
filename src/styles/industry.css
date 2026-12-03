@@ -40,3 +40,9 @@
 .tpl-indpage .ind-links .ind-link-text { display: block; -webkit-line-clamp: unset; overflow: visible; max-height: none; }
 .tpl-indpage .ind-links .hcar-btns { grid-template-columns: minmax(0, 22rem); }
 @media (max-width: 800px) { .tpl-indpage .ind-links-grid { grid-template-columns: 1fr; } }
+/* 03/12 round 3: bottoni delle card Servizi/Prodotti come gli altri bottoni della pagina; due card su due colonne */
+.tpl-indpage .ind-link-btn { margin-top: auto; }
+.ind-cards-grid.ind-n2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ind-cards-grid.ind-n2 .sa-car-card { aspect-ratio: auto; min-height: 380px !important; }
+.ind-cards-grid.ind-n1 { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 960px) { .ind-cards-grid.ind-n2 { grid-template-columns: 1fr; } }
