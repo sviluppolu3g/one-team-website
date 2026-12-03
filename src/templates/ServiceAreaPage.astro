@@ -21,12 +21,31 @@ const ctx = page.title;
 const heroP = intro.filter((b) => b.type !== 'button');
 const heroB = B(intro);
 const children = page.children.map((r) => ({ href: r, name: byRoute[r]?.navLabel ?? byRoute[r]?.title ?? r }));
-const isList = (bs: Block[]) => groupByH3(bs).filter((g) => g.heading).length >= 3;
+const heads = (bs: Block[]) => groupByH3(bs).filter((g) => g.heading);
+// sezione "elenco servizi": almeno 3 sottotitoli, oppure 2 sottotitoli con un rimando ciascuno
+const isList = (bs: Block[]) => { const h = heads(bs); return h.length >= 3 || (h.length >= 2 && h.every((g) => B(g.blocks).length > 0)); };
 const bg = bgKey ? asset(bgKey) : undefined;
-// prima sezione senza elenco = sezione con immagine di sfondo; sezione elenco = servizi; le altre su bianco
-const firstText = sections.find((s) => !isList(s.blocks));
-const listSec = sections.find((s) => isList(s.blocks));
-const rest = sections.filter((s) => s !== firstText && s !== listSec);
+// il blocco servizi è la sequenza di sezioni-elenco consecutive a partire dalla prima
+const firstList = sections.findIndex((s) => isList(s.blocks));
+const listRun = new Set<number>();
+if (firstList >= 0) for (let i = firstList; i < sections.length && isList(sections[i].blocks); i++) listRun.add(i);
+// ultima sezione breve senza sottotitoli = call to action come in Home (richiesta LU3G 03/12)
+const li = sections.length - 1;
+const last = sections[li];
+const ctaIdx = last && sections.length > 2 && !listRun.has(li) && heads(last.blocks).length === 0 && P(last.blocks).length <= 2 && (B(last.blocks).length > 0 || /\?\s*$/.test(last.heading)) ? li : -1;
+// sezione con immagine di sfondo: la prima sezione senza sottotitoli (in ordine di PDF)
+const bgIdx = sections.findIndex((s, i) => !listRun.has(i) && i !== ctaIdx && heads(s.blocks).length === 0);
+const kind = (i: number) => (listRun.has(i) ? 'list' : i === ctaIdx ? 'cta' : i === bgIdx ? 'bg' : 'white');
+// un testo in un solo paragrafo lungo viene diviso in due alla frase più vicina a metà (stesso testo del PDF)
+const two = (ps: { text: string }[]) => {
+  if (ps.length !== 1 || ps[0].text.length < 300) return ps.map((p) => p.text);
+  const t = ps[0].text; const parts = t.split(/(?<=[.!?])\s+(?=[A-ZÀ-ÖØ-Ý“"])/);
+  if (parts.length < 2) return [t];
+  let best = 1, d = Infinity, acc = 0;
+  for (let k = 1; k < parts.length; k++) { acc += parts[k - 1].length + 1; const dd = Math.abs(acc - t.length / 2); if (dd < d) { d = dd; best = k; } }
+  return [parts.slice(0, best).join(' '), parts.slice(best).join(' ')];
+};
+const startIdx = (i: number) => { let c = 0; for (const j of [...listRun].sort((x, y) => x - y)) { if (j >= i) break; c += heads(sections[j].blocks).length; } return c; };
 const id = (i: number) => `sa-s${i}`;
 ---
 <Base page={page} bodyClass={`tpl-${page.template} tpl-servizi tpl-area`}>
@@ -54,26 +73,28 @@ const id = (i: number) => `sa-s${i}`;
     )}
   </section>
 
-  {firstText && (
-    <section class="sa-intro" aria-labelledby="sa-intro-h">
+  {sections.map((s, i) => { const k = kind(i); const sep = k === 'white' && i > 0 && kind(i - 1) === 'white';
+    if (k === 'bg') return (
+    <section class="sa-intro" aria-labelledby={id(i)}>
       {bg && <div class="sa-intro-bg" aria-hidden="true" style={`background-image:url(${bg.src})`}></div>}
       <canvas class="hrays sa-intro-rays" aria-hidden="true" data-hero-rays></canvas>
       <div class="container grid-12">
-        <h2 id="sa-intro-h" class="sh-title sa-title">{firstText.heading}</h2>
-        <div class="sa-intro-body">{P(firstText.blocks).map((p, k) => <p class:list={{ 't-lead': k === 0 }}>{p.text}</p>)}</div>
+        <h2 id={id(i)} class="sh-title sa-title">{s.heading}</h2>
+        <div class="sa-intro-body">
+          {two(P(s.blocks)).map((t, j) => <p class:list={{ 'sa-p1': j === 0 }}>{t}</p>)}
+          {B(s.blocks).length > 0 && <div class="btn-row sh-ctas">{B(s.blocks).map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="on-dark" />)}</div>}
+        </div>
       </div>
-    </section>
-  )}
-
-  {listSec && (
-    <section class="hservices sh-services sa-services" aria-labelledby="sa-list-h">
+    </section>);
+    if (k === 'list') { const base = startIdx(i); return (
+    <section class:list={['hservices sh-services sa-services', { 'sa-services-cont': i > 0 && listRun.has(i - 1) }]} aria-labelledby={id(i)}>
       <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
       <div class="container">
-        <h2 id="sa-list-h" class="t-h2 hsec-title">{listSec.heading}</h2>
+        <h2 id={id(i)} class="t-h2 hsec-title">{s.heading}</h2>
         <ol role="list" class="hservices-list">
-          {groupByH3(listSec.blocks).filter((g) => g.heading).map((g, k) => { const bs = B(g.blocks); return (
+          {heads(s.blocks).map((g, k) => { const bs = B(g.blocks); return (
             <li class="hsvc hub-hsvc"><a href={bs[0]?.href ?? page.route} class="hsvc-link">
-              <span class="hsvc-idx tnum" aria-hidden="true">{String(k + 1).padStart(2, '0')}</span>
+              <span class="hsvc-idx tnum" aria-hidden="true">{String(base + k + 1).padStart(2, '0')}</span>
               <span class="hsvc-name">{g.heading}</span>
               <span class="hsvc-desc">{P(g.blocks).map((p) => p.text).join(' ')}</span>
               <Icon name="arrow" size={22} class="hsvc-go" />
@@ -86,26 +107,35 @@ const id = (i: number) => `sa-s${i}`;
           ); })}
         </ol>
       </div>
-    </section>
-  )}
-
-  <!-- sezioni successive su bianco; i sottoblocchi con più rimandi diventano card come in Home -->
-  {rest.map((s, i) => { const groups = groupByH3(s.blocks); const lead = groups[0]; const subs = groups.filter((g) => g.heading); return (
-    <section class="sh-intro hub-block sa-white" data-hdr-light aria-labelledby={id(i)}>
+    </section>); }
+    if (k === 'cta') return (
+    <section class="hcta surface-dark surface-deep sa-cta" aria-labelledby={id(i)}>
+      <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
+      <div class="container hcta-grid">
+        <h2 id={id(i)} class="t-display hcta-title">{s.heading}</h2>
+        <div class="hcta-body">
+          {P(s.blocks).map((p) => <p class="t-lead">{p.text}</p>)}
+          <div class="flow-btns btn-row">{B(s.blocks).map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="on-dark" />)}</div>
+        </div>
+      </div>
+    </section>);
+    const groups = groupByH3(s.blocks); const lead = groups.find((g) => !g.heading) ?? { blocks: [] as Block[] }; const subs = groups.filter((g) => g.heading); return (
+    <section class:list={['sh-intro hub-block sa-white', { 'sa-sep': sep }]} data-hdr-light aria-labelledby={id(i)}>
       <div class="container">
         <div class="grid-12">
           <h2 id={id(i)} class="sh-title sa-title">{s.heading}</h2>
           <div class="sh-intro-body">
-            {P(lead.blocks).map((p, k) => <p class:list={{ 't-lead': k === 0 }}>{p.text}</p>)}
+            {two(P(lead.blocks)).map((t, j) => <p class:list={{ 't-lead': j === 0 }}>{t}</p>)}
             {B(lead.blocks).length > 0 && <div class="btn-row sh-ctas">{B(lead.blocks).map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
           </div>
         </div>
         {subs.map((g) => (
           <div class="sa-sub">
-            <div class="grid-12">
-              <h3 class="sa-sub-h">{g.heading}</h3>
-              <div class="sh-intro-body">{P(g.blocks).map((p) => <p>{p.text}</p>)}</div>
+            <div class="sa-sub-head">
+              <h3 class="sh-title sa-title sa-sub-h">{g.heading}</h3>
+              <div class="sa-sub-body">{P(g.blocks).map((p) => <p>{p.text}</p>)}</div>
             </div>
+            {B(g.blocks).length > 0 && (
             <ul role="list" class="htech-cards hsi-cards sa-cards">
               {B(g.blocks).map((b) => { const dest = byRoute[b.href?.split(/[?#]/)[0]]; return (
                 <li><a href={b.href} class="htech-card hsi-card sa-card">
@@ -115,7 +145,7 @@ const id = (i: number) => `sa-s${i}`;
                   <span class="htech-card-go"><Icon name="arrow" size={20} /></span>
                 </a></li>
               ); })}
-            </ul>
+            </ul>)}
           </div>
         ))}
       </div>
