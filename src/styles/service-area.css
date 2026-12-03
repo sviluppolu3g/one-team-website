@@ -170,3 +170,8 @@
 .tpl-area .sa-car-wide .hcar-track { align-items: stretch; }
 .tpl-area .sa-car-wide .hcar-nav { display: none; }
 .tpl-area .sa-car .hprocess-head .sh-ctas { margin-top: var(--s-6); }
+/* caroselli a destra (Soluzioni IT): restano nella colonna e mostrano solo card intere (scelta LU3G 03/12) */
+.tpl-area .sa-car:not(.sa-car-wide) .hneeds { grid-column: 7 / -1; margin: 0; overflow: hidden; }
+.tpl-area .sa-car:not(.sa-car-wide) .hcar-track { --card-w: calc((100% - var(--col-gap)) / 2); padding-right: 0; align-items: stretch; }
+@media (max-width: 960px) { .tpl-area .sa-car:not(.sa-car-wide) .hneeds { grid-column: 1 / -1; margin-top: var(--s-7); } }
+@media (max-width: 600px) { .tpl-area .sa-car:not(.sa-car-wide) .hcar-track { --card-w: 100%; } }
