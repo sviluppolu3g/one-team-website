@@ -668,3 +668,11 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 /* Testi della colonna destra: stessa colonna di partenza (8ª) in tutte le sezioni (scelta LU3G 03/12) */
 .hsec-head .hsec-intro, .hcta-body { grid-column: 8 / -1; }
 @media (max-width: 960px) { .hsec-head .hsec-intro, .hcta-body { grid-column: 1 / -1; } }
+/* CTA finale: testo allineato in alto al titolo (richiesta LU3G 03/12) */
+.tpl-home .hcta-grid { align-items: start; }
+.tpl-home .hcta-title { grid-column: 1 / span 6; grid-row: 1; margin: 0; }
+.tpl-home .hcta-body { grid-column: 8 / -1; grid-row: 1; padding-top: 0.6rem; }
+@media (max-width: 960px) { .tpl-home .hcta-title, .tpl-home .hcta-body { grid-column: 1 / -1; grid-row: auto; } }
+/* industrie in bianco e nero, a colori al passaggio del mouse */
+.tpl-home .hind-tile img { filter: grayscale(1); transition: filter 500ms var(--ease-out), transform var(--dur-3) var(--ease-out); }
+.tpl-home .hind-tile:hover img, .tpl-home .hind-tile:focus-within img { filter: none; }

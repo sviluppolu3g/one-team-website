@@ -346,3 +346,8 @@
 @media (max-width: 960px) { .sec-editorial-grid .sec-body, .sec-facts-grid .sec-body, .sec-flip .sec-editorial-grid .sec-body, .sec-statement-grid .sec-statement-body, .sec-flip .sec-figure-copy, .sec-head .sec-intro, .sec-body-wide { grid-column: 1 / -1 !important; } }
 /* sottopagine dei servizi: elenco degli altri servizi della macroarea su fondo bianco (richiesta LU3G 03/12) */
 [data-theme='dark'] .siblings.siblings-light { background: #fff; color-scheme: light; --navy-900: #041e42; --text: #152334; --line: #d5dde8; --blue-600: #005bc4; color: var(--text); }
+/* Pagine delle singole industrie: titoli e testi come le pagine dei servizi già riviste (richiesta LU3G 03/12) */
+.tpl-industry :is(.phero-title, .sec-title) { font-weight: 300 !important; font-stretch: 105% !important; letter-spacing: -0.035em !important; }
+.tpl-industry .phero-title { font-size: clamp(2.6rem, 1.4rem + 4.4vw, 5.6rem); line-height: 1; max-width: 15ch; }
+.tpl-industry .sec-title { font-size: clamp(2.07rem, 1.08rem + 4.14vw, 4.5rem); line-height: 1.02; grid-column: 1 / span 6 !important; margin-left: 0 !important; }
+.tpl-industry main :is(.sec, .phero) p:not([class*='label']):not(.eyebrow) { font-size: var(--fs-lead); line-height: 1.5; }

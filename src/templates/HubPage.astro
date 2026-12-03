@@ -19,7 +19,8 @@ const P = (bs: Block[]) => bs.filter((b) => b.type === 'p') as { text: string }[
 const B = (bs: Block[]) => bs.filter((b) => b.type === 'button') as any[];
 const ctx = page.title;
 const heroP = intro.filter((b) => b.type !== 'button');
-const heroB = B(intro);
+// Industrie: nell'header il bottone di contatto come nella pagina Servizi (richiesta LU3G 03/12)
+const heroB = page.route === '/industrie' ? [{ type: 'button', text: 'Parla con un esperto', href: '/contatti?da=' + encodeURIComponent(page.route), linkType: 'contact' } as any] : B(intro);
 
 // voci di una sezione: un gruppo H3 con testo e bottone, oppure (se mancano gli H3) i soli bottoni
 type Item = { name: string; desc: string[]; href: string; linkType?: string };
@@ -43,7 +44,7 @@ const imageCards = page.route === '/industrie';
 const imgOf = (r: string) => { const k = HERO_IMAGE[r] ?? (r.includes('ricerca') ? 'industry.ricerca.hero' : undefined); return k ? asset(k) : undefined; };
 const cols = cards.length === 5 ? 5 : cards.length % 3 === 0 && cards.length <= 6 ? 3 : cards.length === 2 ? 3 : 4;
 ---
-<Base page={page} bodyClass="tpl-hub tpl-servizi tpl-hubpage">
+<Base page={page} bodyClass={`tpl-hub tpl-servizi tpl-hubpage hub-${page.route.slice(1)}`}>
   <!-- HEADER BIANCO + card animate -->
   <section class="sh-hero" data-hdr-light aria-labelledby="sh-h1">
     <div class="container">

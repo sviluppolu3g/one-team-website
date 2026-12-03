@@ -1,11 +1,13 @@
 // Associazione centralizzata pagina → asset visivi (chiavi di content/assets.json).
 // Per sostituire un'immagine basta cambiare la chiave qui o il file indicato in assets.json.
 export const HERO_IMAGE: Record<string, string> = {
-  '/industrie/architettura-e-costruzioni': 'service.bim.cde', // edificio in costruzione (sostituita la vista infrastrutturale, richiesta LU3G)
-  '/industrie/infrastrutture': 'industry.infrastrutture.hero',
-  '/industrie/territorio-e-ambiente': 'industry.territorio.hero',
-  '/industrie/industria-manifatturiera': 'industry.manifattura.hero',
-  '/industrie/industria-chimica-e-farmaceutica': 'industry.chimica.hero',
+  // foto delle industrie fornite da LU3G il 03/12 (Home, pagina Industrie, pagine delle singole industrie, Servizi)
+  '/industrie/architettura-e-costruzioni': 'industry.architettura.photo',
+  '/industrie/infrastrutture': 'industry.infrastrutture.photo',
+  '/industrie/territorio-e-ambiente': 'industry.territorio.photo',
+  '/industrie/industria-manifatturiera': 'industry.manifattura.photo',
+  '/industrie/industria-chimica-e-farmaceutica': 'industry.chimica.photo',
+  '/industrie/ricerca-e-sviluppo': 'industry.ricerca.photo',
 };
 export const HERO_LOGO: Record<string, string> = {
   '/prodotti/one-team/bip': 'product.bip.logo', '/prodotti/one-team/geomaster': 'product.geomaster.logo',

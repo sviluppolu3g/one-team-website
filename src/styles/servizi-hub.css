@@ -230,3 +230,7 @@
 .sh-unsure-sec .sh-unsure-body { grid-column: 8 / -1; }
 .sh-unsure-left { grid-column: 1 / span 6; }
 @media (max-width: 960px) { .sh-unsure-sec .sh-unsure-body, .sh-unsure-left { grid-column: 1 / -1; } }
+/* Industrie: immagini in bianco e nero, a colori al passaggio del mouse; titoli come le pagine dei servizi (03/12) */
+.hub-ind-media :is(img, canvas) { filter: grayscale(1); transition: filter 500ms var(--ease-out); }
+.hub-ind-grid li:hover .hub-ind-media :is(img, canvas), .hub-ind-media:hover :is(img, canvas), .hub-ind-media:focus-visible :is(img, canvas) { filter: none; }
+.hub-industrie :is(.sh-title, .sh-unsure-h) { font-size: clamp(2.07rem, 1.08rem + 4.14vw, 4.5rem); }

@@ -2272,5 +2272,65 @@
   "rights": "Logo di terzi: uso consentito come partner, da confermare con le brand guidelines del partner",
   "source": "https://www.oneteam.it/wp-content/uploads/2025/05/Factorial-logo.svg",
   "note": "Copia ritagliata di /assets/partners/factorial.svg per la fascia loghi"
+ },
+ "industry.architettura.photo": {
+  "src": "/assets/industries/industria-architettura-costruzioni-cantiere.jpg",
+  "webp": "/assets/industries/industria-architettura-costruzioni-cantiere.webp",
+  "alt": "Edificio in costruzione con gru a torre",
+  "width": 1920,
+  "height": 1080,
+  "credit": "Foto fornita da LU3G (03/12/2026)",
+  "rights": "Fornita dal cliente",
+  "source": "upload LU3G"
+ },
+ "industry.chimica.photo": {
+  "src": "/assets/industries/industria-chimica-farmaceutica-flaconi.jpg",
+  "webp": "/assets/industries/industria-chimica-farmaceutica-flaconi.webp",
+  "alt": "Linea di confezionamento di flaconi farmaceutici",
+  "width": 1920,
+  "height": 1080,
+  "credit": "Foto fornita da LU3G (03/12/2026)",
+  "rights": "Fornita dal cliente",
+  "source": "upload LU3G"
+ },
+ "industry.manifattura.photo": {
+  "src": "/assets/industries/industria-manifatturiera-impianto.jpg",
+  "webp": "/assets/industries/industria-manifatturiera-impianto.webp",
+  "alt": "Impianto industriale con colonne e tubazioni",
+  "width": 1920,
+  "height": 1080,
+  "credit": "Foto fornita da LU3G (03/12/2026)",
+  "rights": "Fornita dal cliente",
+  "source": "upload LU3G"
+ },
+ "industry.infrastrutture.photo": {
+  "src": "/assets/industries/industria-infrastrutture-viadotti.jpg",
+  "webp": "/assets/industries/industria-infrastrutture-viadotti.webp",
+  "alt": "Viadotti stradali visti dal basso",
+  "width": 1920,
+  "height": 1080,
+  "credit": "Foto fornita da LU3G (03/12/2026)",
+  "rights": "Fornita dal cliente",
+  "source": "upload LU3G"
+ },
+ "industry.ricerca.photo": {
+  "src": "/assets/industries/industria-ricerca-sviluppo-laboratorio.jpg",
+  "webp": "/assets/industries/industria-ricerca-sviluppo-laboratorio.webp",
+  "alt": "Ricercatori al microscopio in laboratorio",
+  "width": 1920,
+  "height": 1080,
+  "credit": "Foto fornita da LU3G (03/12/2026)",
+  "rights": "Fornita dal cliente",
+  "source": "upload LU3G"
+ },
+ "industry.territorio.photo": {
+  "src": "/assets/industries/industria-territorio-ambiente-parco.jpg",
+  "webp": "/assets/industries/industria-territorio-ambiente-parco.webp",
+  "alt": "Vista aerea di un parco urbano",
+  "width": 1920,
+  "height": 1080,
+  "credit": "Foto fornita da LU3G (03/12/2026)",
+  "rights": "Fornita dal cliente",
+  "source": "upload LU3G"
  }
 }
