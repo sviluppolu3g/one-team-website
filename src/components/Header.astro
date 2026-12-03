@@ -12,8 +12,17 @@ const servizi = nav[0];
 // Prodotti: due pannelli come Servizi (richiesta LU3G 03/12). A sinistra prima i Prodotti One Team, poi le tecnologie dei partner;
 // a destra la descrizione della voce presa dalla pagina Prodotti del PDF e, per One Team, l'elenco dei prodotti.
 const prodPage = byRoute['/prodotti'];
+// stessa impostazione per Progetti & Innovazione (03/12): descrizione = primo paragrafo del blocco del PDF che porta alla voce
 const prodDesc: Record<string, string> = {};
-if (prodPage) for (const g of groupByH3(prodPage.blocks)) { const btn = g.blocks.find((b: any) => b.type === 'button') as any; const p = g.blocks.find((b: any) => b.type === 'p') as any; if (btn?.href && p) prodDesc[btn.href] = p.text; }
+for (const hub of [prodPage, byRoute['/progetti-innovazione']]) {
+  if (!hub) continue; let cur: string | undefined;
+  for (const b of hub.blocks as any[]) {
+    if (b.type === 'h2' || b.type === 'h3') cur = undefined;
+    else if (b.type === 'p' && !cur) cur = b.text;
+    else if (b.type === 'button' && cur && b.href && !prodDesc[b.href] && b.href !== hub.route) prodDesc[b.href] = cur;
+  }
+}
+const TWO_PANEL = ['/prodotti', '/progetti-innovazione'];
 const prodAll = prodPage ? (prodPage.blocks.find((b: any) => b.type === 'button' && b.href === '/prodotti') as any)?.text : undefined;
 ---
 <header class:list={['site-header', { 'over-hero': overHero }]} data-header>
@@ -50,8 +59,8 @@ const prodAll = prodPage ? (prodPage.blocks.find((b: any) => b.type === 'button'
     {nav.map((g, gi) => (
       <div class="mega" id={`mega-${gi}`} data-panel={gi} hidden>
         <div class="container mega-inner">
-          {g.href === '/prodotti' ? (
-            <div class="mega-services mega-products" data-services>
+          {TWO_PANEL.includes(g.href) ? (
+            <div class:list={['mega-services', { 'mega-products': g.href === '/prodotti' }]} data-services>
               <ul role="list" class="mega-areas" aria-label={g.label}>
                 {g.children.map((m, mi) => (
                   <li class:list={{ 'mega-area-own': !!m.children?.length }}>
@@ -60,7 +69,7 @@ const prodAll = prodPage ? (prodPage.blocks.find((b: any) => b.type === 'button'
                     </a>
                   </li>
                 ))}
-                {prodAll && <li class="mega-areas-all"><a href="/prodotti" class="mega-link-strong">{prodAll}<Icon name="arrow" size={16} /></a></li>}
+                {(g.href === '/prodotti' ? prodAll : g.label) && <li class="mega-areas-all"><a href={g.href} class="mega-link-strong">{g.href === '/prodotti' ? prodAll : g.label}<Icon name="arrow" size={16} /></a></li>}
               </ul>
               <div class="mega-detail">
                 {g.children.map((m, mi) => (

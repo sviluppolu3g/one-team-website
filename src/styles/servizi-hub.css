@@ -238,3 +238,21 @@
 .hub-industrie .sh-h1 { max-width: none; text-wrap: wrap; }
 .hub-industrie .sh-hero-copy { padding-top: clamp(0.3rem, 0.1rem + 0.45vw, 0.6rem); }
 .hub-industrie .sh-h1 { font-size: clamp(2.3rem, 1.1rem + 3.9vw, 4.9rem); }
+/* Progetti & Innovazione (03/12): caroselli di progetti europei e case study sotto le sezioni, tutto su bianco */
+.hub-progetti-innovazione .pi-car { grid-column: auto; margin: clamp(2.5rem, 2rem + 1.5vw, 3.5rem) 0 0; }
+.hub-progetti-innovazione .pi-track { --card-w: calc((100% - 3 * var(--col-gap)) / 4); padding-right: 0; align-items: stretch; }
+.pi-card { scroll-snap-align: start; background: #fff; border: 1px solid #c9d5e3; border-radius: var(--radius-m); overflow: hidden; transition: border-color var(--dur-2); }
+.pi-card:hover { border-color: #005bc4; }
+.pi-card a { display: flex; flex-direction: column; gap: var(--s-3); height: 100%; color: #152334; text-decoration: none; user-select: none; }
+.pi-eu a { min-height: 240px; padding: clamp(1.4rem, 1rem + 1vw, 2rem); }
+.pi-idx { font-family: var(--font-mono, monospace); font-size: 0.8rem; color: #005bc4; }
+.pi-title { margin: 0; font-size: clamp(1.1rem, 1rem + 0.4vw, 1.3rem); font-weight: 620; line-height: 1.25; letter-spacing: -0.015em; color: #041e42; }
+.pi-sub { margin: 0; color: #44566d; font-size: 0.95rem; line-height: 1.45; }
+.pi-go { margin-top: auto; color: #005bc4; transition: transform var(--dur-2); }
+.pi-card a:hover .pi-go { transform: translateX(4px); }
+.pi-case-img, .pi-case-img img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; -webkit-user-drag: none; }
+.pi-case .pi-meta, .pi-case .pi-title, .pi-case .pi-go { margin-inline: 1.25rem; }
+.pi-case .pi-meta { margin-top: 0.4rem; font-size: 0.78rem; letter-spacing: 0.04em; text-transform: uppercase; color: #005bc4; }
+.pi-case .pi-go { margin-bottom: 1.25rem; }
+.hub-progetti-innovazione .hub-block + .hub-block { border-top: 1px solid #e3e9f1; }
+@media (max-width: 960px) { .hub-progetti-innovazione .pi-track { --card-w: 70vw; } }

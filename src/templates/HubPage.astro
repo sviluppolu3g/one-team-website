@@ -12,6 +12,8 @@ import Icon from '../components/Icon.astro';
 import Img from '../components/Img.astro';
 import { splitSections, groupByH3, byRoute, asset, type Page, type Block } from '../lib/content';
 import { HERO_IMAGE } from '../lib/visuals';
+import { euProjects } from '../lib/matrix';
+import { dynamic } from '../lib/content';
 interface Props { page: Page }
 const { page } = Astro.props;
 const { intro, sections } = splitSections(page);
@@ -36,8 +38,13 @@ const listSec = sections.find((s) => isList(s.blocks));
 const cards: Item[] = listSec ? itemsOf(listSec.blocks) : page.children.map((r) => ({ name: byRoute[r].navLabel ?? byRoute[r].title, desc: [byRoute[r].seo?.description ?? ''], href: r }));
 // sottocategorie principali di una voce: le schede con bottone "Scopri…" interno alla sua pagina (testi dal PDF)
 const subsOf = (href: string) => { const pg = byRoute[href]; if (!pg) return []; const out: { text: string; href: string }[] = []; groupByH3(pg.blocks).forEach((g) => { const b = B(g.blocks)[0]; if (g.heading && b?.href && b.href.split('#')[0].startsWith(href)) out.push({ text: g.heading, href: b.href }); }); return out; };
-const last = sections[sections.length - 1];
-const middle = sections.slice(0, -1);
+// Progetti & Innovazione (richiesta LU3G 03/12): tutte le sezioni su bianco, sotto ciascuna un carosello di progetti / case study
+const isPI = page.route === '/progetti-innovazione';
+const last = isPI ? undefined : sections[sections.length - 1];
+const middle = isPI ? sections : sections.slice(0, -1);
+const goesTo = (s: any, r: string) => B(s.blocks).some((b) => b.href?.split(/[?#]/)[0] === r);
+const eu = euProjects().map((p) => ({ href: p.route, name: p.title, sub: p.h1.split(' – ')[1] ?? '' }));
+const cases = [...dynamic.caseStudies].filter((c) => c.image).sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '')).slice(0, 10);
 const id = (i: number) => `hub-s${i}`;
 // Industrie (richiesta LU3G 02/12): niente card nell'header né elenco blu, le industrie diventano card con immagine
 const imageCards = page.route === '/industrie';
@@ -50,7 +57,7 @@ const cols = cards.length === 5 ? 5 : cards.length % 3 === 0 && cards.length <= 
     <div class="container">
       <Breadcrumb page={page} />
       <div class="sh-hero-grid">
-        <h1 id="sh-h1" class="sh-h1">{page.route === '/industrie' && page.h1.includes(' per ') ? <>{page.h1.split(' per ')[0]}<br />per {page.h1.split(' per ').slice(1).join(' per ')}</> : page.h1}</h1>
+        <h1 id="sh-h1" class="sh-h1">{isPI && / digitale$/.test(page.h1) ? <>{page.h1.replace(/ digitale$/, '')}<br />digitale</> : page.route === '/industrie' && page.h1.includes(' per ') ? <>{page.h1.split(' per ')[0]}<br />per {page.h1.split(' per ').slice(1).join(' per ')}</> : page.h1}</h1>
         <div class="sh-hero-copy">
           <Flow blocks={heroP} context={ctx} lead />
           {heroB.length > 0 && <div class="btn-row sh-ctas">{heroB.map((b, i) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant={i === 0 ? 'primary' : 'secondary'} />)}</div>}
@@ -120,6 +127,48 @@ const cols = cards.length === 5 ? 5 : cards.length % 3 === 0 && cards.length <= 
             {P(s.blocks).length > 0 && B(s.blocks).length > 0 && <div class="btn-row sh-ctas">{B(s.blocks).map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
           </div>
         </div>
+        {isPI && goesTo(s, '/progetti-innovazione/progetti-europei') && eu.length > 0 && (
+          <div class="hneeds pi-car" data-carousel role="region" aria-roledescription="carosello" aria-label={s.heading!}>
+            <ul role="list" class="hcar-track pi-track" data-car-track tabindex="0" aria-label={s.heading!}>
+              {eu.map((p, j) => (
+                <li class="pi-card pi-eu" role="group" aria-roledescription="scheda" aria-label={`${j + 1} di ${eu.length}`}>
+                  <a href={p.href}>
+                    <span class="pi-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span>
+                    <h3 class="pi-title">{p.name}</h3>
+                    {p.sub && <p class="pi-sub">{p.sub}</p>}
+                    <Icon name="arrow" size={22} class="pi-go" />
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <div class="hcar-nav">
+              <button type="button" class="hcar-arrow" data-car-prev aria-label="Precedente"><Icon name="back" size={20} /></button>
+              <button type="button" class="hcar-arrow" data-car-next aria-label="Successiva"><Icon name="arrow" size={20} /></button>
+              <span class="hcar-count tnum" data-car-count aria-live="polite">1 / {eu.length}</span>
+            </div>
+          </div>
+        )}
+        {isPI && goesTo(s, '/progetti-innovazione/case-studies') && cases.length > 0 && (
+          <div class="hneeds pi-car" data-carousel role="region" aria-roledescription="carosello" aria-label={s.heading!}>
+            <ul role="list" class="hcar-track pi-track" data-car-track tabindex="0" aria-label={s.heading!}>
+              {cases.map((c, j) => (
+                <li class="pi-card pi-case" role="group" aria-roledescription="scheda" aria-label={`${j + 1} di ${cases.length}`}>
+                  <a href={c.url} target="_blank" rel="noopener">
+                    <Img src={c.image} alt="" width={640} height={400} class="pi-case-img" sizes="340px" />
+                    <span class="pi-meta">{c.category}{c.date && <> · <time datetime={c.date}>{new Date(c.date).getFullYear()}</time></>}</span>
+                    <h3 class="pi-title">{c.title}</h3>
+                    <Icon name="external" size={18} class="pi-go" />
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <div class="hcar-nav">
+              <button type="button" class="hcar-arrow" data-car-prev aria-label="Precedente"><Icon name="back" size={20} /></button>
+              <button type="button" class="hcar-arrow" data-car-next aria-label="Successiva"><Icon name="arrow" size={20} /></button>
+              <span class="hcar-count tnum" data-car-count aria-live="polite">1 / {cases.length}</span>
+            </div>
+          </div>
+        )}
         {P(s.blocks).length === 0 && (
           <ul role="list" class="htech-cards hub-cards">
             {B(s.blocks).map((b) => (
@@ -162,6 +211,7 @@ const cols = cards.length === 5 ? 5 : cards.length % 3 === 0 && cards.length <= 
 </Base>
 <script>
   import { initRays } from '../motion/rays';
+  import '../motion/home'; // caroselli (codice a livello di modulo)
   import { initWarpCards } from '../motion/warp-cards';
   initWarpCards();
   document.querySelectorAll<HTMLCanvasElement>('[data-hero-rays]').forEach((c) => initRays(c));
