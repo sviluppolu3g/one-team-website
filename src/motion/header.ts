@@ -17,8 +17,8 @@ export function initHeader() {
     const goingDown = y > lastY + 4, goingUp = y < lastY - 4;
     if (open < 0 && !document.body.classList.contains('mnav-open')) {
       const hold = +(header.dataset.holdUntil || 0); // la hero scenografica tiene l'header visibile
-      if (goingDown && y > 280 && y > hold) header.classList.add('is-hidden');
-      else if (goingUp || y < 280) header.classList.remove('is-hidden');
+      // menu sempre visibile durante lo scroll (richiesta LU3G 03/12): non si nasconde più
+      header.classList.remove('is-hidden');
     }
     lastY = y;
   };

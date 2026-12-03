@@ -131,3 +131,11 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
 ## 02/12/2026 — Elenchi blu di servizi e prodotti
 - Fasci di luce (`data-hero-rays`) anche negli elenchi blu di Servizi e delle pagine generali.
 - Prodotti: al passaggio compaiono descrizione e bottoni delle sottocategorie (schede H3 della pagina prodotto con bottone "Scopri…" interno, testi dal PDF).
+
+## 03/12/2026 — Menu fisso, loghi, pagina BIM
+- Header sempre visibile durante lo scroll (`src/motion/header.ts`).
+- Home: loghi (tecnologie, prodotti, partner) in bianco e nero, a colori al passaggio.
+- /servizi/bim: nuovo template `src/templates/ServiceAreaPage.astro` + `src/styles/service-area.css`:
+  header blu con titoli light e fasci, banda servizi animata come in Home, sezione con immagine di sfondo in trasparenza
+  (case.b-b-progetti-il), servizi come l'elenco Prodotti (descrizione + bottoni), sezione su bianco con card, niente banda contatti, fasci nel footer.
+- In attesa: allineamento dei testi della colonna destra (domanda a LU3G).

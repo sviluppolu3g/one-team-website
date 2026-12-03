@@ -662,3 +662,6 @@ html.hero-logo-docked .tpl-home:has(.hhero.is-pinned) .hdr-logo img { transform:
 .hsi-card-sub { min-height: 2.7em; }
 .hnews-card { padding-left: 1.25rem; padding-right: 1.25rem; }
 .hnews-card .htech-card-go { right: 1.25rem; }
+/* Loghi in home: bianco e nero, a colori al passaggio del mouse (richiesta LU3G 03/12) */
+[data-theme='dark'] .tpl-home :is(.htech-logo img, .htech-card-mark img, .hpartners-track img) { filter: grayscale(1); opacity: 0.7; transition: filter 0.4s ease, opacity 0.4s ease; }
+[data-theme='dark'] .tpl-home :is(.htech-tile:hover .htech-logo img, .htech-card:hover .htech-card-mark img, .hpartners-track li:hover img, .hpartners-track a:hover img, .hpartners-track img:hover) { filter: none; opacity: 1; }

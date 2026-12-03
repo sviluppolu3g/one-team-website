@@ -1,0 +1,138 @@
+---
+// Pagina di macroarea (prima applicazione: BIM e BIM Management, richiesta LU3G 03/12).
+// Tutti i testi arrivano dal PDF (content/pages.json): qui si decide solo la rappresentazione.
+//   header blu con fasci di luce · banda animata dei servizi come in Home · sezione con immagine di sfondo in trasparenza ·
+//   servizi come l'elenco della pagina Prodotti · sezione su bianco con card come in Home · footer con i fasci.
+import Base from '../layouts/Base.astro';
+import '../styles/home.css';
+import '../styles/servizi-hub.css';
+import '../styles/service-area.css';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import Flow from '../components/Flow.astro';
+import Button from '../components/Button.astro';
+import Icon from '../components/Icon.astro';
+import { splitSections, groupByH3, byRoute, asset, type Page, type Block } from '../lib/content';
+interface Props { page: Page; bgKey?: string }
+const { page, bgKey } = Astro.props;
+const { intro, sections } = splitSections(page);
+const P = (bs: Block[]) => bs.filter((b) => b.type === 'p') as { text: string }[];
+const B = (bs: Block[]) => bs.filter((b) => b.type === 'button') as any[];
+const ctx = page.title;
+const heroP = intro.filter((b) => b.type !== 'button');
+const heroB = B(intro);
+const children = page.children.map((r) => ({ href: r, name: byRoute[r]?.navLabel ?? byRoute[r]?.title ?? r }));
+const isList = (bs: Block[]) => groupByH3(bs).filter((g) => g.heading).length >= 3;
+const bg = bgKey ? asset(bgKey) : undefined;
+// prima sezione senza elenco = sezione con immagine di sfondo; sezione elenco = servizi; le altre su bianco
+const firstText = sections.find((s) => !isList(s.blocks));
+const listSec = sections.find((s) => isList(s.blocks));
+const rest = sections.filter((s) => s !== firstText && s !== listSec);
+const id = (i: number) => `sa-s${i}`;
+---
+<Base page={page} bodyClass={`tpl-${page.template} tpl-servizi tpl-area`}>
+  <!-- HEADER blu: titolo come in Home, fasci di luce al posto della grafica -->
+  <section class="sa-hero" aria-labelledby="sa-h1">
+    <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
+    <div class="container sa-hero-inner">
+      <Breadcrumb page={page} />
+      <div class="sa-hero-grid">
+        <h1 id="sa-h1" class="sa-h1">{page.h1}</h1>
+        <div class="sa-hero-copy">
+          <Flow blocks={heroP} context={ctx} lead />
+          {heroB.length > 0 && <div class="btn-row sa-ctas">{heroB.map((b, i) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant={i === 0 ? 'primary' : 'secondary'} />)}</div>}
+        </div>
+      </div>
+    </div>
+    <!-- banda dei servizi animata, stesso stile della Home (la seconda copia serve solo al loop) -->
+    {children.length > 0 && (
+      <nav class="hhero-areas sa-band" aria-label={`Servizi ${page.navLabel ?? ''}`}>
+        <div class="hhero-marquee" data-marquee>
+          <ul role="list" class="hhero-track">{children.map((c) => <li><a href={c.href}>{c.name}</a></li>)}</ul>
+          <ul role="list" class="hhero-track" aria-hidden="true">{children.map((c) => <li><a href={c.href} tabindex="-1">{c.name}</a></li>)}</ul>
+        </div>
+      </nav>
+    )}
+  </section>
+
+  {firstText && (
+    <section class="sa-intro" aria-labelledby="sa-intro-h">
+      {bg && <div class="sa-intro-bg" aria-hidden="true" style={`background-image:url(${bg.src})`}></div>}
+      <div class="container grid-12">
+        <h2 id="sa-intro-h" class="sh-title sa-title">{firstText.heading}</h2>
+        <div class="sa-intro-body">{P(firstText.blocks).map((p, k) => <p class:list={{ 't-lead': k === 0 }}>{p.text}</p>)}</div>
+      </div>
+    </section>
+  )}
+
+  {listSec && (
+    <section class="hservices sh-services sa-services" aria-labelledby="sa-list-h">
+      <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
+      <div class="container">
+        <h2 id="sa-list-h" class="t-h2 hsec-title">{listSec.heading}</h2>
+        <ol role="list" class="hservices-list">
+          {groupByH3(listSec.blocks).filter((g) => g.heading).map((g, k) => { const bs = B(g.blocks); return (
+            <li class="hsvc hub-hsvc"><a href={bs[0]?.href ?? page.route} class="hsvc-link">
+              <span class="hsvc-idx tnum" aria-hidden="true">{String(k + 1).padStart(2, '0')}</span>
+              <span class="hsvc-name">{g.heading}</span>
+              <span class="hsvc-desc">{P(g.blocks).map((p) => p.text).join(' ')}</span>
+              <Icon name="arrow" size={22} class="hsvc-go" />
+            </a>
+            {bs.length > 0 && (
+              <ul role="list" class="hub-subs" aria-label={g.heading}>
+                {bs.map((b) => <li><a class="hub-sub" href={b.href}>{b.text}<Icon name="arrow" size={14} /></a></li>)}
+              </ul>
+            )}</li>
+          ); })}
+        </ol>
+      </div>
+    </section>
+  )}
+
+  <!-- sezioni successive su bianco; i sottoblocchi con più rimandi diventano card come in Home -->
+  {rest.map((s, i) => { const groups = groupByH3(s.blocks); const lead = groups[0]; const subs = groups.filter((g) => g.heading); return (
+    <section class="sh-intro hub-block sa-white" data-hdr-light aria-labelledby={id(i)}>
+      <div class="container">
+        <div class="grid-12">
+          <h2 id={id(i)} class="sh-title sa-title">{s.heading}</h2>
+          <div class="sh-intro-body">
+            {P(lead.blocks).map((p, k) => <p class:list={{ 't-lead': k === 0 }}>{p.text}</p>)}
+            {B(lead.blocks).length > 0 && <div class="btn-row sh-ctas">{B(lead.blocks).map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+          </div>
+        </div>
+        {subs.map((g) => (
+          <div class="sa-sub">
+            <div class="grid-12">
+              <h3 class="sa-sub-h">{g.heading}</h3>
+              <div class="sh-intro-body">{P(g.blocks).map((p) => <p>{p.text}</p>)}</div>
+            </div>
+            <ul role="list" class="htech-cards hsi-cards sa-cards">
+              {B(g.blocks).map((b) => { const dest = byRoute[b.href?.split(/[?#]/)[0]]; return (
+                <li><a href={b.href} class="htech-card hsi-card sa-card">
+                  {dest?.navLabel && <span class="hsi-card-sub">{byRoute[dest.parent ?? '']?.navLabel ?? dest.navLabel}</span>}
+                  <span class="htech-card-name">{b.text}</span>
+                  {dest?.seo?.description && <span class="htech-card-claim">{dest.seo.description}</span>}
+                  <span class="htech-card-go"><Icon name="arrow" size={20} /></span>
+                </a></li>
+              ); })}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </section>
+  ); })}
+  {/* banda contatti prima del footer rimossa (richiesta LU3G 03/12) */}
+</Base>
+<script>
+  import { initRays } from '../motion/rays';
+  document.querySelectorAll<HTMLCanvasElement>('[data-hero-rays]').forEach((c) => initRays(c));
+  const header = document.querySelector<HTMLElement>('[data-header]');
+  const zones = [...document.querySelectorAll<HTMLElement>('[data-hdr-light]')];
+  if (header && zones.length) {
+    const check = () => {
+      const y = header.offsetHeight + 2;
+      header.classList.toggle('hdr-light', zones.some((z) => { const r = z.getBoundingClientRect(); return r.top <= y && r.bottom > y; }));
+    };
+    addEventListener('scroll', () => requestAnimationFrame(check), { passive: true });
+    addEventListener('resize', check); check();
+  }
+</script>
