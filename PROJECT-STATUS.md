@@ -138,4 +138,4 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
 - /servizi/bim: nuovo template `src/templates/ServiceAreaPage.astro` + `src/styles/service-area.css`:
   header blu con titoli light e fasci, banda servizi animata come in Home, sezione con immagine di sfondo in trasparenza
   (case.b-b-progetti-il), servizi come l'elenco Prodotti (descrizione + bottoni), sezione su bianco con card, niente banda contatti, fasci nel footer.
-- In attesa: allineamento dei testi della colonna destra (domanda a LU3G).
+- Testi della colonna destra: tutti partono dalla 8ª colonna su home, pagine generali e pagine interne (scelta LU3G).

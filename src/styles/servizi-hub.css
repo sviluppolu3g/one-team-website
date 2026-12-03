@@ -226,3 +226,7 @@
 .hub-hsvc > .hub-subs { padding-bottom: 0 !important; transition: max-height var(--dur-3) var(--ease-out), opacity var(--dur-3) var(--ease-out), padding var(--dur-3) var(--ease-out); }
 .hub-hsvc:is(:hover, :focus-within) > .hub-subs { padding-bottom: 1.4rem !important; }
 @media (hover: none), (max-width: 960px) { .hub-hsvc > .hub-subs { padding-bottom: 1.4rem !important; } }
+/* Testi della colonna destra: stessa colonna di partenza (8ª) (scelta LU3G 03/12) */
+.sh-unsure-sec .sh-unsure-body { grid-column: 8 / -1; }
+.sh-unsure-left { grid-column: 1 / span 6; }
+@media (max-width: 960px) { .sh-unsure-sec .sh-unsure-body, .sh-unsure-left { grid-column: 1 / -1; } }

@@ -340,3 +340,7 @@
 .closing-contacts a:hover { text-decoration: underline; }
 .closing-contacts .icon { display: inline; vertical-align: -2px; margin-left: 0.3rem; }
 @media (max-width: 960px) { .closing-cta, .closing-contacts { grid-column: 1 / -1; } .closing-contacts { grid-template-columns: 1fr; } }
+/* Testi della colonna destra: stessa colonna di partenza (8ª) in tutte le sezioni (scelta LU3G 03/12) */
+.sec-editorial-grid .sec-body, .sec-facts-grid .sec-body, .sec-flip .sec-editorial-grid .sec-body, .sec-statement-grid .sec-statement-body, .sec-flip .sec-figure-copy, .sec-head .sec-intro { grid-column: 8 / -1; }
+.sec-body-wide { grid-column: 8 / -1 !important; }
+@media (max-width: 960px) { .sec-editorial-grid .sec-body, .sec-facts-grid .sec-body, .sec-flip .sec-editorial-grid .sec-body, .sec-statement-grid .sec-statement-body, .sec-flip .sec-figure-copy, .sec-head .sec-intro, .sec-body-wide { grid-column: 1 / -1 !important; } }
