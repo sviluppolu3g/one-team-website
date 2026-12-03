@@ -1,0 +1,33 @@
+/* Pagina di una singola industria (Architettura e Costruzioni) — richiesta LU3G 03/12/2026 */
+.ind-hero { position: relative; isolation: isolate; overflow: hidden; display: flex; min-height: max(560px, calc(86svh - var(--header-h, 0px))); padding-top: clamp(1.5rem, 1rem + 2vw, 3rem); background: #041e42; }
+.ind-hero-bg { position: absolute; inset: 0; z-index: -2; background-size: cover; background-position: center; filter: grayscale(1) contrast(1.05); }
+.ind-hero-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(4, 30, 66, 0.92) 0%, rgba(4, 30, 66, 0.72) 55%, rgba(0, 70, 160, 0.55) 100%); mix-blend-mode: normal; }
+.ind-hero > .hrays { z-index: -1; }
+.ind-hero-inner { position: relative; z-index: 1; display: flex; flex-direction: column; width: 100%; }
+.ind-hero-grid { margin-block: auto !important; }
+/* card su tre colonne */
+.tpl-indpage .ind-cards { padding-block: clamp(3.5rem, 2.5rem + 3vw, 6rem); }
+.ind-cards-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--col-gap); align-items: stretch; }
+.ind-cards-grid .sa-car-card { aspect-ratio: 1 / 1; min-height: 0 !important; }
+.ind-cards-grid .sa-car-card.is-open { aspect-ratio: auto; }
+.ind-cards-grid .hcar-title { margin: 0; }
+@media (max-width: 960px) { .ind-cards-grid { grid-template-columns: 1fr; } .ind-cards-grid .sa-car-card { aspect-ratio: auto; } }
+/* blocchi successivi su bianco */
+[data-theme='dark'] .tpl-indpage .ind-white { background: #fff; color-scheme: light; --navy-900: #041e42; --ink: #152334; --text: #152334; --text-muted: #44566d; --line: #d5dde8; --line-strong: #b9c6d6; --blue-600: #005bc4; --blue-300: #005bc4; --link: #005bc4; --card-stroke: #c9d5e3; --card-stroke-hover: #005bc4; color: var(--text); }
+[data-theme='dark'] .tpl-indpage .ind-white :is(h2, h3, .siblings-head a) { color: #041e42; }
+[data-theme='dark'] .tpl-indpage .ind-white .siblings { background: #fff; }
+.tpl-indpage .ind-white + .ind-white > :is(.container, nav, section) { border-top: 1px solid #dfe6ef; }
+.tpl-indpage .ind-white .btn-secondary { --btn-fg: #041e42; --btn-line: #b9c6d6; --btn-bg: transparent; }
+.tpl-indpage .ind-white .btn-secondary:hover { --btn-bg: #eaf2fc; --btn-line: #005bc4; }
+.tpl-indpage .ind-comp { display: flow-root; padding-block: clamp(3rem, 2.2rem + 2.6vw, 5rem); }
+.tpl-indpage .ind-comp .matrix { margin: 0; }
+.tpl-indpage .ind-cards + .ind-comp > .container { border-top: 1px solid #dfe6ef; padding-top: clamp(3rem, 2.2rem + 2.6vw, 5rem); }
+.tpl-indpage .ind-cards + .ind-comp { padding-top: 0; }
+/* foto in bianco e nero con il blu in trasparenza */
+.ind-hero-bg::after { background: linear-gradient(90deg, rgba(4, 30, 66, 0.88) 0%, rgba(0, 60, 150, 0.7) 60%, rgba(0, 91, 196, 0.55) 100%) !important; mix-blend-mode: multiply; }
+.ind-hero-bg::before { content: ''; position: absolute; inset: 0; background: rgba(4, 30, 66, 0.35); }
+/* foto in bianco e nero (solo l'immagine) + blu in trasparenza sopra */
+.ind-hero-bg { filter: none !important; background: none !important; }
+.ind-hero-bg::before { content: ''; position: absolute; inset: 0; background: var(--img) center / cover no-repeat !important; filter: grayscale(1) contrast(1.05); }
+.ind-hero-bg::after { background: linear-gradient(90deg, rgba(4, 30, 66, 0.92) 0%, rgba(0, 52, 130, 0.8) 55%, rgba(0, 80, 175, 0.68) 100%) !important; mix-blend-mode: normal !important; }
+.tpl-indpage .ind-cards + .ind-comp > .container { border-top: 0; }

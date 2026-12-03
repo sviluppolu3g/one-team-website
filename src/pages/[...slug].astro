@@ -4,6 +4,7 @@ import Interior from '../templates/Interior.astro';
 import ServiziHub from '../templates/ServiziHub.astro';
 import HubPage from '../templates/HubPage.astro';
 import ServiceAreaPage from '../templates/ServiceAreaPage.astro';
+import IndustryPage from '../templates/IndustryPage.astro';
 // immagine di sfondo in trasparenza per le pagine di macroarea (richiesta LU3G 03/12)
 const AREA_BG: Record<string, string> = {
   '/servizi/bim': 'case.b-b-progetti-il', '/servizi/gis': 'service.gis.hero', '/servizi/manufacturing': 'service.manufacturing.make',
@@ -16,4 +17,4 @@ export function getStaticPaths() {
 }
 const { page } = Astro.props;
 ---
-{page.template === 'service-area' ? <ServiceAreaPage page={page} bgKey={AREA_BG[page.route]} /> : page.route === '/servizi' ? <ServiziHub page={page} /> : ['/industrie', '/prodotti', '/progetti-innovazione', '/risorse'].includes(page.route) ? <HubPage page={page} /> : <Interior page={page} />}
+{['/industrie/architettura-e-costruzioni'].includes(page.route) ? <IndustryPage page={page} /> : page.template === 'service-area' ? <ServiceAreaPage page={page} bgKey={AREA_BG[page.route]} /> : page.route === '/servizi' ? <ServiziHub page={page} /> : ['/industrie', '/prodotti', '/progetti-innovazione', '/risorse'].includes(page.route) ? <HubPage page={page} /> : <Interior page={page} />}

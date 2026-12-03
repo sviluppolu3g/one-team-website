@@ -50,7 +50,7 @@ const cols = cards.length === 5 ? 5 : cards.length % 3 === 0 && cards.length <= 
     <div class="container">
       <Breadcrumb page={page} />
       <div class="sh-hero-grid">
-        <h1 id="sh-h1" class="sh-h1">{page.h1}</h1>
+        <h1 id="sh-h1" class="sh-h1">{page.route === '/industrie' && page.h1.includes(' per ') ? <>{page.h1.split(' per ')[0]}<br />per {page.h1.split(' per ').slice(1).join(' per ')}</> : page.h1}</h1>
         <div class="sh-hero-copy">
           <Flow blocks={heroP} context={ctx} lead />
           {heroB.length > 0 && <div class="btn-row sh-ctas">{heroB.map((b, i) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant={i === 0 ? 'primary' : 'secondary'} />)}</div>}
