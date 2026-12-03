@@ -106,3 +106,30 @@
 .sa-car-card { min-height: 240px !important; gap: var(--s-4) !important; }
 .sa-car-idx { font-size: 0.8rem; color: #005bc4; font-weight: 600; letter-spacing: 0.04em; }
 .sa-car-text { color: #44566d; font-size: 0.95rem; line-height: 1.5; }
+
+/* 03/12 (5) */
+/* bottoni affiancati: con due o più bottoni dividono la riga e il testo va a capo dentro il bottone */
+.tpl-servizi .btn-row:has(> .btn:nth-child(2)) { flex-wrap: nowrap; align-items: stretch; }
+.tpl-servizi .btn-row:has(> .btn:nth-child(2)) > .btn { flex: 1 1 0; min-width: 0; white-space: normal; justify-content: space-between; text-align: left; }
+@media (max-width: 600px) { .tpl-servizi .btn-row:has(> .btn:nth-child(2)) { flex-wrap: wrap; } .tpl-servizi .btn-row:has(> .btn:nth-child(2)) > .btn { flex-basis: 100%; } }
+/* bottoni con contorno nella sezione con immagine */
+.sa-intro .btn-secondary { --btn-fg: #fff; --btn-line: rgba(255, 255, 255, 0.6); --btn-bg: transparent; }
+.sa-intro .btn-secondary:hover { --btn-bg: rgba(255, 255, 255, 0.1); --btn-line: #fff; }
+/* testo introduttivo degli elenchi a sinistra, sotto il titolo */
+.sa-list-lead { margin: calc(-1 * clamp(1rem, 0.5rem + 1vw, 2rem)) 0 clamp(2rem, 1.5rem + 1.5vw, 3rem) 0; }
+/* step (Soluzioni IT) */
+.sa-steps-head { max-width: 62ch; margin-bottom: clamp(2.5rem, 2rem + 2vw, 4rem); }
+.sa-steps-head .hsec-title { margin-bottom: var(--s-5) !important; }
+.sa-steps-lead { color: #c9d6e8; font-size: var(--fs-lead); line-height: 1.5; }
+.sa-steps-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(2rem, 1.5rem + 1.5vw, 3rem) var(--col-gap); counter-reset: none; }
+.sa-step { position: relative; padding-top: var(--s-5); border-top: 1px solid rgba(188, 216, 251, 0.25); }
+.sa-step::before { content: ''; position: absolute; left: 0; top: -1px; width: 48px; height: 2px; background: var(--blue-300, #7fb6f8); }
+.sa-step-idx { display: block; font-size: 0.85rem; color: #7fb6f8; font-weight: 600; letter-spacing: 0.04em; margin-bottom: var(--s-4); }
+.sa-step-h { color: #fff; font-size: clamp(1.3rem, 1.1rem + 0.6vw, 1.7rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; margin: 0 0 var(--s-3); }
+.sa-step p { color: #c9d6e8; line-height: 1.55; }
+@media (max-width: 960px) { .sa-steps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .sa-steps-grid { grid-template-columns: 1fr; } }
+.sa-h1[data-route='/servizi/system-integration-sviluppo'] { max-width: 8.4em; text-wrap: wrap; }
+.tpl-area .sa-card .htech-card-name { padding-right: 3rem; }
+.tpl-area .sa-white { padding-block: clamp(2.5rem, 2rem + 2vw, 4rem); }
+.tpl-area .sa-white.sa-sep > .container { padding-top: clamp(2.5rem, 2rem + 2vw, 4rem); }
