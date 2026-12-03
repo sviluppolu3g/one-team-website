@@ -38,7 +38,9 @@ const P = (bs: Block[]) => bs.filter((b) => b.type === 'p') as { text: string }[
 const B = (bs: Block[]) => bs.filter((b) => b.type === 'button') as any[];
 const ctx = page.title;
 const heroP = intro.filter((b) => b.type !== 'button');
-const heroB = B(intro);
+// rimandi alla pagina stessa portano all'elenco dei servizi; se l'header non ha bottoni si aggiunge il contatto (richiesta LU3G 03/12)
+const contactB = { type: 'button', text: 'Parla con un esperto', href: '/contatti?da=' + encodeURIComponent(page.route), linkType: 'contact' } as any;
+const heroB = (B(intro).length ? B(intro) : [contactB]).map((b) => (b.href === page.route ? { ...b, href: '#servizi', linkType: 'internal' } : b));
 const children = page.children.map((r) => ({ href: r, name: byRoute[r]?.navLabel ?? byRoute[r]?.title ?? r }));
 const L = (bs: Block[]) => bs.filter((b) => b.type === 'list').flatMap((b: any) => b.items.map((it: any) => it.text)) as string[];
 const heads = (bs: Block[]) => groupByH3(bs).filter((g) => g.heading);
@@ -56,6 +58,11 @@ const ctaIdx = last && sections.length > 2 && !listRun.has(li) && heads(last.blo
 // sezione con immagine di sfondo: la prima sezione senza sottotitoli (in ordine di PDF)
 const isCar = (i: number) => starts(sections[i].heading, CAROUSEL[page.route]);
 const bgIdx = sections.findIndex((s, i) => !listRun.has(i) && i !== ctaIdx && !isCar(i) && heads(s.blocks).length === 0);
+// call to action finale su tutte le pagine: se il PDF della pagina non ne ha una, si usa quella della Home
+const home = byRoute['/'];
+const homeCta = home ? groupByH3(home.blocks).find((g) => g.heading?.startsWith('Trasformiamo insieme')) : undefined;
+const pageContact = heroB.find((b) => b.linkType === 'contact' && /^(Parla|Richiedi informazioni)/.test(b.text)) ?? contactB;
+const fallbackCta = ctaIdx < 0 && homeCta ? { heading: homeCta.heading!, ps: P(homeCta.blocks), btn: pageContact ?? { ...B(homeCta.blocks)[0], href: '/contatti?da=' + encodeURIComponent(page.route) } } : undefined;
 const kind = (i: number) => (listRun.has(i) ? 'list' : starts(sections[i].heading, STEPS[page.route]) ? 'steps' : starts(sections[i].heading, CARDS[page.route]) ? 'cards' : isCar(i) ? 'car' : i === ctaIdx ? 'cta' : i === bgIdx ? 'bg' : 'white');
 // la sezione con immagine va subito sotto l'header (richiesta LU3G 03/12), le altre nell'ordine del PDF
 const order = [...(bgIdx >= 0 ? [bgIdx] : []), ...sections.map((_, i) => i).filter((i) => i !== bgIdx)];
@@ -148,7 +155,7 @@ const id = (i: number) => `sa-s${i}`;
       </div>
     </section>); }
     if (k === 'list') { const base = startIdx(i); return (
-    <section class:list={['hservices sh-services sa-services', { 'sa-services-cont': oi > 0 && listRun.has(order[oi - 1]) }]} data-hdr-light aria-labelledby={id(i)}>
+    <section id={i === firstList ? 'servizi' : undefined} class:list={['hservices sh-services sa-services', { 'sa-services-cont': oi > 0 && listRun.has(order[oi - 1]) }]} data-hdr-light aria-labelledby={id(i)}>
       <div class="container">
         <h2 id={id(i)} class="t-h2 hsec-title">{s.heading}</h2>
         {(() => { const lg = groupByH3(s.blocks).find((g) => !g.heading); return lg && (P(lg.blocks).length > 0 || L(lg.blocks).length > 0) && (
@@ -251,6 +258,18 @@ const id = (i: number) => `sa-s${i}`;
       </div>
     </section>
   ); })}
+  {fallbackCta && (
+    <section class="hcta surface-dark surface-deep sa-cta" aria-labelledby="sa-cta-h">
+      <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
+      <div class="container hcta-grid">
+        <h2 id="sa-cta-h" class="t-display hcta-title">{fallbackCta.heading}</h2>
+        <div class="hcta-body">
+          {fallbackCta.ps.map((p) => <p class="t-lead">{p.text}</p>)}
+          <div class="flow-btns btn-row"><Button href={fallbackCta.btn.href} label={fallbackCta.btn.text} linkType={fallbackCta.btn.linkType} context={ctx} variant="on-dark" /></div>
+        </div>
+      </div>
+    </section>
+  )}
   {/* banda contatti prima del footer rimossa (richiesta LU3G 03/12) */}
 </Base>
 <script>

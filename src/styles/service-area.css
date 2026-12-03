@@ -198,3 +198,4 @@
 .tpl-area .sa-cards:has(.sa-card-btn) { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
 .sa-card-btn .sa-card-link { white-space: nowrap; width: auto; align-self: flex-start; gap: 1.5rem; }
 @media (max-width: 760px) { .tpl-area .sa-cards:has(.sa-card-btn) { grid-template-columns: 1fr !important; } .sa-card-btn .sa-card-link { white-space: normal; } }
+html { scroll-padding-top: calc(var(--header-h, 72px) + 1rem); }
