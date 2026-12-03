@@ -41,7 +41,9 @@ const heroP = intro.filter((b) => b.type !== 'button');
 // rimandi alla pagina stessa portano all'elenco dei servizi; se l'header non ha bottoni si aggiunge il contatto (richiesta LU3G 03/12)
 const contactB = { type: 'button', text: 'Parla con un esperto', href: '/contatti?da=' + encodeURIComponent(page.route), linkType: 'contact' } as any;
 const heroB = (B(intro).length ? B(intro) : [contactB]).map((b) => (b.href === page.route ? { ...b, href: '#servizi', linkType: 'internal' } : b));
+// banda: le voci si ripetono finché ogni giro supera la larghezza di uno schermo grande (min. 10 voci)
 const children = page.children.map((r) => ({ href: r, name: byRoute[r]?.navLabel ?? byRoute[r]?.title ?? r }));
+const fill = children.length && children.length < 10 ? Array.from({ length: Math.ceil(10 / children.length) - 1 }, () => children).flat() : [];
 const L = (bs: Block[]) => bs.filter((b) => b.type === 'list').flatMap((b: any) => b.items.map((it: any) => it.text)) as string[];
 const heads = (bs: Block[]) => groupByH3(bs).filter((g) => g.heading);
 // sezione "elenco servizi": almeno 3 sottotitoli, oppure 2 sottotitoli con un rimando ciascuno
@@ -96,8 +98,8 @@ const id = (i: number) => `sa-s${i}`;
     {children.length > 0 && (
       <nav class="hhero-areas sa-band" aria-label={`Servizi ${page.navLabel ?? ''}`}>
         <div class="hhero-marquee" data-marquee>
-          <ul role="list" class="hhero-track">{children.map((c) => <li><a href={c.href}>{c.name}</a></li>)}</ul>
-          <ul role="list" class="hhero-track" aria-hidden="true">{children.map((c) => <li><a href={c.href} tabindex="-1">{c.name}</a></li>)}</ul>
+          <ul role="list" class="hhero-track">{children.map((c) => <li><a href={c.href}>{c.name}</a></li>)}{fill.map((c) => <li aria-hidden="true"><a href={c.href} tabindex="-1">{c.name}</a></li>)}</ul>
+          <ul role="list" class="hhero-track" aria-hidden="true">{[...children, ...fill].map((c) => <li><a href={c.href} tabindex="-1">{c.name}</a></li>)}</ul>
         </div>
       </nav>
     )}
