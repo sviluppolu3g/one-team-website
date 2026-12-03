@@ -40,8 +40,10 @@ const cards: Item[] = listSec ? itemsOf(listSec.blocks) : page.children.map((r) 
 const subsOf = (href: string) => { const pg = byRoute[href]; if (!pg) return []; const out: { text: string; href: string }[] = []; groupByH3(pg.blocks).forEach((g) => { const b = B(g.blocks)[0]; if (g.heading && b?.href && b.href.split('#')[0].startsWith(href)) out.push({ text: g.heading, href: b.href }); }); return out; };
 // Progetti & Innovazione (richiesta LU3G 03/12): tutte le sezioni su bianco, sotto ciascuna un carosello di progetti / case study
 const isPI = page.route === '/progetti-innovazione';
-const last = isPI ? undefined : sections[sections.length - 1];
-const middle = isPI ? sections : sections.slice(0, -1);
+// Risorse: anche "I blog tecnici" su bianco (richiesta LU3G 03/12)
+const allWhite = isPI || page.route === '/risorse';
+const last = allWhite ? undefined : sections[sections.length - 1];
+const middle = allWhite ? sections : sections.slice(0, -1);
 const goesTo = (s: any, r: string) => B(s.blocks).some((b) => b.href?.split(/[?#]/)[0] === r);
 const eu = euProjects().map((p) => ({ href: p.route, name: p.title, sub: p.h1.split(' – ')[1] ?? '' }));
 const cases = [...dynamic.caseStudies].filter((c) => c.image).sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '')).slice(0, 10);

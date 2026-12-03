@@ -22,7 +22,12 @@ for (const hub of [prodPage, byRoute['/progetti-innovazione']]) {
     else if (b.type === 'button' && cur && b.href && !prodDesc[b.href] && b.href !== hub.route) prodDesc[b.href] = cur;
   }
 }
-const TWO_PANEL = ['/prodotti', '/progetti-innovazione'];
+const TWO_PANEL = ['/prodotti', '/progetti-innovazione', '/risorse'];
+// descrizione di riserva: primo paragrafo della pagina della voce (PDF)
+const descOf = (href: string) => prodDesc[href] ?? ((byRoute[href]?.blocks ?? []) as any[]).find((b) => b.type === 'p')?.text;
+// Risorse: voci raggruppate con i titoli delle sezioni della pagina Risorse del PDF ("Notizie e appuntamenti", "I blog tecnici")
+const groupOf: Record<string, string> = {};
+{ let h: string | undefined; for (const b of (byRoute['/risorse']?.blocks ?? []) as any[]) { if (b.type === 'h2') h = b.text; else if (b.type === 'button' && h && b.href) groupOf[b.href] = h; } }
 const prodAll = prodPage ? (prodPage.blocks.find((b: any) => b.type === 'button' && b.href === '/prodotti') as any)?.text : undefined;
 ---
 <header class:list={['site-header', { 'over-hero': overHero }]} data-header>
@@ -62,20 +67,21 @@ const prodAll = prodPage ? (prodPage.blocks.find((b: any) => b.type === 'button'
           {TWO_PANEL.includes(g.href) ? (
             <div class:list={['mega-services', { 'mega-products': g.href === '/prodotti' }]} data-services>
               <ul role="list" class="mega-areas" aria-label={g.label}>
-                {g.children.map((m, mi) => (
-                  <li class:list={{ 'mega-area-own': !!m.children?.length }}>
+                {g.children.map((m, mi) => (<>
+                  {g.href === '/risorse' && groupOf[m.href] && groupOf[m.href] !== groupOf[g.children[mi - 1]?.href] && <li class="mega-area-label" aria-hidden="true">{groupOf[m.href]}</li>}
+                  <li class:list={{ 'mega-area-own': g.href === '/prodotti' && !!m.children?.length }}>
                     <a href={m.href} class="mega-area" data-area={mi} aria-current={isIn(m.href) ? 'page' : undefined}>
                       <span>{m.label}</span><Icon name="arrow" size={16} />
                     </a>
                   </li>
-                ))}
+                </>))}
                 {(g.href === '/prodotti' ? prodAll : g.label) && <li class="mega-areas-all"><a href={g.href} class="mega-link-strong">{g.href === '/prodotti' ? prodAll : g.label}<Icon name="arrow" size={16} /></a></li>}
               </ul>
               <div class="mega-detail">
                 {g.children.map((m, mi) => (
                   <div class="mega-sub" data-sub={mi} hidden={mi !== 0}>
                     <a class="mega-sub-head" href={m.href}>{m.label}<Icon name="arrow" size={18} /></a>
-                    {prodDesc[m.href] && <p class="mega-sub-desc">{prodDesc[m.href]}</p>}
+                    {descOf(m.href) && <p class="mega-sub-desc">{descOf(m.href)}</p>}
                     {m.children?.length ? (
                       <ul role="list" class="mega-sub-list" data-count={m.children.length}>
                         {m.children.map((c) => (<li><a href={c.href} aria-current={current === c.href ? 'page' : undefined}>{c.label}</a></li>))}

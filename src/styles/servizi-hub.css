@@ -254,5 +254,5 @@
 .pi-case .pi-meta, .pi-case .pi-title, .pi-case .pi-go { margin-inline: 1.25rem; }
 .pi-case .pi-meta { margin-top: 0.4rem; font-size: 0.78rem; letter-spacing: 0.04em; text-transform: uppercase; color: #005bc4; }
 .pi-case .pi-go { margin-bottom: 1.25rem; }
-.hub-progetti-innovazione .hub-block + .hub-block { border-top: 1px solid #e3e9f1; }
+.hub-progetti-innovazione .hub-block + .hub-block, .hub-risorse .hub-block + .hub-block { border-top: 1px solid #e3e9f1; }
 @media (max-width: 960px) { .hub-progetti-innovazione .pi-track { --card-w: 70vw; } }
