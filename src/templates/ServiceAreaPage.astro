@@ -135,9 +135,10 @@ const id = (i: number) => `sa-s${i}`;
         </div>
         <ul role="list" class="htech-cards hsi-cards sa-cards">
           {heads(s.blocks).map((g) => { const b0 = B(g.blocks)[0]; return (
-            <li><a href={b0?.href ?? page.route} class="htech-card hsi-card sa-card">
+            <li><a href={b0?.href ?? page.route} class="htech-card hsi-card sa-card sa-card-full">
               <span class="htech-card-name">{g.heading}</span>
               <span class="htech-card-claim">{P(g.blocks).map((p) => p.text).join(' ')}</span>
+              {b0 && <span class="sa-card-cta">{b0.text}</span>}
               <span class="htech-card-go"><Icon name="arrow" size={20} /></span>
             </a></li>
           ); })}

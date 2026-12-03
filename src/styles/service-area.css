@@ -133,3 +133,5 @@
 .tpl-area .sa-card .htech-card-name { padding-right: 3rem; }
 .tpl-area .sa-white { padding-block: clamp(2.5rem, 2rem + 2vw, 4rem); }
 .tpl-area .sa-white.sa-sep > .container { padding-top: clamp(2.5rem, 2rem + 2vw, 4rem); }
+.sa-card-cta { margin-top: auto; padding-top: var(--s-4); font-size: 0.9rem; font-weight: 600; color: #005bc4; }
+.sa-card-full .htech-card-claim { display: block !important; -webkit-line-clamp: unset !important; line-clamp: unset !important; overflow: visible !important; max-height: none !important; }

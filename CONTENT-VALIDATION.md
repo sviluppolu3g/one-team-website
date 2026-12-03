@@ -6,7 +6,7 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
 
 ## Riepilogo
 - Pagine attese: 100 · generate: 100
-- Testi verificati: 2258/2297 (98.30%)
+- Testi verificati: 2262/2297 (98.48%)
 - Pagine con H1 ≠ 1: 0
 - Diciture editoriali visibili: 0
 - Title duplicati: 0
@@ -47,11 +47,6 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
   - p: Le Soluzioni IT possono inoltre essere integrate con gli altri ambiti di competenza One Te
   - h3: Costruiamo un’infrastruttura IT adatta alla tua azienda
   - p: Dalla protezione dei dati alla cybersecurity, dall’hardware all’assistenza, One Team ti ai
-- **p046** `/servizi/formazione`: 4 testi non trovati
-  - button: Scopri la formazione per il BIM Management
-  - button: Scopri la formazione per Building e Infrastrutture
-  - button: Scopri la formazione per progettazione meccanica e produzione
-  - button: Scopri la formazione Esri per il GIS
 - **p064** `/prodotti`: 5 testi non trovati
   - button: Scopri i Prodotti One Team
   - button: Scopri Autodesk
@@ -108,7 +103,7 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
 | p043 | /servizi/soluzioni-it/cybersecurity | 90/90 | 1 | Cybersecurity e Sicurezza Informatica per Aziende | One Team |
 | p044 | /servizi/soluzioni-it/sicurezza-perimetrale | 84/84 | 1 | Sicurezza Perimetrale e Protezione della Rete | One Team |
 | p045 | /servizi/soluzioni-it/assistenza-it | 86/86 | 1 | Assistenza IT per Aziende | One Team |
-| p046 | /servizi/formazione | 18/22 | 1 | Corsi BIM, Autodesk ed Esri | One Team |
+| p046 | /servizi/formazione | 22/22 | 1 | Corsi BIM, Autodesk ed Esri | One Team |
 | p047 | /servizi/formazione/formazione-per-il-bim-management | 12/12 | 1 | Formazione per il BIM Management | One Team |
 | p048 | /servizi/formazione/formazione-autodesk-per-il-building-e-le-infrastrutture | 9/9 | 1 | Formazione Autodesk per il Building e le Infrastrutture | One Team |
 | p049 | /servizi/formazione/formazione-autodesk-per-la-progettazione-meccanica-e-la-produzione | 10/10 | 1 | Formazione Autodesk per la progettazione meccanica e la produzione | One Team |
