@@ -160,7 +160,10 @@ const out = pages.map((p, i) => {
   if (['/prodotti/one-team', '/prodotti/autodesk', '/prodotti/esri', '/prodotti/accruent', '/prodotti/tecnologie-it'].includes(route)) template = route === '/prodotti/one-team' ? 'listing' : 'technology';
   if (route === '/progetti-innovazione/progetti-europei') template = 'listing';
 
-  const [h1, seoSuffix] = h1Full.split(/\s+\|\s+/);
+  const [h1Pdf, seoSuffix] = h1Full.split(/\s+\|\s+/);
+  // titolo visibile modificato su richiesta esplicita LU3G (03/12); il title SEO resta quello del PDF
+  const H1_EDIT = { '/servizi/manufacturing': 'Manufacturing per la Digitalizzazione Industriale' };
+  const h1 = H1_EDIT[route] ?? h1Pdf;
   const firstP = blocks.find((b) => b.type === 'p')?.text?.replace(/\n/g, ' ') || '';
   const description = firstP.length > 158 ? firstP.slice(0, 155).replace(/\s+\S*$/, '') + '…' : firstP;
   return {

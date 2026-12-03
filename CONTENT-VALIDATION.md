@@ -1,26 +1,78 @@
 # CONTENT-VALIDATION
 
-Generato da `tools/validate-content.mjs` sul sito compilato (`dist/`) il 2026-11-30.
+Generato da `tools/validate-content.mjs` sul sito compilato (`dist/`) il 2026-12-03.
 Confronto programmatico tra i testi estratti dal PDF (`content/pages.json`) e il testo visibile dell'HTML di ogni pagina,
 ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apostrofi tipografici, a capo).
 
 ## Riepilogo
 - Pagine attese: 100 · generate: 100
-- Testi verificati: 2297/2297 (100.00%)
+- Testi verificati: 2249/2297 (97.91%)
 - Pagine con H1 ≠ 1: 0
 - Diciture editoriali visibili: 0
 - Title duplicati: 0
-- Collegamenti interni distinti verificati: 105 · non funzionanti: 0
+- Collegamenti interni distinti verificati: 106 · non funzionanti: 0
 
 ## Problemi
-Nessun problema rilevato.
+- **p001** `/`: 2 testi non trovati
+  - voce: AI & MCP Server e LLM On Premise
+  - button: News e Approfondimenti
+- **p002** `/servizi`: 21 testi non trovati
+  - button: Trova il servizio adatto
+  - button: Scopri i servizi BIM
+  - button: Scopri i servizi GIS
+  - button: Scopri i Servizi Manufacturing
+  - button: Scopri Asset Management
+  - button: Scopri System Integration & Sviluppo
+  - button: Scopri le Soluzioni IT
+  - button: Scopri la Formazione
+  - button: Scopri le Certificazioni
+  - voce: collegare applicazioni che oggi non comunicano tra loro
+  - voce: centralizzare dati e documentazione tecnica
+  - voce: digitalizzare progettazione infrastrutturale, edile e meccanica
+  - voce: introdurre o evolvere processi BIM
+  - voce: gestire territorio, reti e asset geografici
+  - voce: organizzare manutenzione e gestione degli asset
+  - voce: sviluppare applicazioni personalizzate
+  - voce: costruire Digital Twin
+  - voce: integrare Intelligenza Artificiale e dati aziendali
+  - voce: proteggere infrastrutture e informazioni
+  - voce: sviluppare le competenze dei team
+  - button: Trova la soluzione adatta
+- **p033** `/servizi/asset-management`: 1 testi non trovati
+  - p: Per pianificare un intervento servono l’identificativo corretto dell’apparecchiatura, la s
+- **p041** `/servizi/soluzioni-it`: 19 testi non trovati
+  - p: Una strategia IT efficace richiede che tecnologie, sicurezza e assistenza vengano consider
+  - voce: Proteggere dati e sistemi aziendali
+  - voce: Organizzare backup e ripristino delle informazioni
+  - voce: Ridurre il rischio di perdita dei dati
+  - voce: Rafforzare la sicurezza contro malware e altre minacce informatiche
+  - voce: Gestire l’autenticazione e gli accessi alle risorse aziendali
+  - voce: Proteggere gli ambienti di lavoro distribuiti
+  - voce: Monitorare infrastrutture e dispositivi
+  - voce: Fornire assistenza tecnica agli utenti
+  - voce: Gestire hardware e workstation professionali
+  - voce: Supportare la continuità operativa dell’organizzazione
+  - voce: Proteggere dati e informazioni critiche
+  - voce: Ridurre l’impatto di guasti e minacce informatiche
+  - voce: Migliorare la sicurezza della rete e degli accessi
+  - voce: Garantire maggiore continuità operativa
+  - voce: Rendere più semplice la gestione dell’infrastruttura
+  - voce: Ridurre tempi e criticità legati all’assistenza
+  - voce: Supportare utenti e reparti con strumenti adeguati
+  - voce: Adattare servizi e tecnologie alle reali esigenze dell’organizzazione
+- **p064** `/prodotti`: 5 testi non trovati
+  - button: Scopri i Prodotti One Team
+  - button: Scopri Autodesk
+  - button: Scopri Esri
+  - button: Scopri Accruent
+  - button: Scopri le Tecnologie IT
 
 
 ## Dettaglio per pagina
 | ID | Route | Testi trovati | H1 | Title |
 |---|---|---|---|---|
-| p001 | / | 99/99 | 1 | System Integrator e Digitalizzazione Aziendale | One Team |
-| p002 | /servizi | 71/71 | 1 | Servizi per la Digitalizzazione dei Processi Aziendali | One Team |
+| p001 | / | 97/99 | 1 | System Integrator e Digitalizzazione Aziendale | One Team |
+| p002 | /servizi | 50/71 | 1 | Servizi per la Digitalizzazione dei Processi Aziendali | One Team |
 | p003 | /servizi/bim | 33/33 | 1 | Servizi BIM e BIM Management | One Team |
 | p004 | /servizi/bim/bim-implementation | 13/13 | 1 | BIM Implementation | One Team |
 | p005 | /servizi/bim/project-coaching-e-training-on-the-job-bim | 10/10 | 1 | Project Coaching e Training on the Job BIM | One Team |
@@ -51,7 +103,7 @@ Nessun problema rilevato.
 | p030 | /servizi/manufacturing/gestione-della-manualistica-e-spare-parts | 13/13 | 1 | Manualistica Tecnica e Spare Parts | One Team |
 | p031 | /servizi/manufacturing/stampa-3d | 14/14 | 1 | Stampa 3D e Additive Manufacturing | One Team |
 | p032 | /servizi/manufacturing/implementazione-fusion-operations-e-flexsim | 13/13 | 1 | Gestione e Simulazione dei Processi Produttivi | One Team |
-| p033 | /servizi/asset-management | 24/24 | 1 | Asset Management e Gestione della Manutenzione | One Team |
+| p033 | /servizi/asset-management | 23/24 | 1 | Asset Management e Gestione della Manutenzione | One Team |
 | p034 | /servizi/asset-management/gestione-della-manutenzione-degli-asset-cmms-eam | 16/16 | 1 | Gestione della manutenzione degli asset con software CMMS/EAM | One Team |
 | p035 | /servizi/asset-management/gestione-della-documentazione-tecnica | 19/19 | 1 | Gestione della Documentazione Tecnica | One Team |
 | p036 | /servizi/asset-management/consulenza-e-integrazione-dei-sistemi | 13/13 | 1 | Consulenza e integrazione dei sistemi per l’Asset Management | One Team |
@@ -59,7 +111,7 @@ Nessun problema rilevato.
 | p038 | /servizi/system-integration-sviluppo/digital-twin | 22/22 | 1 | Digital Twin | One Team |
 | p039 | /servizi/system-integration-sviluppo/applicazioni-web-enterprise | 21/21 | 1 | Sviluppo Applicazioni Web Enterprise | One Team |
 | p040 | /servizi/system-integration-sviluppo/ai-e-mcp-server | 21/21 | 1 | AI e MCP Server per Sistemi Aziendali | One Team |
-| p041 | /servizi/soluzioni-it | 78/78 | 1 | Soluzioni IT e Cybersecurity per Aziende | One Team |
+| p041 | /servizi/soluzioni-it | 59/78 | 1 | Soluzioni IT e Cybersecurity per Aziende | One Team |
 | p042 | /servizi/soluzioni-it/protezione-del-dato | 90/90 | 1 | Protezione dei Dati Aziendali | One Team |
 | p043 | /servizi/soluzioni-it/cybersecurity | 90/90 | 1 | Cybersecurity e Sicurezza Informatica per Aziende | One Team |
 | p044 | /servizi/soluzioni-it/sicurezza-perimetrale | 84/84 | 1 | Sicurezza Perimetrale e Protezione della Rete | One Team |
@@ -82,7 +134,7 @@ Nessun problema rilevato.
 | p061 | /industrie/industria-manifatturiera | 16/16 | 1 | Industria 4.0 e Digitalizzazione dell’Industria Manifatturiera | One Team |
 | p062 | /industrie/industria-chimica-e-farmaceutica | 15/15 | 1 | Soluzioni Digitali per l’Industria Chimica e Farmaceutica | One Team |
 | p063 | /industrie/ricerca-e-sviluppo | 13/13 | 1 | Ricerca e Sviluppo nei progetti europei | One Team |
-| p064 | /prodotti | 30/30 | 1 | Software, Prodotti e Tecnologie per la Digitalizzazione | One Team |
+| p064 | /prodotti | 25/30 | 1 | Software, Prodotti e Tecnologie per la Digitalizzazione | One Team |
 | p065 | /prodotti/one-team | 55/55 | 1 | Software e Applicazioni sviluppati da One Team | One Team |
 | p066 | /prodotti/autodesk | 74/74 | 1 | Software Autodesk per BIM, CAD e Manufacturing | One Team |
 | p067 | /prodotti/esri | 35/35 | 1 | Software GIS Esri e ArcGIS | One Team |

@@ -67,3 +67,9 @@
 .sa-cta .flow-btns { display: flex; flex-wrap: wrap; gap: var(--s-3); }
 .sa-intro-body p, .tpl-area .sa-white .sh-intro-body p { font-size: var(--fs-lead); line-height: 1.5; }
 .sa-intro-body p:not(.sa-p1) { color: #d5e0ee; }
+/* CTA macroaree: testo allineato in alto al titolo, sezione più bassa */
+.tpl-area .sa-cta { padding-block: clamp(3.5rem, 2.5rem + 3.5vw, 6rem); }
+.tpl-area .sa-cta .hcta-grid { align-items: start; }
+.tpl-area .sa-cta .hcta-title { grid-column: 1 / span 6; grid-row: 1; margin: 0; }
+.tpl-area .sa-cta .hcta-body { grid-column: 8 / -1; grid-row: 1; padding-top: 0.6rem; }
+@media (max-width: 960px) { .tpl-area .sa-cta .hcta-title, .tpl-area .sa-cta .hcta-body { grid-column: 1 / -1; grid-row: auto; } }
