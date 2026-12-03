@@ -31,3 +31,12 @@
 .ind-hero-bg::before { content: ''; position: absolute; inset: 0; background: var(--img) center / cover no-repeat !important; filter: grayscale(1) contrast(1.05); }
 .ind-hero-bg::after { background: linear-gradient(90deg, rgba(4, 30, 66, 0.92) 0%, rgba(0, 52, 130, 0.8) 55%, rgba(0, 80, 175, 0.68) 100%) !important; mix-blend-mode: normal !important; }
 .tpl-indpage .ind-cards + .ind-comp > .container { border-top: 0; }
+/* 03/12 round 2: altre industrie (carosello immagini), richiamo Servizi/Prodotti, CTA finale */
+.tpl-indpage .ind-others { border-top: 1px solid #e3e9f1; }
+.tpl-indpage .ind-others .sh-title { margin: 0; }
+.tpl-indpage .ind-links { padding-top: 0; }
+.tpl-indpage .ind-links-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--col-gap); margin: 0; padding: 0; list-style: none; }
+.tpl-indpage .ind-links .sa-car-card { min-height: 0; aspect-ratio: auto; }
+.tpl-indpage .ind-links .ind-link-text { display: block; -webkit-line-clamp: unset; overflow: visible; max-height: none; }
+.tpl-indpage .ind-links .hcar-btns { grid-template-columns: minmax(0, 22rem); }
+@media (max-width: 800px) { .tpl-indpage .ind-links-grid { grid-template-columns: 1fr; } }

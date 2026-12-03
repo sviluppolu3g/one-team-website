@@ -6,7 +6,7 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
 
 ## Riepilogo
 - Pagine attese: 100 · generate: 100
-- Testi verificati: 2262/2297 (98.48%)
+- Testi verificati: 2261/2297 (98.43%)
 - Pagine con H1 ≠ 1: 0
 - Diciture editoriali visibili: 0
 - Title duplicati: 0
@@ -47,6 +47,8 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
   - p: Le Soluzioni IT possono inoltre essere integrate con gli altri ambiti di competenza One Te
   - h3: Costruiamo un’infrastruttura IT adatta alla tua azienda
   - p: Dalla protezione dei dati alla cybersecurity, dall’hardware all’assistenza, One Team ti ai
+- **p057** `/industrie`: 1 testi non trovati
+  - button: Esplora i settori
 - **p064** `/prodotti`: 5 testi non trovati
   - button: Scopri i Prodotti One Team
   - button: Scopri Autodesk
@@ -114,7 +116,7 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
 | p054 | /servizi/certificazioni/bim-coordinator | 8/8 | 1 | Certificazione BIM Coordinator | One Team |
 | p055 | /servizi/certificazioni/cde-manager | 8/8 | 1 | Certificazione CDE Manager | One Team |
 | p056 | /servizi/certificazioni/bim-specialist | 8/8 | 1 | Certificazione BIM Specialist | One Team |
-| p057 | /industrie | 26/26 | 1 | Soluzioni Digitali per Industrie e Settori | One Team |
+| p057 | /industrie | 25/26 | 1 | Soluzioni Digitali per Industrie e Settori | One Team |
 | p058 | /industrie/architettura-e-costruzioni | 21/21 | 1 | Soluzioni Digitali per Architettura e Costruzioni | One Team |
 | p059 | /industrie/infrastrutture | 14/14 | 1 | Soluzioni Digitali per Infrastrutture | One Team |
 | p060 | /industrie/territorio-e-ambiente | 14/14 | 1 | Soluzioni Digitali per Territorio e Ambiente | One Team |
