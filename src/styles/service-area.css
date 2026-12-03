@@ -108,10 +108,7 @@
 .sa-car-text { color: #44566d; font-size: 0.95rem; line-height: 1.5; }
 
 /* 03/12 (5) */
-/* bottoni affiancati: con due o più bottoni dividono la riga e il testo va a capo dentro il bottone */
-.tpl-servizi .btn-row:has(> .btn:nth-child(2)) { flex-wrap: nowrap; align-items: stretch; }
-.tpl-servizi .btn-row:has(> .btn:nth-child(2)) > .btn { flex: 1 1 0; min-width: 0; white-space: normal; justify-content: space-between; text-align: left; }
-@media (max-width: 600px) { .tpl-servizi .btn-row:has(> .btn:nth-child(2)) { flex-wrap: wrap; } .tpl-servizi .btn-row:has(> .btn:nth-child(2)) > .btn { flex-basis: 100%; } }
+/* (bottoni affiancati a riga divisa: sostituito il 03/12 da testo su una riga, vedi components.css) */
 /* bottoni con contorno nella sezione con immagine */
 .sa-intro .btn-secondary { --btn-fg: #fff; --btn-line: rgba(255, 255, 255, 0.6); --btn-bg: transparent; }
 .sa-intro .btn-secondary:hover { --btn-bg: rgba(255, 255, 255, 0.1); --btn-line: #fff; }
@@ -135,3 +132,36 @@
 .tpl-area .sa-white.sa-sep > .container { padding-top: clamp(2.5rem, 2rem + 2vw, 4rem); }
 .sa-card-cta { margin-top: auto; padding-top: var(--s-4); font-size: 0.9rem; font-weight: 600; color: #005bc4; }
 .sa-card-full .htech-card-claim { display: block !important; -webkit-line-clamp: unset !important; line-clamp: unset !important; overflow: visible !important; max-height: none !important; }
+
+/* 03/12 (6): elenchi servizi e step su fondo bianco */
+[data-theme='dark'] .tpl-area :is(.sa-services, .sa-steps) { background: #fff; color-scheme: light; --navy-900: #041e42; --ink: #152334; --text: #152334; --text-muted: #44566d; --line: #d5dde8; --line-strong: #c9d5e3; --blue-600: #005bc4; --blue-300: #005bc4; --grey-600: #5d6f86; --link: #005bc4; color: var(--text); }
+[data-theme='dark'] .tpl-area :is(.sa-services, .sa-steps) :is(.hsec-title, .hsvc-name, .sa-step-h) { color: #041e42 !important; }
+[data-theme='dark'] .tpl-area .sa-services .hsvc-link:hover .hsvc-name { color: #005bc4 !important; }
+.tpl-area .sa-services :is(.hsvc-desc, .sa-list-lead, .sa-bullets-item), .tpl-area .sa-steps :is(.sa-steps-lead, .sa-step p) { color: #44566d; }
+.tpl-area .sa-services .hsvc-idx, .tpl-area .sa-steps .sa-step-idx { color: #005bc4; }
+.tpl-area .sa-services .hub-sub { color: #041e42; border-color: #b9c6d6; }
+.tpl-area .sa-services .hub-sub:hover { background: #eaf2fc; border-color: #005bc4; }
+.tpl-area .sa-steps .sa-step { border-top-color: #dfe6ef; }
+.tpl-area .sa-steps .sa-step::before { background: #005bc4; }
+.tpl-area :is(.sa-services, .sa-steps) { padding-block: clamp(3.5rem, 2.5rem + 3vw, 6rem); }
+/* sezioni chiare consecutive: stessa linea di separazione */
+.tpl-area :is(.sa-services, .sa-steps, .sa-white, .sa-car) + :is(.sa-services, .sa-steps, .sa-white, .sa-car) { padding-top: 0 !important; }
+.tpl-area :is(.sa-services, .sa-steps, .sa-white, .sa-car) + :is(.sa-services, .sa-steps, .sa-white, .sa-car) > .container { border-top: 1px solid #dfe6ef; padding-top: clamp(3rem, 2.2rem + 2.6vw, 5rem) !important; }
+/* titolo della sezione con immagine più largo (BIM su 3 righe) */
+.tpl-area .sa-intro .sa-title { grid-column: 1 / span 7; }
+/* caroselli larghi: 3 card quasi quadrate sotto il titolo */
+.tpl-area .sa-car-wide .hprocess-head { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--col-gap); }
+.tpl-area .sa-car-wide .hprocess-head > .sa-title { grid-column: 1 / span 7; }
+.tpl-area .sa-car-wide .hprocess-head > :not(.sa-title) { grid-column: 8 / -1; }
+.tpl-area .sa-car-wide .hneeds { grid-column: 1 / -1; margin: clamp(2rem, 1.5rem + 1.5vw, 3rem) 0 0; }
+.tpl-area .sa-car-wide .hcar-track { --card-w: calc((100% - 2 * var(--col-gap)) / 3); padding-right: 0; align-items: start; }
+.tpl-area .sa-car-wide .sa-car-card { aspect-ratio: 1 / 1; min-height: 0 !important; }
+.tpl-area .sa-car-wide .sa-car-card.is-open { aspect-ratio: auto; }
+.tpl-area .sa-car-wide .sa-car-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 6; line-clamp: 6; overflow: hidden; }
+.tpl-area .sa-car-wide .is-open .sa-car-text { display: block; -webkit-line-clamp: unset; line-clamp: unset; }
+.sa-car-more { align-self: flex-start; padding: 0; border: 0; background: none; color: #005bc4; font: inherit; font-weight: 600; font-size: 0.9rem; cursor: pointer; }
+.sa-car-more .sa-more-close, .is-open .sa-car-more .sa-more-open { display: none; }
+.is-open .sa-car-more .sa-more-close { display: inline; }
+.tpl-area .sa-car-wide .hcar-btns { margin-top: auto; }
+.tpl-area .sa-car .hcar-btn { white-space: nowrap; font-size: 0.85rem; }
+@media (max-width: 960px) { .tpl-area .sa-car-wide .hcar-track { --card-w: 78%; } .tpl-area .sa-car-wide .hprocess-head > * { grid-column: 1 / -1 !important; } }

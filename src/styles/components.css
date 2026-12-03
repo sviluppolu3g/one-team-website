@@ -180,3 +180,7 @@ html.search-open { overflow: hidden; }
 .site-footer > :not(.footer-rays) { position: relative; z-index: 1; }
 .site-footer > .sr-only { position: absolute; }
 .footer-rays { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; mix-blend-mode: screen; }
+/* testi dei bottoni sempre su una riga; se non c'è spazio i bottoni vanno uno sotto l'altro (richiesta LU3G 03/12) */
+.btn { white-space: nowrap; max-width: 100%; }
+@media (max-width: 600px) { .btn { white-space: normal; } }
+.btn.btn-wrap { white-space: normal; text-align: left; }

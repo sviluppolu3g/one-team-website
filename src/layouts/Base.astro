@@ -77,6 +77,9 @@ const structured = [route === '/' ? org : null, route === '/' ? website : null, 
     initReveal();
     import { initCursorContrast } from '../motion/cursor';
     initCursorContrast();
+    // bottoni su una riga: solo se il testo è più lungo della colonna intera va a capo (richiesta LU3G 03/12)
+    const fitBtns = () => document.querySelectorAll<HTMLElement>('.btn').forEach((b) => { b.classList.remove('btn-wrap'); if (b.offsetParent && b.scrollWidth > b.clientWidth + 1) b.classList.add('btn-wrap'); });
+    addEventListener('load', fitBtns); addEventListener('resize', () => requestAnimationFrame(fitBtns));
   </script>
 </body>
 </html>
