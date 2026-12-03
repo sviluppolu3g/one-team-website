@@ -2314,9 +2314,9 @@
   "source": "upload LU3G"
  },
  "industry.ricerca.photo": {
-  "src": "/assets/industries/industria-ricerca-sviluppo-laboratorio.jpg",
-  "webp": "/assets/industries/industria-ricerca-sviluppo-laboratorio.webp",
-  "alt": "Ricercatori al microscopio in laboratorio",
+  "src": "/assets/industries/industria-ricerca-sviluppo-cantiere.jpg",
+  "webp": "/assets/industries/industria-ricerca-sviluppo-cantiere.webp",
+  "alt": "Gru a torre su un edificio in costruzione",
   "width": 1920,
   "height": 1080,
   "credit": "Foto fornita da LU3G (03/12/2026)",
