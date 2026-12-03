@@ -69,7 +69,7 @@ const two = (ps: { text: string }[]) => {
 const startIdx = (i: number) => { let c = 0; for (const j of [...listRun].sort((x, y) => x - y)) { if (j >= i) break; c += heads(sections[j].blocks).length; } return c; };
 const id = (i: number) => `sa-s${i}`;
 ---
-<Base page={page} bodyClass={`tpl-${page.template} tpl-servizi tpl-area`}>
+<Base page={page} bodyClass={`tpl-${page.template} tpl-servizi tpl-area area-${page.route.split('/').pop()}`}>
   <!-- HEADER blu: titolo come in Home, fasci di luce al posto della grafica -->
   <section class="sa-hero" aria-labelledby="sa-h1">
     <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
@@ -172,7 +172,7 @@ const id = (i: number) => `sa-s${i}`;
     </section>); }
     if (k === 'car') { const lg = groupByH3(s.blocks).find((g) => !g.heading) ?? { blocks: [] as Block[] }; const hs = heads(s.blocks); const allB = B(s.blocks);
       // se solo l'ultima card ha un rimando, è un rimando di sezione: va sotto titolo e testo (richiesta LU3G 03/12)
-      const secBtn = hs.length >= 3 && hs.slice(0, -1).every((g) => B(g.blocks).length === 0) && B(hs[hs.length - 1].blocks).length > 0;
+      const secBtn = !starts(s.heading, CAR_WIDE[page.route]) && hs.length >= 3 && hs.slice(0, -1).every((g) => B(g.blocks).length === 0) && B(hs[hs.length - 1].blocks).length > 0;
       const cards = hs.length ? hs.map((g, gi) => ({ title: g.heading!, text: P(g.blocks).map((p) => p.text).join(' '), btns: secBtn && gi === hs.length - 1 ? [] : B(g.blocks) })) : L(lg.blocks).map((t) => ({ title: t, text: '', btns: [] as any[] }));
       const leadB = hs.length ? allB.filter((b) => !hs.some((g) => g.blocks.includes(b)) || (secBtn && hs[hs.length - 1].blocks.includes(b))) : B(lg.blocks); return (
     <section class:list={['hprocess sa-car', { 'sa-car-wide': starts(s.heading, CAR_WIDE[page.route]) }]} data-hdr-light aria-labelledby={id(i)}>
