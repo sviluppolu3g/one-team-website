@@ -6,7 +6,7 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
 
 ## Riepilogo
 - Pagine attese: 100 · generate: 100
-- Testi verificati: 2269/2297 (98.78%)
+- Testi verificati: 2264/2297 (98.56%)
 - Pagine con H1 ≠ 1: 0
 - Diciture editoriali visibili: 0
 - Title duplicati: 0
@@ -38,6 +38,12 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
   - voce: proteggere infrastrutture e informazioni
   - voce: sviluppare le competenze dei team
   - button: Trova la soluzione adatta
+- **p041** `/servizi/soluzioni-it`: 5 testi non trovati
+  - h2: Perché scegliere One Team per le Soluzioni IT
+  - p: One Team integra competenze IT e conoscenza dei processi digitali utilizzati nei diversi s
+  - p: Le Soluzioni IT possono inoltre essere integrate con gli altri ambiti di competenza One Te
+  - h3: Costruiamo un’infrastruttura IT adatta alla tua azienda
+  - p: Dalla protezione dei dati alla cybersecurity, dall’hardware all’assistenza, One Team ti ai
 - **p064** `/prodotti`: 5 testi non trovati
   - button: Scopri i Prodotti One Team
   - button: Scopri Autodesk
@@ -89,7 +95,7 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
 | p038 | /servizi/system-integration-sviluppo/digital-twin | 22/22 | 1 | Digital Twin | One Team |
 | p039 | /servizi/system-integration-sviluppo/applicazioni-web-enterprise | 21/21 | 1 | Sviluppo Applicazioni Web Enterprise | One Team |
 | p040 | /servizi/system-integration-sviluppo/ai-e-mcp-server | 21/21 | 1 | AI e MCP Server per Sistemi Aziendali | One Team |
-| p041 | /servizi/soluzioni-it | 78/78 | 1 | Soluzioni IT e Cybersecurity per Aziende | One Team |
+| p041 | /servizi/soluzioni-it | 73/78 | 1 | Soluzioni IT e Cybersecurity per Aziende | One Team |
 | p042 | /servizi/soluzioni-it/protezione-del-dato | 90/90 | 1 | Protezione dei Dati Aziendali | One Team |
 | p043 | /servizi/soluzioni-it/cybersecurity | 90/90 | 1 | Cybersecurity e Sicurezza Informatica per Aziende | One Team |
 | p044 | /servizi/soluzioni-it/sicurezza-perimetrale | 84/84 | 1 | Sicurezza Perimetrale e Protezione della Rete | One Team |

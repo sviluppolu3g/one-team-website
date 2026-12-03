@@ -81,3 +81,28 @@
 .sa-bullets li::marker { color: var(--blue-300, #7fb6f8); }
 .sa-bullets-item { margin: 0 0 var(--s-5); padding-left: calc(var(--hsvc-indent, 0px) + 1.1em); color: #c9d6e8; }
 .sa-white .sa-bullets { color: #44566d; }
+
+/* 03/12 (4) */
+.sa-intro { min-height: min(86svh, 820px); display: flex; align-items: center; }
+.sa-intro > .container { width: 100%; }
+.sa-h1[data-route='/servizi/system-integration-sviluppo'] { max-width: 11ch; }
+.tpl-area .sa-white .grid-12 { align-items: start; }
+.tpl-area .sa-white .sh-intro-body { padding-top: 0.6rem; }
+.sa-more { margin-top: var(--s-4); }
+.sa-more summary { list-style: none; display: inline-flex; align-items: center; gap: 0.5rem; cursor: pointer; font-weight: 600; color: #005bc4; }
+.sa-more summary::-webkit-details-marker { display: none; }
+.sa-more summary svg { transform: rotate(90deg); transition: transform var(--dur-2); }
+.sa-more[open] summary svg { transform: rotate(-90deg); }
+.sa-more .sa-more-close, .sa-more[open] .sa-more-open { display: none; }
+.sa-more[open] .sa-more-close { display: inline; }
+.sa-more[open] summary { order: 2; margin-top: var(--s-4); }
+.sa-more[open] { display: flex; flex-direction: column; }
+.sa-more p { margin-top: var(--s-4); color: #44566d; }
+.tpl-area .sa-car { padding-block: clamp(3.5rem, 2.5rem + 3vw, 6rem); }
+.tpl-area .sa-car + .sa-car, .tpl-area .sa-white + .sa-car, .tpl-area .sa-car + .sa-white { padding-top: 0; }
+.tpl-area .sa-car + .sa-car > .container, .tpl-area .sa-white + .sa-car > .container, .tpl-area .sa-car + .sa-white > .container { border-top: 1px solid #dfe6ef; padding-top: clamp(3.5rem, 2.5rem + 3vw, 6rem); }
+.tpl-area .sa-car .hprocess-head { grid-column: 1 / span 5; }
+.tpl-area .sa-car .hprocess-lead { color: #44566d; font-size: var(--fs-lead); line-height: 1.5; }
+.sa-car-card { min-height: 240px !important; gap: var(--s-4) !important; }
+.sa-car-idx { font-size: 0.8rem; color: #005bc4; font-weight: 600; letter-spacing: 0.04em; }
+.sa-car-text { color: #44566d; font-size: 0.95rem; line-height: 1.5; }

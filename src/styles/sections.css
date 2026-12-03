@@ -344,3 +344,5 @@
 .sec-editorial-grid .sec-body, .sec-facts-grid .sec-body, .sec-flip .sec-editorial-grid .sec-body, .sec-statement-grid .sec-statement-body, .sec-flip .sec-figure-copy, .sec-head .sec-intro { grid-column: 8 / -1; }
 .sec-body-wide { grid-column: 8 / -1 !important; }
 @media (max-width: 960px) { .sec-editorial-grid .sec-body, .sec-facts-grid .sec-body, .sec-flip .sec-editorial-grid .sec-body, .sec-statement-grid .sec-statement-body, .sec-flip .sec-figure-copy, .sec-head .sec-intro, .sec-body-wide { grid-column: 1 / -1 !important; } }
+/* sottopagine dei servizi: elenco degli altri servizi della macroarea su fondo bianco (richiesta LU3G 03/12) */
+[data-theme='dark'] .siblings.siblings-light { background: #fff; color-scheme: light; --navy-900: #041e42; --text: #152334; --line: #d5dde8; --blue-600: #005bc4; color: var(--text); }

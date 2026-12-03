@@ -14,7 +14,18 @@ import Icon from '../components/Icon.astro';
 import { splitSections, groupByH3, byRoute, asset, type Page, type Block } from '../lib/content';
 interface Props { page: Page; bgKey?: string }
 const { page, bgKey } = Astro.props;
-const { intro, sections } = splitSections(page);
+const { intro, sections: allSections } = splitSections(page);
+// scelte di impaginazione per pagina richieste da LU3G (03/12): sezioni rimosse, sottoblocchi rimossi, sezioni a carosello
+const HIDE: Record<string, string[]> = { '/servizi/soluzioni-it': ['Perché scegliere One Team'] };
+const HIDE_SUB: Record<string, string[]> = { '/servizi/soluzioni-it': ['Costruiamo un’infrastruttura IT'] };
+const CAROUSEL: Record<string, string[]> = { '/servizi/soluzioni-it': ['Applicazioni e casi d’uso', 'Tecnologie e prodotti', 'I vantaggi'] };
+const starts = (h: string | null | undefined, list?: string[]) => !!h && !!list?.some((x) => h.startsWith(x));
+const sections = allSections.filter((s) => !starts(s.heading, HIDE[page.route])).map((s) => {
+  if (!HIDE_SUB[page.route]) return s;
+  const out: Block[] = []; let skip = false;
+  for (const b of s.blocks) { if (b.type === 'h3') skip = starts((b as any).text, HIDE_SUB[page.route]); if (!skip) out.push(b); }
+  return { ...s, blocks: out };
+});
 const P = (bs: Block[]) => bs.filter((b) => b.type === 'p') as { text: string }[];
 const B = (bs: Block[]) => bs.filter((b) => b.type === 'button') as any[];
 const ctx = page.title;
@@ -24,19 +35,22 @@ const children = page.children.map((r) => ({ href: r, name: byRoute[r]?.navLabel
 const L = (bs: Block[]) => bs.filter((b) => b.type === 'list').flatMap((b: any) => b.items.map((it: any) => it.text)) as string[];
 const heads = (bs: Block[]) => groupByH3(bs).filter((g) => g.heading);
 // sezione "elenco servizi": almeno 3 sottotitoli, oppure 2 sottotitoli con un rimando ciascuno
-const isList = (bs: Block[]) => { const h = heads(bs); return h.length >= 3 || (h.length >= 2 && h.every((g) => B(g.blocks).length > 0)); };
+const isList = (bs: Block[]) => { const h = heads(bs); return h.length >= 3 || (h.length >= 2 && h.some((g) => B(g.blocks).length > 0)); };
 const bg = bgKey ? asset(bgKey) : undefined;
 // il blocco servizi è la sequenza di sezioni-elenco consecutive a partire dalla prima
 const firstList = sections.findIndex((s) => isList(s.blocks));
 const listRun = new Set<number>();
-if (firstList >= 0) for (let i = firstList; i < sections.length && isList(sections[i].blocks); i++) listRun.add(i);
+if (firstList >= 0) for (let i = firstList; i < sections.length && isList(sections[i].blocks) && !starts(sections[i].heading, CAROUSEL[page.route]); i++) listRun.add(i);
 // ultima sezione breve senza sottotitoli = call to action come in Home (richiesta LU3G 03/12)
 const li = sections.length - 1;
 const last = sections[li];
-const ctaIdx = last && sections.length > 2 && !listRun.has(li) && heads(last.blocks).length === 0 && P(last.blocks).length <= 2 && (B(last.blocks).length > 0 || /\?\s*$/.test(last.heading)) ? li : -1;
+const ctaIdx = last && sections.length > 2 && !listRun.has(li) && heads(last.blocks).length === 0 && P(last.blocks).length <= 2 && /\?\s*$/.test(last.heading ?? '') ? li : -1;
 // sezione con immagine di sfondo: la prima sezione senza sottotitoli (in ordine di PDF)
-const bgIdx = sections.findIndex((s, i) => !listRun.has(i) && i !== ctaIdx && heads(s.blocks).length === 0);
-const kind = (i: number) => (listRun.has(i) ? 'list' : i === ctaIdx ? 'cta' : i === bgIdx ? 'bg' : 'white');
+const isCar = (i: number) => starts(sections[i].heading, CAROUSEL[page.route]);
+const bgIdx = sections.findIndex((s, i) => !listRun.has(i) && i !== ctaIdx && !isCar(i) && heads(s.blocks).length === 0);
+const kind = (i: number) => (listRun.has(i) ? 'list' : isCar(i) ? 'car' : i === ctaIdx ? 'cta' : i === bgIdx ? 'bg' : 'white');
+// la sezione con immagine va subito sotto l'header (richiesta LU3G 03/12), le altre nell'ordine del PDF
+const order = [...(bgIdx >= 0 ? [bgIdx] : []), ...sections.map((_, i) => i).filter((i) => i !== bgIdx)];
 // un testo in un solo paragrafo lungo viene diviso in due alla frase più vicina a metà (stesso testo del PDF)
 const two = (ps: { text: string }[]) => {
   if (ps.length !== 1 || ps[0].text.length < 300) return ps.map((p) => p.text);
@@ -56,7 +70,7 @@ const id = (i: number) => `sa-s${i}`;
     <div class="container sa-hero-inner">
       <Breadcrumb page={page} />
       <div class="sa-hero-grid">
-        <h1 id="sa-h1" class="sa-h1">{page.h1}</h1>
+        <h1 id="sa-h1" class="sa-h1" data-route={page.route}>{page.h1}</h1>
         <div class="sa-hero-copy">
           <Flow blocks={heroP} context={ctx} lead />
           {heroB.length > 0 && <div class="btn-row sa-ctas">{heroB.map((b, i) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant={i === 0 ? 'primary' : 'secondary'} />)}</div>}
@@ -74,7 +88,7 @@ const id = (i: number) => `sa-s${i}`;
     )}
   </section>
 
-  {sections.map((s, i) => { const k = kind(i); const sep = k === 'white' && i > 0 && kind(i - 1) === 'white';
+  {order.map((i, oi) => { const s = sections[i]; const k = kind(i); const sep = k === 'white' && oi > 0 && kind(order[oi - 1]) === 'white';
     if (k === 'bg') return (
     <section class="sa-intro" aria-labelledby={id(i)}>
       {bg && <div class="sa-intro-bg" aria-hidden="true" style={`background-image:url(${bg.src})`}></div>}
@@ -89,7 +103,7 @@ const id = (i: number) => `sa-s${i}`;
       </div>
     </section>);
     if (k === 'list') { const base = startIdx(i); return (
-    <section class:list={['hservices sh-services sa-services', { 'sa-services-cont': i > 0 && listRun.has(i - 1) }]} aria-labelledby={id(i)}>
+    <section class:list={['hservices sh-services sa-services', { 'sa-services-cont': oi > 0 && listRun.has(order[oi - 1]) }]} aria-labelledby={id(i)}>
       <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
       <div class="container">
         <h2 id={id(i)} class="t-h2 hsec-title">{s.heading}</h2>
@@ -113,6 +127,35 @@ const id = (i: number) => `sa-s${i}`;
         </ol>
       </div>
     </section>); }
+    if (k === 'car') { const lg = groupByH3(s.blocks).find((g) => !g.heading) ?? { blocks: [] as Block[] }; const hs = heads(s.blocks); const allB = B(s.blocks);
+      const cards = hs.length ? hs.map((g) => ({ title: g.heading!, text: P(g.blocks).map((p) => p.text).join(' '), btns: B(g.blocks) })) : L(lg.blocks).map((t) => ({ title: t, text: '', btns: [] as any[] }));
+      const leadB = hs.length ? allB.filter((b) => !hs.some((g) => g.blocks.includes(b))) : B(lg.blocks); return (
+    <section class="hprocess sa-car" data-hdr-light aria-labelledby={id(i)}>
+      <div class="container grid-12">
+        <div class="hprocess-head">
+          <h2 id={id(i)} class="t-h2 hsec-title sa-title">{s.heading}</h2>
+          {P(lg.blocks).map((p) => <p class="hprocess-lead">{p.text}</p>)}
+          {leadB.length > 0 && <div class="btn-row sh-ctas">{leadB.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+        </div>
+        <div class="hneeds" data-carousel role="region" aria-roledescription="carosello" aria-label={s.heading}>
+          <ul role="list" class="hcar-track" data-car-track tabindex="0" aria-label={s.heading}>
+            {cards.map((c, j) => (
+              <li class="hcar-card surface-dark sa-car-card" role="group" aria-roledescription="scheda" aria-label={`${j + 1} di ${cards.length}`}>
+                <span class="sa-car-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span>
+                <p class="hcar-title">{c.title}</p>
+                {c.text && <p class="sa-car-text">{c.text}</p>}
+                {c.btns.length > 0 && <ul role="list" class="hcar-btns">{c.btns.map((b) => <li><a class="btn btn-secondary hcar-btn" href={b.href}><span>{b.text}</span><Icon name="arrow" size={16} /></a></li>)}</ul>}
+              </li>
+            ))}
+          </ul>
+          <div class="hcar-nav">
+            <button type="button" class="hcar-arrow" data-car-prev aria-label="Precedente"><Icon name="back" size={20} /></button>
+            <button type="button" class="hcar-arrow" data-car-next aria-label="Successiva"><Icon name="arrow" size={20} /></button>
+            <span class="hcar-count tnum" data-car-count aria-live="polite">1 / {cards.length}</span>
+          </div>
+        </div>
+      </div>
+    </section>); }
     if (k === 'cta') return (
     <section class="hcta surface-dark surface-deep sa-cta" aria-labelledby={id(i)}>
       <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
@@ -131,7 +174,10 @@ const id = (i: number) => `sa-s${i}`;
         <div class="grid-12">
           <h2 id={id(i)} class="sh-title sa-title">{s.heading}</h2>
           <div class="sh-intro-body">
-            {two(P(lead.blocks)).map((t, j) => <p class:list={{ 't-lead': j === 0 }}>{t}</p>)}
+            {(() => { const ps = two(P(lead.blocks)); return ps.length >= 3 ? (<>
+              <p class="t-lead">{ps[0]}</p>
+              <details class="sa-more"><summary><span class="sa-more-open">Leggi di più</span><span class="sa-more-close">Mostra meno</span><Icon name="arrow" size={16} /></summary>{ps.slice(1).map((t) => <p>{t}</p>)}</details>
+            </>) : ps.map((t, j) => <p class:list={{ 't-lead': j === 0 }}>{t}</p>); })()}
             {L(lead.blocks).length > 0 && <ul class="sa-bullets">{L(lead.blocks).map((t) => <li>{t}</li>)}</ul>}
             {B(lead.blocks).length > 0 && <div class="btn-row sh-ctas">{B(lead.blocks).map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
           </div>
@@ -162,6 +208,7 @@ const id = (i: number) => `sa-s${i}`;
 </Base>
 <script>
   import { initRays } from '../motion/rays';
+  import '../motion/home'; // carosello e pausa della banda (codice a livello di modulo; initHome non viene chiamato)
   document.querySelectorAll<HTMLCanvasElement>('[data-hero-rays]').forEach((c) => initRays(c));
   const header = document.querySelector<HTMLElement>('[data-header]');
   const zones = [...document.querySelectorAll<HTMLElement>('[data-hdr-light]')];
