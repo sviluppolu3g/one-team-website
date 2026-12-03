@@ -57,6 +57,7 @@ const id = (i: number) => `sa-s${i}`;
   {firstText && (
     <section class="sa-intro" aria-labelledby="sa-intro-h">
       {bg && <div class="sa-intro-bg" aria-hidden="true" style={`background-image:url(${bg.src})`}></div>}
+      <canvas class="hrays sa-intro-rays" aria-hidden="true" data-hero-rays></canvas>
       <div class="container grid-12">
         <h2 id="sa-intro-h" class="sh-title sa-title">{firstText.heading}</h2>
         <div class="sa-intro-body">{P(firstText.blocks).map((p, k) => <p class:list={{ 't-lead': k === 0 }}>{p.text}</p>)}</div>

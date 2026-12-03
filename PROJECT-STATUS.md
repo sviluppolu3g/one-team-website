@@ -139,3 +139,7 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
   header blu con titoli light e fasci, banda servizi animata come in Home, sezione con immagine di sfondo in trasparenza
   (case.b-b-progetti-il), servizi come l'elenco Prodotti (descrizione + bottoni), sezione su bianco con card, niente banda contatti, fasci nel footer.
 - Testi della colonna destra: tutti partono dalla 8ª colonna su home, pagine generali e pagine interne (scelta LU3G).
+
+### 03/12 — Pagine di macroarea (round G)
+- Header delle macroaree alto come in Home (100svh meno header), banda servizi in basso, fasci che proseguono sotto la banda nella sezione con immagine.
+- Layout ServiceAreaPage esteso a tutte le macroaree (template `service-area`): BIM, GIS, Manufacturing, Asset Management, System Integration & Sviluppo, Soluzioni IT, Formazione, Certificazioni. Immagini di sfondo in `AREA_BG` (`src/pages/[...slug].astro`).

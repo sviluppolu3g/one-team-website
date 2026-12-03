@@ -4,10 +4,16 @@ import Interior from '../templates/Interior.astro';
 import ServiziHub from '../templates/ServiziHub.astro';
 import HubPage from '../templates/HubPage.astro';
 import ServiceAreaPage from '../templates/ServiceAreaPage.astro';
+// immagine di sfondo in trasparenza per le pagine di macroarea (richiesta LU3G 03/12)
+const AREA_BG: Record<string, string> = {
+  '/servizi/bim': 'case.b-b-progetti-il', '/servizi/gis': 'case.ersaf-il-territorio-a', '/servizi/manufacturing': 'service.manufacturing.make',
+  '/servizi/asset-management': 'case.anas-all-avanguardia-con', '/servizi/system-integration-sviluppo': 'service.systemIntegration.desk',
+  '/servizi/soluzioni-it': 'service.it.datacenter', '/servizi/formazione': 'service.formazione.aula', '/servizi/certificazioni': 'service.certificazioni.bim',
+};
 import { pages } from '../lib/content';
 export function getStaticPaths() {
   return pages.filter((p) => p.route !== '/').map((p) => ({ params: { slug: p.route.slice(1) }, props: { page: p } }));
 }
 const { page } = Astro.props;
 ---
-{page.route === '/servizi/bim' ? <ServiceAreaPage page={page} bgKey="case.b-b-progetti-il" /> : page.route === '/servizi' ? <ServiziHub page={page} /> : ['/industrie', '/prodotti', '/progetti-innovazione', '/risorse'].includes(page.route) ? <HubPage page={page} /> : <Interior page={page} />}
+{page.template === 'service-area' ? <ServiceAreaPage page={page} bgKey={AREA_BG[page.route]} /> : page.route === '/servizi' ? <ServiziHub page={page} /> : ['/industrie', '/prodotti', '/progetti-innovazione', '/risorse'].includes(page.route) ? <HubPage page={page} /> : <Interior page={page} />}

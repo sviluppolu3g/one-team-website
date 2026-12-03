@@ -35,3 +35,13 @@
 .tpl-area .sa-white .btn-secondary { --btn-fg: #041e42; --btn-line: #b9c6d6; --btn-bg: transparent; }
 .tpl-area .sa-white .btn-secondary:hover { --btn-bg: #eaf2fc; --btn-line: #005bc4; }
 @media (max-width: 960px) { .sa-h1, .sa-hero-copy, .sa-intro .sa-title, .sa-intro-body, .tpl-area .sa-white .sh-title, .tpl-area .sa-white .sh-intro-body, .sa-sub-h { grid-column: 1 / -1; } }
+
+/* 03/12 (2): header alto come in Home, banda in basso; i fasci proseguono sotto la banda nella sezione successiva */
+.sa-hero { display: grid; grid-template-rows: 1fr auto; min-height: max(640px, calc(100svh - var(--header-h, 0px))); }
+.sa-hero-inner { display: flex; flex-direction: column; }
+.sa-hero-grid { margin-top: clamp(1.5rem, 6vh, 4.5rem); }
+.sa-hero > .sa-band { position: relative; z-index: 2; }
+[data-theme='dark'] .tpl-area .sa-band { background: rgba(3, 18, 44, 0.5); backdrop-filter: blur(10px); }
+.sa-intro { background: transparent; }
+.sa-intro > .sa-intro-rays { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
+.sa-intro > .container { position: relative; z-index: 1; }
