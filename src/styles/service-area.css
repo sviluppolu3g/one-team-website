@@ -181,3 +181,20 @@
 .area-soluzioni-it :is(.sa-services, .sa-steps, .sa-white, .sa-car) + :is(.sa-services, .sa-steps, .sa-white, .sa-car) > .container { padding-top: clamp(2.25rem, 1.75rem + 1.6vw, 3.5rem) !important; }
 .area-soluzioni-it .sa-steps-head { margin-bottom: clamp(1.75rem, 1.5rem + 1vw, 2.5rem); }
 .area-soluzioni-it .sa-car .hcar-nav { margin-top: var(--s-4); }
+
+/* 03/12 (8): header con titolo, testo e bottoni centrati in verticale tra breadcrumb e banda */
+.sa-hero-inner { height: 100%; }
+.sa-hero-grid { margin-block: auto !important; padding-bottom: 0; }
+.sa-h1[data-route='/servizi/system-integration-sviluppo'] { max-width: none; text-wrap: wrap; }
+/* Formazione: rimando della card come bottone, stile delle card dei caroselli */
+.sa-card-btn { display: flex; flex-direction: column; gap: var(--s-4); }
+.sa-card-btn .htech-card-name { padding-right: 0 !important; }
+.sa-card-btn .sa-card-link { margin-top: auto; width: 100%; justify-content: space-between; white-space: normal; text-align: left; font-size: 0.85rem; min-height: 46px; }
+[data-theme='dark'] .tpl-area .sa-white .sa-card-btn .btn-secondary { --btn-fg: #041e42; --btn-line: #b9c6d6; --btn-bg: transparent; }
+[data-theme='dark'] .tpl-area .sa-white .sa-card-btn .btn-secondary:hover { --btn-bg: #eaf2fc; --btn-line: #005bc4; }
+.sa-hero .breadcrumb { margin-bottom: 0 !important; }
+.sa-hero-grid { padding-block: clamp(1.5rem, 1rem + 2vw, 3rem) !important; }
+/* Formazione: 2 card per riga, così i bottoni stanno su una riga */
+.tpl-area .sa-cards:has(.sa-card-btn) { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+.sa-card-btn .sa-card-link { white-space: nowrap; width: auto; align-self: flex-start; gap: 1.5rem; }
+@media (max-width: 760px) { .tpl-area .sa-cards:has(.sa-card-btn) { grid-template-columns: 1fr !important; } .sa-card-btn .sa-card-link { white-space: normal; } }

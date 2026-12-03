@@ -152,3 +152,4 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
 - 03/12: header macroaree con allineamento ottico del testo al titolo; caroselli SI senza frecce e card di pari altezza; Soluzioni IT 'Tecnologie e prodotti': rimando di sezione sotto titolo e testo (regola secBtn).
 - 03/12: caroselli di Soluzioni IT nella colonna destra con sole card intere (2 visibili).
 - 03/12: SI bottone 'Scopri i prodotti One Team' di nuovo nella card (secBtn escluso per CAR_WIDE); caroselli Soluzioni IT tagliati a destra fino al bordo schermo, card intere a sinistra; sezioni Soluzioni IT più compatte (classe area-<slug> sul body).
+- 03/12: header macroaree con contenuto centrato in verticale tra breadcrumb e banda; H1 SI a capo dopo 'System' (H1_BREAK); Formazione: card 2 per riga con rimando come bottone.

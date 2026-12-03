@@ -22,6 +22,8 @@ const CAROUSEL: Record<string, string[]> = { '/servizi/soluzioni-it': ['Applicaz
 // sezioni che sono passaggi di un percorso (non servizi): layout a step senza link
 // caroselli con 3 card quasi quadrate visibili sotto il titolo
 const CAR_WIDE: Record<string, string[]> = { '/servizi/system-integration-sviluppo': ['Applicazioni e casi d’uso', 'Tecnologie e piattaforme'] };
+// titolo dell'header che va a capo dopo la prima parola (richiesta LU3G 03/12)
+const H1_BREAK = ['/servizi/system-integration-sviluppo'];
 const STEPS: Record<string, string[]> = { '/servizi/soluzioni-it': ['Dall’infrastruttura alla continuità'] };
 // sezioni-elenco mostrate come card su bianco
 const CARDS: Record<string, string[]> = { '/servizi/formazione': ['Scegli il percorso formativo'] };
@@ -76,7 +78,7 @@ const id = (i: number) => `sa-s${i}`;
     <div class="container sa-hero-inner">
       <Breadcrumb page={page} />
       <div class="sa-hero-grid">
-        <h1 id="sa-h1" class="sa-h1" data-route={page.route}>{page.h1}</h1>
+        <h1 id="sa-h1" class="sa-h1" data-route={page.route}>{H1_BREAK.includes(page.route) ? <>{page.h1.split(' ')[0]}<br />{page.h1.split(' ').slice(1).join(' ')}</> : page.h1}</h1>
         <div class="sa-hero-copy">
           <Flow blocks={heroP} context={ctx} lead />
           {heroB.length > 0 && <div class="btn-row sa-ctas">{heroB.map((b, i) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant={i === 0 ? 'primary' : 'secondary'} />)}</div>}
@@ -136,12 +138,11 @@ const id = (i: number) => `sa-s${i}`;
         </div>
         <ul role="list" class="htech-cards hsi-cards sa-cards">
           {heads(s.blocks).map((g) => { const b0 = B(g.blocks)[0]; return (
-            <li><a href={b0?.href ?? page.route} class="htech-card hsi-card sa-card sa-card-full">
+            <li><div class="htech-card hsi-card sa-card sa-card-full sa-card-btn">
               <span class="htech-card-name">{g.heading}</span>
               <span class="htech-card-claim">{P(g.blocks).map((p) => p.text).join(' ')}</span>
-              {b0 && <span class="sa-card-cta">{b0.text}</span>}
-              <span class="htech-card-go"><Icon name="arrow" size={20} /></span>
-            </a></li>
+              {b0 && <a class="btn btn-secondary hcar-btn sa-card-link" href={b0.href}><span>{b0.text}</span><Icon name="arrow" size={16} /></a>}
+            </div></li>
           ); })}
         </ul>
       </div>
