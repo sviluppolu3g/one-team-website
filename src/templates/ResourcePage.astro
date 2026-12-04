@@ -23,7 +23,9 @@ const B = (bs: Block[]) => bs.filter((b) => b.type === 'button') as any[];
 const comp = (bs: Block[]) => (bs.find((b) => b.type === 'component') as any)?.text as string | undefined;
 const ctx = page.title;
 const heroP = intro.filter((b) => b.type !== 'button');
-const heroB = B(intro);
+// blog: il bottone "Scopri i servizi…" va sotto il testo dell'header (richiesta LU3G 04/12)
+const blogBtn = sections.flatMap((s) => (/filtrata sul tema/.test(comp(s.blocks) ?? '') ? B(s.blocks) : []));
+const heroB = [...B(intro), ...blogBtn];
 const isEvents = page.route === '/risorse/eventi';
 // News: il blocco "Cerchi un tema specifico?" è rimosso (richiesta LU3G 04/12)
 const secs = sections.filter((s) => !(page.route === '/risorse/news' && s.heading?.startsWith('Cerchi un tema')));
@@ -48,7 +50,7 @@ const PAGE = 6;
         <h1 id="rs-h1" class="rs-h1">{page.h1}</h1>
         <div class="rs-hero-copy">
           <Flow blocks={heroP} context={ctx} lead />
-          {heroB.length > 0 && <div class="btn-row">{heroB.map((b, i) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant={i === 0 ? 'primary' : 'secondary'} />)}</div>}
+          {heroB.length > 0 && <div class="btn-row">{heroB.map((b, i) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant={heroB.length > 1 && i === 0 ? 'primary' : 'secondary'} />)}</div>}
         </div>
       </div>
     </div>
@@ -60,7 +62,7 @@ const PAGE = 6;
         <div class="rs-sec-head">
           <h2 id={id} class="rs-title">{s.heading}</h2>
           {P(s.blocks).length > 0 && <div class="rs-sec-body">{P(s.blocks).map((p) => <p>{p.text}</p>)}</div>}
-          {k === 'topic' && B(s.blocks).length > 0 && <div class="btn-row">{B(s.blocks).map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+          
         </div>
 
         {(k === 'all' || k === 'topic') && (() => { const list = articlesFor(k === 'topic' ? topicOf(s) : undefined); return (
@@ -147,7 +149,7 @@ const PAGE = 6;
         </div>
       </div>
     </section>
-  ) : <ClosingBand page={page} />}
+  ) : null}
 </Base>
 <script>
   import { initRays } from '../motion/rays';

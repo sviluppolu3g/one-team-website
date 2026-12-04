@@ -89,3 +89,6 @@
 .tpl-res .hcta-body { grid-column: 8 / -1; grid-row: 1; padding-top: 0.6rem; }
 @media (max-width: 960px) { .tpl-res .hcta-title, .tpl-res .hcta-body { grid-column: 1 / -1; grid-row: auto; } }
 .rs-sec-head .btn-row { grid-column: 8 / -1; justify-self: start; align-self: end; margin: 0; }
+/* 04/12: titolo e testo dell'header allineati in alto (blocco in alto, non centrato; testo all'altezza delle maiuscole del titolo) */
+.tpl-res .rs-hero-grid { margin-block: 0; }
+.tpl-res .rs-hero-copy { padding-top: 0.7rem; }
