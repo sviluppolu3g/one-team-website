@@ -39,3 +39,12 @@
 .pt-cta .sh-unsure-body { grid-column: 8 / -1; }
 @media (max-width: 960px) { .pt-cta .sh-unsure-left, .pt-cta .sh-unsure-body { grid-column: 1 / -1; } }
 .pt-head .ab-title:only-child { grid-column: 1 / -1; max-width: none; }
+/* "Leggi di più" nelle card con testo lungo */
+.pt-more-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-clamp: 4; overflow: hidden; }
+.pt-card.is-open .pt-more-text { display: block; -webkit-line-clamp: unset; overflow: visible; }
+.pt-more-btn { align-self: flex-start; margin-top: calc(var(--s-4) * -0.5); padding: 0; border: 0; background: none; color: #005bc4; font: inherit; font-weight: 600; font-size: 0.9rem; cursor: pointer; }
+.pt-more-btn .sa-more-close, .pt-card.is-open .pt-more-btn .sa-more-open { display: none; }
+.pt-card.is-open .pt-more-btn .sa-more-close { display: inline; }
+.pt-more-btn:hover { text-decoration: underline; }
+/* titoli card più grandi (Governance, etica e segnalazioni) */
+.pt-sec-big .pt-card-title { font-size: clamp(1.4rem, 1.1rem + 1vw, 1.9rem); font-weight: 400; font-stretch: 105%; letter-spacing: -0.03em; line-height: 1.15; }

@@ -29,6 +29,8 @@ const logos = (n?: string) => (LOGO[n ?? ''] ?? []).map((k) => asset(k)).filter(
 const isCta = (h?: string) => /^Costruiamo/.test(h ?? '');
 // blocco blu finale
 let cta: { heading: string; ps: { text: string }[]; btns: any[]; tag: 'h2' | 'h3' } | undefined;
+// card con testo lungo compattate con "Leggi di più" (richiesta utente)
+const MORE = /^(Il progetto con WOWnature|Modello 231)/;
 type Sec = { heading: string; lead: { text: string }[]; list: { text: string; desc?: string[] }[]; groups: { name: string; ps: { text: string }[]; btns: any[]; logos: any[] }[]; btns: any[] };
 const secs: Sec[] = [];
 sections.forEach((s, i) => {
@@ -62,7 +64,7 @@ const twoLine = (h: string) => (/^I principali ecosistemi/.test(h) ? ['I princip
   </section>
 
   {secs.map((s, i) => { const id = `pt-s${i}`; const car = s.groups.length > 3; return (
-    <section class:list={['ab-white', 'pt-sec', { hprocess: car || s.list.length > 0 }]} data-hdr-light aria-labelledby={id}>
+    <section class:list={['ab-white', 'pt-sec', { hprocess: car || s.list.length > 0, 'pt-sec-big': /^Governance/.test(s.heading) }]} data-hdr-light aria-labelledby={id}>
       <div class="container">
         <div class="pt-head">
           <h2 id={id} class="sh-title ab-title">{twoLine(s.heading).map((t, k) => (k ? <><br />{t}</> : t))}</h2>
@@ -81,7 +83,12 @@ const twoLine = (h: string) => (/^I principali ecosistemi/.test(h) ? ['I princip
               <li class="pt-card">
                 {g.logos.length > 0 && <span class="pt-logos">{g.logos.map((l) => <img src={l.src} alt={l.alt} width={l.width} height={l.height} loading="lazy" />)}</span>}
                 <h3 class="pt-card-title">{g.name}</h3>
-                {g.ps.map((p) => <p class="pt-card-text">{p.text}</p>)}
+                {MORE.test(g.name) ? (
+                  <>
+                    <div class="pt-more-text" data-pt-more>{g.ps.map((p) => <p class="pt-card-text">{p.text}</p>)}</div>
+                    <button type="button" class="sa-car-more pt-more-btn" aria-expanded="false" hidden><span class="sa-more-open">Leggi di più</span><span class="sa-more-close">Mostra meno</span></button>
+                  </>
+                ) : g.ps.map((p) => <p class="pt-card-text">{p.text}</p>)}
                 {g.btns.length > 0 && <div class="btn-row pt-card-btns">{g.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
               </li>
             ))}
@@ -131,6 +138,12 @@ const twoLine = (h: string) => (/^I principali ecosistemi/.test(h) ? ['I princip
   import '../motion/home'; // caroselli (codice a livello di modulo)
   import { initRays } from '../motion/rays';
   document.querySelectorAll<HTMLCanvasElement>('[data-hero-rays]').forEach((c) => initRays(c));
+  document.querySelectorAll<HTMLElement>('[data-pt-more]').forEach((t) => {
+    const card = t.closest('.pt-card'); const b = card?.querySelector<HTMLButtonElement>('.pt-more-btn'); if (!card || !b) return;
+    const check = () => { if (!card.classList.contains('is-open')) b.hidden = t.scrollHeight <= t.clientHeight + 2; };
+    b.addEventListener('click', () => { const o = card.classList.toggle('is-open'); b.setAttribute('aria-expanded', String(o)); });
+    addEventListener('resize', check); check();
+  });
   const header = document.querySelector<HTMLElement>('[data-header]');
   const zones = [...document.querySelectorAll<HTMLElement>('[data-hdr-light]')];
   if (header && zones.length) {
