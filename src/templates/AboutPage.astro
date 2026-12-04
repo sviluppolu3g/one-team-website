@@ -1,0 +1,114 @@
+---
+// Chi siamo (richiesta LU3G 04/12): su bianco, titoli e testi come le altre pagine riviste.
+// Header: titolo senza "Chi siamo" (modifica richiesta da LU3G) e testo a destra, allineati in alto;
+// "La storia" con foto di sfondo; "Come lavoriamo" in card; Ricerca + Partner in un'unica sezione a due colonne;
+// rimandi alle pagine generali Servizi, Industrie e Prodotti. Nessuna banda "Parla con un esperto". Testi solo dal PDF.
+import Base from '../layouts/Base.astro';
+import '../styles/home.css';
+import '../styles/servizi-hub.css';
+import '../styles/service-area.css';
+import '../styles/about.css';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import Flow from '../components/Flow.astro';
+import Button from '../components/Button.astro';
+import Icon from '../components/Icon.astro';
+import { splitSections, groupByH3, byRoute, asset, type Page, type Block } from '../lib/content';
+interface Props { page: Page }
+const { page } = Astro.props;
+const { intro, sections } = splitSections(page);
+const P = (bs: Block[]) => bs.filter((b) => b.type === 'p') as { text: string }[];
+const B = (bs: Block[]) => bs.filter((b) => b.type === 'button') as any[];
+const ctx = page.title;
+const h1 = page.h1.replace(/^Chi siamo\s*[–-]\s*/, '');
+const sec = (start: string) => sections.find((s) => s.heading?.startsWith(start));
+const sStory = sec('La storia');
+const sHow = sec('Come lavoriamo');
+const sRes = sec('Ricerca');
+const sPart = sec('Partner');
+const howCards = sHow ? groupByH3(sHow.blocks).filter((g) => g.heading) : [];
+const howBtns = sHow ? B(sHow.blocks) : [];
+const photo = asset('service.formazione.coaching');
+const hubs = ['/servizi', '/industrie', '/prodotti'].map((r) => byRoute[r]).filter(Boolean).map((p) => ({ href: p.route, name: p.navLabel, desc: (p.blocks.find((b) => b.type === 'p') as any)?.text as string | undefined }));
+---
+<Base page={page} bodyClass="tpl-servizi tpl-about">
+  <section class="sh-hero ab-hero" data-hdr-light aria-labelledby="ab-h1">
+    <div class="container">
+      <Breadcrumb page={page} />
+      <div class="ab-hero-grid">
+        <h1 id="ab-h1" class="sh-h1 ab-h1">{h1}</h1>
+        <div class="ab-hero-copy"><Flow blocks={intro.filter((b) => b.type !== 'button')} context={ctx} lead /></div>
+      </div>
+    </div>
+  </section>
+
+  {sStory && (
+    <section class="ab-story" aria-labelledby="ab-story-h">
+      {photo && <div class="ab-story-bg" aria-hidden="true" style={`--img:url(${photo.src})`}></div>}
+      <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
+      <div class="container ab-story-grid">
+        <h2 id="ab-story-h" class="sh-title ab-title">{sStory.heading}</h2>
+        <div class="ab-story-body">{P(sStory.blocks).map((p, i) => <p class:list={{ 't-lead': i === 0 }}>{p.text}</p>)}</div>
+      </div>
+    </section>
+  )}
+
+  {sHow && (
+    <section class="ab-white ab-how" data-hdr-light aria-labelledby="ab-how-h">
+      <div class="container">
+        <div class="ab-head">
+          <h2 id="ab-how-h" class="sh-title ab-title">{sHow.heading}</h2>
+          {howBtns.length > 0 && <div class="btn-row ab-head-btns">{howBtns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+        </div>
+        <ul role="list" class="ab-cards">
+          {howCards.map((g, j) => (
+            <li class="ab-card">
+              <span class="ab-card-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span>
+              <h3 class="ab-card-title">{g.heading}</h3>
+              {P(g.blocks).map((p) => <p class="ab-card-text">{p.text}</p>)}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  {(sRes || sPart) && (
+    <section class="ab-white ab-two" data-hdr-light aria-label={[sRes?.heading, sPart?.heading].filter(Boolean).join(' · ')}>
+      <div class="container ab-two-grid">
+        {[sRes, sPart].filter(Boolean).map((s, i) => (
+          <div class="ab-col">
+            <h2 class="sh-title ab-title ab-col-title">{s!.heading}</h2>
+            {P(s!.blocks).map((p) => <p class="ab-col-text">{p.text}</p>)}
+            {i === 0
+              ? <div class="btn-row">{B(s!.blocks).map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>
+              : <ul role="list" class="ab-links">{B(s!.blocks).map((b) => <li><a href={b.href}><span>{b.text}</span><Icon name="arrow" size={18} /></a></li>)}</ul>}
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <section class="ab-white ab-hubs" data-hdr-light aria-label="Servizi, Industrie e Prodotti">
+    <div class="container">
+      <ul role="list" class="ab-hub-grid">
+        {hubs.map((h) => (
+          <li><a class="ab-hub" href={h.href}>
+            <span class="ab-hub-name">{h.name}</span>
+            {h.desc && <span class="ab-hub-desc">{h.desc}</span>}
+            <span class="ab-hub-go"><Icon name="arrow" size={22} /></span>
+          </a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Base>
+<script>
+  import { initRays } from '../motion/rays';
+  document.querySelectorAll<HTMLCanvasElement>('[data-hero-rays]').forEach((c) => initRays(c));
+  const header = document.querySelector<HTMLElement>('[data-header]');
+  const zones = [...document.querySelectorAll<HTMLElement>('[data-hdr-light]')];
+  if (header && zones.length) {
+    const check = () => { const y = header.offsetHeight + 2; header.classList.toggle('hdr-light', zones.some((z) => { const r = z.getBoundingClientRect(); return r.top <= y && r.bottom > y; })); };
+    addEventListener('scroll', () => requestAnimationFrame(check), { passive: true }); addEventListener('resize', check); check();
+  }
+</script>
