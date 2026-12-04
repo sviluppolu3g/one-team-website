@@ -374,3 +374,10 @@
 @media (max-width: 960px) { .pg-risorse-news :is(.phero-title, .phero-intro) { grid-column: 1 / -1; } .pg-risorse-news .phero-intro { margin-top: var(--s-5); } }
 .pg-risorse-news .phero { padding-bottom: clamp(1.5rem, 1rem + 2vw, 3rem); }
 .pg-risorse-news .page-body > :first-child { padding-top: clamp(2rem, 1.5rem + 2vw, 3.5rem); }
+/* Chi siamo su fondo bianco, header senza grafica (richiesta LU3G 04/12) */
+[data-theme='dark'] .pg-one-team-chi-siamo main > :not(.closing), [data-theme='dark'] .pg-one-team-chi-siamo main .page-body > * { background: #fff; color-scheme: light; --navy-900: #041e42; --ink: #152334; --text: #152334; --text-muted: #44566d; --dark-muted: #44566d; --line: #d5dde8; --line-strong: #b9c6d6; --card-stroke: #c9d5e3; --card-stroke-hover: #005bc4; --blue-600: #005bc4; --blue-300: #005bc4; --blue-100: #eaf2fc; --link: #005bc4; color: var(--text); }
+[data-theme='dark'] .pg-one-team-chi-siamo .phero { background: #fff; }
+[data-theme='dark'] .pg-one-team-chi-siamo main :is(.phero-title, .sec-title, h2, h3) { color: #041e42; }
+.pg-one-team-chi-siamo .phero-visual { display: none; }
+.pg-one-team-chi-siamo .page-body > * + * { border-top: 1px solid #e3e9f1; }
+[data-theme='dark'] .pg-one-team-chi-siamo main .btn-secondary { --btn-fg: #041e42; --btn-line: #b9c6d6; --btn-bg: transparent; }

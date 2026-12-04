@@ -16,7 +16,7 @@ const { intro, sections } = splitSections(page);
 const imageKey = HERO_IMAGE[page.route];
 const logoKey = HERO_LOGO[page.route];
 // News e approfondimenti: header senza grafica a destra (richiesta LU3G 03/12)
-const visual = page.route === '/risorse/news' ? 'none' : imageKey && asset(imageKey) ? 'image' : logoKey && asset(logoKey) && ['technology'].includes(page.template) ? 'logo' : 'graphic';
+const visual = ['/risorse/news', '/one-team/chi-siamo'].includes(page.route) ? 'none' : imageKey && asset(imageKey) ? 'image' : logoKey && asset(logoKey) && ['technology'].includes(page.template) ? 'logo' : 'graphic';
 const figAsset = SECTION_IMAGE[page.route] ? asset(SECTION_IMAGE[page.route]) : undefined;
 const figIndex = figAsset ? sections.findIndex((s) => shapeOf(s).layout === 'editorial') : -1;
 // navigazione locale: figli (hub/macroarea/elenco) oppure fratelli (pagina di dettaglio)
