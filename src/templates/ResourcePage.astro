@@ -1,0 +1,163 @@
+---
+// Pagine Risorse con archivio (News e approfondimenti, Eventi e webinar, blog tecnici) — richiesta LU3G 03-04/12.
+// Su bianco, header più alto senza grafica, titoli come nelle altre pagine riviste. Testi solo dal PDF (content/pages.json)
+// e dati reali (content/dynamic.json); le etichette dei controlli (filtri, "Mostra altri") sono microcopy d'interfaccia.
+import Base from '../layouts/Base.astro';
+import '../styles/home.css';
+import '../styles/servizi-hub.css';
+import '../styles/resources.css';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import Flow from '../components/Flow.astro';
+import Button from '../components/Button.astro';
+import Icon from '../components/Icon.astro';
+import Img from '../components/Img.astro';
+import NewsCard from '../components/NewsCard.astro';
+import ClosingBand from '../components/ClosingBand.astro';
+import { splitSections, groupByH3, byRoute, type Page, type Block } from '../lib/content';
+import { articlesFor, pastEvents, futureEvents } from '../lib/resources';
+interface Props { page: Page }
+const { page } = Astro.props;
+const { intro, sections } = splitSections(page);
+const P = (bs: Block[]) => bs.filter((b) => b.type === 'p') as { text: string }[];
+const B = (bs: Block[]) => bs.filter((b) => b.type === 'button') as any[];
+const comp = (bs: Block[]) => (bs.find((b) => b.type === 'component') as any)?.text as string | undefined;
+const ctx = page.title;
+const heroP = intro.filter((b) => b.type !== 'button');
+const heroB = B(intro);
+const isEvents = page.route === '/risorse/eventi';
+// News: il blocco "Cerchi un tema specifico?" è rimosso (richiesta LU3G 04/12)
+const secs = sections.filter((s) => !(page.route === '/risorse/news' && s.heading?.startsWith('Cerchi un tema')));
+const kindOf = (s: any) => { const c = comp(s.blocks) ?? ''; return /^Archivio unico degli articoli/.test(c) ? 'all' : /filtrata sul tema/.test(c) ? 'topic' : /eventi futuri/.test(c) ? 'future' : /appuntamenti conclusi/.test(c) ? 'past' : 'text'; };
+const topicOf = (s: any) => comp(s.blocks)?.match(/filtrata sul tema (\w+)/)?.[1];
+const topicsAll = [...new Set(articlesFor().map((a) => a.category).filter(Boolean))] as string[];
+const evTags = [...new Set(pastEvents.flatMap((e) => e.tags))];
+const evOrder = ['In presenza', 'Online', 'Live event', 'Formazione', 'Webcast', 'BIM', 'GIS', 'Manufacturing', 'Infrastrutture'];
+evTags.sort((a, b) => (evOrder.indexOf(a) + 99) % 199 - (evOrder.indexOf(b) + 99) % 199);
+const day = (d: string) => new Date(d).toLocaleDateString('it-IT', { day: '2-digit' });
+const mon = (d: string) => new Date(d).toLocaleDateString('it-IT', { month: 'short', year: 'numeric' });
+// call to action finale come nelle altre pagine (gruppo "Trasformiamo insieme…" della Home)
+const homeCta = byRoute['/'] ? groupByH3(byRoute['/'].blocks).find((g) => g.heading?.startsWith('Trasformiamo insieme')) : undefined;
+const ctaBtn = homeCta ? { ...B(homeCta.blocks)[0], href: '/contatti?da=' + encodeURIComponent(page.route) } : undefined;
+const PAGE = 6;
+---
+<Base page={page} bodyClass={`tpl-archive tpl-res pg-${page.route.slice(1).replace(/\//g, '-')}`}>
+  <section class="rs-hero" data-hdr-light aria-labelledby="rs-h1">
+    <div class="container">
+      <Breadcrumb page={page} />
+      <div class="rs-hero-grid">
+        <h1 id="rs-h1" class="rs-h1">{page.h1}</h1>
+        <div class="rs-hero-copy">
+          <Flow blocks={heroP} context={ctx} lead />
+          {heroB.length > 0 && <div class="btn-row">{heroB.map((b, i) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant={i === 0 ? 'primary' : 'secondary'} />)}</div>}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {secs.map((s, i) => { const k = kindOf(s); const id = `rs-s${i}`; return (
+    <section class:list={['rs-sec', `rs-${k}`]} data-hdr-light aria-labelledby={id}>
+      <div class="container">
+        <div class="rs-sec-head">
+          <h2 id={id} class="rs-title">{s.heading}</h2>
+          {P(s.blocks).length > 0 && <div class="rs-sec-body">{P(s.blocks).map((p) => <p>{p.text}</p>)}</div>}
+          {k === 'topic' && B(s.blocks).length > 0 && <div class="btn-row">{B(s.blocks).map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+        </div>
+
+        {(k === 'all' || k === 'topic') && (() => { const list = articlesFor(k === 'topic' ? topicOf(s) : undefined); return (
+          <div class="rs-archive" data-rs-archive data-page={PAGE}>
+            {k === 'all' && topicsAll.length > 1 && (
+              <div class="filters rs-filters" role="group" aria-label="Filtra per argomento">
+                <button type="button" class="chip" aria-pressed="true" data-f="*">Tutti</button>
+                {topicsAll.map((t) => <button type="button" class="chip" aria-pressed="false" data-f={t}>{t}</button>)}
+              </div>
+            )}
+            <ul role="list" class="ncard-grid">{list.map((a) => <NewsCard a={a} />)}</ul>
+            <div class="rs-more-row"><button type="button" class="btn btn-secondary rs-more" data-more hidden><span>Mostra altri</span><Icon name="arrow-down" size={16} /></button></div>
+          </div>
+        ); })()}
+
+        {k === 'future' && (
+          <div class="rs-cal" data-cal data-events={JSON.stringify(futureEvents)}>
+            <div class="rs-cal-box">
+              <div class="rs-cal-head">
+                <button type="button" class="hcar-arrow" data-cal-prev aria-label="Mese precedente"><Icon name="back" size={18} /></button>
+                <span class="rs-cal-month" data-cal-month aria-live="polite"></span>
+                <button type="button" class="hcar-arrow" data-cal-next aria-label="Mese successivo"><Icon name="arrow" size={18} /></button>
+              </div>
+              <div class="rs-cal-dow" aria-hidden="true">{['L', 'M', 'M', 'G', 'V', 'S', 'D'].map((d) => <span>{d}</span>)}</div>
+              <div class="rs-cal-grid" data-cal-grid role="grid"></div>
+            </div>
+            <ul role="list" class="rs-up" data-cal-list>
+              {futureEvents.map((e) => (
+                <li class="rs-up-item" data-date={e.date}>
+                  <time class="rs-up-date tnum" datetime={e.date}><span class="rs-up-day">{day(e.date)}</span><span class="rs-up-mon">{mon(e.date)}</span></time>
+                  <div class="rs-up-body">
+                    {e.demo && <span class="rs-demo">Esempio</span>}
+                    <h3 class="rs-up-title">{e.title}</h3>
+                    <p class="rs-up-meta">{[e.mode, e.location].filter(Boolean).join(' · ')}</p>
+                  </div>
+                  {e.url && <a class="rs-up-go" href={e.url} target="_blank" rel="noopener" aria-label={e.title}><Icon name="external" size={18} /></a>}
+                </li>
+              ))}
+              {futureEvents.length === 0 && <li class="empty">Non ci sono eventi in programma in questo momento.</li>}
+            </ul>
+          </div>
+        )}
+
+        {k === 'past' && (
+          <div class="rs-archive" data-rs-archive data-page={PAGE} data-multi>
+            <div class="filters rs-filters" role="group" aria-label="Filtra per tipologia">
+              <button type="button" class="chip" aria-pressed="true" data-f="*">Tutti</button>
+              {evTags.map((t) => <button type="button" class="chip" aria-pressed="false" data-f={t}>{t}</button>)}
+            </div>
+            <ul role="list" class="ncard-grid">
+              {pastEvents.map((e) => (
+                <li class="ncard ecard" data-topic={e.tags.join('|')}>
+                  <a href={e.url} target="_blank" rel="noopener" class="ncard-link">
+                    <span class="ncard-media">{e.image ? <Img src={e.image} alt="" width={640} height={320} sizes="(max-width: 760px) 100vw, 33vw" /> : <span class="ecard-date tnum"><b>{day(e.date)}</b>{mon(e.date)}</span>}</span>
+                    <span class="ncard-body">
+                      <span class="ncard-meta"><span class="ncard-topic">{e.tags.filter((t) => t !== 'Online' && t !== 'In presenza')[0] ?? e.tags[0]}</span><time datetime={e.date}>{new Date(e.date).toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' })}</time></span>
+                      <span class="ncard-title">{e.title}</span>
+                      <span class="ncard-excerpt">{[e.mode, e.location].filter(Boolean).join(' · ')}</span>
+                      <Icon name="external" size={18} class="ncard-go" />
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <div class="rs-more-row"><button type="button" class="btn btn-secondary rs-more" data-more hidden><span>Mostra altri</span><Icon name="arrow-down" size={16} /></button></div>
+            <p class="empty" data-empty hidden>Nessun evento per la tipologia selezionata.</p>
+          </div>
+        )}
+
+        {k !== 'text' && k !== 'topic' && B(s.blocks).length > 0 && <div class="btn-row rs-sec-btns">{B(s.blocks).map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+        {k === 'text' && B(s.blocks).length > 0 && <div class="btn-row rs-sec-btns">{B(s.blocks).map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+      </div>
+    </section>
+  ); })}
+
+  {isEvents && homeCta && ctaBtn ? (
+    <section class="hcta surface-dark surface-deep sa-cta" aria-labelledby="rs-cta-h">
+      <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
+      <div class="container hcta-grid">
+        <h2 id="rs-cta-h" class="t-display hcta-title">{homeCta.heading}</h2>
+        <div class="hcta-body">
+          {P(homeCta.blocks).map((p) => <p class="t-lead">{p.text}</p>)}
+          <div class="flow-btns btn-row"><Button href={ctaBtn.href} label={ctaBtn.text} linkType={ctaBtn.linkType} context={ctx} variant="on-dark" /></div>
+        </div>
+      </div>
+    </section>
+  ) : <ClosingBand page={page} />}
+</Base>
+<script>
+  import { initRays } from '../motion/rays';
+  import { initResources } from '../motion/resources';
+  document.querySelectorAll<HTMLCanvasElement>('[data-hero-rays]').forEach((c) => initRays(c));
+  initResources();
+  const header = document.querySelector<HTMLElement>('[data-header]');
+  const zones = [...document.querySelectorAll<HTMLElement>('[data-hdr-light]')];
+  if (header && zones.length) {
+    const check = () => { const y = header.offsetHeight + 2; header.classList.toggle('hdr-light', zones.some((z) => { const r = z.getBoundingClientRect(); return r.top <= y && r.bottom > y; })); };
+    addEventListener('scroll', () => requestAnimationFrame(check), { passive: true }); addEventListener('resize', check); check();
+  }
+</script>

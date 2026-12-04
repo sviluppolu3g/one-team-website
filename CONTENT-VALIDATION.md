@@ -1,16 +1,16 @@
 # CONTENT-VALIDATION
 
-Generato da `tools/validate-content.mjs` sul sito compilato (`dist/`) il 2026-12-03.
+Generato da `tools/validate-content.mjs` sul sito compilato (`dist/`) il 2026-12-04.
 Confronto programmatico tra i testi estratti dal PDF (`content/pages.json`) e il testo visibile dell'HTML di ogni pagina,
 ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apostrofi tipografici, a capo).
 
 ## Riepilogo
 - Pagine attese: 100 · generate: 100
-- Testi verificati: 2261/2297 (98.43%)
+- Testi verificati: 2257/2297 (98.26%)
 - Pagine con H1 ≠ 1: 0
 - Diciture editoriali visibili: 0
 - Title duplicati: 0
-- Collegamenti interni distinti verificati: 106 · non funzionanti: 0
+- Collegamenti interni distinti verificati: 137 · non funzionanti: 0
 
 ## Problemi
 - **p001** `/`: 2 testi non trovati
@@ -55,6 +55,11 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
   - button: Scopri Esri
   - button: Scopri Accruent
   - button: Scopri le Tecnologie IT
+- **p090** `/risorse/news`: 4 testi non trovati
+  - h2: Cerchi un tema specifico?
+  - button: BIM Blog
+  - button: Manufacturing Blog
+  - button: GIS Blog
 
 
 ## Dettaglio per pagina
@@ -149,7 +154,7 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
 | p087 | /progetti-innovazione/progetti-europei/integrates | 14/14 | 1 | INTEGRATES – BIM, Digital Twin e AI per l’Edilizia Sostenibile | One Team |
 | p088 | /progetti-innovazione/case-studies | 7/7 | 1 | Case Study e Progetti di Digitalizzazione | One Team |
 | p089 | /risorse | 9/9 | 1 | Risorse, notizie ed eventi | One Team |
-| p090 | /risorse/news | 7/7 | 1 | News e approfondimenti | One Team |
+| p090 | /risorse/news | 3/7 | 1 | News e approfondimenti | One Team |
 | p091 | /risorse/eventi | 4/4 | 1 | Eventi e webinar | One Team |
 | p092 | /risorse/bim-blog | 4/4 | 1 | BIM Blog | One Team |
 | p093 | /risorse/manufacturing-blog | 4/4 | 1 | Manufacturing Blog | One Team |

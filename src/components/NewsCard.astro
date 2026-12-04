@@ -1,0 +1,21 @@
+---
+// Card articolo (News e blog): stessa altezza e stesse proporzioni immagine/testo per tutte le card (richiesta LU3G 04/12).
+// Immagine intera (non tagliata) in un riquadro 2:1, bianco e nero con colore al passaggio del mouse.
+import Img from './Img.astro';
+import Icon from './Icon.astro';
+import { articleHref, fmtDate, type Article } from '../lib/resources';
+interface Props { a: Article; tag?: string }
+const { a, tag = 'li' } = Astro.props;
+const Tag = tag as any;
+---
+<Tag class="ncard" data-topic={a.category}>
+  <a href={articleHref(a)} class="ncard-link">
+    <span class="ncard-media">{a.image && <Img src={a.image} alt="" width={640} height={320} sizes="(max-width: 760px) 100vw, 33vw" />}</span>
+    <span class="ncard-body">
+      <span class="ncard-meta"><span class="ncard-topic">{a.category}</span>{a.date && <time datetime={a.date}>{fmtDate(a.date)}</time>}</span>
+      <span class="ncard-title">{a.title}</span>
+      {a.excerpt && <span class="ncard-excerpt">{a.excerpt}</span>}
+      <Icon name="arrow" size={20} class="ncard-go" />
+    </span>
+  </a>
+</Tag>

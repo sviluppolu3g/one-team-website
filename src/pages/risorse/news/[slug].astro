@@ -1,0 +1,104 @@
+---
+// Singola news (template replicabile, richiesta LU3G 04/12): una pagina per ogni articolo reale di content/dynamic.json.
+// Contenuto: titolo, data, argomento, fonte, immagine e sintesi dell'articolo; il testo completo resta sul blog di origine.
+import Base from '../../../layouts/Base.astro';
+import '../../../styles/home.css';
+import '../../../styles/servizi-hub.css';
+import '../../../styles/resources.css';
+import Breadcrumb from '../../../components/Breadcrumb.astro';
+import Button from '../../../components/Button.astro';
+import Icon from '../../../components/Icon.astro';
+import Img from '../../../components/Img.astro';
+import NewsCard from '../../../components/NewsCard.astro';
+import { byRoute, groupByH3, splitSections, type Page } from '../../../lib/content';
+import { articles, articlesFor, fmtDate, BLOG_OF, type Article } from '../../../lib/resources';
+export function getStaticPaths() { return articles.map((a) => ({ params: { slug: a.slug }, props: { a } })); }
+interface Props { a: Article }
+const { a } = Astro.props;
+const route = `/risorse/news/${a.slug}`;
+const page = { id: 'news-' + a.slug, title: a.title, navLabel: a.title, slug: a.slug, route, section: 'Risorse', macro: null, category: 'news', parent: '/risorse/news', template: 'article',
+  h1: a.title, seo: { title: `${a.title} | One Team`, description: (a.excerpt ?? a.title).slice(0, 158) }, pdfPage: 0, pdfPages: [], blocks: [], children: [] } as unknown as Page;
+const blog = a.category && BLOG_OF[a.category] ? byRoute[BLOG_OF[a.category]] : undefined;
+const blogHead = blog ? splitSections(blog).sections[0]?.heading : undefined;
+const related = articlesFor(a.category).filter((x) => x.slug !== a.slug).slice(0, 9);
+const B = (bs: any[]) => bs.filter((b) => b.type === 'button');
+const P = (bs: any[]) => bs.filter((b) => b.type === 'p');
+const homeCta = byRoute['/'] ? groupByH3(byRoute['/'].blocks).find((g) => g.heading?.startsWith('Trasformiamo insieme')) : undefined;
+const ctaBtn = homeCta ? { ...B(homeCta.blocks)[0], href: '/contatti?da=' + encodeURIComponent('/risorse/news') } : undefined;
+const jsonld = [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: a.title, datePublished: a.date, image: a.image ? [Astro.site!.origin + a.image] : undefined, publisher: { '@type': 'Organization', name: 'One Team S.p.A.' }, isBasedOn: a.url }];
+---
+<Base page={page} jsonld={jsonld} bodyClass="tpl-archive tpl-res tpl-article">
+  <section class="rs-hero art-hero" data-hdr-light aria-labelledby="rs-h1">
+    <div class="container">
+      <Breadcrumb page={page} />
+      <div class="rs-hero-grid">
+        <div class="art-head" style="grid-column: 1 / -1">
+          <p class="art-meta"><span class="ncard-topic">{a.category}</span>{a.date && <time datetime={a.date}>{fmtDate(a.date)}</time>}</p>
+          <h1 id="rs-h1" class="rs-h1">{a.title}</h1>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="rs-sec art-sec" data-hdr-light aria-label={a.title}>
+    <div class="container">
+      {a.image && <div class="art-media"><Img src={a.image} alt="" width={1280} height={640} sizes="(max-width: 1400px) 100vw, 1300px" loading="eager" /></div>}
+      <div class="art-body">
+        <dl class="art-aside">
+          {a.category && <div><dt>Argomento</dt><dd>{blog ? <a href={blog.route}>{a.category}</a> : a.category}</dd></div>}
+          {a.date && <div><dt>Data</dt><dd>{fmtDate(a.date)}</dd></div>}
+          {a.source && <div><dt>Fonte</dt><dd>{a.source}</dd></div>}
+        </dl>
+        <div class="art-text">
+          {a.excerpt && <p>{a.excerpt}</p>}
+          <div class="btn-row"><a class="btn btn-primary" href={a.url} target="_blank" rel="noopener"><span>Leggi l’articolo completo</span><Icon name="external" size={16} /></a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {related.length > 0 && (
+    <section class="rs-sec art-related" data-hdr-light aria-labelledby="art-rel-h">
+      <div class="container">
+        <div class="rs-sec-head">
+          <h2 id="art-rel-h" class="rs-title">{blogHead ?? 'News e approfondimenti'}</h2>
+          {blog && <div class="rs-sec-body"><Button href={blog.route} label={blog.navLabel} context={a.title} variant="secondary" /></div>}
+        </div>
+        <div class="hneeds" data-carousel role="region" aria-roledescription="carosello" aria-label={blogHead ?? 'News'}>
+          <ul role="list" class="hcar-track ncard-track" data-car-track tabindex="0">
+            {related.map((r) => <NewsCard a={r} />)}
+          </ul>
+          <div class="hcar-nav">
+            <button type="button" class="hcar-arrow" data-car-prev aria-label="Precedente"><Icon name="back" size={20} /></button>
+            <button type="button" class="hcar-arrow" data-car-next aria-label="Successiva"><Icon name="arrow" size={20} /></button>
+            <span class="hcar-count tnum" data-car-count aria-live="polite">1 / {related.length}</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  )}
+
+  {homeCta && ctaBtn && (
+    <section class="hcta surface-dark surface-deep sa-cta" aria-labelledby="art-cta-h">
+      <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
+      <div class="container hcta-grid">
+        <h2 id="art-cta-h" class="t-display hcta-title">{homeCta.heading}</h2>
+        <div class="hcta-body">
+          {P(homeCta.blocks).map((p: any) => <p class="t-lead">{p.text}</p>)}
+          <div class="flow-btns btn-row"><Button href={ctaBtn.href} label={ctaBtn.text} linkType={ctaBtn.linkType} context={a.title} variant="on-dark" /></div>
+        </div>
+      </div>
+    </section>
+  )}
+</Base>
+<script>
+  import { initRays } from '../../../motion/rays';
+  import '../../../motion/home';
+  document.querySelectorAll<HTMLCanvasElement>('[data-hero-rays]').forEach((c) => initRays(c));
+  const header = document.querySelector<HTMLElement>('[data-header]');
+  const zones = [...document.querySelectorAll<HTMLElement>('[data-hdr-light]')];
+  if (header && zones.length) {
+    const check = () => { const y = header.offsetHeight + 2; header.classList.toggle('hdr-light', zones.some((z) => { const r = z.getBoundingClientRect(); return r.top <= y && r.bottom > y; })); };
+    addEventListener('scroll', () => requestAnimationFrame(check), { passive: true }); addEventListener('resize', check); check();
+  }
+</script>
