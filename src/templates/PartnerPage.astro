@@ -1,0 +1,158 @@
+---
+// Partner tecnologici (richiesta LU3G 04/12): su bianco, titoli e testi come le pagine riviste.
+// Ecosistemi in 3 card, partner IT a carosello, tecnologie specialistiche in card, "Dalla tecnologia alla soluzione"
+// con titolo a sinistra, due blocchi di testo a destra e voci a carosello. Rimossi "Costruiamo l'ecosistema…" e la banda contatti.
+// Testi solo dal PDF; i loghi sono quelli già raccolti in content/assets.json.
+import Base from '../layouts/Base.astro';
+import '../styles/home.css';
+import '../styles/servizi-hub.css';
+import '../styles/about.css';
+import '../styles/partner.css';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import Flow from '../components/Flow.astro';
+import Button from '../components/Button.astro';
+import Icon from '../components/Icon.astro';
+import { splitSections, groupByH3, asset, type Page, type Block } from '../lib/content';
+interface Props { page: Page }
+const { page } = Astro.props;
+const { intro, sections } = splitSections(page);
+const P = (bs: Block[]) => bs.filter((b) => b.type === 'p') as { text: string }[];
+const B = (bs: Block[]) => bs.filter((b) => b.type === 'button') as any[];
+const ctx = page.title;
+const sec = (start: string) => sections.find((s) => s.heading?.startsWith(start));
+const sEco = sec('I principali');
+const sIT = sec('Partner e tecnologie');
+const sSpec = sec('Tecnologie specialistiche');
+const sSol = sec('Dalla tecnologia');
+const LOGO: Record<string, string[]> = { Autodesk: ['partner.autodesk'], Esri: ['partner.esri'], Accruent: ['partner.accruent'], 'HP e Lenovo': ['partner.hp', 'partner.lenovo'], Syneto: ['partner.syneto'], 'Leica Geosystems': ['partner.leica'], Unity: ['partner.unity'], 'Transoft Solutions': ['partner.transoft'] };
+const logos = (n?: string) => (LOGO[n ?? ''] ?? []).map((k) => asset(k)).filter(Boolean) as any[];
+const items = (s?: { blocks: Block[] }) => (s ? groupByH3(s.blocks).filter((g) => g.heading).map((g) => ({ name: g.heading!, ps: P(g.blocks), btns: B(g.blocks), logos: logos(g.heading) })) : []);
+const lead = (s?: { blocks: Block[] }) => (s ? P(groupByH3(s.blocks)[0]?.heading ? [] : groupByH3(s.blocks)[0].blocks) : []);
+const leadBtns = (s?: { blocks: Block[] }) => (s ? B(s.blocks).filter((b) => !groupByH3(s.blocks).some((g) => g.heading && B(g.blocks).includes(b))) : []);
+// "Dalla tecnologia…": il gruppo H3 "Costruiamo…" è rimosso; testi prima/dopo l'elenco come due blocchi
+const solBlocks = sSol ? (groupByH3(sSol.blocks)[0]?.heading ? [] : groupByH3(sSol.blocks)[0].blocks) : [];
+const solList = ((solBlocks.find((b) => b.type === 'list') as any)?.items ?? []) as { text: string; desc?: string[] }[];
+const solA = P(solBlocks);
+const solB = solList.flatMap((it) => it.desc ?? []);
+const h1 = page.h1;
+const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+---
+<Base page={page} bodyClass="tpl-servizi tpl-about tpl-partner">
+  <section class="sh-hero ab-hero pt-hero" data-hdr-light aria-labelledby="pt-h1">
+    <div class="container">
+      <Breadcrumb page={page} />
+      <div class="ab-hero-grid">
+        <h1 id="pt-h1" class="sh-h1 ab-h1">{/ Tecnologici$/i.test(h1) ? <>{h1.replace(/ Tecnologici$/i, '')}<br />{h1.match(/Tecnologici$/i)![0]}</> : h1}</h1>
+        <div class="ab-hero-copy"><Flow blocks={intro.filter((b) => b.type !== 'button')} context={ctx} lead /></div>
+      </div>
+    </div>
+  </section>
+
+  {sEco && (
+    <section class="ab-white pt-sec" data-hdr-light aria-labelledby="pt-eco">
+      <div class="container">
+        <div class="ab-head"><h2 id="pt-eco" class="sh-title ab-title pt-title-2">{sEco.heading!.replace(/ ecosistemi/, ' ecosistemi').split(/\s(?=ecosistemi)/).map((t, i) => i ? <><br />{t}</> : t)}</h2></div>
+        <ul role="list" class="pt-cards">
+          {items(sEco).map((it) => (
+            <li class="pt-card">
+              {it.logos.length > 0 && <span class="pt-logos">{it.logos.map((l) => <img src={l.src} alt={l.alt} width={l.width} height={l.height} loading="lazy" />)}</span>}
+              <h3 class="pt-card-title">{it.name}</h3>
+              {it.ps.map((p) => <p class="pt-card-text">{p.text}</p>)}
+              {it.btns.length > 0 && <div class="btn-row pt-card-btns">{it.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  {sIT && (
+    <section class="ab-white pt-sec hprocess" data-hdr-light aria-labelledby="pt-it">
+      <div class="container">
+        <div class="pt-head">
+          <h2 id="pt-it" class="sh-title ab-title">{sIT.heading}</h2>
+          <div class="pt-head-body">
+            {lead(sIT).map((p) => <p>{p.text}</p>)}
+            {B(sIT.blocks).length > 0 && <div class="btn-row">{B(sIT.blocks).map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+          </div>
+        </div>
+        <div class="hneeds pt-car" data-carousel role="region" aria-roledescription="carosello" aria-label={sIT.heading!}>
+          <ul role="list" class="hcar-track pt-track" data-car-track tabindex="0" aria-label={sIT.heading!}>
+            {items(sIT).map((it, j, all) => (
+              <li class="pt-card" role="group" aria-roledescription="scheda" aria-label={`${j + 1} di ${all.length}`}>
+                {it.logos.length > 0 ? <span class="pt-logos">{it.logos.map((l) => <img src={l.src} alt={l.alt} width={l.width} height={l.height} loading="lazy" />)}</span> : <span class="pt-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span>}
+                <h3 class="pt-card-title">{it.name}</h3>
+                {it.ps.map((p) => <p class="pt-card-text">{p.text}</p>)}
+              </li>
+            ))}
+          </ul>
+          <div class="hcar-nav">
+            <button type="button" class="hcar-arrow" data-car-prev aria-label="Precedente"><Icon name="back" size={20} /></button>
+            <button type="button" class="hcar-arrow" data-car-next aria-label="Successiva"><Icon name="arrow" size={20} /></button>
+            <span class="hcar-count tnum" data-car-count aria-live="polite">1 / {items(sIT).length}</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  )}
+
+  {sSpec && (
+    <section class="ab-white pt-sec" data-hdr-light aria-labelledby="pt-spec">
+      <div class="container">
+        <div class="pt-head">
+          <h2 id="pt-spec" class="sh-title ab-title">{sSpec.heading}</h2>
+          <div class="pt-head-body">{lead(sSpec).map((p) => <p>{p.text}</p>)}</div>
+        </div>
+        <ul role="list" class="pt-cards">
+          {items(sSpec).map((it) => (
+            <li class="pt-card">
+              {it.logos.length > 0 && <span class="pt-logos">{it.logos.map((l) => <img src={l.src} alt={l.alt} width={l.width} height={l.height} loading="lazy" />)}</span>}
+              <h3 class="pt-card-title">{it.name}</h3>
+              {it.ps.map((p) => <p class="pt-card-text">{p.text}</p>)}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  {sSol && (
+    <section class="ab-white pt-sec hprocess" data-hdr-light aria-labelledby="pt-sol">
+      <div class="container">
+        <div class="pt-head">
+          <h2 id="pt-sol" class="sh-title ab-title">{sSol.heading}</h2>
+          <div class="pt-head-body">
+            <div class="pt-textblock">{solA.map((p) => <p>{p.text}</p>)}</div>
+            {solB.length > 0 && <div class="pt-textblock">{solB.map((t) => <p>{t}</p>)}</div>}
+          </div>
+        </div>
+        {solList.length > 0 && (
+          <div class="hneeds pt-car" data-carousel role="region" aria-roledescription="carosello" aria-label={sSol.heading!}>
+            <ul role="list" class="hcar-track pt-track pt-track-sm" data-car-track tabindex="0" aria-label={sSol.heading!}>
+              {solList.map((it, j) => (
+                <li class="pt-card pt-chip-card" role="group" aria-roledescription="scheda" aria-label={`${j + 1} di ${solList.length}`}>
+                  <span class="pt-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span>
+                  <h3 class="pt-card-title">{cap(it.text)}</h3>
+                </li>
+              ))}
+            </ul>
+            <div class="hcar-nav">
+              <button type="button" class="hcar-arrow" data-car-prev aria-label="Precedente"><Icon name="back" size={20} /></button>
+              <button type="button" class="hcar-arrow" data-car-next aria-label="Successiva"><Icon name="arrow" size={20} /></button>
+              <span class="hcar-count tnum" data-car-count aria-live="polite">1 / {solList.length}</span>
+            </div>
+          </div>
+        )}
+      </div>
+    </section>
+  )}
+</Base>
+<script>
+  import '../motion/home'; // caroselli (codice a livello di modulo)
+  const header = document.querySelector<HTMLElement>('[data-header]');
+  const zones = [...document.querySelectorAll<HTMLElement>('[data-hdr-light]')];
+  if (header && zones.length) {
+    const check = () => { const y = header.offsetHeight + 2; header.classList.toggle('hdr-light', zones.some((z) => { const r = z.getBoundingClientRect(); return r.top <= y && r.bottom > y; })); };
+    addEventListener('scroll', () => requestAnimationFrame(check), { passive: true }); addEventListener('resize', check); check();
+  }
+</script>

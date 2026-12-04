@@ -1,0 +1,29 @@
+/* Partner tecnologici (richiesta LU3G 04/12) */
+[data-theme='dark'] .tpl-partner .pt-sec { background: #fff; }
+.tpl-partner .hprocess { padding-block: clamp(4rem, 3rem + 3vw, 7rem); }
+.pt-title-2 { max-width: none; }
+.pt-head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--col-gap); row-gap: var(--s-5); align-items: start; margin-bottom: clamp(2rem, 1.5rem + 1.5vw, 3rem); }
+.pt-head .ab-title { grid-column: 1 / span 6; color: #041e42; }
+.pt-head-body { grid-column: 8 / -1; padding-top: 0.6rem; display: grid; gap: var(--s-5); }
+.pt-head-body p { margin: 0; font-size: var(--fs-lead); line-height: 1.5; color: #152334; }
+.pt-head-body .btn-row { margin: 0; }
+.pt-textblock { display: grid; gap: var(--s-3); }
+.pt-textblock + .pt-textblock { padding-top: var(--s-5); border-top: 1px solid #d5dde8; }
+.pt-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--col-gap); margin: 0; padding: 0; list-style: none; }
+.pt-card { display: flex; flex-direction: column; gap: var(--s-4); min-height: 300px; padding: clamp(1.4rem, 1rem + 1vw, 2rem); border: 1px solid #c9d5e3; border-radius: var(--radius-m); background: #fff; scroll-snap-align: start; user-select: none; }
+.pt-logos { display: flex; align-items: center; gap: 1.2rem; height: 52px; }
+.pt-logos img { height: 100%; width: auto; max-width: 160px; object-fit: contain; object-position: left; }
+.pt-idx { font-family: var(--font-mono, monospace); font-size: 0.8rem; color: #005bc4; height: 44px; display: flex; align-items: center; }
+.pt-card-title { margin: 0; font-size: clamp(1.15rem, 1rem + 0.5vw, 1.4rem); font-weight: 620; line-height: 1.25; letter-spacing: -0.015em; color: #041e42; }
+.pt-card-text { margin: 0; color: #44566d; font-size: 1rem; line-height: 1.55; }
+.pt-card-btns { margin-top: auto; padding-top: var(--s-3); }
+.tpl-partner .pt-car { grid-column: auto; margin: 0; }
+.tpl-partner .pt-track { --card-w: calc((100% - 2 * var(--col-gap)) / 3); padding-right: 0; align-items: stretch; }
+.tpl-partner .pt-track-sm { --card-w: calc((100% - 3 * var(--col-gap)) / 4); }
+.pt-chip-card { min-height: 170px; }
+.pt-chip-card .pt-card-title { margin-top: auto; font-size: clamp(1.3rem, 1.05rem + 0.8vw, 1.8rem); font-weight: 300; font-stretch: 105%; letter-spacing: -0.03em; }
+@media (max-width: 960px) {
+  .pt-head .ab-title, .pt-head-body { grid-column: 1 / -1; }
+  .pt-cards { grid-template-columns: 1fr; }
+  .tpl-partner :is(.pt-track, .pt-track-sm) { --card-w: 78vw; }
+}
