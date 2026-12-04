@@ -48,3 +48,23 @@
   .ab-h1, .ab-hero-copy, .ab-story .ab-title, .ab-story-body, .ab-head .ab-title, .ab-head-btns { grid-column: 1 / -1; }
   .ab-cards, .ab-two-grid, .ab-hub-grid { grid-template-columns: 1fr; }
 }
+/* 04/12 round 2: video in apertura, due card, sezioni sotto più compatte */
+.ab-video { position: relative; height: calc(100svh - var(--header-h, 72px)); min-height: 420px; overflow: hidden; background: #041e42; }
+.ab-video-frame { position: absolute; inset: 0; pointer-events: none; }
+.ab-video-frame iframe { position: absolute; top: 50%; left: 50%; width: max(100%, calc((100svh - var(--header-h, 72px)) * 16 / 9)); height: max(100%, 56.25vw); transform: translate(-50%, -50%); border: 0; }
+.ab-video-sound { position: absolute; right: var(--gutter); bottom: clamp(1rem, 0.5rem + 2vw, 2rem); z-index: 2; padding: 0.6rem 1rem; border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 999px; background: rgba(4, 30, 66, 0.55); backdrop-filter: blur(6px); color: #fff; font: inherit; font-size: 0.9rem; cursor: pointer; }
+.ab-video-sound:hover { background: rgba(4, 30, 66, 0.8); }
+.ab-video-sound .ab-off, .ab-video-sound[aria-pressed='true'] .ab-on { display: none; }
+.ab-video-sound[aria-pressed='true'] .ab-off { display: inline; }
+.ab-intro { padding-top: clamp(1.5rem, 1rem + 2vw, 3rem); }
+.ab-intro .breadcrumb { margin-bottom: clamp(1.5rem, 1rem + 2vw, 2.5rem); }
+.ab-intro-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--col-gap); }
+.ab-icard { display: flex; flex-direction: column; gap: var(--s-5); padding: clamp(1.6rem, 1.2rem + 1.5vw, 2.8rem); border: 1px solid #c9d5e3; border-radius: var(--radius-m); background: #fff; }
+.ab-icard-title { margin: 0; color: #041e42; font-size: clamp(2rem, 1.2rem + 2.6vw, 3.6rem); line-height: 1.02; font-weight: 300 !important; font-stretch: 105% !important; letter-spacing: -0.035em !important; text-wrap: balance; }
+.ab-icard p { margin: 0; color: #152334; font-size: var(--fs-lead); line-height: 1.55; }
+.ab-icard p + p { color: #44566d; font-size: 1rem; }
+.ab-card-btns { margin-top: auto; padding-top: var(--s-3); }
+.ab-two, .ab-hubs { padding-block: clamp(2.5rem, 2rem + 2vw, 4rem); }
+.ab-hub { min-height: 230px; }
+.ab-col { gap: var(--s-4); }
+@media (max-width: 960px) { .ab-intro-grid { grid-template-columns: 1fr; } }

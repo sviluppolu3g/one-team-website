@@ -353,27 +353,28 @@
 .tpl-industry main :is(.sec, .phero) p:not([class*='label']):not(.eyebrow) { font-size: var(--fs-lead); line-height: 1.5; }
 /* News e approfondimenti su bianco (richiesta LU3G 03/12): header senza grafica, titoli e testi come le pagine già riviste,
    immagini delle card intere, in bianco e nero con il colore al passaggio del mouse */
-[data-theme='dark'] .pg-risorse-news main > :not(.closing) { background: #fff; color-scheme: light; --navy-900: #041e42; --ink: #152334; --text: #152334; --text-muted: #44566d; --dark-muted: #44566d; --line: #d5dde8; --line-strong: #b9c6d6; --card-stroke: #c9d5e3; --card-stroke-hover: #005bc4; --blue-600: #005bc4; --blue-300: #005bc4; --blue-100: #eaf2fc; --link: #005bc4; color: var(--text); }
-[data-theme='dark'] .pg-risorse-news .phero { background: #fff; }
-[data-theme='dark'] .pg-risorse-news :is(.phero-title, .sec-title, h2, h3) { color: #041e42; }
-.pg-risorse-news .phero-copy { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--col-gap); align-items: start; }
-.pg-risorse-news .phero-copy > * { grid-column: 1 / -1; }
-.pg-risorse-news .phero-title { grid-column: 1 / span 7; margin: 0; font-size: clamp(2.6rem, 1.4rem + 4.4vw, 5.6rem); line-height: 1; max-width: 15ch; }
-.pg-risorse-news .phero-intro { grid-column: 8 / -1; margin-top: 0; }
-.pg-risorse-news .phero-visual { display: none; }
-.pg-risorse-news :is(.phero-title, .sec-title) { font-weight: 300 !important; font-stretch: 105% !important; letter-spacing: -0.035em !important; }
-.pg-risorse-news .sec-title { font-size: clamp(2.07rem, 1.08rem + 4.14vw, 4.5rem); line-height: 1.02; }
-.pg-risorse-news main :is(.phero, .sec) p:not([class*='label']):not(.eyebrow):not(.empty) { font-size: var(--fs-lead); line-height: 1.5; }
-.pg-risorse-news .page-body > * + * { border-top: 1px solid #e3e9f1; }
-[data-theme='dark'] .pg-risorse-news .article-link { background: #fff; }
-[data-theme='dark'] .pg-risorse-news .article-img { background: #f3f6fa; }
-.pg-risorse-news .article-img img { aspect-ratio: auto; height: auto; object-fit: contain; filter: grayscale(1); transition: filter var(--dur-3), transform 600ms var(--ease-out); }
-.pg-risorse-news .article-link:hover .article-img img { filter: none; transform: none; }
-[data-theme='dark'] .pg-risorse-news .chip { color: #041e42; border-color: #b9c6d6; background: #fff; }
-[data-theme='dark'] .pg-risorse-news .chip[aria-pressed='true'] { background: #041e42; border-color: #041e42; color: #fff; }
-@media (max-width: 960px) { .pg-risorse-news :is(.phero-title, .phero-intro) { grid-column: 1 / -1; } .pg-risorse-news .phero-intro { margin-top: var(--s-5); } }
-.pg-risorse-news .phero { padding-bottom: clamp(1.5rem, 1rem + 2vw, 3rem); }
-.pg-risorse-news .page-body > :first-child { padding-top: clamp(2rem, 1.5rem + 2vw, 3.5rem); }
+/* (03/12 News, ora riusato per Partner tecnologici 04/12): pagina interna su bianco, titoli e testi come le pagine riviste */
+[data-theme='dark'] .pg-one-team-partner-tecnologici main > :not(.closing) { background: #fff; color-scheme: light; --navy-900: #041e42; --ink: #152334; --text: #152334; --text-muted: #44566d; --dark-muted: #44566d; --line: #d5dde8; --line-strong: #b9c6d6; --card-stroke: #c9d5e3; --card-stroke-hover: #005bc4; --blue-600: #005bc4; --blue-300: #005bc4; --blue-100: #eaf2fc; --link: #005bc4; color: var(--text); }
+[data-theme='dark'] .pg-one-team-partner-tecnologici .phero { background: #fff; }
+[data-theme='dark'] .pg-one-team-partner-tecnologici :is(.phero-title, .sec-title, h2, h3) { color: #041e42; }
+.pg-one-team-partner-tecnologici .phero-copy { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--col-gap); align-items: start; }
+.pg-one-team-partner-tecnologici .phero-copy > * { grid-column: 1 / -1; }
+.pg-one-team-partner-tecnologici .phero-title { grid-column: 1 / span 7; margin: 0; font-size: clamp(2.6rem, 1.4rem + 4.4vw, 5.6rem); line-height: 1; max-width: 15ch; }
+.pg-one-team-partner-tecnologici .phero-intro { grid-column: 8 / -1; margin-top: 0; }
+.pg-one-team-partner-tecnologici .phero-visual { display: none; }
+.pg-one-team-partner-tecnologici :is(.phero-title, .sec-title) { font-weight: 300 !important; font-stretch: 105% !important; letter-spacing: -0.035em !important; }
+.pg-one-team-partner-tecnologici .sec-title { font-size: clamp(2.07rem, 1.08rem + 4.14vw, 4.5rem); line-height: 1.02; }
+.pg-one-team-partner-tecnologici main :is(.phero, .sec) p:not([class*='label']):not(.eyebrow):not(.empty) { font-size: var(--fs-lead); line-height: 1.5; }
+.pg-one-team-partner-tecnologici .page-body > * + * { border-top: 1px solid #e3e9f1; }
+[data-theme='dark'] .pg-one-team-partner-tecnologici .article-link { background: #fff; }
+[data-theme='dark'] .pg-one-team-partner-tecnologici .article-img { background: #f3f6fa; }
+.pg-one-team-partner-tecnologici .article-img img { aspect-ratio: auto; height: auto; object-fit: contain; filter: grayscale(1); transition: filter var(--dur-3), transform 600ms var(--ease-out); }
+.pg-one-team-partner-tecnologici .article-link:hover .article-img img { filter: none; transform: none; }
+[data-theme='dark'] .pg-one-team-partner-tecnologici .chip { color: #041e42; border-color: #b9c6d6; background: #fff; }
+[data-theme='dark'] .pg-one-team-partner-tecnologici .chip[aria-pressed='true'] { background: #041e42; border-color: #041e42; color: #fff; }
+@media (max-width: 960px) { .pg-one-team-partner-tecnologici :is(.phero-title, .phero-intro) { grid-column: 1 / -1; } .pg-one-team-partner-tecnologici .phero-intro { margin-top: var(--s-5); } }
+.pg-one-team-partner-tecnologici .phero { padding-bottom: clamp(1.5rem, 1rem + 2vw, 3rem); }
+.pg-one-team-partner-tecnologici .page-body > :first-child { padding-top: clamp(2rem, 1.5rem + 2vw, 3.5rem); }
 /* Chi siamo su fondo bianco, header senza grafica (richiesta LU3G 04/12) */
 [data-theme='dark'] .pg-one-team-chi-siamo main > :not(.closing), [data-theme='dark'] .pg-one-team-chi-siamo main .page-body > * { background: #fff; color-scheme: light; --navy-900: #041e42; --ink: #152334; --text: #152334; --text-muted: #44566d; --dark-muted: #44566d; --line: #d5dde8; --line-strong: #b9c6d6; --card-stroke: #c9d5e3; --card-stroke-hover: #005bc4; --blue-600: #005bc4; --blue-300: #005bc4; --blue-100: #eaf2fc; --link: #005bc4; color: var(--text); }
 [data-theme='dark'] .pg-one-team-chi-siamo .phero { background: #fff; }
@@ -381,3 +382,7 @@
 .pg-one-team-chi-siamo .phero-visual { display: none; }
 .pg-one-team-chi-siamo .page-body > * + * { border-top: 1px solid #e3e9f1; }
 [data-theme='dark'] .pg-one-team-chi-siamo main .btn-secondary { --btn-fg: #041e42; --btn-line: #b9c6d6; --btn-bg: transparent; }
+.pg-one-team-partner-tecnologici .phero-intro { padding-top: 0.7rem; }
+[data-theme='dark'] .pg-one-team-partner-tecnologici main .btn-secondary { --btn-fg: #041e42; --btn-line: #b9c6d6; --btn-bg: transparent; }
+[data-theme='dark'] .pg-one-team-partner-tecnologici main .surface-dark { --text: #152334; --text-muted: #44566d; --dark-muted: #44566d; --line: #d5dde8; --link: #005bc4; --blue-300: #005bc4; color: #152334; background: #fff; }
+[data-theme='dark'] .pg-one-team-partner-tecnologici main .surface-dark :is(p, li, dd) { color: #152334; }
