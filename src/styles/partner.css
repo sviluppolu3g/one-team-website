@@ -74,7 +74,7 @@
 .tpl-partner .pt-hero .ab-hero-grid { margin-block: auto; padding-bottom: clamp(1.5rem, 1rem + 2vw, 3rem); }
 /* Schede progetti europei (09/12) */
 .tpl-eu .eu-h1-sub { display: inline-block; margin-top: 0.15em; font-size: 0.55em; line-height: 1.08; letter-spacing: -0.03em; }
-.tpl-eu .eu-cards.eu-n4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.tpl-eu .eu-cards.eu-n4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .tpl-eu .eu-card-title { font-size: clamp(1.4rem, 1.1rem + 1vw, 1.9rem); font-weight: 400; font-stretch: 105%; letter-spacing: -0.03em; line-height: 1.15; }
 .tpl-eu .eu-dl { margin: 0; display: flex; flex-direction: column; }
 .tpl-eu .eu-dl > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: var(--s-3); padding: 0.6rem 0; border-top: 1px solid #e1e8f0; }
@@ -88,3 +88,7 @@
 .tpl-eu .eu-go { margin-top: auto; color: #005bc4; transition: transform var(--dur-2); }
 .tpl-eu .eu-other a:hover .eu-go { transform: translateX(4px); }
 @media (max-width: 960px) { .tpl-eu .eu-cards.eu-n4 { grid-template-columns: 1fr; } }
+/* titoli più grandi nelle card di testo dei progetti europei (09/12) */
+.tpl-eu .pt-card:not(.eu-data) .eu-card-title { font-size: clamp(1.8rem, 1.25rem + 1.7vw, 2.6rem); font-weight: 300; letter-spacing: -0.035em; line-height: 1.08; }
+.tpl-eu .eu-n4 .pt-card:not(.eu-data) .eu-card-title { font-size: clamp(1.5rem, 1.1rem + 1.2vw, 2.1rem); }
+@media (max-width: 1200px) { .tpl-eu .eu-cards.eu-n4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
