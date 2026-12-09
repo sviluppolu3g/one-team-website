@@ -192,3 +192,8 @@ html.search-open { overflow: hidden; }
 [data-theme='dark'] .mega-area:hover, [data-theme='dark'] .mega-area:focus-visible { background: rgba(255, 255, 255, 0.07); color: #fff; }
 .mega-area-label { padding: 0.9rem 0 0.35rem; font-size: 0.74rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); }
 .mega-area-label:first-child { padding-top: 0; }
+/* menu Servizi: ogni sottoservizio su una sola riga (richiesta LU3G 09/12) */
+.mega-services .mega-sub-list { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: none; }
+.mega-services .mega-sub-list a { white-space: nowrap; }
+.mega-services .mega-sub-list a { overflow: hidden; text-overflow: ellipsis; }
+.mega-services .mega-sub-list[data-count='1'], .mega-services .mega-sub-list[data-count='2'], .mega-services .mega-sub-list[data-count='3'], .mega-services .mega-sub-list[data-count='4'], .mega-services .mega-sub-list[data-count='5'] { grid-template-columns: minmax(0, 1fr); max-width: 760px; }

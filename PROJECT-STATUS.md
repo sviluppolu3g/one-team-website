@@ -188,3 +188,4 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
 - 09/12: template ServicePage esteso a tutte le 42 pagine servizio (GIS, Manufacturing, Asset Management, System Integration, Soluzioni IT, Formazione, Certificazioni): voci oltre 3 a carosello, ultimo gruppo con bottone di contatto ("Proteggi i dati…", "Quali decisioni…") come blocco blu finale, altrimenti "Trasformiamo insieme…"; rimandi a Industrie, Prodotti e Progetti & Innovazione (scelta utente).
 - 09/12: sezione "altri servizi dell area" e "Progetti europei" nelle schede: bottone sotto il titolo.
 - 09/12: pagine servizio: titolo e testo dell header centrati orizzontalmente (scelta utente), secondo bottone dell header secondario.
+- 09/12: pagine servizio: header più basso con titolo e testo più piccoli, sezioni più compatte. Menu Servizi: sottoservizi su una riga (2 colonne, 1 colonna per le aree con al massimo 5 voci).

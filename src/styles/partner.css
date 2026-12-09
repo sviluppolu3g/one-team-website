@@ -150,3 +150,12 @@
 .tpl-svc .pt-hero .ab-h1 { max-width: 20ch; margin-inline: auto; }
 .tpl-svc .pt-hero .ab-hero-copy { max-width: 62ch; margin-inline: auto; }
 .tpl-svc .pt-hero .sv-hero-btns { justify-content: center; }
+/* pagine servizio: header più basso con titolo e testo più piccoli, sezioni più compatte (09/12) */
+.tpl-svc .pt-hero { min-height: max(520px, calc(74svh - var(--header-h, 72px))); }
+.tpl-svc .pt-hero .ab-h1 { font-size: clamp(2.2rem, 1.3rem + 3.2vw, 4rem); max-width: 24ch; }
+.tpl-svc .pt-hero .ab-hero-copy p { font-size: 1.05rem; }
+.tpl-svc .pt-sec.ab-white { padding-block: clamp(2.75rem, 2.2rem + 1.8vw, 4.25rem); }
+.tpl-svc .pt-sec.sv-row { padding-top: clamp(2.25rem, 1.8rem + 1.5vw, 3.5rem); }
+.tpl-svc .pt-head { margin-bottom: clamp(1.5rem, 1.2rem + 1vw, 2.25rem); }
+.tpl-svc .ab-hubs { padding-block: clamp(2.25rem, 1.8rem + 1.5vw, 3.5rem); }
+.tpl-svc .pt-cta { padding-block: clamp(3.5rem, 2.8rem + 2.5vw, 5.5rem); }
