@@ -132,3 +132,12 @@
 .tpl-svc .sv-hero-btns .btn-primary:hover { --btn-bg: #005bc4; }
 .tpl-svc .sv-desc { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; }
 .tpl-svc .pt-cards .pt-card { min-height: 0; }
+.tpl-svc .sv-row { padding-top: clamp(2.5rem, 2rem + 2vw, 4rem); }
+.tpl-svc .sv-n2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.tpl-svc .sv-list { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.tpl-svc .sv-list li { padding: 0.4rem 0.85rem; border: 1px solid #c9d5e3; border-radius: 999px; color: #041e42; font-size: 0.9rem; }
+.tpl-svc .pt-head-body .sv-list { margin-top: var(--s-4); }
+@media (max-width: 760px) { .tpl-svc .sv-n2 { grid-template-columns: 1fr; } }
+.tpl-svc .sv-list-long { display: block; }
+.tpl-svc .sv-list-long li { padding: 0.65rem 0 0.65rem 1.2rem; border: 0; border-top: 1px solid #e1e8f0; border-radius: 0; position: relative; color: #44566d; font-size: 0.95rem; line-height: 1.5; }
+.tpl-svc .sv-list-long li::before { content: ''; position: absolute; left: 0; top: 1.25rem; width: 6px; height: 6px; border-radius: 50%; background: #005bc4; }

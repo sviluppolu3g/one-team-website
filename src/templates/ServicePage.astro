@@ -20,12 +20,13 @@ const P = (bs: Block[]) => bs.filter((b) => b.type === 'p') as { text: string }[
 const B = (bs: Block[]) => bs.filter((b) => b.type === 'button') as any[];
 const ctx = page.title;
 const heroB = B(intro);
-type Card = { name: string; ps: { text: string }[]; btns: any[] };
-type Sec = { heading: string; lead: { text: string }[]; btns: any[]; cards: Card[] };
+type Card = { name: string; ps: { text: string }[]; btns: any[]; list?: string[] };
+type Sec = { heading: string; lead: { text: string }[]; list: string[]; btns: any[]; cards: Card[]; row?: boolean };
 const raw: Sec[] = sections.map((s) => {
   const gs = groupByH3(s.blocks);
   const head = gs[0]?.heading ? undefined : gs[0];
-  return { heading: s.heading!, lead: P(head?.blocks ?? []), btns: B(head?.blocks ?? []), cards: gs.filter((g) => g.heading).map((g) => ({ name: g.heading!, ps: P(g.blocks), btns: B(g.blocks) })) };
+  const list = ((head?.blocks.find((b) => b.type === 'list') as any)?.items ?? []).map((i: any) => i.text) as string[];
+  return { heading: s.heading!, lead: P(head?.blocks ?? []), list, btns: B(head?.blocks ?? []), cards: gs.filter((g) => g.heading).map((g) => ({ name: g.heading!, ps: P(g.blocks), btns: B(g.blocks) })) };
 });
 // una sezione di solo testo seguita da una sezione a voci senza testo introduttivo diventa la prima card di quella sezione
 // (BIM Implementation: "Da dove iniziare" + "Regole, standard e strumenti" + "Progetto pilota e formazione")
@@ -35,9 +36,25 @@ raw.forEach((s, i) => {
   if (!s.cards.length && !s.btns.length && next && next.cards.length && next.cards.length < 3 && !next.lead.length) { next.cards.unshift({ name: s.heading, ps: s.lead, btns: [] }); return; }
   secs.push(s);
 });
+// sezioni di solo testo consecutive (2 o 3) → card affiancate in un'unica sezione, come nelle schede dei progetti europei
+const out: Sec[] = [];
+for (let i = 0; i < secs.length; ) {
+  let j = i; while (j < secs.length && !secs[j].cards.length) j++;
+  const run = secs.slice(i, j);
+  if (run.length >= 2) {
+    for (let k = 0; k < run.length; k += 3) {
+      const part = run.slice(k, k + 3);
+      if (part.length === 1) out.push(part[0]);
+      else out.push({ heading: '', lead: [], list: [], btns: [], row: true, cards: part.map((r) => ({ name: r.heading, ps: r.lead, btns: r.btns, list: r.list })) });
+    }
+    i = j;
+  } else if (run.length === 1) { out.push(run[0]); i = j; } else { out.push(secs[i]); i++; }
+}
 const area = page.parent ? byRoute[page.parent] : undefined;
 const desc = (p: Page) => (p.blocks.find((b) => b.type === 'p') as any)?.text as string | undefined;
 const siblings = ((area?.children ?? []) as string[]).filter((r) => r !== page.route).map((r) => byRoute[r]).filter(Boolean).map((p) => ({ href: p.route, name: p.navLabel, desc: desc(p) }));
+// rimandi alle altre voci del sito (richiesta LU3G 09/12)
+const hubs = ['/industrie', '/prodotti', '/progetti-innovazione'].map((r) => byRoute[r]).filter(Boolean).map((p) => ({ href: p.route, name: p.navLabel, desc: desc(p) }));
 // blocco blu finale: titolo e testo del gruppo "Trasformiamo insieme…" della Home, con il bottone di contatto della pagina
 const homeCta = byRoute['/'] ? groupByH3(byRoute['/'].blocks).find((g) => g.heading?.startsWith('Trasformiamo insieme')) : undefined;
 const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(homeCta.blocks)[0], href: '/contatti?da=' + encodeURIComponent(page.route) } : undefined);
@@ -56,25 +73,27 @@ const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(
     </div>
   </section>
 
-  {secs.map((s, i) => { const id = `sv-s${i}`; return (
-    <section class="ab-white pt-sec" data-hdr-light aria-labelledby={id}>
+  {out.map((s, i) => { const id = `sv-s${i}`; return (
+    <section class:list={['ab-white', 'pt-sec', { 'sv-row': s.row }]} data-hdr-light aria-labelledby={s.row ? undefined : id} aria-label={s.row ? s.cards.map((c) => c.name).join(', ') : undefined}>
       <div class="container">
-        <div class="pt-head">
+        {!s.row && <div class="pt-head">
           <h2 id={id} class="sh-title ab-title">{s.heading}</h2>
           {(s.lead.length > 0 || s.btns.length > 0) && (
             <div class="pt-head-body">
               {s.lead.length > 0 && <div class="pt-textblock">{s.lead.map((p) => <p>{p.text}</p>)}</div>}
+              {s.list.length > 0 && <ul role="list" class:list={["sv-list", { "sv-list-long": s.list.some((t) => t.length > 40) }]}>{s.list.map((t) => <li>{t}</li>)}</ul>}
               {s.btns.length > 0 && <div class="btn-row">{s.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
             </div>
           )}
-        </div>
+        </div>}
         {s.cards.length > 0 && (
-          <ul role="list" class="pt-cards">
+          <ul role="list" class:list={['pt-cards', `sv-n${s.cards.length}`]}>
             {s.cards.map((c, j) => (
               <li class="pt-card">
                 <span class="pt-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span>
-                <h3 class="pt-card-title eu-card-title">{c.name}</h3>
+                {s.row ? <h2 class="pt-card-title eu-card-title">{c.name}</h2> : <h3 class="pt-card-title eu-card-title">{c.name}</h3>}
                 {c.ps.map((p) => <p class="pt-card-text">{p.text}</p>)}
+                {c.list && c.list.length > 0 && <ul role="list" class:list={["sv-list", { "sv-list-long": c.list.some((t) => t.length > 40) }]}>{c.list.map((t) => <li>{t}</li>)}</ul>}
                 {c.btns.length > 0 && <div class="btn-row pt-card-btns">{c.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
               </li>
             ))}
@@ -113,6 +132,20 @@ const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(
       </div>
     </section>
   )}
+
+  <section class="ab-white ab-hubs sv-hubs" data-hdr-light aria-label="Altre sezioni del sito">
+    <div class="container">
+      <ul role="list" class="ab-hub-grid">
+        {hubs.map((h) => (
+          <li><a class="ab-hub" href={h.href}>
+            <span class="ab-hub-name">{h.name}</span>
+            {h.desc && <span class="ab-hub-desc">{h.desc}</span>}
+            <span class="ab-hub-go"><Icon name="arrow" size={22} /></span>
+          </a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
 
   {homeCta && ctaBtn && (
     <section class="sh-unsure-sec pt-cta" aria-labelledby="sv-cta-h">
