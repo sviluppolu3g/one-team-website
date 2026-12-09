@@ -41,7 +41,7 @@ const h1Split = h1.includes(' – ') ? h1.split(' – ') : null;
     <div class="container">
       <Breadcrumb page={page} />
       <div class="ab-hero-grid">
-        <h1 id="eu-h1" class="sh-h1 ab-h1">{h1Split ? <>{h1Split[0]}<br /><span class="eu-h1-sub">{h1Split.slice(1).join(' – ')}</span></> : h1}</h1>
+        <h1 id="eu-h1" class="sh-h1 ab-h1">{h1Split ? <>{h1Split[0]}<span class="sr-only"> – </span><br /><span class="eu-h1-sub">{h1Split.slice(1).join(' – ')}</span></> : h1}</h1>
         <div class="ab-hero-copy"><Flow blocks={intro.filter((b) => b.type !== 'button')} context={ctx} lead /></div>
       </div>
     </div>
