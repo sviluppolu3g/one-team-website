@@ -74,7 +74,7 @@ const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(
         <h1 id="sv-h1" class="sh-h1 ab-h1">{page.h1}</h1>
         <div class="ab-hero-copy">
           <Flow blocks={intro.filter((b) => b.type !== 'button')} context={ctx} lead />
-          {heroB.length > 0 && <div class="btn-row sv-hero-btns">{heroB.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="primary" />)}</div>}
+          {heroB.length > 0 && <div class="btn-row sv-hero-btns">{heroB.map((b, i) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant={i === 0 ? "primary" : "secondary"} />)}</div>}
         </div>
       </div>
     </div>
