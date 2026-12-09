@@ -141,3 +141,7 @@
 .tpl-svc .sv-list-long { display: block; }
 .tpl-svc .sv-list-long li { padding: 0.65rem 0 0.65rem 1.2rem; border: 0; border-top: 1px solid #e1e8f0; border-radius: 0; position: relative; color: #44566d; font-size: 0.95rem; line-height: 1.5; }
 .tpl-svc .sv-list-long li::before { content: ''; position: absolute; left: 0; top: 1.25rem; width: 6px; height: 6px; border-radius: 50%; background: #005bc4; }
+/* sezione "altri servizi / altri progetti": bottone sotto il titolo (09/12) */
+.eu-others .pt-head { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s-5); }
+.eu-others .pt-head .ab-title { max-width: none; }
+.eu-others .pt-head-body { padding-top: 0; }
