@@ -72,3 +72,19 @@
 .tpl-partner .pt-hero { min-height: max(610px, calc(92svh - var(--header-h, 72px) - 30px)); display: flex; flex-direction: column; }
 .tpl-partner .pt-hero > .container { flex: 1; display: flex; flex-direction: column; width: 100%; }
 .tpl-partner .pt-hero .ab-hero-grid { margin-block: auto; padding-bottom: clamp(1.5rem, 1rem + 2vw, 3rem); }
+/* Schede progetti europei (09/12) */
+.tpl-eu .eu-h1-sub { display: inline-block; margin-top: 0.15em; font-size: 0.55em; line-height: 1.08; letter-spacing: -0.03em; }
+.tpl-eu .eu-cards.eu-n4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.tpl-eu .eu-card-title { font-size: clamp(1.4rem, 1.1rem + 1vw, 1.9rem); font-weight: 400; font-stretch: 105%; letter-spacing: -0.03em; line-height: 1.15; }
+.tpl-eu .eu-dl { margin: 0; display: flex; flex-direction: column; }
+.tpl-eu .eu-dl > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: var(--s-3); padding: 0.6rem 0; border-top: 1px solid #e1e8f0; }
+.tpl-eu .eu-dl dt { color: #44566d; font-size: 0.9rem; }
+.tpl-eu .eu-dl dd { margin: 0; color: #041e42; font-weight: 600; font-size: 0.92rem; }
+.tpl-eu .pt-card-btns { margin-top: auto; }
+.tpl-eu .eu-cards-sec { padding-top: 0; }
+.tpl-eu .eu-other { padding: 0; }
+.tpl-eu .eu-other a { display: flex; flex-direction: column; gap: var(--s-4); height: 100%; padding: clamp(1.4rem, 1rem + 1vw, 2rem); color: inherit; text-decoration: none; }
+.tpl-eu .eu-other:hover { border-color: #005bc4; }
+.tpl-eu .eu-go { margin-top: auto; color: #005bc4; transition: transform var(--dur-2); }
+.tpl-eu .eu-other a:hover .eu-go { transform: translateX(4px); }
+@media (max-width: 960px) { .tpl-eu .eu-cards.eu-n4 { grid-template-columns: 1fr; } }

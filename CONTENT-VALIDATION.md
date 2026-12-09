@@ -6,7 +6,7 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
 
 ## Riepilogo
 - Pagine attese: 100 · generate: 100
-- Testi verificati: 2253/2297 (98.08%)
+- Testi verificati: 2246/2297 (97.78%)
 - Pagine con H1 ≠ 1: 0
 - Diciture editoriali visibili: 0
 - Title duplicati: 0
@@ -55,6 +55,20 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
   - button: Scopri Esri
   - button: Scopri Accruent
   - button: Scopri le Tecnologie IT
+- **p081** `/progetti-innovazione/progetti-europei/bim4eeb`: 1 testi non trovati
+  - h1: BIM4EEB – BIM per la Riqualificazione Energetica degli Edifici
+- **p082** `/progetti-innovazione/progetti-europei/infinite`: 1 testi non trovati
+  - h1: INFINITE – BIM e Renovation 4.0 per la Riqualificazione Energetica
+- **p083** `/progetti-innovazione/progetti-europei/ecofact`: 1 testi non trovati
+  - h1: ECOFACT – Digital Twin per l’Efficienza Energetica Industriale
+- **p084** `/progetti-innovazione/progetti-europei/buildon`: 1 testi non trovati
+  - h1: BuildON – Smart Building, Digital Twin e AI
+- **p085** `/progetti-innovazione/progetti-europei/crete-valley`: 1 testi non trovati
+  - h1: CRETE VALLEY – Renewable Energy Valley e Tecnologie Immersive
+- **p086** `/progetti-innovazione/progetti-europei/retime`: 1 testi non trovati
+  - h1: RETIME – Resilienza Urbana e Adattamento Climatico
+- **p087** `/progetti-innovazione/progetti-europei/integrates`: 1 testi non trovati
+  - h1: INTEGRATES – BIM, Digital Twin e AI per l’Edilizia Sostenibile
 - **p090** `/risorse/news`: 4 testi non trovati
   - h2: Cerchi un tema specifico?
   - button: BIM Blog
@@ -151,13 +165,13 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
 | p078 | /prodotti/one-team/transmittal | 17/17 | 1 | Transmittal – Gestione delle Trasmissioni Documentali | One Team |
 | p079 | /progetti-innovazione | 8/8 | 1 | Progetti e innovazione digitale | One Team |
 | p080 | /progetti-innovazione/progetti-europei | 27/27 | 1 | Progetti Europei di Ricerca e Innovazione | One Team |
-| p081 | /progetti-innovazione/progetti-europei/bim4eeb | 15/15 | 1 | BIM4EEB – BIM per la Riqualificazione Energetica degli Edifici | One Team |
-| p082 | /progetti-innovazione/progetti-europei/infinite | 18/18 | 1 | INFINITE – BIM e Renovation 4.0 per la Riqualificazione Energetica | One Team |
-| p083 | /progetti-innovazione/progetti-europei/ecofact | 16/16 | 1 | ECOFACT – Digital Twin per l’Efficienza Energetica Industriale | One Team |
-| p084 | /progetti-innovazione/progetti-europei/buildon | 14/14 | 1 | BuildON – Smart Building, Digital Twin e AI | One Team |
-| p085 | /progetti-innovazione/progetti-europei/crete-valley | 15/15 | 1 | CRETE VALLEY – Renewable Energy Valley e Tecnologie Immersive | One Team |
-| p086 | /progetti-innovazione/progetti-europei/retime | 15/15 | 1 | RETIME – Resilienza Urbana e Adattamento Climatico | One Team |
-| p087 | /progetti-innovazione/progetti-europei/integrates | 14/14 | 1 | INTEGRATES – BIM, Digital Twin e AI per l’Edilizia Sostenibile | One Team |
+| p081 | /progetti-innovazione/progetti-europei/bim4eeb | 14/15 | 1 | BIM4EEB – BIM per la Riqualificazione Energetica degli Edifici | One Team |
+| p082 | /progetti-innovazione/progetti-europei/infinite | 17/18 | 1 | INFINITE – BIM e Renovation 4.0 per la Riqualificazione Energetica | One Team |
+| p083 | /progetti-innovazione/progetti-europei/ecofact | 15/16 | 1 | ECOFACT – Digital Twin per l’Efficienza Energetica Industriale | One Team |
+| p084 | /progetti-innovazione/progetti-europei/buildon | 13/14 | 1 | BuildON – Smart Building, Digital Twin e AI | One Team |
+| p085 | /progetti-innovazione/progetti-europei/crete-valley | 14/15 | 1 | CRETE VALLEY – Renewable Energy Valley e Tecnologie Immersive | One Team |
+| p086 | /progetti-innovazione/progetti-europei/retime | 14/15 | 1 | RETIME – Resilienza Urbana e Adattamento Climatico | One Team |
+| p087 | /progetti-innovazione/progetti-europei/integrates | 13/14 | 1 | INTEGRATES – BIM, Digital Twin e AI per l’Edilizia Sostenibile | One Team |
 | p088 | /progetti-innovazione/case-studies | 7/7 | 1 | Case Study e Progetti di Digitalizzazione | One Team |
 | p089 | /risorse | 9/9 | 1 | Risorse, notizie ed eventi | One Team |
 | p090 | /risorse/news | 3/7 | 1 | News e approfondimenti | One Team |

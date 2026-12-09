@@ -1,0 +1,121 @@
+---
+// Schede dei singoli progetti europei (richiesta LU3G 09/12): su bianco, header con titolo e testo centrati,
+// le sezioni del PDF (contributo, approfondimento, dati del progetto) come card in un'unica sezione,
+// gli altri progetti europei come card a scorrimento, in fondo i rimandi a Servizi, Industrie e Prodotti.
+// Testi solo dal PDF (content/pages.json).
+import Base from '../layouts/Base.astro';
+import '../styles/home.css';
+import '../styles/servizi-hub.css';
+import '../styles/about.css';
+import '../styles/partner.css';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import Flow from '../components/Flow.astro';
+import Button from '../components/Button.astro';
+import Icon from '../components/Icon.astro';
+import { splitSections, byRoute, type Page, type Block } from '../lib/content';
+import { euProjects } from '../lib/matrix';
+interface Props { page: Page }
+const { page } = Astro.props;
+const { intro, sections } = splitSections(page);
+const P = (bs: Block[]) => bs.filter((b) => b.type === 'p') as { text: string }[];
+const B = (bs: Block[]) => bs.filter((b) => b.type === 'button') as any[];
+const ctx = page.title;
+const listOf = (bs: Block[]) => ((bs.find((b) => b.type === 'list') as any)?.items ?? []) as { text: string }[];
+const ga = sections.flatMap((s) => listOf(s.blocks)).find((i) => /^Grant Agreement/.test(i.text))?.text.split(' · ')[1]?.trim();
+const cordis = ga ? `https://cordis.europa.eu/project/id/${ga}` : null;
+const allBtn = sections.flatMap((s) => B(s.blocks)).find((b) => b.href === '/progetti-innovazione/progetti-europei');
+const cards = sections.map((s) => ({
+  heading: s.heading!,
+  ps: P(s.blocks),
+  rows: listOf(s.blocks).map((i) => { const [k, ...v] = i.text.split(' · '); return { k, v: v.join(' · ') }; }),
+  btns: B(s.blocks).filter((b) => b !== allBtn).map((b) => (/CORDIS/.test(b.text) ? (cordis ? { ...b, href: cordis, linkType: 'external' } : { ...b, href: null, linkType: 'document' }) : b)),
+}));
+const others = euProjects().filter((p) => p.route !== page.route).map((p) => ({ href: p.route, name: p.title, sub: p.h1.split(' – ')[1] ?? '' }));
+const peHub = byRoute['/progetti-innovazione/progetti-europei'];
+const hubs = ['/servizi', '/industrie', '/prodotti'].map((r) => byRoute[r]).filter(Boolean).map((p) => ({ href: p.route, name: p.navLabel, desc: (p.blocks.find((b) => b.type === 'p') as any)?.text as string | undefined }));
+const h1 = page.h1;
+const h1Split = h1.includes(' – ') ? h1.split(' – ') : null;
+---
+<Base page={page} bodyClass="tpl-servizi tpl-about tpl-partner tpl-eu">
+  <section class="sh-hero ab-hero pt-hero" data-hdr-light aria-labelledby="eu-h1">
+    <div class="container">
+      <Breadcrumb page={page} />
+      <div class="ab-hero-grid">
+        <h1 id="eu-h1" class="sh-h1 ab-h1">{h1Split ? <>{h1Split[0]}<br /><span class="eu-h1-sub">{h1Split.slice(1).join(' – ')}</span></> : h1}</h1>
+        <div class="ab-hero-copy"><Flow blocks={intro.filter((b) => b.type !== 'button')} context={ctx} lead /></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ab-white pt-sec eu-cards-sec" data-hdr-light aria-label={page.navLabel ?? page.title}>
+    <div class="container">
+      <ul role="list" class:list={['pt-cards', 'eu-cards', `eu-n${cards.length}`]}>
+        {cards.map((c) => (
+          <li class:list={['pt-card', { 'eu-data': c.rows.length > 0 }]}>
+            <h2 class="pt-card-title eu-card-title">{c.heading}</h2>
+            {c.ps.map((p) => <p class="pt-card-text">{p.text}</p>)}
+            {c.rows.length > 0 && (
+              <dl class="eu-dl">
+                {c.rows.map((r) => (<div><dt>{r.k}</dt><dd class="tnum">{r.v}</dd></div>))}
+              </dl>
+            )}
+            {c.btns.length > 0 && <div class="btn-row pt-card-btns">{c.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  {others.length > 0 && (
+    <section class="ab-white pt-sec hprocess eu-others" data-hdr-light aria-labelledby="eu-others-h">
+      <div class="container">
+        <div class="pt-head">
+          <h2 id="eu-others-h" class="sh-title ab-title">{peHub?.navLabel ?? 'Progetti europei'}</h2>
+          {allBtn && <div class="pt-head-body"><div class="btn-row"><Button href={allBtn.href} label={allBtn.text} linkType={allBtn.linkType} context={ctx} variant="secondary" /></div></div>}
+        </div>
+        <div class="hneeds pt-car" data-carousel role="region" aria-roledescription="carosello" aria-label={peHub?.navLabel ?? 'Progetti europei'}>
+          <ul role="list" class="hcar-track pt-track pt-track-sm" data-car-track tabindex="0">
+            {others.map((p, j) => (
+              <li class="pt-card eu-other" role="group" aria-roledescription="scheda" aria-label={`${j + 1} di ${others.length}`}>
+                <a href={p.href}>
+                  <span class="pt-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span>
+                  <h3 class="pt-card-title">{p.name}</h3>
+                  {p.sub && <p class="pt-card-text">{p.sub}</p>}
+                  <Icon name="arrow" size={22} class="eu-go" />
+                </a>
+              </li>
+            ))}
+          </ul>
+          <div class="hcar-nav">
+            <button type="button" class="hcar-arrow" data-car-prev aria-label="Precedente"><Icon name="back" size={20} /></button>
+            <button type="button" class="hcar-arrow" data-car-next aria-label="Successiva"><Icon name="arrow" size={20} /></button>
+            <span class="hcar-count tnum" data-car-count aria-live="polite">1 / {others.length}</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="ab-white ab-hubs eu-hubs" data-hdr-light aria-label="Servizi, Industrie e Prodotti">
+    <div class="container">
+      <ul role="list" class="ab-hub-grid">
+        {hubs.map((h) => (
+          <li><a class="ab-hub" href={h.href}>
+            <span class="ab-hub-name">{h.name}</span>
+            {h.desc && <span class="ab-hub-desc">{h.desc}</span>}
+            <span class="ab-hub-go"><Icon name="arrow" size={22} /></span>
+          </a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Base>
+<script>
+  import '../motion/home'; // caroselli
+  const header = document.querySelector<HTMLElement>('[data-header]');
+  const zones = [...document.querySelectorAll<HTMLElement>('[data-hdr-light]')];
+  if (header && zones.length) {
+    const check = () => { const y = header.offsetHeight + 2; header.classList.toggle('hdr-light', zones.some((z) => { const r = z.getBoundingClientRect(); return r.top <= y && r.bottom > y; })); };
+    addEventListener('scroll', () => requestAnimationFrame(check), { passive: true }); addEventListener('resize', check); check();
+  }
+</script>

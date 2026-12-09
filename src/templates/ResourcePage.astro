@@ -13,7 +13,7 @@ import Icon from '../components/Icon.astro';
 import Img from '../components/Img.astro';
 import NewsCard from '../components/NewsCard.astro';
 import ClosingBand from '../components/ClosingBand.astro';
-import { splitSections, groupByH3, byRoute, type Page, type Block } from '../lib/content';
+import { splitSections, groupByH3, byRoute, dynamic, type Page, type Block } from '../lib/content';
 import { articlesFor, pastEvents, futureEvents } from '../lib/resources';
 interface Props { page: Page }
 const { page } = Astro.props;
@@ -29,7 +29,10 @@ const heroB = [...B(intro), ...blogBtn];
 const isEvents = page.route === '/risorse/eventi';
 // News: il blocco "Cerchi un tema specifico?" è rimosso (richiesta LU3G 04/12)
 const secs = sections.filter((s) => !(page.route === '/risorse/news' && s.heading?.startsWith('Cerchi un tema')));
-const kindOf = (s: any) => { const c = comp(s.blocks) ?? ''; return /^Archivio unico degli articoli/.test(c) ? 'all' : /filtrata sul tema/.test(c) ? 'topic' : /eventi futuri/.test(c) ? 'future' : /appuntamenti conclusi/.test(c) ? 'past' : 'text'; };
+const kindOf = (s: any) => { const c = comp(s.blocks) ?? ''; return /^Archivio unico degli articoli/.test(c) ? 'all' : /filtrata sul tema/.test(c) ? 'topic' : /eventi futuri/.test(c) ? 'future' : /appuntamenti conclusi/.test(c) ? 'past' : /Archivio dinamico dei Case Study/.test(c) ? 'cases' : 'text'; };
+// Case study (richiesta LU3G 09/12): stesso archivio a card delle News, dati reali da content/dynamic.json
+const cases = [...((dynamic as any).caseStudies ?? [])].sort((a: any, b: any) => (b.date ?? '').localeCompare(a.date ?? ''));
+const caseCats = [...new Set(cases.map((c: any) => c.category).filter(Boolean))] as string[];
 const topicOf = (s: any) => comp(s.blocks)?.match(/filtrata sul tema (\w+)/)?.[1];
 const topicsAll = [...new Set(articlesFor().map((a) => a.category).filter(Boolean))] as string[];
 const evTags = [...new Set(pastEvents.flatMap((e) => e.tags))];
@@ -77,6 +80,33 @@ const PAGE = 6;
             <div class="rs-more-row"><button type="button" class="btn btn-secondary rs-more" data-more hidden><span>Mostra altri</span><Icon name="arrow-down" size={16} /></button></div>
           </div>
         ); })()}
+
+        {k === 'cases' && (
+          <div class="rs-archive" data-rs-archive data-page={9}>
+            {caseCats.length > 1 && (
+              <div class="filters rs-filters" role="group" aria-label="Filtra per ambito">
+                <button type="button" class="chip" aria-pressed="true" data-f="*">Tutti</button>
+                {caseCats.map((t) => <button type="button" class="chip" aria-pressed="false" data-f={t}>{t}</button>)}
+              </div>
+            )}
+            <ul role="list" class="ncard-grid">
+              {cases.map((c: any) => (
+                <li class="ncard" data-topic={c.category}>
+                  <a href={c.url} target="_blank" rel="noopener" class="ncard-link">
+                    <span class="ncard-media">{c.image && <Img src={c.image} alt="" width={640} height={320} sizes="(max-width: 760px) 100vw, 33vw" />}</span>
+                    <span class="ncard-body">
+                      <span class="ncard-meta"><span class="ncard-topic">{c.category}</span>{c.date && <time datetime={c.date}>{new Date(c.date).getFullYear()}</time>}</span>
+                      <span class="ncard-title">{c.title}</span>
+                      <Icon name="external" size={18} class="ncard-go" />
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <div class="rs-more-row"><button type="button" class="btn btn-secondary rs-more" data-more hidden><span>Mostra altri</span><Icon name="arrow-down" size={16} /></button></div>
+            <p class="empty" data-empty hidden>Nessun case study per l’ambito selezionato.</p>
+          </div>
+        )}
 
         {k === 'future' && (
           <div class="rs-cal" data-cal data-events={JSON.stringify(futureEvents)}>
