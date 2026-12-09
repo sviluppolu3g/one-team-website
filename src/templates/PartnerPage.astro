@@ -13,7 +13,7 @@ import Breadcrumb from '../components/Breadcrumb.astro';
 import Flow from '../components/Flow.astro';
 import Button from '../components/Button.astro';
 import Icon from '../components/Icon.astro';
-import { splitSections, groupByH3, asset, type Page, type Block } from '../lib/content';
+import { splitSections, groupByH3, asset, dynamic, type Page, type Block } from '../lib/content';
 interface Props { page: Page }
 const { page } = Astro.props;
 const { intro, sections } = splitSections(page);
@@ -26,17 +26,31 @@ const LOGO: Record<string, string[]> = {
   'Gestione della qualità': ['company.iso9001'], 'Gestione dei servizi IT': ['company.iso20000'],
 };
 const logos = (n?: string) => (LOGO[n ?? ''] ?? []).map((k) => asset(k)).filter(Boolean) as any[];
-const isCta = (h?: string) => /^Costruiamo/.test(h ?? '');
+const isCta = (h?: string) => /^(Costruiamo|Porta le tue competenze)/.test(h ?? '');
+// Sedi (richiesta LU3G 09/12): card indirizzo con telefono, e-mail e link a Google Maps
+const isSedi = page.route === '/one-team/sedi';
+const loc = (ps: { text: string }[]) => {
+  const lines = ps.map((p) => p.text);
+  const isSentence = (l: string) => l.length > 40 && /\.$/.test(l);
+  const addr = lines.filter((l) => !/^(Tel\.|E-mail)/.test(l) && !isSentence(l));
+  return { addr, tel: lines.find((l) => l.startsWith('Tel.')), mail: lines.find((l) => l.startsWith('E-mail')), note: lines.find((l) => isSentence(l)),
+    map: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(addr.filter((l) => !/S\.p\.A\./.test(l)).join(', ')) };
+};
+// Lavora con noi: posizioni aperte (dati reali in content/dynamic.json)
+const jobs = (dynamic.jobs ?? []) as any[];
+const slugify = (t: string) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 // blocco blu finale
 let cta: { heading: string; ps: { text: string }[]; btns: any[]; tag: 'h2' | 'h3' } | undefined;
 // card con testo lungo compattate con "Leggi di più" (richiesta utente)
 const MORE = /^(Il progetto con WOWnature|Modello 231)/;
-type Sec = { heading: string; lead: { text: string }[]; list: { text: string; desc?: string[] }[]; groups: { name: string; ps: { text: string }[]; btns: any[]; logos: any[] }[]; btns: any[] };
+type Sec = { note?: { name: string; ps: { text: string }[]; btns: any[] }; jobs?: boolean; heading: string; lead: { text: string }[]; list: { text: string; desc?: string[] }[]; groups: { name: string; ps: { text: string }[]; btns: any[]; logos: any[] }[]; btns: any[] };
 const secs: Sec[] = [];
 sections.forEach((s, i) => {
   const gs = groupByH3(s.blocks);
   const head = gs[0]?.heading ? undefined : gs[0];
-  const groups = gs.filter((g) => g.heading && !isCta(g.heading)).map((g) => ({ name: g.heading!, ps: P(g.blocks), btns: B(g.blocks), logos: logos(g.heading) }));
+  // Sedi: la voce senza indirizzo ("Trova la sede…") diventa una riga di testo sotto il carosello
+  const noteG = isSedi ? gs.find((g) => g.heading && !isCta(g.heading) && !loc(P(g.blocks)).addr.length) : undefined;
+  const groups = gs.filter((g) => g.heading && !isCta(g.heading) && g !== noteG).map((g) => ({ name: g.heading!, ps: P(g.blocks), btns: B(g.blocks), logos: logos(g.heading) }));
   const c = gs.find((g) => isCta(g.heading));
   if (c) cta = { heading: c.heading!, ps: P(c.blocks), btns: B(c.blocks), tag: 'h3' };
   const list = ((head?.blocks.find((b) => b.type === 'list') as any)?.items ?? []) as Sec['list'];
@@ -45,26 +59,29 @@ sections.forEach((s, i) => {
   const btns = B(head?.blocks ?? []);
   // Certificazioni: l'ultima sezione senza voci diventa il blocco blu finale
   if (!cta && i === sections.length - 1 && !groups.length && !list.length && page.route.includes('certificazioni')) { cta = { heading: s.heading!, ps: lead, btns, tag: 'h2' }; return; }
-  secs.push({ heading: s.heading!, lead, list, groups, btns });
+  const hasJobs = (head?.blocks ?? []).some((b: any) => b.type === 'component' && /posizioni aperte/.test(b.text));
+  secs.push({ heading: s.heading!, lead, list, groups, btns, jobs: hasJobs, note: noteG ? { name: noteG.heading!, ps: P(noteG.blocks), btns: B(noteG.blocks) } : undefined });
 });
 const h1 = page.h1;
+// a capo: prima dell'ultima parola; "Lavora con noi – …" al trattino; "Sedi One Team / in Italia"
+const h1Split = h1.includes(' – ') ? h1.split(' – ').map((t, k) => (k ? '– ' + t : t)) : /in Italia$/.test(h1) ? [h1.replace(/\s+in Italia$/, ''), 'in Italia'] : null;
 const h1Last = h1.match(/\s(\S+)$/)?.[1];
 const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
 const twoLine = (h: string) => (/^I principali ecosistemi/.test(h) ? ['I principali', h.replace(/^I principali\s+/, '')] : [h]);
 ---
-<Base page={page} bodyClass="tpl-servizi tpl-about tpl-partner">
+<Base page={page} bodyClass={`tpl-servizi tpl-about tpl-partner pt-${page.slug}`}>
   <section class="sh-hero ab-hero pt-hero" data-hdr-light aria-labelledby="pt-h1">
     <div class="container">
       <Breadcrumb page={page} />
       <div class="ab-hero-grid">
-        <h1 id="pt-h1" class="sh-h1 ab-h1">{h1Last ? <>{h1.slice(0, h1.length - h1Last.length - 1)}<br />{h1Last}</> : h1}</h1>
+        <h1 id="pt-h1" class="sh-h1 ab-h1">{h1Split ? <>{h1Split[0]}<br />{h1Split[1]}</> : h1Last ? <>{h1.slice(0, h1.length - h1Last.length - 1)}<br />{h1Last}</> : h1}</h1>
         <div class="ab-hero-copy"><Flow blocks={intro.filter((b) => b.type !== 'button')} context={ctx} lead /></div>
       </div>
     </div>
   </section>
 
   {secs.map((s, i) => { const id = `pt-s${i}`; const car = s.groups.length > 3; return (
-    <section class:list={['ab-white', 'pt-sec', { hprocess: car || s.list.length > 0, 'pt-sec-big': /^Governance/.test(s.heading) }]} data-hdr-light aria-labelledby={id}>
+    <section class:list={['ab-white', 'pt-sec', { hprocess: car || s.list.length > 0, 'pt-sec-big': /^Governance/.test(s.heading) }]} id={page.route.includes('lavora') ? slugify(s.heading) : undefined} data-hdr-light aria-labelledby={id}>
       <div class="container">
         <div class="pt-head">
           <h2 id={id} class="sh-title ab-title">{twoLine(s.heading).map((t, k) => (k ? <><br />{t}</> : t))}</h2>
@@ -72,7 +89,7 @@ const twoLine = (h: string) => (/^I principali ecosistemi/.test(h) ? ['I princip
             <div class="pt-head-body">
               {s.lead.length > 0 && <div class="pt-textblock">{s.lead.map((p) => <p>{p.text}</p>)}</div>}
               {s.list.some((it) => it.desc?.length) && <div class="pt-textblock">{s.list.flatMap((it) => it.desc ?? []).map((t) => <p>{t}</p>)}</div>}
-              {(car ? [...s.btns, ...s.groups.flatMap((g) => g.btns)] : s.btns).length > 0 && <div class="btn-row">{(car ? [...s.btns, ...s.groups.flatMap((g) => g.btns)] : s.btns).map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+              {(car && !isSedi ? [...s.btns, ...s.groups.flatMap((g) => g.btns)] : s.btns).length > 0 && <div class="btn-row">{(car && !isSedi ? [...s.btns, ...s.groups.flatMap((g) => g.btns)] : s.btns).map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
             </div>
           )}
         </div>
@@ -95,14 +112,24 @@ const twoLine = (h: string) => (/^I principali ecosistemi/.test(h) ? ['I princip
           </ul>
         )}
 
-        {(car || s.list.length > 0) && (() => { const cards = car ? s.groups.map((g) => ({ name: g.name, ps: g.ps, logos: g.logos })) : s.list.map((it) => ({ name: cap(it.text), ps: [], logos: [] as any[] })); return (
+        {(car || s.list.length > 0) && (() => { const cards = car ? s.groups.map((g) => ({ name: g.name, ps: g.ps, logos: g.logos, btns: g.btns })) : s.list.map((it) => ({ name: cap(it.text), ps: [], logos: [] as any[] })); return (
           <div class="hneeds pt-car" data-carousel role="region" aria-roledescription="carosello" aria-label={s.heading}>
             <ul role="list" class:list={['hcar-track', 'pt-track', { 'pt-track-sm': !car }]} data-car-track tabindex="0" aria-label={s.heading}>
               {cards.map((c, j) => (
                 <li class:list={['pt-card', { 'pt-chip-card': !car }]} role="group" aria-roledescription="scheda" aria-label={`${j + 1} di ${cards.length}`}>
                   {c.logos.length > 0 ? <span class="pt-logos">{c.logos.map((l) => <img src={l.src} alt={l.alt} width={l.width} height={l.height} loading="lazy" />)}</span> : <span class="pt-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span>}
                   <h3 class="pt-card-title">{c.name}</h3>
-                  {c.ps.map((p) => <p class="pt-card-text">{p.text}</p>)}
+                  {isSedi ? (() => { const l = loc(c.ps); return (
+                    <>
+                      <address class="pt-loc">{l.addr.map((t) => <span>{t}</span>)}</address>
+                      <div class="pt-loc-links">
+                        {l.tel && <a class="tnum" href={`tel:+39${l.tel.replace(/\D/g, '')}`}><Icon name="phone" size={16} />{l.tel}</a>}
+                        {l.mail && <a href={`mailto:${l.mail.replace(/^E-mail:\s*/, '')}`}><Icon name="mail" size={16} />{l.mail}</a>}
+                      </div>
+                      {l.note && <p class="pt-card-text pt-loc-note">{l.note}</p>}
+                      {(c as any).btns?.length > 0 && <a class="pt-loc-map" href={l.map} target="_blank" rel="noopener">{(c as any).btns[0].text}<Icon name="external" size={15} /></a>}
+                    </>
+                  ); })() : c.ps.map((p) => <p class="pt-card-text">{p.text}</p>)}
                 </li>
               ))}
             </ul>
@@ -113,6 +140,47 @@ const twoLine = (h: string) => (/^I principali ecosistemi/.test(h) ? ['I princip
             </div>
           </div>
         ); })()}
+
+        {s.jobs && (jobs.length > 3 ? (
+          <div class="hneeds pt-car" data-carousel role="region" aria-roledescription="carosello" aria-label={s.heading}>
+            <ul role="list" class="hcar-track pt-track" data-car-track tabindex="0" aria-label={s.heading}>
+              {jobs.map((jb, j) => (
+                <li class="pt-card pt-job" role="group" aria-roledescription="scheda" aria-label={`${j + 1} di ${jobs.length}`}>
+                  <span class="pt-job-loc"><Icon name="pin" size={15} />{jb.location}</span>
+                  <h3 class="pt-card-title">{jb.title}</h3>
+                  {jb.excerpt && <p class="pt-card-text">{jb.excerpt}</p>}
+                  <a class="pt-loc-map" href={jb.url} target="_blank" rel="noopener">Scheda della selezione<Icon name="external" size={15} /></a>
+                </li>
+              ))}
+            </ul>
+            <div class="hcar-nav">
+              <button type="button" class="hcar-arrow" data-car-prev aria-label="Precedente"><Icon name="back" size={20} /></button>
+              <button type="button" class="hcar-arrow" data-car-next aria-label="Successiva"><Icon name="arrow" size={20} /></button>
+              <span class="hcar-count tnum" data-car-count aria-live="polite">1 / {jobs.length}</span>
+            </div>
+          </div>
+        ) : jobs.length ? (
+          <ul role="list" class="pt-cards">
+            {jobs.map((jb) => (
+              <li class="pt-card pt-job">
+                <span class="pt-job-loc"><Icon name="pin" size={15} />{jb.location}</span>
+                <h3 class="pt-card-title">{jb.title}</h3>
+                {jb.excerpt && <p class="pt-card-text">{jb.excerpt}</p>}
+                <a class="pt-loc-map" href={jb.url} target="_blank" rel="noopener">Scheda della selezione<Icon name="external" size={15} /></a>
+              </li>
+            ))}
+          </ul>
+        ) : <p class="pt-card-text"><a href="#candidatura-spontanea">Candidatura spontanea</a></p>)}
+
+        {s.note && (
+          <div class="pt-head pt-note">
+            <h3 class="pt-note-title">{s.note.name}</h3>
+            <div class="pt-head-body">
+              <div class="pt-textblock">{s.note.ps.map((p) => <p>{p.text}</p>)}</div>
+              {s.note.btns.length > 0 && <div class="btn-row">{s.note.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+            </div>
+          </div>
+        )}
       </div>
     </section>
   ); })}

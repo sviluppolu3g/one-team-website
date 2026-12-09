@@ -1,12 +1,12 @@
 # CONTENT-VALIDATION
 
-Generato da `tools/validate-content.mjs` sul sito compilato (`dist/`) il 2026-12-04.
+Generato da `tools/validate-content.mjs` sul sito compilato (`dist/`) il 2026-12-09.
 Confronto programmatico tra i testi estratti dal PDF (`content/pages.json`) e il testo visibile dell'HTML di ogni pagina,
 ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apostrofi tipografici, a capo).
 
 ## Riepilogo
 - Pagine attese: 100 · generate: 100
-- Testi verificati: 2250/2297 (97.95%)
+- Testi verificati: 2253/2297 (98.08%)
 - Pagine con H1 ≠ 1: 0
 - Diciture editoriali visibili: 0
 - Title duplicati: 0
@@ -62,13 +62,10 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
   - button: GIS Blog
 - **p095** `/one-team/chi-siamo`: 1 testi non trovati
   - h1: Chi siamo – Innovazione e digitalizzazione
-- **p096** `/one-team/partner-tecnologici`: 6 testi non trovati
+- **p096** `/one-team/partner-tecnologici`: 3 testi non trovati
+  - p: One Team combina tecnologie dei propri partner con:
   - voce: configurazione e implementazione
   - voce: prodotti proprietari One Team
-  - h3: Costruiamo l’ecosistema tecnologico adatto ai tuoi processi
-  - p: One Team integra piattaforme, tecnologie e sviluppo per costruire soluzioni coerenti con i
-  - button: Scopri i servizi
-  - button: Parla con un esperto
 
 
 ## Dettaglio per pagina
@@ -169,7 +166,7 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
 | p093 | /risorse/manufacturing-blog | 4/4 | 1 | Manufacturing Blog | One Team |
 | p094 | /risorse/gis-blog | 4/4 | 1 | GIS Blog | One Team |
 | p095 | /one-team/chi-siamo | 20/21 | 1 | Chi siamo – Innovazione e digitalizzazione | One Team |
-| p096 | /one-team/partner-tecnologici | 43/49 | 1 | Partner Tecnologici | One Team |
+| p096 | /one-team/partner-tecnologici | 46/49 | 1 | Partner Tecnologici | One Team |
 | p097 | /one-team/certificazioni-riconoscimenti | 31/31 | 1 | Certificazioni e Riconoscimenti | One Team |
 | p098 | /one-team/sedi | 60/60 | 1 | Sedi One Team in Italia | One Team |
 | p099 | /one-team/lavora-con-noi | 17/17 | 1 | Lavora con noi – Carriere e posizioni aperte | One Team |
