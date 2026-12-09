@@ -167,3 +167,15 @@
 .tpl-svc .pt-card.is-open .sv-clamp { max-height: none; }
 .tpl-svc .pt-card.is-open .sv-clamp::after { display: none; }
 .tpl-svc .sv-row .pt-card { min-height: 0; }
+/* pagine servizio: carosello degli altri servizi sul blu (09/12) */
+[data-theme="dark"] .tpl-svc .pt-sec.sv-area-blue, .tpl-svc .sv-area-blue { position: relative; background: #041e42; color: #fff; padding-block: clamp(3.5rem, 2.8rem + 2.5vw, 5.5rem); }
+.tpl-svc .sv-area-blue .ab-title { color: #fff; font-weight: 300 !important; font-stretch: 105% !important; letter-spacing: -0.035em !important; font-size: clamp(2.07rem, 1.08rem + 4.14vw, 4.5rem); line-height: 1.02; margin: 0; }
+.tpl-svc .sv-area-blue .pt-card { background: rgba(255, 255, 255, 0.04); border-color: rgba(127, 182, 248, 0.28); }
+.tpl-svc .sv-area-blue .pt-card:hover { border-color: #7fb6f8; }
+.tpl-svc .sv-area-blue .pt-card-title { color: #fff; }
+.tpl-svc .sv-area-blue .pt-card-text { color: rgba(255, 255, 255, 0.78); }
+.tpl-svc .sv-area-blue .pt-idx, .tpl-svc .sv-area-blue .eu-go { color: #7fb6f8; }
+.tpl-svc .sv-area-blue .hcar-count { color: rgba(255, 255, 255, 0.75); }
+.tpl-svc .sv-area-blue .btn-secondary { --btn-bg: transparent; --btn-fg: #fff; border-color: rgba(255, 255, 255, 0.6); color: #fff; }
+.tpl-svc .sv-area-blue .btn-secondary:hover { --btn-bg: #fff; --btn-fg: #041e42; color: #041e42; }
+.tpl-svc .sv-area-blue + .ab-white { border-top: 0; }

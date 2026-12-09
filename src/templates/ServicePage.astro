@@ -60,6 +60,9 @@ for (let i = 0; i < secs.length; ) {
   } else if (run.length === 1) { out.push(run[0]); i = j; } else { out.push(secs[i]); i++; }
 }
 const area = page.parent ? byRoute[page.parent] : undefined;
+// titolo della sezione di rimando: "Servizi GIS", "Servizi Manufacturing"… (richiesta LU3G 09/12)
+const SERV = ['/servizi/gis', '/servizi/manufacturing', '/servizi/asset-management', '/servizi/system-integration-sviluppo'];
+const areaLabel = area ? (SERV.includes(area.route) && !/^Servizi/.test(area.navLabel) ? `Servizi ${area.navLabel}` : area.navLabel) : '';
 const desc = (p: Page) => (p.blocks.find((b) => b.type === 'p') as any)?.text as string | undefined;
 const siblings = ((area?.children ?? []) as string[]).filter((r) => r !== page.route).map((r) => byRoute[r]).filter(Boolean).map((p) => ({ href: p.route, name: p.navLabel, desc: desc(p) }));
 // rimandi alle altre voci del sito (richiesta LU3G 09/12)
@@ -138,13 +141,13 @@ const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(
   ); })}
 
   {area && siblings.length > 0 && (
-    <section class="ab-white pt-sec hprocess eu-others" data-hdr-light aria-labelledby="sv-area-h">
+    <section class="pt-sec hprocess eu-others sv-area-blue" aria-labelledby="sv-area-h">
       <div class="container">
         <div class="pt-head">
-          <h2 id="sv-area-h" class="sh-title ab-title">{area.navLabel}</h2>
-          <div class="pt-head-body"><div class="btn-row"><Button href={area.route} label={area.navLabel} linkType="internal" context={ctx} variant="secondary" /></div></div>
+          <h2 id="sv-area-h" class="sh-title ab-title">{areaLabel}</h2>
+          <div class="pt-head-body"><div class="btn-row"><Button href={area.route} label={areaLabel} linkType="internal" context={ctx} variant="secondary" /></div></div>
         </div>
-        <div class="hneeds pt-car" data-carousel role="region" aria-roledescription="carosello" aria-label={area.navLabel}>
+        <div class="hneeds pt-car" data-carousel role="region" aria-roledescription="carosello" aria-label={areaLabel}>
           <ul role="list" class="hcar-track pt-track" data-car-track tabindex="0">
             {siblings.map((p, j) => (
               <li class="pt-card eu-other" role="group" aria-roledescription="scheda" aria-label={`${j + 1} di ${siblings.length}`}>
