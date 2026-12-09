@@ -29,6 +29,8 @@ const logos = (n?: string) => (LOGO[n ?? ''] ?? []).map((k) => asset(k)).filter(
 const isCta = (h?: string) => /^(Costruiamo|Porta le tue competenze)/.test(h ?? '');
 // Sedi (richiesta LU3G 09/12): card indirizzo con telefono, e-mail e link a Google Maps
 const isSedi = page.route === '/one-team/sedi';
+// carosello con il bottone dentro ogni card (Sedi, Progetti europei)
+const cardBtns = isSedi || page.route === '/progetti-innovazione/progetti-europei';
 const loc = (ps: { text: string }[]) => {
   const lines = ps.map((p) => p.text);
   const isSentence = (l: string) => l.length > 40 && /\.$/.test(l);
@@ -91,7 +93,7 @@ const twoLine = (h: string) => (/^I principali ecosistemi/.test(h) ? ['I princip
             <div class="pt-head-body">
               {s.lead.length > 0 && <div class="pt-textblock">{s.lead.map((p) => <p>{p.text}</p>)}</div>}
               {s.list.some((it) => it.desc?.length) && <div class="pt-textblock">{s.list.flatMap((it) => it.desc ?? []).map((t) => <p>{t}</p>)}</div>}
-              {(car && !isSedi ? [...s.btns, ...s.groups.flatMap((g) => g.btns)] : s.btns).length > 0 && <div class="btn-row">{(car && !isSedi ? [...s.btns, ...s.groups.flatMap((g) => g.btns)] : s.btns).map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+              {(car && !cardBtns ? [...s.btns, ...s.groups.flatMap((g) => g.btns)] : s.btns).length > 0 && <div class="btn-row">{(car && !cardBtns ? [...s.btns, ...s.groups.flatMap((g) => g.btns)] : s.btns).map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
             </div>
           )}
         </div>
@@ -132,6 +134,7 @@ const twoLine = (h: string) => (/^I principali ecosistemi/.test(h) ? ['I princip
                       {(c as any).btns?.length > 0 && <a class="pt-loc-map" href={l.map} target="_blank" rel="noopener">{(c as any).btns[0].text}<Icon name="external" size={15} /></a>}
                     </>
                   ); })() : c.ps.map((p) => <p class="pt-card-text">{p.text}</p>)}
+                  {!isSedi && cardBtns && (c as any).btns?.map((b: any) => <a class="pt-loc-map" href={b.href}>{b.text}<Icon name="arrow" size={15} /></a>)}
                 </li>
               ))}
             </ul>

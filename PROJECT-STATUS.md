@@ -177,3 +177,4 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
 - 09/12: header più alto su Partner, Certificazioni, Sedi e Lavora con noi; Sedi: "Trova la sede One Team più vicina" come blocco blu finale con fasci.
 - 09/12: header delle 4 pagine One Team ancora più alto (quasi a schermo intero).
 - 09/12: header delle 4 pagine One Team ridotto di 30 px, titolo e testo centrati verticalmente nell header.
+- 09/12: Progetti e innovazione: testo a destra nell header allineato in alto al titolo. Progetti europei su bianco con template PartnerPage: progetti a carosello (con "Scopri…" nella card), "Collaborare a un progetto di ricerca" allineato a sinistra come gli altri blocchi; rimossi l indice dei progetti in fondo e il blocco "Proponi una collaborazione" prima del footer, e la barra di link sotto l header.
