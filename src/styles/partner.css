@@ -68,3 +68,5 @@
 .pt-certificazioni-riconoscimenti .pt-cta { padding-block: clamp(3.5rem, 2.8rem + 2.5vw, 5.5rem); }
 /* blocco blu finale più alto con testo centrato verticalmente (09/12) */
 .pt-partner-tecnologici .pt-cta { padding-block: clamp(6rem, 4.5rem + 6vw, 11rem); }
+/* header più alto (09/12) */
+.tpl-partner .pt-hero { min-height: max(520px, calc(72svh - var(--header-h, 72px))); }

@@ -60,7 +60,9 @@ sections.forEach((s, i) => {
   // Certificazioni: l'ultima sezione senza voci diventa il blocco blu finale
   if (!cta && i === sections.length - 1 && !groups.length && !list.length && page.route.includes('certificazioni')) { cta = { heading: s.heading!, ps: lead, btns, tag: 'h2' }; return; }
   const hasJobs = (head?.blocks ?? []).some((b: any) => b.type === 'component' && /posizioni aperte/.test(b.text));
-  secs.push({ heading: s.heading!, lead, list, groups, btns, jobs: hasJobs, note: noteG ? { name: noteG.heading!, ps: P(noteG.blocks), btns: B(noteG.blocks) } : undefined });
+  secs.push({ heading: s.heading!, lead, list, groups, btns, jobs: hasJobs, note: undefined });
+  // Sedi: "Trova la sede One Team più vicina" diventa il blocco blu finale (richiesta LU3G 09/12)
+  if (noteG && !cta) cta = { heading: noteG.heading!, ps: P(noteG.blocks), btns: B(noteG.blocks), tag: 'h3' };
 });
 const h1 = page.h1;
 // a capo: prima dell'ultima parola; "Lavora con noi – …" al trattino; "Sedi One Team / in Italia"
