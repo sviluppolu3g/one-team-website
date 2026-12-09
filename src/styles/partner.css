@@ -118,3 +118,11 @@
 .tpl-contact .pt-card { min-height: 260px; }
 .tpl-contact .pt-card-btns { margin-top: auto; }
 .tpl-contact .cform-grid { align-items: start; }
+/* Contatti (09/12, round 2) */
+.tpl-contact .ct-form-sec { padding-bottom: 0; }
+.tpl-contact .ct-cards-sec { border-top: 0; padding-top: var(--col-gap); }
+.tpl-contact .ct-form-sec .pt-head { display: flex; flex-direction: column; gap: var(--s-5); }
+.tpl-contact .ct-form-sec .pt-head .ab-title { max-width: none; white-space: nowrap; }
+.tpl-contact .ct-form-sec .pt-head-body { padding-top: 0; max-width: 62ch; }
+@media (max-width: 760px) { .tpl-contact .ct-form-sec .pt-head .ab-title { white-space: normal; } }
+.tpl-contact .ab-hero-copy p:first-child { font-weight: 600; color: #041e42; }

@@ -182,3 +182,4 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
 - 09/12: progetti europei: titoli più grandi nelle card di testo; INFINITE con le 4 card su una riga (2 sotto i 1200px).
 - 09/12: INFINITE: card in carosello a 3 alla volta (la quarta, Dati del progetto, scorrendo), testi compattati con "Leggi di più", altezza come nelle altre schede.
 - 09/12: Progetti europei: titolo e testo dell header centrati tra loro. Contatti: nuovo template ContactPage su bianco, header senza grafica, "Parliamo del tuo progetto" con il solo modulo (le etichette dei campi non sono più ripetute come testo), Contatti One Team, Sedi e Lavora con noi come 3 card in un unica sezione.
+- 09/12: Contatti: card subito sotto il modulo senza linea di separazione; "Parliamo del tuo progetto" su una riga con il testo sotto; primo testo dell header in grassetto.
