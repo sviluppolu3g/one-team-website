@@ -22,7 +22,10 @@ const ctx = page.title;
 const heroB = B(intro);
 type Card = { name: string; ps: { text: string }[]; btns: any[]; list?: string[]; after?: string[] };
 type Sec = { heading: string; lead: { text: string }[]; list: string[]; listDesc?: string[]; btns: any[]; cards: Card[]; row?: boolean };
-const raw: Sec[] = sections.map((s) => {
+// sezioni rimosse su richiesta (LU3G 09/12) e sezioni con il testo sotto il titolo
+const REMOVE = [/^Da quale rete stai partendo/];
+const STACK = [/^Implementare Esri Utility Network/];
+const raw: Sec[] = sections.filter((s) => !REMOVE.some((r) => r.test(s.heading ?? ''))).map((s) => {
   const gs = groupByH3(s.blocks);
   const head = gs[0]?.heading ? undefined : gs[0];
   const items = ((head?.blocks.find((b) => b.type === 'list') as any)?.items ?? []) as { text: string; desc?: string[] }[];
@@ -88,11 +91,16 @@ const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(
   {out.map((s, i) => { const id = `sv-s${i}`; return (
     <section class:list={['ab-white', 'pt-sec', { 'sv-row': s.row }]} data-hdr-light aria-labelledby={s.row ? undefined : id} aria-label={s.row ? s.cards.map((c) => c.name).join(', ') : undefined}>
       <div class="container">
-        {!s.row && <div class="pt-head">
+        {!s.row && <div class:list={['pt-head', { 'sv-stack': STACK.some((r) => r.test(s.heading)) }]}>
           <h2 id={id} class="sh-title ab-title">{s.heading}</h2>
           {(s.lead.length > 0 || s.btns.length > 0) && (
             <div class="pt-head-body">
-              {s.lead.length > 0 && <div class="pt-textblock">{s.lead.map((p) => <p>{p.text}</p>)}</div>}
+              {s.lead.length > 0 && (s.lead.reduce((n, p) => n + p.text.length, 0) > 600 ? (
+                <div class="sv-head-more">
+                  <div class="pt-textblock sv-clamp sv-clamp-head" data-sv-more>{s.lead.map((p) => <p>{p.text}</p>)}</div>
+                  <button type="button" class="pt-more-btn" aria-expanded="false" hidden><span class="sa-more-open">Leggi di più</span><span class="sa-more-close">Mostra meno</span></button>
+                </div>
+              ) : <div class="pt-textblock">{s.lead.map((p) => <p>{p.text}</p>)}</div>)}
               {s.list.length > 0 && <ul role="list" class:list={["sv-list", { "sv-list-long": s.list.some((t) => t.length > 40) }]}>{s.list.map((t) => <li>{t}</li>)}</ul>}
               {(s.listDesc ?? []).length > 0 && <div class="pt-textblock">{s.listDesc!.map((t) => <p>{t}</p>)}</div>}
               {s.btns.length > 0 && <div class="btn-row">{s.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
@@ -216,7 +224,7 @@ const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(
   import '../motion/home'; // caroselli
   // "Leggi di più" nelle card affiancate
   document.querySelectorAll<HTMLElement>('[data-sv-more]').forEach((t) => {
-    const card = t.closest('.pt-card'); const b = card?.querySelector<HTMLButtonElement>('.pt-more-btn'); if (!card || !b) return;
+    const card = t.closest('.pt-card, .sv-head-more'); const b = card?.querySelector<HTMLButtonElement>('.pt-more-btn'); if (!card || !b) return;
     const check = () => { if (!card.classList.contains('is-open')) { const fits = t.scrollHeight <= t.clientHeight + 2; b.hidden = fits; t.classList.toggle('sv-cut', !fits); } };
     b.addEventListener('click', () => { const o = card.classList.toggle('is-open'); b.setAttribute('aria-expanded', String(o)); });
     addEventListener('resize', check); check(); addEventListener('load', check); document.fonts?.ready.then(check);

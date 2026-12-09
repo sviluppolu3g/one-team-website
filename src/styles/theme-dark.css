@@ -162,8 +162,8 @@
 /* CARD hover: una linea che percorre tutto il bordo (al posto del cambio colore uniforme).
    ::after = anello largo 1px; conic-gradient rivela il bordo da 0 a 360° seguendo --trace. */
 @property --trace { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
-[data-theme='dark'] :is(.hcar-card, .hnews-event, .hres-plate, .htech-card, .htech-tile, .child-card, .sh-card) { position: relative; isolation: isolate; }
-[data-theme='dark'] :is(.hcar-card, .hnews-event, .hres-plate, .htech-card, .htech-tile, .child-card, .sh-card)::after {
+[data-theme='dark'] :is(.hcar-card, .hnews-event, .hres-plate, .htech-card, .htech-tile, .child-card, .sh-card, .pt-card, .ab-card, .ab-icard, .ab-hub, .ncard, .pi-card, .hub-card) { position: relative; isolation: isolate; }
+[data-theme='dark'] :is(.hcar-card, .hnews-event, .hres-plate, .htech-card, .htech-tile, .child-card, .sh-card, .pt-card, .ab-card, .ab-icard, .ab-hub, .ncard, .pi-card, .hub-card)::after {
   content: ''; position: absolute; inset: -1px; z-index: 2; pointer-events: none; border-radius: inherit; padding: 2px;
   background: conic-gradient(from -90deg at 50% 50%, var(--card-stroke-hover) 0deg, var(--card-stroke-hover) calc(var(--trace) - 14deg), var(--trace-head, #fff) var(--trace), transparent var(--trace));
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor;
@@ -171,12 +171,12 @@
   --trace: 0deg; opacity: 0;
   transition: --trace 0s linear 0.35s, opacity 0.35s ease;
 }
-[data-theme='dark'] :is(.hcar-card, .hnews-event, .hres-plate, .htech-card, .htech-tile, .child-card, .sh-card):is(:hover, :focus-visible)::after {
+[data-theme='dark'] :is(.hcar-card, .hnews-event, .hres-plate, .htech-card, .htech-tile, .child-card, .sh-card, .pt-card, .ab-card, .ab-icard, .ab-hub, .ncard, .pi-card, .hub-card):is(:hover, :focus-visible)::after {
   --trace: 374deg; opacity: 1; transition: --trace 1.1s cubic-bezier(0.4, 0, 0.3, 1), opacity 0.1s ease;
 }
-[data-theme='dark'] :is(.hcar-card, .hnews-event, .hres-plate, .htech-card, .htech-tile, .child-card, .sh-card):hover { border-color: var(--card-stroke); }
+[data-theme='dark'] :is(.hcar-card, .hnews-event, .hres-plate, .htech-card, .htech-tile, .child-card, .sh-card, .pt-card, .ab-card, .ab-icard, .ab-hub, .ncard, .pi-card, .hub-card):hover { border-color: var(--card-stroke); }
 @media (prefers-reduced-motion: reduce) {
-  [data-theme='dark'] :is(.hcar-card, .hnews-event, .hres-plate, .htech-card, .htech-tile, .child-card, .sh-card)::after { transition: opacity 0.2s ease !important; --trace: 374deg; }
+  [data-theme='dark'] :is(.hcar-card, .hnews-event, .hres-plate, .htech-card, .htech-tile, .child-card, .sh-card, .pt-card, .ab-card, .ab-icard, .ab-hub, .ncard, .pi-card, .hub-card)::after { transition: opacity 0.2s ease !important; --trace: 374deg; }
 }
 /* Sulle zone chiare il cursore diventa blu scuro (classe da src/motion/cursor.ts, richiesta LU3G 02/12) */
 @media (hover: hover) and (pointer: fine) {
@@ -184,3 +184,8 @@
   :is(.cursor-on-light[data-theme='dark'], .cursor-on-light [data-theme='dark']) :is(a, button, [role='button'], summary, label, select, .chip, [data-search-open], .choice input, .cfg-chip input, .check input) { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Ccircle cx='20' cy='20' r='17' fill='rgba(0,91,196,0.12)' stroke='%23005bc4' stroke-width='1.5'/%3E%3C/svg%3E") 20 20, pointer; }
   :is(.cursor-on-light[data-theme='dark'], .cursor-on-light [data-theme='dark']) :is(input:not([type='checkbox']):not([type='radio']), textarea) { cursor: text; }
 }
+/* Animazione del bordo delle card della Home estesa a tutte le card del sito (richiesta LU3G 09/12) */
+:is(.pt-card, .ab-card, .ab-icard, .ab-hub, .ncard, .pi-card, .hub-card) { --card-stroke-hover: #005bc4; --trace-head: #7fb6f8; }
+.tpl-svc .sv-area-blue .pt-card { --card-stroke-hover: #7fb6f8; --trace-head: #fff; }
+[data-theme='dark'] .ab-hub:hover, [data-theme='dark'] .pi-card:hover, [data-theme='dark'] .tpl-eu .eu-other:hover { border-color: #c9d5e3; }
+[data-theme='dark'] .tpl-svc .sv-area-blue .pt-card:hover { border-color: rgba(127, 182, 248, 0.28); }

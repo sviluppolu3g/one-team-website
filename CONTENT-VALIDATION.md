@@ -6,7 +6,7 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
 
 ## Riepilogo
 - Pagine attese: 100 · generate: 100
-- Testi verificati: 2253/2297 (98.08%)
+- Testi verificati: 2250/2297 (97.95%)
 - Pagine con H1 ≠ 1: 0
 - Diciture editoriali visibili: 0
 - Title duplicati: 0
@@ -38,6 +38,10 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
   - voce: proteggere infrastrutture e informazioni
   - voce: sviluppare le competenze dei team
   - button: Trova la soluzione adatta
+- **p021** `/servizi/gis/gis-per-utilities-sinfi-e-utility-network`: 3 testi non trovati
+  - h2: Da quale rete stai partendo?
+  - p: Indica dove sono gestiti i dati, come vengono aggiornati e se il tuo obiettivo riguarda un
+  - button: Richiedi un confronto tecnico
 - **p037** `/servizi/system-integration-sviluppo`: 2 testi non trovati
   - h3: Quali sistemi vuoi mettere in comunicazione?
   - p: Raccontaci quale processo vuoi migliorare, quali applicazioni utilizzi e dove oggi devi tr
@@ -91,7 +95,7 @@ ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apos
 | p018 | /servizi/gis/webgis-e-geoportali | 20/20 | 1 | WebGIS e Geoportali | One Team |
 | p019 | /servizi/gis/consulenza-per-le-field-operations | 15/15 | 1 | Consulenza GIS per le Field Operations | One Team |
 | p020 | /servizi/gis/sviluppo-di-soluzioni-gis-personalizzate | 17/17 | 1 | Sviluppo di soluzioni e strumenti GIS personalizzati | One Team |
-| p021 | /servizi/gis/gis-per-utilities-sinfi-e-utility-network | 17/17 | 1 | GIS per utilities, SINFI e implementazione Utility Network | One Team |
+| p021 | /servizi/gis/gis-per-utilities-sinfi-e-utility-network | 14/17 | 1 | GIS per utilities, SINFI e implementazione Utility Network | One Team |
 | p022 | /servizi/manufacturing | 39/39 | 1 | Servizi Manufacturing per la Digitalizzazione Industriale | One Team |
 | p023 | /servizi/manufacturing/formazione-e-assistenza-cad | 15/15 | 1 | Formazione e Assistenza CAD per la Progettazione Meccanica | One Team |
 | p024 | /servizi/manufacturing/implementazione-pdm | 17/17 | 1 | PDM e Gestione dei Dati Tecnici | One Team |

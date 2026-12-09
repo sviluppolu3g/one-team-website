@@ -179,3 +179,14 @@
 .tpl-svc .sv-area-blue .btn-secondary { --btn-bg: transparent; --btn-fg: #fff; border-color: rgba(255, 255, 255, 0.6); color: #fff; }
 .tpl-svc .sv-area-blue .btn-secondary:hover { --btn-bg: #fff; --btn-fg: #041e42; color: #041e42; }
 .tpl-svc .sv-area-blue + .ab-white { border-top: 0; }
+/* pagine servizio (09/12, round 4) */
+.tpl-svc .sv-clamp { max-height: 7.9rem; }
+.tpl-svc .sv-clamp-head { max-height: 12.5rem; }
+.tpl-svc .sv-head-more { display: flex; flex-direction: column; gap: var(--s-3); }
+.tpl-svc .sv-head-more.is-open .sv-clamp { max-height: none; }
+.tpl-svc .sv-head-more.is-open .sv-clamp::after { display: none; }
+.tpl-svc .sv-head-more .pt-more-btn { margin-top: 0; }
+.tpl-svc .pt-hero .ab-hero-copy { max-width: 88ch; }
+.tpl-svc .sv-stack { display: flex; flex-direction: column; gap: var(--s-5); }
+.tpl-svc .sv-stack .ab-title { max-width: none; }
+.tpl-svc .sv-stack .pt-head-body { padding-top: 0; max-width: 72ch; }

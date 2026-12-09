@@ -92,3 +92,4 @@
 /* 04/12: titolo e testo dell'header allineati in alto (blocco in alto, non centrato; testo all'altezza delle maiuscole del titolo) */
 .tpl-res .rs-hero-grid { margin-block: 0; }
 .tpl-res .rs-hero-copy { padding-top: 0.7rem; }
+.ncard { border-radius: var(--radius-m); }
