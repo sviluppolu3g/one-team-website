@@ -92,3 +92,8 @@
 .tpl-eu .pt-card:not(.eu-data) .eu-card-title { font-size: clamp(1.8rem, 1.25rem + 1.7vw, 2.6rem); font-weight: 300; letter-spacing: -0.035em; line-height: 1.08; }
 .tpl-eu .eu-n4 .pt-card:not(.eu-data) .eu-card-title { font-size: clamp(1.5rem, 1.1rem + 1.2vw, 2.1rem); }
 @media (max-width: 1200px) { .tpl-eu .eu-cards.eu-n4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* INFINITE: carosello a 3 card, testi compattati (09/12) */
+.tpl-eu .eu-more { -webkit-line-clamp: 9; line-clamp: 9; }
+.tpl-eu .eu-car .pt-card:not(.eu-data) .eu-card-title { font-size: clamp(1.8rem, 1.25rem + 1.7vw, 2.6rem); }
+.tpl-eu .eu-car .pt-card { user-select: text; }
+.tpl-eu .eu-car .pt-card.is-open { height: auto; }
