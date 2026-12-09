@@ -176,3 +176,4 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
 - 09/12: blocco blu finale: titolo e testo centrati verticalmente (Partner, Certificazioni, Lavora con noi); su Partner blocco più alto.
 - 09/12: header più alto su Partner, Certificazioni, Sedi e Lavora con noi; Sedi: "Trova la sede One Team più vicina" come blocco blu finale con fasci.
 - 09/12: header delle 4 pagine One Team ancora più alto (quasi a schermo intero).
+- 09/12: header delle 4 pagine One Team ridotto di 30 px, titolo e testo centrati verticalmente nell header.

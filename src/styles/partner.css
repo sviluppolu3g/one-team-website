@@ -69,4 +69,6 @@
 /* blocco blu finale più alto con testo centrato verticalmente (09/12) */
 .pt-partner-tecnologici .pt-cta { padding-block: clamp(6rem, 4.5rem + 6vw, 11rem); }
 /* header più alto (09/12) */
-.tpl-partner .pt-hero { min-height: max(640px, calc(92svh - var(--header-h, 72px))); }
+.tpl-partner .pt-hero { min-height: max(610px, calc(92svh - var(--header-h, 72px) - 30px)); display: flex; flex-direction: column; }
+.tpl-partner .pt-hero > .container { flex: 1; display: flex; flex-direction: column; width: 100%; }
+.tpl-partner .pt-hero .ab-hero-grid { margin-block: auto; padding-bottom: clamp(1.5rem, 1rem + 2vw, 3rem); }
