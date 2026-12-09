@@ -30,9 +30,10 @@
 /* 04/12 round 2: testi di "Dalla tecnologia…" vicini, senza riga; blocco blu finale */
 .pt-textblock + .pt-textblock { padding-top: 0; border-top: 0; }
 .pt-head-body { gap: var(--s-4); }
-.pt-cta .sh-unsure { align-items: start; }
+.pt-cta .sh-unsure { align-items: center; }
 .pt-cta .sh-unsure-h { margin: 0; color: #fff; font-weight: 300; font-stretch: 105%; letter-spacing: -0.035em; font-size: clamp(2.3rem, 1.3rem + 3.6vw, 4.6rem); }
-.pt-cta .sh-unsure-body { padding-top: 0.6rem; }
+.pt-cta .sh-unsure-body { padding-top: 0; }
+.pt-cta .sh-unsure-body > :last-child { margin-bottom: 0; }
 .pt-cta .sh-unsure-body p { margin: 0 0 var(--s-5); color: rgba(255, 255, 255, 0.86); font-size: var(--fs-lead); line-height: 1.5; }
 .pt-cta .sh-unsure-ctas { flex-wrap: wrap; }
 .pt-cta .sh-unsure-left { grid-column: 1 / span 7; }
@@ -65,3 +66,5 @@
 .pt-certificazioni-riconoscimenti .pt-sec.ab-white { padding-block: clamp(3rem, 2.4rem + 2vw, 5rem); }
 .pt-certificazioni-riconoscimenti .pt-sec.ab-white + .pt-sec.ab-white { padding-top: clamp(1rem, 0.6rem + 1vw, 2rem); }
 .pt-certificazioni-riconoscimenti .pt-cta { padding-block: clamp(3.5rem, 2.8rem + 2.5vw, 5.5rem); }
+/* blocco blu finale più alto con testo centrato verticalmente (09/12) */
+.pt-partner-tecnologici .pt-cta { padding-block: clamp(6rem, 4.5rem + 6vw, 11rem); }
