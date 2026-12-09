@@ -152,7 +152,7 @@ const h1Split = h1.includes(' – ') ? h1.split(' – ') : null;
     const card = t.closest('.pt-card'); const b = card?.querySelector<HTMLButtonElement>('.pt-more-btn'); if (!card || !b) return;
     const check = () => { if (!card.classList.contains('is-open')) b.hidden = t.scrollHeight <= t.clientHeight + 2; };
     b.addEventListener('click', () => { const o = card.classList.toggle('is-open'); b.setAttribute('aria-expanded', String(o)); });
-    addEventListener('resize', check); check();
+    addEventListener('resize', check); check(); addEventListener('load', check); document.fonts?.ready.then(check);
   });
   const header = document.querySelector<HTMLElement>('[data-header]');
   const zones = [...document.querySelectorAll<HTMLElement>('[data-hdr-light]')];

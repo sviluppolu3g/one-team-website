@@ -43,6 +43,8 @@ raw.forEach((s, i) => {
   if (!s.cards.length && !s.btns.length && next && next.cards.length && next.cards.length < 3 && !next.lead.length) { next.cards.unshift({ name: s.heading, ps: s.lead, btns: [] }); return; }
   secs.push(s);
 });
+// sezione con testo e una sola voce (BIM Management e CDE: "CDE Management…" + "Consegna e integrazioni") → due card affiancate
+secs.forEach((s) => { if (s.lead.length && s.cards.length === 1 && !s.btns.length && !s.list.length) { s.cards.unshift({ name: s.heading, ps: s.lead, btns: [] }); s.row = true; s.lead = []; } });
 // sezioni di solo testo consecutive (2 o 3) → card affiancate in un'unica sezione, come nelle schede dei progetti europei
 const out: Sec[] = [];
 for (let i = 0; i < secs.length; ) {
@@ -120,9 +122,12 @@ const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(
               <li class="pt-card">
                 <span class="pt-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span>
                 {s.row ? <h2 class="pt-card-title eu-card-title">{c.name}</h2> : <h3 class="pt-card-title eu-card-title">{c.name}</h3>}
-                {c.ps.map((p) => <p class="pt-card-text">{p.text}</p>)}
-                {c.list && c.list.length > 0 && <ul role="list" class:list={["sv-list", { "sv-list-long": c.list.some((t) => t.length > 40) }]}>{c.list.map((t) => <li>{t}</li>)}</ul>}
-                {c.after?.map((t) => <p class="pt-card-text">{t}</p>)}
+                <div class:list={['sv-body', { 'sv-clamp': s.row }]} data-sv-more={s.row ? '' : undefined}>
+                  {c.ps.map((p) => <p class="pt-card-text">{p.text}</p>)}
+                  {c.list && c.list.length > 0 && <ul role="list" class:list={["sv-list", { "sv-list-long": c.list.some((t) => t.length > 40) }]}>{c.list.map((t) => <li>{t}</li>)}</ul>}
+                  {c.after?.map((t) => <p class="pt-card-text">{t}</p>)}
+                </div>
+                {s.row && <button type="button" class="pt-more-btn" aria-expanded="false" hidden><span class="sa-more-open">Leggi di più</span><span class="sa-more-close">Mostra meno</span></button>}
                 {c.btns.length > 0 && <div class="btn-row pt-card-btns">{c.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
               </li>
             ))}
@@ -206,6 +211,13 @@ const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(
 </Base>
 <script>
   import '../motion/home'; // caroselli
+  // "Leggi di più" nelle card affiancate
+  document.querySelectorAll<HTMLElement>('[data-sv-more]').forEach((t) => {
+    const card = t.closest('.pt-card'); const b = card?.querySelector<HTMLButtonElement>('.pt-more-btn'); if (!card || !b) return;
+    const check = () => { if (!card.classList.contains('is-open')) { const fits = t.scrollHeight <= t.clientHeight + 2; b.hidden = fits; t.classList.toggle('sv-cut', !fits); } };
+    b.addEventListener('click', () => { const o = card.classList.toggle('is-open'); b.setAttribute('aria-expanded', String(o)); });
+    addEventListener('resize', check); check(); addEventListener('load', check); document.fonts?.ready.then(check);
+  });
   import { initRays } from '../motion/rays';
   document.querySelectorAll<HTMLCanvasElement>('[data-hero-rays]').forEach((c) => initRays(c));
   const header = document.querySelector<HTMLElement>('[data-header]');

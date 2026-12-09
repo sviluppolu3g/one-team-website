@@ -189,3 +189,4 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
 - 09/12: sezione "altri servizi dell area" e "Progetti europei" nelle schede: bottone sotto il titolo.
 - 09/12: pagine servizio: titolo e testo dell header centrati orizzontalmente (scelta utente), secondo bottone dell header secondario.
 - 09/12: pagine servizio: header più basso con titolo e testo più piccoli, sezioni più compatte. Menu Servizi: sottoservizi su una riga (2 colonne, 1 colonna per le aree con al massimo 5 voci).
+- 09/12: pagine servizio: più spazio tra barra di navigazione e titolo; "Leggi di più" nelle card affiancate (Scan to BIM, Integrazione BIM-GIS, Realtà virtuale e tutte le pagine con la stessa impostazione); sezione con testo e una sola voce come due card affiancate (BIM Management e CDE: "CDE Management…" e "Consegna e integrazioni"). Menu a tendina: verificato su tutte le pagine e su tutti i menu, nessuna voce va a capo.
