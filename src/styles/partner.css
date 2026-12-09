@@ -126,3 +126,9 @@
 .tpl-contact .ct-form-sec .pt-head-body { padding-top: 0; max-width: 62ch; }
 @media (max-width: 760px) { .tpl-contact .ct-form-sec .pt-head .ab-title { white-space: normal; } }
 .tpl-contact .ab-hero-copy p:first-child { font-weight: 600; color: #041e42; }
+/* Pagine servizio (09/12) */
+.tpl-svc .sv-hero-btns { margin-top: var(--s-5); }
+.tpl-svc .sv-hero-btns .btn-primary { --btn-bg: #041e42; --btn-fg: #fff; }
+.tpl-svc .sv-hero-btns .btn-primary:hover { --btn-bg: #005bc4; }
+.tpl-svc .sv-desc { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; }
+.tpl-svc .pt-cards .pt-card { min-height: 0; }

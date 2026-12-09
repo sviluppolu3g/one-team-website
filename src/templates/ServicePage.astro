@@ -1,0 +1,142 @@
+---
+// Pagine dei singoli servizi (richiesta LU3G 09/12, prima BIM Implementation): su bianco come le pagine riviste,
+// header senza grafica con titolo e testo centrati, sezioni con titolo a sinistra e testo a destra, voci in card,
+// gli altri servizi dell'area come card a carosello, in fondo il blocco blu con i fasci come nelle altre pagine.
+// Testi solo dal PDF (content/pages.json).
+import Base from '../layouts/Base.astro';
+import '../styles/home.css';
+import '../styles/servizi-hub.css';
+import '../styles/about.css';
+import '../styles/partner.css';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import Flow from '../components/Flow.astro';
+import Button from '../components/Button.astro';
+import Icon from '../components/Icon.astro';
+import { splitSections, groupByH3, byRoute, type Page, type Block } from '../lib/content';
+interface Props { page: Page }
+const { page } = Astro.props;
+const { intro, sections } = splitSections(page);
+const P = (bs: Block[]) => bs.filter((b) => b.type === 'p') as { text: string }[];
+const B = (bs: Block[]) => bs.filter((b) => b.type === 'button') as any[];
+const ctx = page.title;
+const heroB = B(intro);
+type Card = { name: string; ps: { text: string }[]; btns: any[] };
+type Sec = { heading: string; lead: { text: string }[]; btns: any[]; cards: Card[] };
+const raw: Sec[] = sections.map((s) => {
+  const gs = groupByH3(s.blocks);
+  const head = gs[0]?.heading ? undefined : gs[0];
+  return { heading: s.heading!, lead: P(head?.blocks ?? []), btns: B(head?.blocks ?? []), cards: gs.filter((g) => g.heading).map((g) => ({ name: g.heading!, ps: P(g.blocks), btns: B(g.blocks) })) };
+});
+// una sezione di solo testo seguita da una sezione a voci senza testo introduttivo diventa la prima card di quella sezione
+// (BIM Implementation: "Da dove iniziare" + "Regole, standard e strumenti" + "Progetto pilota e formazione")
+const secs: Sec[] = [];
+raw.forEach((s, i) => {
+  const next = raw[i + 1];
+  if (!s.cards.length && !s.btns.length && next && next.cards.length && next.cards.length < 3 && !next.lead.length) { next.cards.unshift({ name: s.heading, ps: s.lead, btns: [] }); return; }
+  secs.push(s);
+});
+const area = page.parent ? byRoute[page.parent] : undefined;
+const desc = (p: Page) => (p.blocks.find((b) => b.type === 'p') as any)?.text as string | undefined;
+const siblings = ((area?.children ?? []) as string[]).filter((r) => r !== page.route).map((r) => byRoute[r]).filter(Boolean).map((p) => ({ href: p.route, name: p.navLabel, desc: desc(p) }));
+// blocco blu finale: titolo e testo del gruppo "Trasformiamo insieme…" della Home, con il bottone di contatto della pagina
+const homeCta = byRoute['/'] ? groupByH3(byRoute['/'].blocks).find((g) => g.heading?.startsWith('Trasformiamo insieme')) : undefined;
+const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(homeCta.blocks)[0], href: '/contatti?da=' + encodeURIComponent(page.route) } : undefined);
+---
+<Base page={page} bodyClass="tpl-servizi tpl-about tpl-partner tpl-eu tpl-svc">
+  <section class="sh-hero ab-hero pt-hero" data-hdr-light aria-labelledby="sv-h1">
+    <div class="container">
+      <Breadcrumb page={page} />
+      <div class="ab-hero-grid">
+        <h1 id="sv-h1" class="sh-h1 ab-h1">{page.h1}</h1>
+        <div class="ab-hero-copy">
+          <Flow blocks={intro.filter((b) => b.type !== 'button')} context={ctx} lead />
+          {heroB.length > 0 && <div class="btn-row sv-hero-btns">{heroB.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="primary" />)}</div>}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {secs.map((s, i) => { const id = `sv-s${i}`; return (
+    <section class="ab-white pt-sec" data-hdr-light aria-labelledby={id}>
+      <div class="container">
+        <div class="pt-head">
+          <h2 id={id} class="sh-title ab-title">{s.heading}</h2>
+          {(s.lead.length > 0 || s.btns.length > 0) && (
+            <div class="pt-head-body">
+              {s.lead.length > 0 && <div class="pt-textblock">{s.lead.map((p) => <p>{p.text}</p>)}</div>}
+              {s.btns.length > 0 && <div class="btn-row">{s.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+            </div>
+          )}
+        </div>
+        {s.cards.length > 0 && (
+          <ul role="list" class="pt-cards">
+            {s.cards.map((c, j) => (
+              <li class="pt-card">
+                <span class="pt-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span>
+                <h3 class="pt-card-title eu-card-title">{c.name}</h3>
+                {c.ps.map((p) => <p class="pt-card-text">{p.text}</p>)}
+                {c.btns.length > 0 && <div class="btn-row pt-card-btns">{c.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </section>
+  ); })}
+
+  {area && siblings.length > 0 && (
+    <section class="ab-white pt-sec hprocess eu-others" data-hdr-light aria-labelledby="sv-area-h">
+      <div class="container">
+        <div class="pt-head">
+          <h2 id="sv-area-h" class="sh-title ab-title">{area.navLabel}</h2>
+          <div class="pt-head-body"><div class="btn-row"><Button href={area.route} label={area.navLabel} linkType="internal" context={ctx} variant="secondary" /></div></div>
+        </div>
+        <div class="hneeds pt-car" data-carousel role="region" aria-roledescription="carosello" aria-label={area.navLabel}>
+          <ul role="list" class="hcar-track pt-track" data-car-track tabindex="0">
+            {siblings.map((p, j) => (
+              <li class="pt-card eu-other" role="group" aria-roledescription="scheda" aria-label={`${j + 1} di ${siblings.length}`}>
+                <a href={p.href}>
+                  <span class="pt-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span>
+                  <h3 class="pt-card-title eu-card-title">{p.name}</h3>
+                  {p.desc && <p class="pt-card-text sv-desc">{p.desc}</p>}
+                  <Icon name="arrow" size={22} class="eu-go" />
+                </a>
+              </li>
+            ))}
+          </ul>
+          <div class="hcar-nav">
+            <button type="button" class="hcar-arrow" data-car-prev aria-label="Precedente"><Icon name="back" size={20} /></button>
+            <button type="button" class="hcar-arrow" data-car-next aria-label="Successiva"><Icon name="arrow" size={20} /></button>
+            <span class="hcar-count tnum" data-car-count aria-live="polite">1 / {siblings.length}</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  )}
+
+  {homeCta && ctaBtn && (
+    <section class="sh-unsure-sec pt-cta" aria-labelledby="sv-cta-h">
+      <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
+      <div class="container">
+        <div class="grid-12 sh-unsure">
+          <div class="sh-unsure-left"><h2 id="sv-cta-h" class="sh-unsure-h">{homeCta.heading}</h2></div>
+          <div class="sh-unsure-body">
+            {P(homeCta.blocks).map((p) => <p>{p.text}</p>)}
+            <div class="btn-row sh-unsure-ctas"><Button href={ctaBtn.href} label={ctaBtn.text} linkType={ctaBtn.linkType} context={ctx} variant="on-dark" /></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  )}
+</Base>
+<script>
+  import '../motion/home'; // caroselli
+  import { initRays } from '../motion/rays';
+  document.querySelectorAll<HTMLCanvasElement>('[data-hero-rays]').forEach((c) => initRays(c));
+  const header = document.querySelector<HTMLElement>('[data-header]');
+  const zones = [...document.querySelectorAll<HTMLElement>('[data-hdr-light]')];
+  if (header && zones.length) {
+    const check = () => { const y = header.offsetHeight + 2; header.classList.toggle('hdr-light', zones.some((z) => { const r = z.getBoundingClientRect(); return r.top <= y && r.bottom > y; })); };
+    addEventListener('scroll', () => requestAnimationFrame(check), { passive: true }); addEventListener('resize', check); check();
+  }
+</script>
