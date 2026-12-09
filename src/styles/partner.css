@@ -97,3 +97,24 @@
 .tpl-eu .eu-car .pt-card:not(.eu-data) .eu-card-title { font-size: clamp(1.8rem, 1.25rem + 1.7vw, 2.6rem); }
 .tpl-eu .eu-car .pt-card { user-select: text; }
 .tpl-eu .eu-car .pt-card.is-open { height: auto; }
+/* Progetti europei: titolo e testo dell'header centrati tra loro (09/12) */
+.tpl-eu .pt-hero .ab-hero-grid { align-items: center; }
+.tpl-eu .pt-hero .ab-hero-copy { padding-top: 0; }
+/* Contatti (09/12) */
+.tpl-contact .ct-form-box { margin-top: clamp(2rem, 1.5rem + 1.5vw, 3rem); padding: clamp(1.5rem, 1rem + 2vw, 3rem); border: 1px solid #c9d5e3; border-radius: var(--radius-m); background: #fff; }
+.tpl-contact .cform { margin: 0; max-width: none; color: #152334; }
+.tpl-contact .cform-note { margin: 0; color: #44566d; }
+.tpl-contact .field label, .tpl-contact .field legend { color: #041e42; }
+[data-theme='dark'] .tpl-contact .field input, [data-theme='dark'] .tpl-contact .field textarea { background: #fff; color: #152334; border-color: #b9c6d6; }
+[data-theme='dark'] .tpl-contact .field input:focus, [data-theme='dark'] .tpl-contact .field textarea:focus { border-color: #005bc4; box-shadow: 0 0 0 3px rgba(0, 91, 196, 0.16); }
+.tpl-contact .choice span { color: #152334; border-color: #b9c6d6; background: #fff; }
+[data-theme='dark'] .tpl-contact .choice input:checked + span { background: #041e42; color: #fff; border-color: #041e42; }
+.tpl-contact .check { color: #152334; }
+.tpl-contact .cform-actions .btn-primary { --btn-bg: #041e42; --btn-fg: #fff; }
+.tpl-contact .cform-actions .btn-primary:hover { --btn-bg: #005bc4; }
+[data-theme='dark'] .tpl-contact .cform-context { color: #152334; border-color: #c9d5e3; }
+.tpl-contact .ct-cards-sec { padding-top: 0; }
+.tpl-contact .ct-card-title { font-size: clamp(1.4rem, 1.1rem + 1vw, 1.9rem); font-weight: 400; font-stretch: 105%; letter-spacing: -0.03em; line-height: 1.15; }
+.tpl-contact .pt-card { min-height: 260px; }
+.tpl-contact .pt-card-btns { margin-top: auto; }
+.tpl-contact .cform-grid { align-items: start; }
