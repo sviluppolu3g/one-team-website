@@ -30,7 +30,12 @@ type Card = { name: string; ps: { text: string }[]; btns: any[]; list?: string[]
 type Sec = { heading: string; lead: { text: string }[]; list: string[]; listDesc?: string[]; btns: any[]; cards: Card[]; row?: boolean };
 // sezioni rimosse su richiesta (LU3G 09/12) e sezioni con il testo sotto il titolo
 const REMOVE = [/^Da quale rete stai partendo/];
-const STACK = [/^Implementare Esri Utility Network/, /^Tecnologie per la (protezione del dato|Cybersecurity)/, /^Dalla prevenzione alla gestione/, /^Dal perimetro alla sicurezza degli accessi/, /^WatchGuard per la sicurezza perimetrale/];
+const STACK = [/^Implementare Esri Utility Network/, /^Tecnologie per la (protezione del dato|Cybersecurity)/, /^Dalla prevenzione alla gestione/, /^Dal perimetro alla sicurezza degli accessi/, /^WatchGuard per la sicurezza perimetrale/, /^Dal problema tecnico alla continuit/, /^Tecnologie per monitoraggio e assistenza/];
+// sezioni con testo sotto il titolo solo in una pagina (LU3G 10/12, Assistenza IT)
+const STACK_PAGE: Record<string, RegExp[]> = { 'assistenza-it': [/^Applicazioni e casi d.uso/] };
+const isStack = (h: string) => STACK.some((r) => r.test(h)) || (STACK_PAGE[page.slug] ?? []).some((r) => r.test(h));
+// sezioni sempre a carosello anche con 3 card (LU3G 10/12)
+const FORCE_CAR = [/^Tecnologie per monitoraggio e assistenza/];
 // elenchi puntati mostrati come carosello di card (LU3G 10/12: "Applicazioni e casi d'uso")
 const LIST_CAR = [/^Applicazioni e casi d.uso/];
 // bottone dell'ultima voce spostato sotto il testo della sezione (LU3G 10/12: "Scopri i prodotti e le tecnologie IT")
@@ -53,7 +58,7 @@ const raw: Sec[] = sections.filter((s) => !REMOVE.some((r) => r.test(s.heading ?
 });
 raw.forEach((s) => {
   if (LIST_CAR.some((r) => r.test(s.heading)) && s.list.length > 3 && !s.cards.length) { s.cards = s.list.map((t) => ({ name: t, ps: [], btns: [] })); s.list = []; }
-  if (STACK.some((r) => r.test(s.heading))) { const lc = s.cards[s.cards.length - 1]; const k = lc ? lc.btns.findIndex((b) => BTN_UP.test(b.text)) : -1; if (k >= 0) s.btns.push(...lc.btns.splice(k, 1)); }
+  if (isStack(s.heading)) { const lc = s.cards[s.cards.length - 1]; const k = lc ? lc.btns.findIndex((b) => BTN_UP.test(b.text)) : -1; if (k >= 0) s.btns.push(...lc.btns.splice(k, 1)); }
 });
 // l'ultimo gruppo h3 della pagina con un bottone di contatto ("Proteggi i dati…") diventa il blocco blu finale
 let cta: { heading: string; ps: { text: string }[]; btns: any[] } | undefined;
@@ -119,7 +124,7 @@ const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(
   {out.map((s, i) => { const id = `sv-s${i}`; return (
     <section class:list={['ab-white', 'pt-sec', { 'sv-row': s.row }]} data-hdr-light aria-labelledby={s.row ? undefined : id} aria-label={s.row ? s.cards.map((c) => c.name).join(', ') : undefined}>
       <div class="container">
-        {!s.row && <div class:list={['pt-head', { 'sv-stack': STACK.some((r) => r.test(s.heading)), 'sv-wide': WIDE.some((r) => r.test(s.heading)) }]}>
+        {!s.row && <div class:list={['pt-head', { 'sv-stack': isStack(s.heading), 'sv-wide': WIDE.some((r) => r.test(s.heading)) }]}>
           <h2 id={id} class="sh-title ab-title">{s.heading}</h2>
           {(s.lead.length > 0 || s.btns.length > 0) && (
             <div class="pt-head-body">
@@ -135,7 +140,7 @@ const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(
             </div>
           )}
         </div>}
-        {s.cards.length > 3 && (
+        {(s.cards.length > 3 || (s.cards.length > 1 && FORCE_CAR.some((r) => r.test(s.heading)))) && (
           <div class="hneeds pt-car" data-carousel role="region" aria-roledescription="carosello" aria-label={s.heading || s.cards.map((c) => c.name).join(', ')}>
             <ul role="list" class:list={['hcar-track', 'pt-track', { 'pt-track-sm sv-track-items': s.cards.every((c) => !c.ps.length) }]} data-car-track tabindex="0">
               {s.cards.map((c, j) => (
@@ -159,7 +164,7 @@ const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(
             </div>
           </div>
         )}
-        {s.cards.length > 0 && s.cards.length <= 3 && (
+        {s.cards.length > 0 && s.cards.length <= 3 && !(s.cards.length > 1 && FORCE_CAR.some((r) => r.test(s.heading))) && (
           <ul role="list" class:list={['pt-cards', `sv-n${s.cards.length}`]}>
             {s.cards.map((c, j) => (
               <li class="pt-card">
