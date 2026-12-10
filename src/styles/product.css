@@ -68,3 +68,15 @@
 .tpl-prod .pd-services .hsvc.is-active:not(:hover) .hsvc-name { color: #041e42; }
 .tpl-prod .pd-services .pt-head { margin-bottom: clamp(1.5rem, 1.2rem + 1vw, 2.5rem); }
 .tpl-prod .pd-services .ab-title { color: #041e42; }
+/* hero uniforme su tutte le pagine prodotto (LU3G 10/12): grafica più piccola, titolo su 2–3 righe, bottoni affiancati */
+.pd-hero { min-height: max(600px, calc(88svh - var(--header-h, 0px))); }
+.pd-hero-copy { grid-column: 1 / span 7; }
+.pd-h1 { font-size: clamp(2.2rem, 1.3rem + 2.6vw, 3.9rem); max-width: none; }
+.pd-ctas { flex-wrap: nowrap; }
+.pd-ctas .btn { white-space: nowrap; }
+.pd-visual { grid-column: 8 / -1; min-height: clamp(320px, 30vw, 460px); margin-right: 0; }
+.pd-visual .area-graphic { inset: -6% 0 -6% -4%; }
+.pd-glow { inset: 12% 10%; }
+@media (max-width: 960px) { .pd-hero-copy, .pd-visual { grid-column: 1 / -1; } .pd-ctas { flex-wrap: wrap; } .pd-visual { margin: var(--s-6) 0 0; } }
+/* servizi collegati: niente linea sotto l'ultima voce, resta la linea di divisione della sezione */
+.tpl-prod .pd-services .hsvc:last-child .hsvc-link { border-bottom: 0; }
