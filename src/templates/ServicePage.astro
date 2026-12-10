@@ -27,7 +27,8 @@ const heroLen = P(intro).reduce((n, p) => n + p.text.length, 0);
 const HERO_LINES: Record<string, number> = { 'analisi-fem': 3, 'formazione-cam': 3 };
 const heroLines = HERO_LINES[page.slug] ?? (heroLen > 333 ? 4 : 0);
 const heroW = heroLines ? `width: min(${Math.round((681 * heroLen) / ((heroLines - 0.4) * 84))}px, 100%); max-width: none` : undefined;
-const heroB = B(intro);
+// header senza bottone nel PDF: si ripete il primo bottone di contatto già presente nella pagina (LU3G 10/12, Formazione e Certificazioni)
+const heroB = B(intro).length ? B(intro) : (B(page.blocks).filter((b) => b.linkType === "contact").slice(0, 1));
 type Card = { name: string; ps: { text: string }[]; btns: any[]; list?: string[]; after?: string[] };
 type Sec = { heading: string; lead: { text: string }[]; list: string[]; listDesc?: string[]; btns: any[]; cards: Card[]; row?: boolean };
 // sezioni rimosse su richiesta (LU3G 09/12) e sezioni con il testo sotto il titolo
