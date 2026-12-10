@@ -1,0 +1,245 @@
+---
+// Pagine dei prodotti One Team (richiesta LU3G 10/12, prima BIP – BIM Inspect Platform):
+// hero sul blu con i fasci che seguono il mouse, logo nei colori originali, grafica tematica più grande;
+// prima sezione centrata su bianco, voci h3 come card, sezioni di solo testo affiancate in colonne,
+// rimandi a servizi collegati, industrie (con le foto scelte) e altri prodotti One Team. Nessun blocco contatto prima del footer.
+// Testi solo dal PDF (content/pages.json).
+import Base from '../layouts/Base.astro';
+import '../styles/home.css';
+import '../styles/servizi-hub.css';
+import '../styles/about.css';
+import '../styles/partner.css';
+import '../styles/product.css';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import Flow from '../components/Flow.astro';
+import Button from '../components/Button.astro';
+import Icon from '../components/Icon.astro';
+import Img from '../components/Img.astro';
+import AreaGraphic from '../components/AreaGraphic.astro';
+import { splitSections, groupByH3, byRoute, asset, areaOf, type Page, type Block } from '../lib/content';
+import { HERO_IMAGE, SECTION_IMAGE } from '../lib/visuals';
+interface Props { page: Page }
+const { page } = Astro.props;
+const { intro, sections } = splitSections(page);
+const P = (bs: Block[]) => bs.filter((b) => b.type === 'p') as { text: string }[];
+const B = (bs: Block[]) => bs.filter((b) => b.type === 'button') as any[];
+const ctx = page.title;
+const heroP = intro.filter((b) => b.type !== 'button');
+const heroB = B(intro);
+// logo del prodotto nei colori originali (logo se disponibile, altrimenti icona)
+const LOGO: Record<string, string> = {
+  bip: 'product.bip.logo', geomaster: 'product.geomaster.logo', 'forma-reflect': 'product.formaReflect.logo', autodoks: 'product.autodoks.logo',
+  planmaster: 'product.planmaster.icon', 'vault-catalog': 'product.vaultCatalog.icon', transmittal: 'product.transmittal.icon',
+};
+const logoOf = (slug: string) => (LOGO[slug] ? asset(LOGO[slug]) : undefined);
+const logo = logoOf(page.slug);
+const area = areaOf(page);
+const figure = SECTION_IMAGE[page.route] ? asset(SECTION_IMAGE[page.route]) : undefined;
+
+type Card = { name: string; ps: { text: string }[]; btns: any[]; list?: string[] };
+type Sec = { kind: 'center' | 'cards' | 'row'; heading: string; ps: { text: string }[]; list: string[]; btns: any[]; cards: Card[] };
+const content = sections.map((s) => ({ ...s, blocks: s.blocks.filter((b) => b.type !== 'component') })).filter((s) => s.blocks.length);
+const comp = sections.flatMap((s) => s.blocks).find((b) => b.type === 'component') as { text: string } | undefined;
+const raw = content.map((s) => {
+  const gs = groupByH3(s.blocks);
+  const head = gs[0]?.heading ? undefined : gs[0];
+  const list = (((head?.blocks.find((b) => b.type === 'list') as any)?.items ?? []) as { text: string }[]).map((i) => i.text);
+  return { heading: s.heading!, ps: P(head?.blocks ?? []), list, btns: B(head?.blocks ?? []), cards: gs.filter((g) => g.heading).map((g) => ({ name: g.heading!, ps: P(g.blocks), btns: B(g.blocks), list: ((g.blocks.find((b) => b.type === 'list') as any)?.items ?? []).map((i: any) => i.text) })) };
+});
+const out: Sec[] = [];
+raw.forEach((s, i) => {
+  if (i === 0 && !s.cards.length) { out.push({ kind: 'center', ...s }); return; }
+  if (s.cards.length) { out.push({ kind: 'cards', ...s }); return; }
+  const prev = out[out.length - 1];
+  const card = { name: s.heading, ps: s.ps, btns: s.btns, list: s.list };
+  if (prev && prev.kind === 'row' && prev.cards.length < 3) prev.cards.push(card);
+  else out.push({ kind: 'row', heading: '', ps: [], list: [], btns: [], cards: [card] });
+});
+// una riga con una sola sezione resta una sezione titolo + testo
+const PAIR_FIX = out.map((s) => (s.kind === 'row' && s.cards.length === 1 ? { ...s, kind: 'center' as const, heading: s.cards[0].name, ps: s.cards[0].ps, btns: s.cards[0].btns, list: s.cards[0].list ?? [], cards: [] } : s));
+
+// servizi collegati: bottoni della pagina verso un servizio + servizi che rimandano a questo prodotto
+const J = (p: Page) => JSON.stringify(p.blocks);
+const all = Object.values(byRoute) as Page[];
+const svcRoutes = [...new Set([
+  ...B(page.blocks).map((b) => (b.href as string).split(/[?#]/)[0]).filter((h) => /^\/servizi\/[^/]+\/[^/]+$/.test(h) || /^\/servizi\/[^/]+$/.test(h)),
+  ...all.filter((p) => (p.template === 'service' || p.template === 'service-area') && (J(p).includes(`"${page.route}"`) || J(p).includes(`"${page.route}#`))).map((p) => p.route),
+])].filter((r) => byRoute[r]);
+const desc = (p: Page) => (p.blocks.find((b) => b.type === 'p') as any)?.text as string | undefined;
+const services = svcRoutes.map((r) => byRoute[r]).map((p) => ({ href: p.route, name: p.navLabel, desc: desc(p) }));
+// industrie correlate (componente del PDF) con le foto scelte da LU3G
+const indPages = all.filter((p) => /^\/industrie\/[^/]+$/.test(p.route));
+const industries = comp ? indPages.filter((p) => comp.text.includes(p.navLabel)).map((p) => ({ href: p.route, name: p.navLabel, img: HERO_IMAGE[p.route] ? asset(HERO_IMAGE[p.route]) : undefined })) : [];
+// altri prodotti One Team
+const family = page.parent ? byRoute[page.parent] : undefined;
+const others = ((family?.children ?? []) as string[]).filter((r) => r !== page.route).map((r) => byRoute[r]).filter(Boolean).map((p) => ({ href: p.route, name: p.navLabel, desc: desc(p), logo: logoOf(p.slug) }));
+---
+<Base page={page} bodyClass={`tpl-servizi tpl-about tpl-partner tpl-eu tpl-svc tpl-prod prod-${page.slug}`}>
+  <section class="pd-hero" aria-labelledby="pd-h1">
+    <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
+    <div class="container pd-hero-inner">
+      <Breadcrumb page={page} />
+      <div class="pd-hero-grid">
+        <div class="pd-hero-copy">
+          {logo && <div class="pd-logo"><img src={logo.src} alt={logo.alt} width={logo.width} height={logo.height} /></div>}
+          <h1 id="pd-h1" class="pd-h1">{page.h1}</h1>
+          <div class="pd-intro"><Flow blocks={heroP} context={ctx} lead /></div>
+          {heroB.length > 0 && <div class="btn-row pd-ctas">{heroB.map((b, i) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant={i === 0 ? 'primary' : 'on-dark'} />)}</div>}
+        </div>
+        <div class="pd-visual">
+          <div class="pd-glow" aria-hidden="true"></div>
+          <AreaGraphic area={area} level="expressive" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {PAIR_FIX.map((s, i) => { const id = `pd-s${i}`; return (
+    s.kind === 'center' ? (
+      <section class="ab-white pt-sec pd-center" data-hdr-light aria-labelledby={id}>
+        <div class="container">
+          <div class="pd-center-box">
+            <h2 id={id} class="sh-title ab-title">{s.heading}</h2>
+            {s.ps.length > 0 && <div class="pt-textblock">{s.ps.map((p) => <p>{p.text}</p>)}</div>}
+            {s.list.length > 0 && <ul role="list" class="sv-list">{s.list.map((t) => <li>{t}</li>)}</ul>}
+            {s.btns.length > 0 && <div class="btn-row">{s.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+          </div>
+          {i === 0 && figure && <div class="pd-figure"><Img src={figure.src} alt={figure.alt} width={figure.width} height={figure.height} sizes="(max-width: 960px) 100vw, 1100px" /></div>}
+        </div>
+      </section>
+    ) : s.kind === 'cards' ? (
+      <section class="ab-white pt-sec pd-cards" data-hdr-light aria-labelledby={id}>
+        <div class="container">
+          <div class="pt-head">
+            <h2 id={id} class="sh-title ab-title">{s.heading}</h2>
+            {(s.ps.length > 0 || s.btns.length > 0) && <div class="pt-head-body">
+              {s.ps.length > 0 && <div class="pt-textblock">{s.ps.map((p) => <p>{p.text}</p>)}</div>}
+              {s.list.length > 0 && <ul role="list" class="sv-list">{s.list.map((t) => <li>{t}</li>)}</ul>}
+              {s.btns.length > 0 && <div class="btn-row">{s.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+            </div>}
+          </div>
+          <ul role="list" class:list={['pt-cards', `sv-n${Math.min(s.cards.length, 3)}`, 'pd-grid']}>
+            {s.cards.map((c, j) => (
+              <li class="pt-card">
+                <span class="pd-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span>
+                <h3 class="pt-card-title eu-card-title">{c.name}</h3>
+                <div class="sv-body sv-clamp" data-sv-more>
+                  {c.ps.map((p) => <p class="pt-card-text">{p.text}</p>)}
+                  {c.list && c.list.length > 0 && <ul role="list" class="sv-list">{c.list.map((t) => <li>{t}</li>)}</ul>}
+                </div>
+                <button type="button" class="pt-more-btn" aria-expanded="false" hidden><span class="sa-more-open">Leggi di più</span><span class="sa-more-close">Mostra meno</span></button>
+                {c.btns.length > 0 && <div class="btn-row pt-card-btns">{c.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    ) : (
+      <section class="ab-white pt-sec sv-row pd-row" data-hdr-light aria-label={s.cards.map((c) => c.name).join(', ')}>
+        <div class="container">
+          <ul role="list" class:list={['pt-cards', `sv-n${s.cards.length}`]}>
+            {s.cards.map((c) => (
+              <li class="pt-card">
+                <h2 class="pt-card-title eu-card-title">{c.name}</h2>
+                <div class="sv-body sv-clamp" data-sv-more>
+                  {c.ps.map((p) => <p class="pt-card-text">{p.text}</p>)}
+                  {c.list && c.list.length > 0 && <ul role="list" class="sv-list">{c.list.map((t) => <li>{t}</li>)}</ul>}
+                </div>
+                <button type="button" class="pt-more-btn" aria-expanded="false" hidden><span class="sa-more-open">Leggi di più</span><span class="sa-more-close">Mostra meno</span></button>
+                {c.btns.length > 0 && <div class="btn-row pt-card-btns">{c.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    )
+  ); })}
+
+  {services.length > 0 && (
+    <section class="pt-sec eu-others sv-area-blue pd-services" aria-labelledby="pd-svc-h">
+      <div class="container">
+        <div class="pt-head">
+          <h2 id="pd-svc-h" class="sh-title ab-title">{byRoute['/servizi']?.navLabel ?? 'Servizi'}</h2>
+        </div>
+        <ol role="list" class="hservices-list sv-area-list" data-sv-index>
+          {services.map((p, j) => (
+            <li class="hsvc" data-idx={j}>
+              <a href={p.href} class="hsvc-link">
+                <span class="hsvc-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span>
+                <span class="hsvc-name">{p.name}</span>
+                {p.desc && <span class="hsvc-desc">{p.desc}</span>}
+                <Icon name="arrow" size={22} class="hsvc-go" />
+              </a>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  )}
+
+  {industries.length > 0 && (
+    <section class="ab-white pt-sec pd-ind" data-hdr-light aria-labelledby="pd-ind-h">
+      <div class="container">
+        <div class="sv-rel-head"><h2 id="pd-ind-h" class="sv-rel-title">{byRoute['/industrie']?.navLabel}</h2><a class="sv-rel-all" href="/industrie">{byRoute['/industrie']?.navLabel}<Icon name="arrow" size={18} /></a></div>
+        <ul role="list" class="pd-ind-grid">
+          {industries.map((it) => (
+            <li class="sh-ind-card"><a href={it.href}>
+              {it.img && <Img src={it.img.src} alt="" width={it.img.width} height={it.img.height} class="sh-ind-img" sizes="(max-width: 760px) 100vw, 33vw" />}
+              <span class="sh-ind-name">{it.name}</span>
+              <Icon name="arrow" size={22} class="sh-ind-go" />
+            </a></li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  {family && others.length > 0 && (
+    <section class="ab-white pt-sec pd-others" data-hdr-light aria-labelledby="pd-oth-h">
+      <div class="container">
+        <div class="sv-rel-head"><h2 id="pd-oth-h" class="sv-rel-title">{family.navLabel}</h2><a class="sv-rel-all" href={family.route}>{family.navLabel}<Icon name="arrow" size={18} /></a></div>
+        <div class="pd-oth-car" data-carousel role="region" aria-roledescription="carosello" aria-label={family.navLabel}>
+          <ul role="list" class="hcar-track pd-oth-track" data-car-track tabindex="0">
+            {others.map((o, j) => (
+              <li class="pd-oth" role="group" aria-roledescription="scheda" aria-label={`${j + 1} di ${others.length}`}>
+                <a href={o.href}>
+                  <span class="pd-oth-top"><span class="pd-oth-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span><Icon name="arrow" size={20} class="pd-oth-go" /></span>
+                  <span class="pd-oth-name">{o.name}</span>
+                  {o.desc && <span class="pd-oth-desc">{o.desc}</span>}
+                </a>
+              </li>
+            ))}
+          </ul>
+          <div class="hcar-nav">
+            <button type="button" class="hcar-arrow" data-car-prev aria-label="Precedente"><Icon name="back" size={20} /></button>
+            <button type="button" class="hcar-arrow" data-car-next aria-label="Successiva"><Icon name="arrow" size={20} /></button>
+            <span class="hcar-count tnum" data-car-count aria-live="polite">1 / {others.length}</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  )}
+</Base>
+<script>
+  import '../motion/home'; // caroselli
+  import { initRays } from '../motion/rays';
+  document.querySelectorAll<HTMLCanvasElement>('[data-hero-rays]').forEach((c) => initRays(c));
+  document.querySelectorAll<HTMLElement>('[data-sv-more]').forEach((t) => {
+    const card = t.closest('.pt-card'); const b = card?.querySelector<HTMLButtonElement>('.pt-more-btn'); if (!card || !b) return;
+    const check = () => { if (!card.classList.contains('is-open')) { const fits = t.scrollHeight <= t.clientHeight + 2; b.hidden = fits; t.classList.toggle('sv-cut', !fits); } };
+    b.addEventListener('click', () => { const o = card.classList.toggle('is-open'); b.setAttribute('aria-expanded', String(o)); });
+    addEventListener('resize', check); check(); addEventListener('load', check); document.fonts?.ready.then(check);
+  });
+  document.querySelectorAll<HTMLElement>('[data-sv-index]').forEach((box) => {
+    const items = [...box.querySelectorAll<HTMLElement>('[data-idx]')];
+    const show = (i: number) => items.forEach((it, k) => it.classList.toggle('is-active', k === i));
+    items.forEach((it, i) => { it.addEventListener('pointerenter', () => show(i)); it.querySelector('a')?.addEventListener('focus', () => show(i)); });
+    show(0);
+  });
+  const header = document.querySelector<HTMLElement>('[data-header]');
+  const zones = [...document.querySelectorAll<HTMLElement>('[data-hdr-light]')];
+  if (header && zones.length) {
+    const check = () => { const y = header.offsetHeight + 2; header.classList.toggle('hdr-light', zones.some((z) => { const r = z.getBoundingClientRect(); return r.top <= y && r.bottom > y; })); };
+    addEventListener('scroll', () => requestAnimationFrame(check), { passive: true }); addEventListener('resize', check); check();
+  }
+</script>
