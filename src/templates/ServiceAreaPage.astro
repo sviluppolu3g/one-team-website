@@ -81,8 +81,8 @@ const two = (ps: { text: string }[]) => {
 };
 const startIdx = (i: number) => { let c = 0; for (const j of [...listRun].sort((x, y) => x - y)) { if (j >= i) break; c += heads(sections[j].blocks).length; } return c; };
 const id = (i: number) => `sa-s${i}`;
-// barra di ancore sotto l'header solo nelle aree di servizio (LU3G 10/12): una voce per sezione, esclusa la call to action finale
-const ancOrder = page.route.startsWith('/servizi/') ? order.filter((i) => kind(i) !== 'cta') : [];
+// barra di ancore rimossa dalle pagine generali dei servizi (LU3G 10/12): resta solo su sottoservizi e prodotti
+const ancOrder: number[] = [];
 const ancList = anchorItems(ancOrder.map((i) => (i === firstList ? { id: 'servizi', label: anchorLabel(sections[i].heading ?? '') } : { heading: sections[i].heading ?? '' })));
 const sid = (i: number) => { const k = ancOrder.indexOf(i); return k >= 0 ? ancList[k].id : undefined; };
 ---
@@ -164,7 +164,7 @@ const sid = (i: number) => { const k = ancOrder.indexOf(i); return k >= 0 ? ancL
       </div>
     </section>); }
     if (k === 'list') { const base = startIdx(i); return (
-    <section id={sid(i)} data-anav-target class:list={['hservices sh-services sa-services', { 'sa-services-cont': oi > 0 && listRun.has(order[oi - 1]) }]} data-hdr-light aria-labelledby={id(i)}>
+    <section id={sid(i) ?? (i === firstList ? 'servizi' : undefined)} data-anav-target class:list={['hservices sh-services sa-services', { 'sa-services-cont': oi > 0 && listRun.has(order[oi - 1]) }]} data-hdr-light aria-labelledby={id(i)}>
       <div class="container">
         <h2 id={id(i)} class="t-h2 hsec-title">{s.heading}</h2>
         {(() => { const lg = groupByH3(s.blocks).find((g) => !g.heading); return lg && (P(lg.blocks).length > 0 || L(lg.blocks).length > 0) && (
