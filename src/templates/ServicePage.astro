@@ -103,6 +103,8 @@ const clampLong = (c: Card) => [...c.ps.map((p) => p.text), ...(c.list ?? []), .
 const TIGHT = ['formazione-cam', 'gestione-della-documentazione-tecnica'];
 // caroselli laterali alternati con quelli che partono da sinistra (LU3G 10/12: "non tutti")
 const SIDE = new Set(out.map((s, i) => (!s.row && s.heading && s.cards.length > 3 && !isStack(s.heading) && !LIST_CAR.some((r) => r.test(s.heading)) && !s.list.length && s.lead.reduce((n, p) => n + p.text.length, 0) < 450 ? i : -1)).filter((i) => i >= 0).filter((_, k) => k % 2 === 0));
+// "Applicazioni e casi d'uso" sempre con titolo e testo a sinistra e carosello a destra (LU3G 10/12)
+out.forEach((s, i) => { if (LIST_CAR.some((r) => r.test(s.heading)) && s.cards.length > 3) SIDE.add(i); });
 const area = page.parent ? byRoute[page.parent] : undefined;
 // sezioni sul blu alternate a quelle bianche nella parte centrale della pagina (LU3G 10/12); l'ultima resta bianca perché segue il blocco blu dei servizi
 const BLUE = new Set(out.map((_, i) => i).filter((i) => i % 2 === 1 && i < out.length - 1));
