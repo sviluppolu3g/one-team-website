@@ -201,3 +201,4 @@ Raccogliere il feedback della revisione creativa LU3G e applicarlo; in parallelo
 - 10/12/2026 — Automation Engineering per il BIM: 'Scegliere l'attività e la tecnologia' con il suo testo come prima di 3 card, con le due voci. Verificato con Playwright.
 - 10/12/2026 — Pagine dei sottoservizi: altri servizi dell'area come elenco nello stile 'Servizi per la digitalizzazione aziendale' della Home (numero, nome, descrizione della voce attiva, freccia), sul blu. Verificato con Playwright.
 - 10/12/2026 — Caroselli laterali dei sottoservizi: le card proseguono fino al bordo destro dello schermo (margine annullato da una regola generica). Verificato a 1288/1440/1920 px senza scroll orizzontale.
+- 10/12/2026 — Casi d'uso: card più ampie e numerate (numero grande in alto, voce in basso); tutti i caroselli dei sottoservizi proseguono fino al bordo destro dello schermo. Verificato a 390 e 1440 px su tutte le 42 pagine, senza scroll orizzontale.

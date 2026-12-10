@@ -268,3 +268,16 @@
 /* caroselli laterali: le card proseguono fino al bordo destro dello schermo (LU3G 10/12) */
 .tpl-svc .sv-side .hneeds.pt-car { margin-right: calc(-1 * var(--gutter) - max(0px, (100vw - var(--container)) / 2)); }
 @media (max-width: 960px) { .tpl-svc .sv-side .hneeds.pt-car { margin-right: calc(-1 * var(--gutter)); } }
+/* Casi d'uso (voci senza testo): card più ampie e numerate (LU3G 10/12) */
+.tpl-svc .sv-track-items { --card-w: clamp(300px, 27vw, 420px); }
+.tpl-svc .sv-side .hcar-track.sv-track-items { --card-w: clamp(300px, 27vw, 420px); }
+.tpl-svc .sv-track-items .pt-card { min-height: 0; display: flex; flex-direction: column; justify-content: space-between; gap: var(--s-6); padding: clamp(1.5rem, 1.1rem + 1vw, 2.25rem); }
+.tpl-svc .sv-track-items .pt-card .pt-idx { display: block; font-family: var(--font-mono); font-size: clamp(2rem, 1.5rem + 1.4vw, 3rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1; color: #005bc4; }
+.tpl-svc .sv-blue .sv-track-items .pt-card .pt-idx { color: #7fb6f8; }
+.tpl-svc .sv-track-items .pt-card .pt-card-title.eu-card-title { margin-top: auto; }
+/* tutti i caroselli dei sottoservizi proseguono fino al bordo destro dello schermo (LU3G 10/12) */
+.tpl-svc .pt-sec .pt-car { margin-right: calc(-1 * var(--gutter) - max(0px, (100vw - var(--container)) / 2)); }
+.tpl-svc .pt-sec .pt-track { --card-w: calc((min(100vw, var(--container)) - 2 * var(--gutter) - 2 * var(--col-gap)) / 3); padding-right: var(--gutter); }
+.tpl-svc .pt-sec .pt-track.sv-track-items { --card-w: clamp(280px, 24vw, 380px); }
+.tpl-svc .sv-side .hcar-track.sv-track-items { --card-w: clamp(280px, 24vw, 380px); }
+@media (max-width: 960px) { .tpl-svc .pt-sec .pt-car { margin-right: calc(-1 * var(--gutter)); } .tpl-svc .pt-sec .pt-track { --card-w: 78vw; } }
