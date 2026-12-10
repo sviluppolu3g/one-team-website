@@ -12,7 +12,9 @@ import Breadcrumb from '../components/Breadcrumb.astro';
 import Flow from '../components/Flow.astro';
 import Button from '../components/Button.astro';
 import Icon from '../components/Icon.astro';
-import { splitSections, groupByH3, byRoute, type Page, type Block } from '../lib/content';
+import Img from '../components/Img.astro';
+import { splitSections, groupByH3, byRoute, asset, type Page, type Block } from '../lib/content';
+import { HERO_IMAGE, HERO_LOGO } from '../lib/visuals';
 interface Props { page: Page }
 const { page } = Astro.props;
 const { intro, sections } = splitSections(page);
@@ -95,13 +97,42 @@ if (MERGE.includes(page.slug)) for (let i = out.length - 1; i > 0; i--) { if (ou
 // card con testi lunghi: "Leggi di più" (richiesta LU3G 10/12, Formazione CAM e Documentazione tecnica)
 const clampLong = (c: Card) => [...c.ps.map((p) => p.text), ...(c.list ?? []), ...(c.after ?? [])].join(' ').length > (TIGHT.includes(page.slug) ? 150 : 320);
 const TIGHT = ['formazione-cam', 'gestione-della-documentazione-tecnica'];
+// caroselli laterali alternati con quelli che partono da sinistra (LU3G 10/12: "non tutti")
+const SIDE = new Set(out.map((s, i) => (!s.row && s.heading && s.cards.length > 3 && !isStack(s.heading) && !s.list.length && s.lead.reduce((n, p) => n + p.text.length, 0) < 450 ? i : -1)).filter((i) => i >= 0).filter((_, k) => k % 2 === 0));
 const area = page.parent ? byRoute[page.parent] : undefined;
+// sezioni sul blu alternate a quelle bianche nella parte centrale della pagina (LU3G 10/12); l'ultima resta bianca perché segue il blocco blu dei servizi
+const BLUE = new Set(out.map((_, i) => i).filter((i) => i % 2 === 1 && i < out.length - 1));
 // titolo della sezione di rimando: "Servizi GIS", "Servizi Manufacturing"… (richiesta LU3G 09/12)
 const SERV = ['/servizi/gis', '/servizi/manufacturing', '/servizi/asset-management', '/servizi/system-integration-sviluppo'];
 const areaLabel = area ? (SERV.includes(area.route) && !/^Servizi/.test(area.navLabel) ? `Servizi ${area.navLabel}` : area.navLabel) : '';
 const desc = (p: Page) => (p.blocks.find((b) => b.type === 'p') as any)?.text as string | undefined;
 const siblings = ((area?.children ?? []) as string[]).filter((r) => r !== page.route).map((r) => byRoute[r]).filter(Boolean).map((p) => ({ href: p.route, name: p.navLabel, desc: desc(p) }));
 // rimandi alle altre voci del sito (richiesta LU3G 09/12)
+// rimandi specifici a industrie e prodotti (LU3G 10/12): collegamenti diretti del PDF tra servizio, industrie e prodotti;
+// se mancano, quelli dell'area del servizio. Foto delle industrie già scelte da LU3G, loghi dei prodotti dove disponibili.
+const J = (p: Page) => JSON.stringify(p.blocks);
+const allPages = Object.values(byRoute) as Page[];
+const indPages = allPages.filter((p) => /^\/industrie\/[^/]+$/.test(p.route));
+const prodPages = allPages.filter((p) => /^\/prodotti\//.test(p.route));
+const linksTo = (p: Page, r: string) => J(p).includes(`"${r}"`) || J(p).includes(`"${r}#`);
+const hrefsIn = (p: Page | undefined, re: RegExp) => [...new Set((p ? [...J(p).matchAll(/"href":"([^"#]+)/g)].map((m) => m[1]) : []).filter((h) => re.test(h)))];
+const pickInd = (r: string, own?: Page) => indPages.filter((x) => linksTo(x, r) || hrefsIn(own, /^\/industrie\//).includes(x.route));
+const pickProd = (r: string, own?: Page) => { const l = [...hrefsIn(own, /^\/prodotti\//), ...prodPages.filter((x) => linksTo(x, r)).map((x) => x.route)]; const u = [...new Set(l)]; return u.filter((h) => !u.some((o) => o !== h && o.startsWith(h + '/'))); };
+let relInd = pickInd(page.route, page);
+if (!relInd.length && area) relInd = indPages.filter((x) => linksTo(x, area.route) || J(x).includes(`"${area.route}/`));
+let relProd = pickProd(page.route, page);
+if (!relProd.length && area) { const u = [...new Set([...pickProd(area.route, area), ...prodPages.filter((x) => J(x).includes(`"${area.route}/`)).map((x) => x.route)])]; relProd = u.filter((h) => !u.some((o) => o !== h && o.startsWith(h + '/'))); }
+// correzioni puntuali dove i collegamenti d'area non sono pertinenti al singolo servizio
+const REL_FIX: Record<string, { ind?: string[]; prod?: string[] }> = {
+  'formazione-autodesk-per-la-progettazione-meccanica-e-la-produzione': { ind: ['/industrie/industria-manifatturiera'], prod: ['/prodotti/autodesk'] },
+  'formazione-per-il-bim-management': { prod: ['/prodotti/autodesk'] },
+};
+if (area?.route === '/servizi/bim' && page.slug !== 'integrazione-bim-gis') relProd = relProd.filter((r) => r !== '/prodotti/esri');
+const fix = REL_FIX[page.slug];
+if (fix?.ind) relInd = fix.ind.map((r) => byRoute[r]).filter(Boolean);
+if (fix?.prod) relProd = fix.prod;
+const indCards = relInd.slice(0, 3).map((p) => ({ href: p.route, name: p.navLabel, img: HERO_IMAGE[p.route] ? asset(HERO_IMAGE[p.route]) : undefined }));
+const prodCards = relProd.map((r) => byRoute[r]).filter(Boolean).slice(0, 3).map((p) => ({ href: p.route, name: p.navLabel, desc: desc(p), logo: HERO_LOGO[p.route] ? asset(HERO_LOGO[p.route]) : undefined }));
 const hubs = ['/industrie', '/prodotti', '/progetti-innovazione'].map((r) => byRoute[r]).filter(Boolean).map((p) => ({ href: p.route, name: p.navLabel, desc: desc(p) }));
 // blocco blu finale: titolo e testo del gruppo "Trasformiamo insieme…" della Home, con il bottone di contatto della pagina
 const homeCta = byRoute['/'] ? groupByH3(byRoute['/'].blocks).find((g) => g.heading?.startsWith('Trasformiamo insieme')) : undefined;
@@ -121,8 +152,43 @@ const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(
     </div>
   </section>
 
-  {out.map((s, i) => { const id = `sv-s${i}`; return (
-    <section class:list={['ab-white', 'pt-sec', { 'sv-row': s.row }]} data-hdr-light aria-labelledby={s.row ? undefined : id} aria-label={s.row ? s.cards.map((c) => c.name).join(', ') : undefined}>
+  {out.map((s, i) => { const id = `sv-s${i}`;
+    // alcuni caroselli impostati come "La soluzione parte dai processi" in Home: titolo e testo a sinistra, carosello a destra fino al bordo (LU3G 10/12)
+    const side = SIDE.has(i);
+    if (side) return (
+    <section class:list={['pt-sec', 'sv-side', BLUE.has(i) ? 'sv-blue' : 'ab-white']} data-hdr-light={BLUE.has(i) ? undefined : ''} aria-labelledby={id}>
+      <div class="container sv-side-grid">
+        <div class="sv-side-head">
+          <h2 id={id} class="sh-title ab-title">{s.heading}</h2>
+          {s.lead.length > 0 && <div class="pt-textblock">{s.lead.map((p) => <p>{p.text}</p>)}</div>}
+          {s.btns.length > 0 && <div class="btn-row">{s.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+        </div>
+        <div class="hneeds pt-car" data-carousel role="region" aria-roledescription="carosello" aria-label={s.heading}>
+          <ul role="list" class:list={['hcar-track', { 'sv-track-items': s.cards.every((c) => !c.ps.length) }]} data-car-track tabindex="0">
+            {s.cards.map((c, j) => (
+              <li class="pt-card" role="group" aria-roledescription="scheda" aria-label={`${j + 1} di ${s.cards.length}`}>
+                <span class="pt-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span>
+                <h3 class="pt-card-title eu-card-title">{c.name}</h3>
+                <div class="sv-body sv-clamp" data-sv-more>
+                  {c.ps.map((p) => <p class="pt-card-text">{p.text}</p>)}
+                  {c.list && c.list.length > 0 && <ul role="list" class="sv-list">{c.list.map((t) => <li>{t}</li>)}</ul>}
+                </div>
+                <button type="button" class="pt-more-btn" aria-expanded="false" hidden><span class="sa-more-open">Leggi di più</span><span class="sa-more-close">Mostra meno</span></button>
+                {c.btns.length > 0 && <div class="btn-row pt-card-btns">{c.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+              </li>
+            ))}
+          </ul>
+          <div class="hcar-nav">
+            <button type="button" class="hcar-arrow" data-car-prev aria-label="Precedente"><Icon name="back" size={20} /></button>
+            <button type="button" class="hcar-arrow" data-car-next aria-label="Successiva"><Icon name="arrow" size={20} /></button>
+            <span class="hcar-count tnum" data-car-count aria-live="polite">1 / {s.cards.length}</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    );
+    return (
+    <section class:list={['pt-sec', BLUE.has(i) ? 'sv-blue' : 'ab-white', { 'sv-row': s.row }]} data-hdr-light={BLUE.has(i) ? undefined : ''} aria-labelledby={s.row ? undefined : id} aria-label={s.row ? s.cards.map((c) => c.name).join(', ') : undefined}>
       <div class="container">
         {!s.row && <div class:list={['pt-head', { 'sv-stack': isStack(s.heading), 'sv-wide': WIDE.some((r) => r.test(s.heading)) }]}>
           <h2 id={id} class="sh-title ab-title">{s.heading}</h2>
@@ -215,17 +281,41 @@ const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(
     </section>
   )}
 
-  <section class="ab-white ab-hubs sv-hubs" data-hdr-light aria-label="Altre sezioni del sito">
+  <section class="ab-white sv-rel" data-hdr-light aria-label="Industrie e prodotti collegati">
     <div class="container">
-      <ul role="list" class="ab-hub-grid">
-        {hubs.map((h) => (
-          <li><a class="ab-hub" href={h.href}>
-            <span class="ab-hub-name">{h.name}</span>
-            {h.desc && <span class="ab-hub-desc">{h.desc}</span>}
-            <span class="ab-hub-go"><Icon name="arrow" size={22} /></span>
-          </a></li>
-        ))}
-      </ul>
+      <div class="sv-rel-grid">
+        <div class="sv-rel-col">
+          <div class="sv-rel-head"><h2 class="sv-rel-title">{byRoute['/industrie']?.navLabel ?? 'Industrie'}</h2><a class="sv-rel-all" href="/industrie">{byRoute['/industrie']?.navLabel}<Icon name="arrow" size={18} /></a></div>
+          {indCards.length > 0 ? (
+            <ul role="list" class:list={['sv-rel-ind', `sv-rel-n${indCards.length}`]}>
+              {indCards.map((it) => (
+                <li class="sh-ind-card"><a href={it.href}>
+                  {it.img && <Img src={it.img.src} alt="" width={it.img.width} height={it.img.height} class="sh-ind-img" sizes="300px" />}
+                  <span class="sh-ind-name">{it.name}</span>
+                  <Icon name="arrow" size={22} class="sh-ind-go" />
+                </a></li>
+              ))}
+            </ul>
+          ) : (
+            <ul role="list" class="sv-rel-prod">{hubs.filter((h) => h.href === '/industrie').map((h) => (
+              <li><a class="ab-hub" href={h.href}><span class="ab-hub-name">{h.name}</span>{h.desc && <span class="ab-hub-desc">{h.desc}</span>}<span class="ab-hub-go"><Icon name="arrow" size={22} /></span></a></li>
+            ))}</ul>
+          )}
+        </div>
+        <div class="sv-rel-col">
+          <div class="sv-rel-head"><h2 class="sv-rel-title">{byRoute['/prodotti']?.navLabel ?? 'Prodotti'}</h2><a class="sv-rel-all" href="/prodotti">{byRoute['/prodotti']?.navLabel}<Icon name="arrow" size={18} /></a></div>
+          <ul role="list" class="sv-rel-prod">
+            {(prodCards.length ? prodCards : hubs.filter((h) => h.href === '/prodotti').map((h) => ({ ...h, logo: undefined }))).map((p) => (
+              <li><a class="ab-hub sv-prod" href={p.href}>
+                {p.logo && <Img src={p.logo.src} alt="" width={p.logo.width} height={p.logo.height} class="sv-prod-logo" sizes="160px" />}
+                <span class="ab-hub-name">{p.name}</span>
+                {p.desc && <span class="ab-hub-desc">{p.desc}</span>}
+                <span class="ab-hub-go"><Icon name="arrow" size={22} /></span>
+              </a></li>
+            ))}
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 

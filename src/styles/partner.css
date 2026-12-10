@@ -170,15 +170,15 @@
 /* pagine servizio: carosello degli altri servizi sul blu (09/12) */
 [data-theme="dark"] .tpl-svc .pt-sec.sv-area-blue, .tpl-svc .sv-area-blue { position: relative; background: #041e42; color: #fff; padding-block: clamp(3.5rem, 2.8rem + 2.5vw, 5.5rem); }
 .tpl-svc .sv-area-blue .ab-title { color: #fff; font-weight: 300 !important; font-stretch: 105% !important; letter-spacing: -0.035em !important; font-size: clamp(2.07rem, 1.08rem + 4.14vw, 4.5rem); line-height: 1.02; margin: 0; }
-.tpl-svc .sv-area-blue .pt-card { background: rgba(255, 255, 255, 0.04); border-color: rgba(127, 182, 248, 0.28); }
-.tpl-svc .sv-area-blue .pt-card:hover { border-color: #7fb6f8; }
-.tpl-svc .sv-area-blue .pt-card-title { color: #fff; }
-.tpl-svc .sv-area-blue .pt-card-text { color: rgba(255, 255, 255, 0.78); }
-.tpl-svc .sv-area-blue .pt-idx, .tpl-svc .sv-area-blue .eu-go { color: #7fb6f8; }
-.tpl-svc .sv-area-blue .hcar-count { color: rgba(255, 255, 255, 0.75); }
-.tpl-svc .sv-area-blue .btn-secondary { --btn-bg: transparent; --btn-fg: #fff; border-color: rgba(255, 255, 255, 0.6); color: #fff; }
-.tpl-svc .sv-area-blue .btn-secondary:hover { --btn-bg: #fff; --btn-fg: #041e42; color: #041e42; }
-.tpl-svc .sv-area-blue + .ab-white { border-top: 0; }
+.tpl-svc :is(.sv-area-blue, .sv-blue) .pt-card { background: rgba(255, 255, 255, 0.04); border-color: rgba(127, 182, 248, 0.28); }
+.tpl-svc :is(.sv-area-blue, .sv-blue) .pt-card:hover { border-color: #7fb6f8; }
+.tpl-svc :is(.sv-area-blue, .sv-blue) .pt-card-title { color: #fff; }
+.tpl-svc :is(.sv-area-blue, .sv-blue) .pt-card-text { color: rgba(255, 255, 255, 0.78); }
+.tpl-svc :is(.sv-area-blue, .sv-blue) .pt-idx, .tpl-svc .sv-area-blue .eu-go { color: #7fb6f8; }
+.tpl-svc :is(.sv-area-blue, .sv-blue) .hcar-count { color: rgba(255, 255, 255, 0.75); }
+.tpl-svc :is(.sv-area-blue, .sv-blue) .btn-secondary { --btn-bg: transparent; --btn-fg: #fff; border-color: rgba(255, 255, 255, 0.6); color: #fff; }
+.tpl-svc :is(.sv-area-blue, .sv-blue) .btn-secondary:hover { --btn-bg: #fff; --btn-fg: #041e42; color: #041e42; }
+.tpl-svc :is(.sv-area-blue, .sv-blue) + .ab-white { border-top: 0; }
 /* pagine servizio (09/12, round 4) */
 .tpl-svc .sv-clamp { max-height: 7.9rem; }
 .tpl-svc .sv-clamp-head { max-height: 12.5rem; }
@@ -209,3 +209,49 @@
 .tpl-svc .sv-track-items .pt-card .pt-card-title.eu-card-title { font-size: clamp(1.4rem, 1.2rem + 0.5vw, 1.7rem); line-height: 1.2; }
 .tpl-svc.sv-compact .pt-head { margin-bottom: clamp(1.5rem, 1.2rem + 1vw, 2.25rem); }
 @media (max-width: 760px) { .tpl-svc .sv-wide .ab-title, .tpl-svc .sv-wide .pt-head-body { grid-column: 1 / -1; } }
+/* Caroselli laterali come "La soluzione parte dai processi" in Home (LU3G 10/12) */
+.tpl-svc .sv-side-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--col-gap); align-items: start; }
+.tpl-svc .sv-side-head { grid-column: 1 / span 5; display: flex; flex-direction: column; gap: var(--s-5); }
+.tpl-svc .sv-side-head .ab-title { max-width: none; }
+.tpl-svc .sv-side .hneeds { grid-column: 6 / -1; margin-left: 0; }
+.tpl-svc .sv-side .hcar-track { --card-w: clamp(260px, 22vw, 340px); align-items: stretch; }
+.tpl-svc .sv-side .pt-card { scroll-snap-align: start; }
+@media (max-width: 960px) { .tpl-svc .sv-side-head, .tpl-svc .sv-side .hneeds { grid-column: 1 / -1; } .tpl-svc .sv-side .hneeds { margin: var(--s-6) calc(-1 * var(--gutter)) 0 0; } }
+/* Card nello stile della Home: angoli arrotondati, titoli compatti in grassetto (LU3G 10/12) */
+.tpl-svc .pt-card { border-radius: var(--radius-m); }
+.tpl-svc .pt-card .pt-card-title.eu-card-title { font-size: clamp(1.25rem, 1.05rem + 0.6vw, 1.6rem); font-weight: 620; font-stretch: 106%; letter-spacing: -0.015em; line-height: 1.22; text-wrap: balance; }
+.tpl-svc .pt-card .pt-idx { display: none; }
+/* Sezioni sul blu alternate (LU3G 10/12) */
+[data-theme="dark"] .tpl-svc .pt-sec.sv-blue, .tpl-svc .pt-sec.sv-blue { background: #041e42; color: #fff; padding-block: clamp(2.75rem, 2.2rem + 1.8vw, 4.25rem); }
+.tpl-svc.sv-compact .pt-sec.sv-blue { padding-block: clamp(1.75rem, 1.4rem + 1.2vw, 2.75rem); }
+.tpl-svc .sv-blue .ab-title { color: #fff; }
+.tpl-svc .sv-blue :is(.pt-textblock, .pt-textblock p, .sv-list li) { color: rgba(255, 255, 255, 0.82); }
+.tpl-svc .sv-blue .pt-textblock strong { color: #fff; }
+.tpl-svc .sv-blue .pt-more-btn { color: #7fb6f8; }
+.tpl-svc .sv-blue .sv-clamp.sv-cut::after { background: linear-gradient(rgba(14, 40, 75, 0), #0e284b); }
+.tpl-svc .sv-blue .sv-head-more .sv-clamp.sv-cut::after { background: linear-gradient(rgba(4, 30, 66, 0), #041e42); }
+.tpl-svc .sv-blue .hcar-arrow { background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.45); }
+.tpl-svc .sv-blue .hcar-arrow:hover:not(:disabled) { background: rgba(255, 255, 255, 0.12); border-color: #fff; }
+.tpl-svc .sv-blue + .sv-area-blue { border-top: 1px solid rgba(127, 182, 248, 0.18); }
+/* Rimandi specifici a industrie e prodotti (LU3G 10/12) */
+.tpl-svc .sv-rel { padding-block: clamp(2.75rem, 2.2rem + 1.8vw, 4.25rem); }
+.tpl-svc .sv-rel-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2rem, 1.5rem + 2vw, 3.5rem); }
+.tpl-svc .sv-rel-head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s-4); margin-bottom: var(--s-5); padding-bottom: var(--s-3); border-bottom: 1px solid #d5dde8; }
+.tpl-svc .sv-rel-title { margin: 0; font-size: clamp(1.6rem, 1.2rem + 1.2vw, 2.4rem); font-weight: 300; font-stretch: 105%; letter-spacing: -0.035em; color: #041e42; }
+.tpl-svc .sv-rel-all { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.92rem; font-weight: 560; color: #005bc4; text-decoration: none; }
+.tpl-svc .sv-rel-all:hover { text-decoration: underline; }
+.tpl-svc .sv-rel-ind { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-4); margin: 0; padding: 0; list-style: none; }
+.tpl-svc .sv-rel-ind.sv-rel-n1 { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.tpl-svc .sv-rel-ind .sh-ind-card a { aspect-ratio: 3 / 4; }
+.tpl-svc .sv-rel-ind .sh-ind-name { top: 1.1rem; left: 1.1rem; right: 1.1rem; font-size: clamp(1.15rem, 1rem + 0.5vw, 1.45rem); font-weight: 600; letter-spacing: -0.015em; line-height: 1.15; }
+.tpl-svc .sv-rel-ind .sh-ind-go { position: absolute; z-index: 2; right: 1.1rem; bottom: 1.1rem; color: #fff; }
+.tpl-svc .sv-rel-prod { display: grid; gap: var(--s-4); margin: 0; padding: 0; list-style: none; }
+.tpl-svc .sv-rel-prod .ab-hub { min-height: 0; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: 'logo name go' 'logo desc go'; column-gap: var(--s-5); row-gap: 0.25rem; align-items: center; padding: var(--s-5); }
+.tpl-svc .sv-rel-prod .ab-hub-name { grid-area: name; font-size: clamp(1.15rem, 1rem + 0.5vw, 1.45rem); font-weight: 620; font-stretch: 106%; letter-spacing: -0.015em; }
+.tpl-svc .sv-rel-prod .ab-hub-desc { grid-area: desc; -webkit-line-clamp: 2; font-size: 0.92rem; }
+.tpl-svc .sv-rel-prod .ab-hub-go { grid-area: go; margin: 0; }
+.tpl-svc .sv-rel-prod .sv-prod-logo { grid-area: logo; width: 96px; height: 48px; display: flex; align-items: center; }
+.tpl-svc .sv-rel-prod .sv-prod-logo img { width: 100%; height: 100%; object-fit: contain; }
+.tpl-svc .sv-rel-prod .ab-hub:not(:has(.sv-prod-logo)) { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'name go' 'desc go'; }
+@media (max-width: 960px) { .tpl-svc .sv-rel-grid { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .tpl-svc .sv-rel-ind { grid-template-columns: 1fr 1fr; } }

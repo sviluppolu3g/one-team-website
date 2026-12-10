@@ -186,6 +186,6 @@
 }
 /* Animazione del bordo delle card della Home estesa a tutte le card del sito (richiesta LU3G 09/12) */
 :is(.pt-card, .ab-card, .ab-icard, .ab-hub, .ncard, .pi-card, .hub-card) { --card-stroke-hover: #005bc4; --trace-head: #7fb6f8; }
-.tpl-svc .sv-area-blue .pt-card { --card-stroke-hover: #7fb6f8; --trace-head: #fff; }
+.tpl-svc :is(.sv-area-blue, .sv-blue) .pt-card { --card-stroke-hover: #7fb6f8; --trace-head: #fff; }
 [data-theme='dark'] .ab-hub:hover, [data-theme='dark'] .pi-card:hover, [data-theme='dark'] .tpl-eu .eu-other:hover { border-color: #c9d5e3; }
-[data-theme='dark'] .tpl-svc .sv-area-blue .pt-card:hover { border-color: rgba(127, 182, 248, 0.28); }
+[data-theme='dark'] .tpl-svc :is(.sv-area-blue, .sv-blue) .pt-card:hover { border-color: rgba(127, 182, 248, 0.28); }
