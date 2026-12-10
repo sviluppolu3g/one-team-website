@@ -76,6 +76,9 @@ raw.forEach((s, i) => {
   secs.push(s);
 });
 // sezione con testo e una sola voce (BIM Management e CDE: "CDE Management…" + "Consegna e integrazioni") → due card affiancate
+// titolo e testo della sezione come prima card, insieme alle voci (LU3G 10/12: "Scegliere l'attività e la tecnologia" → 3 card)
+const CARD_HEAD = [/^Scegliere l.attivit. e la tecnologia/];
+secs.forEach((s) => { if (CARD_HEAD.some((r) => r.test(s.heading)) && s.lead.length && s.cards.length >= 1 && s.cards.length <= 2) { s.cards.unshift({ name: s.heading, ps: s.lead, btns: s.btns }); s.btns = []; s.row = true; s.lead = []; } });
 secs.forEach((s) => { if (s.lead.length && s.cards.length === 1 && !s.btns.length && !s.list.length) { s.cards.unshift({ name: s.heading, ps: s.lead, btns: [] }); s.row = true; s.lead = []; } });
 // sezioni di solo testo consecutive (2 o 3) → card affiancate in un'unica sezione, come nelle schede dei progetti europei
 const out: Sec[] = [];
