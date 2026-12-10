@@ -194,3 +194,5 @@
 .tpl-svc.sv-consulenza-e-integrazione-dei-sistemi .pt-sec.ab-white { padding-block: clamp(2rem, 1.6rem + 1.2vw, 3rem); }
 .tpl-svc.sv-consulenza-e-integrazione-dei-sistemi .pt-sec.sv-row { padding-top: clamp(1.5rem, 1.2rem + 1vw, 2.25rem); }
 .tpl-svc .pt-hero .ab-hero-copy[style] p { max-width: none; }
+/* Formazione CAM: card più basse (richiesta LU3G 10/12) */
+.tpl-svc.sv-formazione-cam .sv-clamp { max-height: 5.5rem; }

@@ -21,7 +21,10 @@ const B = (bs: Block[]) => bs.filter((b) => b.type === 'button') as any[];
 const ctx = page.title;
 // testo dell'header su circa 4 righe (richiesta LU3G 10/12): colonna più larga per i testi lunghi
 const heroLen = P(intro).reduce((n, p) => n + p.text.length, 0);
-const heroW = heroLen > 333 ? `width: min(${Math.round((681 * heroLen) / (3.6 * 84))}px, 100%); max-width: none` : undefined;
+// righe richieste per pagina (LU3G 10/12: Simulazione FEM e Formazione CAM su 3 righe), altrimenti 4 per i testi lunghi
+const HERO_LINES: Record<string, number> = { 'analisi-fem': 3, 'formazione-cam': 3 };
+const heroLines = HERO_LINES[page.slug] ?? (heroLen > 333 ? 4 : 0);
+const heroW = heroLines ? `width: min(${Math.round((681 * heroLen) / ((heroLines - 0.4) * 84))}px, 100%); max-width: none` : undefined;
 const heroB = B(intro);
 type Card = { name: string; ps: { text: string }[]; btns: any[]; list?: string[]; after?: string[] };
 type Sec = { heading: string; lead: { text: string }[]; list: string[]; listDesc?: string[]; btns: any[]; cards: Card[]; row?: boolean };
@@ -69,7 +72,8 @@ for (let i = 0; i < secs.length; ) {
 const MERGE = ['gestione-della-manutenzione-degli-asset-cmms-eam'];
 if (MERGE.includes(page.slug)) for (let i = out.length - 1; i > 0; i--) { if (out[i].row && out[i - 1].cards.length) { out[i - 1].cards.push(...out[i].cards); out.splice(i, 1); } }
 // card con testi lunghi: "Leggi di più" (richiesta LU3G 10/12, Formazione CAM e Documentazione tecnica)
-const clampLong = (c: Card) => [...c.ps.map((p) => p.text), ...(c.list ?? []), ...(c.after ?? [])].join(' ').length > 320;
+const clampLong = (c: Card) => [...c.ps.map((p) => p.text), ...(c.list ?? []), ...(c.after ?? [])].join(' ').length > (TIGHT.includes(page.slug) ? 150 : 320);
+const TIGHT = ['formazione-cam'];
 const area = page.parent ? byRoute[page.parent] : undefined;
 // titolo della sezione di rimando: "Servizi GIS", "Servizi Manufacturing"… (richiesta LU3G 09/12)
 const SERV = ['/servizi/gis', '/servizi/manufacturing', '/servizi/asset-management', '/servizi/system-integration-sviluppo'];
