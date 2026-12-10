@@ -30,7 +30,19 @@ type Card = { name: string; ps: { text: string }[]; btns: any[]; list?: string[]
 type Sec = { heading: string; lead: { text: string }[]; list: string[]; listDesc?: string[]; btns: any[]; cards: Card[]; row?: boolean };
 // sezioni rimosse su richiesta (LU3G 09/12) e sezioni con il testo sotto il titolo
 const REMOVE = [/^Da quale rete stai partendo/];
-const STACK = [/^Implementare Esri Utility Network/];
+const STACK = [/^Implementare Esri Utility Network/, /^Tecnologie per la (protezione del dato|Cybersecurity)/, /^Dalla prevenzione alla gestione/, /^Dal perimetro alla sicurezza degli accessi/, /^WatchGuard per la sicurezza perimetrale/];
+// elenchi puntati mostrati come carosello di card (LU3G 10/12: "Applicazioni e casi d'uso")
+const LIST_CAR = [/^Applicazioni e casi d.uso/];
+// bottone dell'ultima voce spostato sotto il testo della sezione (LU3G 10/12: "Scopri i prodotti e le tecnologie IT")
+const BTN_UP = /^Scopri i prodotti e le tecnologie IT/;
+// titoli più larghi, su 3 righe (LU3G 10/12)
+const WIDE = [/^Proteggere un patrimonio essenziale/];
+// domande in grassetto nel testo (LU3G 10/12)
+const QBOLD = [/^Progettare l.applicazione/];
+const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const qBold = (t: string) => esc(t).replace(/([^.?!]*\?)/g, (m) => { const lead = m.match(/^\s*/)![0]; return lead + '<strong>' + m.slice(lead.length) + '</strong>'; });
+// pagine con tutte le sezioni compattate (LU3G 10/12)
+const COMPACT = ['consulenza-e-integrazione-dei-sistemi', 'applicazioni-web-enterprise', 'protezione-del-dato', 'sicurezza-perimetrale'];
 const raw: Sec[] = sections.filter((s) => !REMOVE.some((r) => r.test(s.heading ?? ''))).map((s) => {
   const gs = groupByH3(s.blocks);
   const head = gs[0]?.heading ? undefined : gs[0];
@@ -38,6 +50,10 @@ const raw: Sec[] = sections.filter((s) => !REMOVE.some((r) => r.test(s.heading ?
   const list = items.map((i) => i.text);
   const listDesc = items.flatMap((i) => i.desc ?? []);
   return { heading: s.heading!, lead: P(head?.blocks ?? []), list, listDesc, btns: B(head?.blocks ?? []), cards: gs.filter((g) => g.heading).map((g) => ({ name: g.heading!, ps: P(g.blocks), btns: B(g.blocks), list: ((g.blocks.find((b) => b.type === 'list') as any)?.items ?? []).map((i: any) => i.text) })) };
+});
+raw.forEach((s) => {
+  if (LIST_CAR.some((r) => r.test(s.heading)) && s.list.length > 3 && !s.cards.length) { s.cards = s.list.map((t) => ({ name: t, ps: [], btns: [] })); s.list = []; }
+  if (STACK.some((r) => r.test(s.heading))) { const lc = s.cards[s.cards.length - 1]; const k = lc ? lc.btns.findIndex((b) => BTN_UP.test(b.text)) : -1; if (k >= 0) s.btns.push(...lc.btns.splice(k, 1)); }
 });
 // l'ultimo gruppo h3 della pagina con un bottone di contatto ("Proteggi i dati…") diventa il blocco blu finale
 let cta: { heading: string; ps: { text: string }[]; btns: any[] } | undefined;
@@ -86,7 +102,7 @@ const hubs = ['/industrie', '/prodotti', '/progetti-innovazione'].map((r) => byR
 const homeCta = byRoute['/'] ? groupByH3(byRoute['/'].blocks).find((g) => g.heading?.startsWith('Trasformiamo insieme')) : undefined;
 const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(homeCta.blocks)[0], href: '/contatti?da=' + encodeURIComponent(page.route) } : undefined);
 ---
-<Base page={page} bodyClass={`tpl-servizi tpl-about tpl-partner tpl-eu tpl-svc sv-${page.slug}`}>
+<Base page={page} bodyClass={`tpl-servizi tpl-about tpl-partner tpl-eu tpl-svc sv-${page.slug}${COMPACT.includes(page.slug) ? ' sv-compact' : ''}`}>
   <section class="sh-hero ab-hero pt-hero" data-hdr-light aria-labelledby="sv-h1">
     <div class="container">
       <Breadcrumb page={page} />
@@ -103,7 +119,7 @@ const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(
   {out.map((s, i) => { const id = `sv-s${i}`; return (
     <section class:list={['ab-white', 'pt-sec', { 'sv-row': s.row }]} data-hdr-light aria-labelledby={s.row ? undefined : id} aria-label={s.row ? s.cards.map((c) => c.name).join(', ') : undefined}>
       <div class="container">
-        {!s.row && <div class:list={['pt-head', { 'sv-stack': STACK.some((r) => r.test(s.heading)) }]}>
+        {!s.row && <div class:list={['pt-head', { 'sv-stack': STACK.some((r) => r.test(s.heading)), 'sv-wide': WIDE.some((r) => r.test(s.heading)) }]}>
           <h2 id={id} class="sh-title ab-title">{s.heading}</h2>
           {(s.lead.length > 0 || s.btns.length > 0) && (
             <div class="pt-head-body">
@@ -112,7 +128,7 @@ const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(
                   <div class="pt-textblock sv-clamp sv-clamp-head" data-sv-more>{s.lead.map((p) => <p>{p.text}</p>)}</div>
                   <button type="button" class="pt-more-btn" aria-expanded="false" hidden><span class="sa-more-open">Leggi di più</span><span class="sa-more-close">Mostra meno</span></button>
                 </div>
-              ) : <div class="pt-textblock">{s.lead.map((p) => <p>{p.text}</p>)}</div>)}
+              ) : <div class="pt-textblock">{s.lead.map((p) => QBOLD.some((r) => r.test(s.heading)) ? <p set:html={qBold(p.text)} /> : <p>{p.text}</p>)}</div>)}
               {s.list.length > 0 && <ul role="list" class:list={["sv-list", { "sv-list-long": s.list.some((t) => t.length > 40) }]}>{s.list.map((t) => <li>{t}</li>)}</ul>}
               {(s.listDesc ?? []).length > 0 && <div class="pt-textblock">{s.listDesc!.map((t) => <p>{t}</p>)}</div>}
               {s.btns.length > 0 && <div class="btn-row">{s.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
@@ -121,7 +137,7 @@ const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(
         </div>}
         {s.cards.length > 3 && (
           <div class="hneeds pt-car" data-carousel role="region" aria-roledescription="carosello" aria-label={s.heading || s.cards.map((c) => c.name).join(', ')}>
-            <ul role="list" class="hcar-track pt-track" data-car-track tabindex="0">
+            <ul role="list" class:list={['hcar-track', 'pt-track', { 'pt-track-sm sv-track-items': s.cards.every((c) => !c.ps.length) }]} data-car-track tabindex="0">
               {s.cards.map((c, j) => (
                 <li class="pt-card" role="group" aria-roledescription="scheda" aria-label={`${j + 1} di ${s.cards.length}`}>
                   <span class="pt-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span>

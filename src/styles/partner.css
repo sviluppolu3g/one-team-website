@@ -191,13 +191,21 @@
 .tpl-svc .sv-stack .ab-title { max-width: none; }
 .tpl-svc .sv-stack .pt-head-body { padding-top: 0; max-width: 72ch; }
 /* Consulenza e integrazione dei sistemi: sezioni più compatte (richiesta LU3G 10/12) */
-.tpl-svc.sv-consulenza-e-integrazione-dei-sistemi .pt-sec.ab-white { padding-block: clamp(2rem, 1.6rem + 1.2vw, 3rem); }
-.tpl-svc.sv-consulenza-e-integrazione-dei-sistemi .pt-sec.sv-row { padding-top: clamp(1.5rem, 1.2rem + 1vw, 2.25rem); }
+.tpl-svc.sv-compact .pt-sec.ab-white { padding-block: clamp(2rem, 1.6rem + 1.2vw, 3rem); }
+.tpl-svc.sv-compact .pt-sec.sv-row { padding-top: clamp(1.5rem, 1.2rem + 1vw, 2.25rem); }
 .tpl-svc .pt-hero .ab-hero-copy[style] p { max-width: none; }
 /* Formazione CAM: card più basse (richiesta LU3G 10/12) */
 .tpl-svc.sv-formazione-cam .sv-clamp { max-height: 5.5rem; }
 /* Documentazione tecnica: card più basse; Consulenza e integrazione: sezioni ancora più compatte (LU3G 10/12) */
 .tpl-svc.sv-gestione-della-documentazione-tecnica .sv-clamp { max-height: 5.5rem; }
-.tpl-svc.sv-consulenza-e-integrazione-dei-sistemi .pt-sec.ab-white { padding-block: clamp(1.5rem, 1.2rem + 1vw, 2.25rem); }
-.tpl-svc.sv-consulenza-e-integrazione-dei-sistemi .pt-sec.sv-row { padding-top: clamp(1rem, 0.8rem + 0.6vw, 1.5rem); }
-.tpl-svc.sv-consulenza-e-integrazione-dei-sistemi .sv-clamp-head { max-height: 7.9rem; }
+.tpl-svc.sv-compact .pt-sec.ab-white { padding-block: clamp(1.5rem, 1.2rem + 1vw, 2.25rem); }
+.tpl-svc.sv-compact .pt-sec.sv-row { padding-top: clamp(1rem, 0.8rem + 0.6vw, 1.5rem); }
+.tpl-svc.sv-compact .sv-clamp-head { max-height: 7.9rem; }
+/* titoli più larghi su 3 righe; carosello di voci senza testo (LU3G 10/12) */
+.tpl-svc .sv-wide .ab-title { grid-column: 1 / span 7; max-width: none; }
+.tpl-svc .sv-wide .pt-head-body { grid-column: 8 / -1; }
+.tpl-svc .sv-track-items .pt-card { min-height: 0; }
+.tpl-svc .sv-track-items .pt-card .sv-body, .tpl-svc .sv-track-items .pt-card .pt-more-btn { display: none; }
+.tpl-svc .sv-track-items .pt-card .pt-card-title.eu-card-title { font-size: clamp(1.4rem, 1.2rem + 0.5vw, 1.7rem); line-height: 1.2; }
+.tpl-svc.sv-compact .pt-head { margin-bottom: clamp(1.5rem, 1.2rem + 1vw, 2.25rem); }
+@media (max-width: 760px) { .tpl-svc .sv-wide .ab-title, .tpl-svc .sv-wide .pt-head-body { grid-column: 1 / -1; } }
