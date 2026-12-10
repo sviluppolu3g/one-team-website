@@ -281,3 +281,7 @@
 .tpl-svc .pt-sec .pt-track.sv-track-items { --card-w: clamp(280px, 24vw, 380px); }
 .tpl-svc .sv-side .hcar-track.sv-track-items { --card-w: clamp(280px, 24vw, 380px); }
 @media (max-width: 960px) { .tpl-svc .pt-sec .pt-car { margin-right: calc(-1 * var(--gutter)); } .tpl-svc .pt-sec .pt-track { --card-w: 78vw; } }
+/* Casi d'uso uguali in tutte le pagine: titolo a sinistra e testo a destra, carosello sotto, numero piccolo in alto a sinistra (LU3G 10/12) */
+.tpl-svc .sv-track-items .pt-card { justify-content: flex-start; gap: var(--s-4); min-height: 200px; }
+.tpl-svc .sv-track-items .pt-card .pt-idx { font-size: 0.85rem; font-weight: 500; letter-spacing: 0; }
+.tpl-svc .sv-track-items .pt-card .pt-card-title.eu-card-title { margin-top: 0; }

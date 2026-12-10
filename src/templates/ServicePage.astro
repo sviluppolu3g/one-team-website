@@ -34,7 +34,7 @@ type Sec = { heading: string; lead: { text: string }[]; list: string[]; listDesc
 const REMOVE = [/^Da quale rete stai partendo/];
 const STACK = [/^Implementare Esri Utility Network/, /^Tecnologie per la (protezione del dato|Cybersecurity)/, /^Dalla prevenzione alla gestione/, /^Dal perimetro alla sicurezza degli accessi/, /^WatchGuard per la sicurezza perimetrale/, /^Dal problema tecnico alla continuit/, /^Tecnologie per monitoraggio e assistenza/];
 // sezioni con testo sotto il titolo solo in una pagina (LU3G 10/12, Assistenza IT)
-const STACK_PAGE: Record<string, RegExp[]> = { 'assistenza-it': [/^Applicazioni e casi d.uso/] };
+const STACK_PAGE: Record<string, RegExp[]> = {};
 const isStack = (h: string) => STACK.some((r) => r.test(h)) || (STACK_PAGE[page.slug] ?? []).some((r) => r.test(h));
 // sezioni sempre a carosello anche con 3 card (LU3G 10/12)
 const FORCE_CAR = [/^Tecnologie per monitoraggio e assistenza/];
@@ -101,7 +101,7 @@ if (MERGE.includes(page.slug)) for (let i = out.length - 1; i > 0; i--) { if (ou
 const clampLong = (c: Card) => [...c.ps.map((p) => p.text), ...(c.list ?? []), ...(c.after ?? [])].join(' ').length > (TIGHT.includes(page.slug) ? 150 : 320);
 const TIGHT = ['formazione-cam', 'gestione-della-documentazione-tecnica'];
 // caroselli laterali alternati con quelli che partono da sinistra (LU3G 10/12: "non tutti")
-const SIDE = new Set(out.map((s, i) => (!s.row && s.heading && s.cards.length > 3 && !isStack(s.heading) && !s.list.length && s.lead.reduce((n, p) => n + p.text.length, 0) < 450 ? i : -1)).filter((i) => i >= 0).filter((_, k) => k % 2 === 0));
+const SIDE = new Set(out.map((s, i) => (!s.row && s.heading && s.cards.length > 3 && !isStack(s.heading) && !LIST_CAR.some((r) => r.test(s.heading)) && !s.list.length && s.lead.reduce((n, p) => n + p.text.length, 0) < 450 ? i : -1)).filter((i) => i >= 0).filter((_, k) => k % 2 === 0));
 const area = page.parent ? byRoute[page.parent] : undefined;
 // sezioni sul blu alternate a quelle bianche nella parte centrale della pagina (LU3G 10/12); l'ultima resta bianca perché segue il blocco blu dei servizi
 const BLUE = new Set(out.map((_, i) => i).filter((i) => i % 2 === 1 && i < out.length - 1));
