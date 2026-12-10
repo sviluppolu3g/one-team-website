@@ -129,6 +129,7 @@ if (!relProd.length && area) { const u = [...new Set([...pickProd(area.route, ar
 const REL_FIX: Record<string, { ind?: string[]; prod?: string[] }> = {
   'formazione-autodesk-per-la-progettazione-meccanica-e-la-produzione': { ind: ['/industrie/industria-manifatturiera'], prod: ['/prodotti/autodesk'] },
   'formazione-per-il-bim-management': { prod: ['/prodotti/autodesk'] },
+  'formazione-esri-per-il-gis': { ind: ['/industrie/infrastrutture', '/industrie/territorio-e-ambiente'], prod: ['/prodotti/esri'] },
 };
 if (area?.route === '/servizi/bim' && page.slug !== 'integrazione-bim-gis') relProd = relProd.filter((r) => r !== '/prodotti/esri');
 const fix = REL_FIX[page.slug];
