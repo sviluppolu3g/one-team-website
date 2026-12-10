@@ -196,3 +196,8 @@
 .tpl-svc .pt-hero .ab-hero-copy[style] p { max-width: none; }
 /* Formazione CAM: card più basse (richiesta LU3G 10/12) */
 .tpl-svc.sv-formazione-cam .sv-clamp { max-height: 5.5rem; }
+/* Documentazione tecnica: card più basse; Consulenza e integrazione: sezioni ancora più compatte (LU3G 10/12) */
+.tpl-svc.sv-gestione-della-documentazione-tecnica .sv-clamp { max-height: 5.5rem; }
+.tpl-svc.sv-consulenza-e-integrazione-dei-sistemi .pt-sec.ab-white { padding-block: clamp(1.5rem, 1.2rem + 1vw, 2.25rem); }
+.tpl-svc.sv-consulenza-e-integrazione-dei-sistemi .pt-sec.sv-row { padding-top: clamp(1rem, 0.8rem + 0.6vw, 1.5rem); }
+.tpl-svc.sv-consulenza-e-integrazione-dei-sistemi .sv-clamp-head { max-height: 7.9rem; }
