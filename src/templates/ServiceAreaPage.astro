@@ -7,6 +7,8 @@ import Base from '../layouts/Base.astro';
 import '../styles/home.css';
 import '../styles/servizi-hub.css';
 import '../styles/service-area.css';
+import AnchorNav from '../components/AnchorNav.astro';
+import { anchorItems, anchorLabel } from '../lib/anchors';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import Flow from '../components/Flow.astro';
 import Button from '../components/Button.astro';
@@ -79,6 +81,10 @@ const two = (ps: { text: string }[]) => {
 };
 const startIdx = (i: number) => { let c = 0; for (const j of [...listRun].sort((x, y) => x - y)) { if (j >= i) break; c += heads(sections[j].blocks).length; } return c; };
 const id = (i: number) => `sa-s${i}`;
+// barra di ancore sotto l'header solo nelle aree di servizio (LU3G 10/12): una voce per sezione, esclusa la call to action finale
+const ancOrder = page.route.startsWith('/servizi/') ? order.filter((i) => kind(i) !== 'cta') : [];
+const ancList = anchorItems(ancOrder.map((i) => (i === firstList ? { id: 'servizi', label: anchorLabel(sections[i].heading ?? '') } : { heading: sections[i].heading ?? '' })));
+const sid = (i: number) => { const k = ancOrder.indexOf(i); return k >= 0 ? ancList[k].id : undefined; };
 ---
 <Base page={page} bodyClass={`tpl-${page.template} tpl-servizi tpl-area area-${page.route.split('/').pop()}`}>
   <!-- HEADER blu: titolo come in Home, fasci di luce al posto della grafica -->
@@ -104,10 +110,11 @@ const id = (i: number) => `sa-s${i}`;
       </nav>
     )}
   </section>
+  <AnchorNav items={ancList} />
 
   {order.map((i, oi) => { const s = sections[i]; const k = kind(i); const sep = k === 'white' && oi > 0 && kind(order[oi - 1]) === 'white';
     if (k === 'bg') return (
-    <section class="sa-intro" aria-labelledby={id(i)}>
+    <section id={sid(i)} data-anav-target class="sa-intro" aria-labelledby={id(i)}>
       {bg && <div class="sa-intro-bg" aria-hidden="true" style={`background-image:url(${bg.src})`}></div>}
       <canvas class="hrays sa-intro-rays" aria-hidden="true" data-hero-rays></canvas>
       <div class="container grid-12">
@@ -120,7 +127,7 @@ const id = (i: number) => `sa-s${i}`;
       </div>
     </section>);
     if (k === 'steps') { const lg = groupByH3(s.blocks).find((g) => !g.heading) ?? { blocks: [] as Block[] }; return (
-    <section class:list={['hservices sh-services sa-steps', { 'sa-services-cont': oi > 0 && listRun.has(order[oi - 1]) }]} data-hdr-light aria-labelledby={id(i)}>
+    <section id={sid(i)} data-anav-target class:list={['hservices sh-services sa-steps', { 'sa-services-cont': oi > 0 && listRun.has(order[oi - 1]) }]} data-hdr-light aria-labelledby={id(i)}>
       <div class="container">
         <div class="sa-steps-head">
           <h2 id={id(i)} class="t-h2 hsec-title">{s.heading}</h2>
@@ -139,7 +146,7 @@ const id = (i: number) => `sa-s${i}`;
       </div>
     </section>); }
     if (k === 'cards') { const lg = groupByH3(s.blocks).find((g) => !g.heading) ?? { blocks: [] as Block[] }; return (
-    <section class="sh-intro hub-block sa-white" data-hdr-light aria-labelledby={id(i)}>
+    <section id={sid(i)} data-anav-target class="sh-intro hub-block sa-white" data-hdr-light aria-labelledby={id(i)}>
       <div class="container">
         <div class="grid-12">
           <h2 id={id(i)} class="sh-title sa-title">{s.heading}</h2>
@@ -157,7 +164,7 @@ const id = (i: number) => `sa-s${i}`;
       </div>
     </section>); }
     if (k === 'list') { const base = startIdx(i); return (
-    <section id={i === firstList ? 'servizi' : undefined} class:list={['hservices sh-services sa-services', { 'sa-services-cont': oi > 0 && listRun.has(order[oi - 1]) }]} data-hdr-light aria-labelledby={id(i)}>
+    <section id={sid(i)} data-anav-target class:list={['hservices sh-services sa-services', { 'sa-services-cont': oi > 0 && listRun.has(order[oi - 1]) }]} data-hdr-light aria-labelledby={id(i)}>
       <div class="container">
         <h2 id={id(i)} class="t-h2 hsec-title">{s.heading}</h2>
         {(() => { const lg = groupByH3(s.blocks).find((g) => !g.heading); return lg && (P(lg.blocks).length > 0 || L(lg.blocks).length > 0) && (
@@ -185,7 +192,7 @@ const id = (i: number) => `sa-s${i}`;
       const secBtn = !starts(s.heading, CAR_WIDE[page.route]) && hs.length >= 3 && hs.slice(0, -1).every((g) => B(g.blocks).length === 0) && B(hs[hs.length - 1].blocks).length > 0;
       const cards = hs.length ? hs.map((g, gi) => ({ title: g.heading!, text: P(g.blocks).map((p) => p.text).join(' '), btns: secBtn && gi === hs.length - 1 ? [] : B(g.blocks) })) : L(lg.blocks).map((t) => ({ title: t, text: '', btns: [] as any[] }));
       const leadB = hs.length ? allB.filter((b) => !hs.some((g) => g.blocks.includes(b)) || (secBtn && hs[hs.length - 1].blocks.includes(b))) : B(lg.blocks); return (
-    <section class:list={['hprocess sa-car', { 'sa-car-wide': starts(s.heading, CAR_WIDE[page.route]) }]} data-hdr-light aria-labelledby={id(i)}>
+    <section id={sid(i)} data-anav-target class:list={['hprocess sa-car', { 'sa-car-wide': starts(s.heading, CAR_WIDE[page.route]) }]} data-hdr-light aria-labelledby={id(i)}>
       <div class="container grid-12">
         <div class="hprocess-head">
           <h2 id={id(i)} class="t-h2 hsec-title sa-title">{s.heading}</h2>
@@ -225,7 +232,7 @@ const id = (i: number) => `sa-s${i}`;
       </div>
     </section>);
     const groups = groupByH3(s.blocks); const lead = groups.find((g) => !g.heading) ?? { blocks: [] as Block[] }; const subs = groups.filter((g) => g.heading); return (
-    <section class:list={['sh-intro hub-block sa-white', { 'sa-sep': sep }]} data-hdr-light aria-labelledby={id(i)}>
+    <section id={sid(i)} data-anav-target class:list={['sh-intro hub-block sa-white', { 'sa-sep': sep }]} data-hdr-light aria-labelledby={id(i)}>
       <div class="container">
         <div class="grid-12">
           <h2 id={id(i)} class="sh-title sa-title">{s.heading}</h2>

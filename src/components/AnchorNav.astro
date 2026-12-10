@@ -1,0 +1,49 @@
+---
+// Barra di ancore sotto l'header (richiesta LU3G 10/12): voci dinamiche, una per sezione della pagina,
+// resta visibile sotto il menu durante lo scorrimento e sottolinea la sezione in vista.
+interface Props { items: { id: string; label: string }[]; label?: string }
+const { items, label = 'Sezioni della pagina' } = Astro.props;
+---
+{items.length > 1 && (
+  <nav class="anav" aria-label={label} data-anav>
+    <div class="container">
+      <ul role="list" class="anav-list">
+        {items.map((it) => <li><a href={`#${it.id}`} data-anav-link>{it.label}</a></li>)}
+      </ul>
+    </div>
+  </nav>
+)}
+<script>
+  const nav = document.querySelector<HTMLElement>('[data-anav]');
+  if (nav) {
+    const links = [...nav.querySelectorAll<HTMLAnchorElement>('[data-anav-link]')];
+    const targets = links.map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1))));
+    const header = document.querySelector<HTMLElement>('[data-header]');
+    const offset = () => (header && !header.classList.contains('is-hidden') ? header.offsetHeight : 0) + nav.offsetHeight;
+    let current = -1;
+    const setActive = (i: number) => {
+      if (i === current) return; current = i;
+      links.forEach((a, k) => { if (k === i) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+      const a = links[i]; const list = nav.querySelector<HTMLElement>('.anav-list');
+      if (a && list) list.scrollTo({ left: a.offsetLeft - list.clientWidth / 2 + a.offsetWidth / 2, behavior: 'smooth' });
+    };
+    const update = () => {
+      const y = offset() + 24; let idx = -1;
+      targets.forEach((t, k) => { if (t && t.getBoundingClientRect().top <= y) idx = k; });
+      // in fondo alla pagina si evidenzia l'ultima voce
+      if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) idx = targets.length - 1;
+      setActive(idx);
+      nav.classList.toggle('is-stuck', nav.getBoundingClientRect().top <= (header?.offsetHeight ?? 0) + 1);
+    };
+    links.forEach((a, k) => a.addEventListener('click', (e) => {
+      const t = targets[k]; if (!t) return;
+      e.preventDefault();
+      const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      scrollTo({ top: t.getBoundingClientRect().top + scrollY - offset() + 1, behavior: reduce ? 'auto' : 'smooth' });
+      history.replaceState(null, '', a.hash);
+      setActive(k);
+    }));
+    addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+    addEventListener('resize', update); update();
+  }
+</script>

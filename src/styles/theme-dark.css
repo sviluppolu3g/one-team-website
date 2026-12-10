@@ -189,3 +189,19 @@
 .tpl-svc :is(.sv-area-blue, .sv-blue) .pt-card { --card-stroke-hover: #7fb6f8; --trace-head: #fff; }
 [data-theme='dark'] .ab-hub:hover, [data-theme='dark'] .pi-card:hover, [data-theme='dark'] .tpl-eu .eu-other:hover { border-color: #c9d5e3; }
 [data-theme='dark'] .tpl-svc :is(.sv-area-blue, .sv-blue) .pt-card:hover { border-color: rgba(127, 182, 248, 0.28); }
+
+/* ---------- Barra di ancore sotto l'header (richiesta LU3G 10/12) ---------- */
+.anav { position: sticky; top: var(--header-h); z-index: 30; background: rgba(255, 255, 255, 0.97); backdrop-filter: saturate(1.4) blur(10px); -webkit-backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid #dfe5ee; }
+.anav.is-stuck { box-shadow: 0 6px 18px -12px rgba(4, 30, 66, 0.28); }
+.anav-list { display: flex; gap: clamp(1.25rem, 2.6vw, 2.75rem); margin: 0; padding: 0; list-style: none; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; }
+.anav-list::-webkit-scrollbar { display: none; }
+.anav-list li { flex: none; }
+.anav-list a { position: relative; display: block; white-space: nowrap; padding: 1.05rem 0 1rem; color: #5a6a80; text-decoration: none; font-size: 0.95rem; font-weight: 560; letter-spacing: -0.005em; transition: color 0.2s; }
+.anav-list a::after { content: ''; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--blue-600); transform: scaleX(0); transform-origin: left; transition: transform 0.25s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.anav-list a:hover { color: var(--navy-900); }
+.anav-list a[aria-current] { color: var(--blue-600); }
+.anav-list a[aria-current]::after { transform: scaleX(1); }
+.anav-list a:focus-visible { outline: 2px solid var(--blue-600); outline-offset: -2px; border-radius: 4px; }
+@media (max-width: 760px) { .anav-list a { padding: 0.85rem 0 0.8rem; font-size: 0.9rem; } .anav .container { mask-image: linear-gradient(90deg, #000 88%, transparent); -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); } }
+main [data-anav-target] { scroll-margin-top: calc(var(--header-h) + 56px); }
+@media (prefers-reduced-motion: reduce) { .anav-list a::after { transition: none; } }
