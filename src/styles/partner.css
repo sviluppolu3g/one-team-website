@@ -265,3 +265,6 @@
 .tpl-svc .sv-area-blue .sv-area-list .hsvc-link:hover .hsvc-name, .tpl-svc .sv-area-blue .sv-area-list .hsvc-link:focus-visible .hsvc-name, .tpl-svc .sv-area-blue .sv-area-list .hsvc-link:hover .hsvc-idx { color: #7fb6f8; }
 .tpl-svc .sv-area-blue .sv-area-list .hsvc.is-active:not(:hover) .hsvc-name { color: #fff; }
 .tpl-svc .sv-area-blue .pt-head { margin-bottom: clamp(1.5rem, 1.2rem + 1vw, 2.5rem); }
+/* caroselli laterali: le card proseguono fino al bordo destro dello schermo (LU3G 10/12) */
+.tpl-svc .sv-side .hneeds.pt-car { margin-right: calc(-1 * var(--gutter) - max(0px, (100vw - var(--container)) / 2)); }
+@media (max-width: 960px) { .tpl-svc .sv-side .hneeds.pt-car { margin-right: calc(-1 * var(--gutter)); } }
