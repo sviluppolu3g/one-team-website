@@ -17,7 +17,7 @@ import Icon from '../components/Icon.astro';
 import Img from '../components/Img.astro';
 import AreaGraphic from '../components/AreaGraphic.astro';
 import { splitSections, groupByH3, byRoute, asset, areaOf, type Page, type Block } from '../lib/content';
-import { HERO_IMAGE, SECTION_IMAGE } from '../lib/visuals';
+import { HERO_IMAGE } from '../lib/visuals';
 interface Props { page: Page }
 const { page } = Astro.props;
 const { intro, sections } = splitSections(page);
@@ -34,7 +34,6 @@ const LOGO: Record<string, string> = {
 const logoOf = (slug: string) => (LOGO[slug] ? asset(LOGO[slug]) : undefined);
 const logo = logoOf(page.slug);
 const area = areaOf(page);
-const figure = SECTION_IMAGE[page.route] ? asset(SECTION_IMAGE[page.route]) : undefined;
 
 type Card = { name: string; ps: { text: string }[]; btns: any[]; list?: string[] };
 type Sec = { kind: 'center' | 'cards' | 'row'; heading: string; ps: { text: string }[]; list: string[]; btns: any[]; cards: Card[] };
@@ -104,7 +103,6 @@ const others = ((family?.children ?? []) as string[]).filter((r) => r !== page.r
             {s.list.length > 0 && <ul role="list" class="sv-list">{s.list.map((t) => <li>{t}</li>)}</ul>}
             {s.btns.length > 0 && <div class="btn-row">{s.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
           </div>
-          {i === 0 && figure && <div class="pd-figure"><Img src={figure.src} alt={figure.alt} width={figure.width} height={figure.height} sizes="(max-width: 960px) 100vw, 1100px" /></div>}
         </div>
       </section>
     ) : s.kind === 'cards' ? (
@@ -156,7 +154,7 @@ const others = ((family?.children ?? []) as string[]).filter((r) => r !== page.r
   ); })}
 
   {services.length > 0 && (
-    <section class="pt-sec eu-others sv-area-blue pd-services" aria-labelledby="pd-svc-h">
+    <section class="ab-white pt-sec pd-services" data-hdr-light aria-labelledby="pd-svc-h">
       <div class="container">
         <div class="pt-head">
           <h2 id="pd-svc-h" class="sh-title ab-title">{byRoute['/servizi']?.navLabel ?? 'Servizi'}</h2>

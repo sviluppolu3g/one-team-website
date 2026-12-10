@@ -57,3 +57,14 @@
 .tpl-prod .pd-oth-desc { margin-top: auto; color: #44566d; font-size: 0.95rem; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 @media (max-width: 960px) { .tpl-prod .pd-oth-track { --card-w: 62vw; } .tpl-prod .pd-oth-car { margin-right: calc(-1 * var(--gutter)); } }
 @media (max-width: 600px) { .tpl-prod .pd-oth-track { --card-w: 78vw; } }
+/* servizi collegati su bianco, elenco come in Home (LU3G 10/12) */
+.tpl-prod .pd-services .sv-area-list { border-top: 1px solid #c9d5e3; }
+.tpl-prod .pd-services .hsvc-link { border-bottom: 1px solid #c9d5e3; color: #041e42; text-decoration: none; }
+.tpl-prod .pd-services .hsvc-name { color: #041e42; }
+.tpl-prod .pd-services .hsvc-idx { color: #5b6b80; }
+.tpl-prod .pd-services .hsvc-desc { color: #44566d; }
+.tpl-prod .pd-services .hsvc-go { color: #005bc4; }
+.tpl-prod .pd-services .hsvc-link:hover .hsvc-name, .tpl-prod .pd-services .hsvc-link:focus-visible .hsvc-name, .tpl-prod .pd-services .hsvc-link:hover .hsvc-idx { color: #005bc4; }
+.tpl-prod .pd-services .hsvc.is-active:not(:hover) .hsvc-name { color: #041e42; }
+.tpl-prod .pd-services .pt-head { margin-bottom: clamp(1.5rem, 1.2rem + 1vw, 2.5rem); }
+.tpl-prod .pd-services .ab-title { color: #041e42; }
