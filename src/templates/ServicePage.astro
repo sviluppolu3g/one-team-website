@@ -261,25 +261,19 @@ const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(
           <h2 id="sv-area-h" class="sh-title ab-title">{areaLabel}</h2>
           <div class="pt-head-body"><div class="btn-row"><Button href={area.route} label={areaLabel} linkType="internal" context={ctx} variant="secondary" /></div></div>
         </div>
-        <div class="hneeds pt-car" data-carousel role="region" aria-roledescription="carosello" aria-label={areaLabel}>
-          <ul role="list" class="hcar-track pt-track" data-car-track tabindex="0">
-            {siblings.map((p, j) => (
-              <li class="pt-card eu-other" role="group" aria-roledescription="scheda" aria-label={`${j + 1} di ${siblings.length}`}>
-                <a href={p.href}>
-                  <span class="pt-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span>
-                  <h3 class="pt-card-title eu-card-title">{p.name}</h3>
-                  {p.desc && <p class="pt-card-text sv-desc">{p.desc}</p>}
-                  <Icon name="arrow" size={22} class="eu-go" />
-                </a>
-              </li>
-            ))}
-          </ul>
-          <div class="hcar-nav">
-            <button type="button" class="hcar-arrow" data-car-prev aria-label="Precedente"><Icon name="back" size={20} /></button>
-            <button type="button" class="hcar-arrow" data-car-next aria-label="Successiva"><Icon name="arrow" size={20} /></button>
-            <span class="hcar-count tnum" data-car-count aria-live="polite">1 / {siblings.length}</span>
-          </div>
-        </div>
+        {/* elenco come "Servizi per la digitalizzazione aziendale" in Home (LU3G 10/12) */}
+        <ol role="list" class="hservices-list sv-area-list" data-sv-index>
+          {siblings.map((p, j) => (
+            <li class="hsvc" data-idx={j}>
+              <a href={p.href} class="hsvc-link">
+                <span class="hsvc-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span>
+                <span class="hsvc-name">{p.name}</span>
+                {p.desc && <span class="hsvc-desc">{p.desc}</span>}
+                <Icon name="arrow" size={22} class="hsvc-go" />
+              </a>
+            </li>
+          ))}
+        </ol>
       </div>
     </section>
   )}
@@ -352,6 +346,13 @@ const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(
 </Base>
 <script>
   import '../motion/home'; // caroselli
+  // elenco degli altri servizi dell'area: la voce sotto il puntatore mostra la descrizione, come in Home
+  document.querySelectorAll<HTMLElement>('[data-sv-index]').forEach((box) => {
+    const items = [...box.querySelectorAll<HTMLElement>('[data-idx]')];
+    const show = (i: number) => items.forEach((it, k) => it.classList.toggle('is-active', k === i));
+    items.forEach((it, i) => { it.addEventListener('pointerenter', () => show(i)); it.querySelector('a')?.addEventListener('focus', () => show(i)); });
+    show(0);
+  });
   // "Leggi di più" nelle card affiancate
   document.querySelectorAll<HTMLElement>('[data-sv-more]').forEach((t) => {
     const card = t.closest('.pt-card, .sv-head-more'); const b = card?.querySelector<HTMLButtonElement>('.pt-more-btn'); if (!card || !b) return;

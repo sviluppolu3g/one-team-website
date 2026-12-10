@@ -255,3 +255,13 @@
 .tpl-svc .sv-rel-prod .ab-hub:not(:has(.sv-prod-logo)) { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'name go' 'desc go'; }
 @media (max-width: 960px) { .tpl-svc .sv-rel-grid { grid-template-columns: 1fr; } }
 @media (max-width: 600px) { .tpl-svc .sv-rel-ind { grid-template-columns: 1fr 1fr; } }
+/* Altri servizi dell'area come elenco, stile "Servizi per la digitalizzazione aziendale" in Home, su blu (LU3G 10/12) */
+.tpl-svc .sv-area-blue .sv-area-list { border-top-color: rgba(255, 255, 255, 0.22); }
+.tpl-svc .sv-area-blue .sv-area-list .hsvc-link { border-bottom-color: rgba(255, 255, 255, 0.22); color: #fff; text-decoration: none; }
+.tpl-svc .sv-area-blue .sv-area-list .hsvc-name { color: #fff; }
+.tpl-svc .sv-area-blue .sv-area-list .hsvc-idx { color: rgba(255, 255, 255, 0.6); }
+.tpl-svc .sv-area-blue .sv-area-list .hsvc-desc { color: rgba(255, 255, 255, 0.75); }
+.tpl-svc .sv-area-blue .sv-area-list .hsvc-go { color: #7fb6f8; }
+.tpl-svc .sv-area-blue .sv-area-list .hsvc-link:hover .hsvc-name, .tpl-svc .sv-area-blue .sv-area-list .hsvc-link:focus-visible .hsvc-name, .tpl-svc .sv-area-blue .sv-area-list .hsvc-link:hover .hsvc-idx { color: #7fb6f8; }
+.tpl-svc .sv-area-blue .sv-area-list .hsvc.is-active:not(:hover) .hsvc-name { color: #fff; }
+.tpl-svc .sv-area-blue .pt-head { margin-bottom: clamp(1.5rem, 1.2rem + 1vw, 2.5rem); }
