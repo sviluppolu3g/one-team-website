@@ -1,6 +1,6 @@
 # CONTENT-VALIDATION
 
-Generato da `tools/validate-content.mjs` sul sito compilato (`dist/`) il 2026-12-09.
+Generato da `tools/validate-content.mjs` sul sito compilato (`dist/`) il 2026-12-10.
 Confronto programmatico tra i testi estratti dal PDF (`content/pages.json`) e il testo visibile dell'HTML di ogni pagina,
 ignorando solo indicazioni editoriali e differenze di formattazione (spazi, apostrofi tipografici, a capo).
 

@@ -190,3 +190,7 @@
 .tpl-svc .sv-stack { display: flex; flex-direction: column; gap: var(--s-5); }
 .tpl-svc .sv-stack .ab-title { max-width: none; }
 .tpl-svc .sv-stack .pt-head-body { padding-top: 0; max-width: 72ch; }
+/* Consulenza e integrazione dei sistemi: sezioni più compatte (richiesta LU3G 10/12) */
+.tpl-svc.sv-consulenza-e-integrazione-dei-sistemi .pt-sec.ab-white { padding-block: clamp(2rem, 1.6rem + 1.2vw, 3rem); }
+.tpl-svc.sv-consulenza-e-integrazione-dei-sistemi .pt-sec.sv-row { padding-top: clamp(1.5rem, 1.2rem + 1vw, 2.25rem); }
+.tpl-svc .pt-hero .ab-hero-copy[style] p { max-width: none; }

@@ -19,6 +19,9 @@ const { intro, sections } = splitSections(page);
 const P = (bs: Block[]) => bs.filter((b) => b.type === 'p') as { text: string }[];
 const B = (bs: Block[]) => bs.filter((b) => b.type === 'button') as any[];
 const ctx = page.title;
+// testo dell'header su circa 4 righe (richiesta LU3G 10/12): colonna più larga per i testi lunghi
+const heroLen = P(intro).reduce((n, p) => n + p.text.length, 0);
+const heroW = heroLen > 333 ? `width: min(${Math.round((681 * heroLen) / (3.6 * 84))}px, 100%); max-width: none` : undefined;
 const heroB = B(intro);
 type Card = { name: string; ps: { text: string }[]; btns: any[]; list?: string[]; after?: string[] };
 type Sec = { heading: string; lead: { text: string }[]; list: string[]; listDesc?: string[]; btns: any[]; cards: Card[]; row?: boolean };
@@ -62,6 +65,11 @@ for (let i = 0; i < secs.length; ) {
     i = j;
   } else if (run.length === 1) { out.push(run[0]); i = j; } else { out.push(secs[i]); i++; }
 }
+// righe di card consecutive (Gestione della manutenzione: 2 + 2) → un unico carosello (richiesta LU3G 10/12)
+const MERGE = ['gestione-della-manutenzione-degli-asset-cmms-eam'];
+if (MERGE.includes(page.slug)) for (let i = out.length - 1; i > 0; i--) { if (out[i].row && out[i - 1].cards.length) { out[i - 1].cards.push(...out[i].cards); out.splice(i, 1); } }
+// card con testi lunghi: "Leggi di più" (richiesta LU3G 10/12, Formazione CAM e Documentazione tecnica)
+const clampLong = (c: Card) => [...c.ps.map((p) => p.text), ...(c.list ?? []), ...(c.after ?? [])].join(' ').length > 320;
 const area = page.parent ? byRoute[page.parent] : undefined;
 // titolo della sezione di rimando: "Servizi GIS", "Servizi Manufacturing"… (richiesta LU3G 09/12)
 const SERV = ['/servizi/gis', '/servizi/manufacturing', '/servizi/asset-management', '/servizi/system-integration-sviluppo'];
@@ -74,13 +82,13 @@ const hubs = ['/industrie', '/prodotti', '/progetti-innovazione'].map((r) => byR
 const homeCta = byRoute['/'] ? groupByH3(byRoute['/'].blocks).find((g) => g.heading?.startsWith('Trasformiamo insieme')) : undefined;
 const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(homeCta.blocks)[0], href: '/contatti?da=' + encodeURIComponent(page.route) } : undefined);
 ---
-<Base page={page} bodyClass="tpl-servizi tpl-about tpl-partner tpl-eu tpl-svc">
+<Base page={page} bodyClass={`tpl-servizi tpl-about tpl-partner tpl-eu tpl-svc sv-${page.slug}`}>
   <section class="sh-hero ab-hero pt-hero" data-hdr-light aria-labelledby="sv-h1">
     <div class="container">
       <Breadcrumb page={page} />
       <div class="ab-hero-grid">
         <h1 id="sv-h1" class="sh-h1 ab-h1">{page.h1}</h1>
-        <div class="ab-hero-copy">
+        <div class="ab-hero-copy" style={heroW}>
           <Flow blocks={intro.filter((b) => b.type !== 'button')} context={ctx} lead />
           {heroB.length > 0 && <div class="btn-row sv-hero-btns">{heroB.map((b, i) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant={i === 0 ? "primary" : "secondary"} />)}</div>}
         </div>
@@ -108,14 +116,18 @@ const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(
           )}
         </div>}
         {s.cards.length > 3 && (
-          <div class="hneeds pt-car" data-carousel role="region" aria-roledescription="carosello" aria-label={s.heading}>
+          <div class="hneeds pt-car" data-carousel role="region" aria-roledescription="carosello" aria-label={s.heading || s.cards.map((c) => c.name).join(', ')}>
             <ul role="list" class="hcar-track pt-track" data-car-track tabindex="0">
               {s.cards.map((c, j) => (
                 <li class="pt-card" role="group" aria-roledescription="scheda" aria-label={`${j + 1} di ${s.cards.length}`}>
                   <span class="pt-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span>
-                  <h3 class="pt-card-title eu-card-title">{c.name}</h3>
-                  {c.ps.map((p) => <p class="pt-card-text">{p.text}</p>)}
-                  {c.list && c.list.length > 0 && <ul role="list" class:list={["sv-list", { "sv-list-long": c.list.some((t) => t.length > 40) }]}>{c.list.map((t) => <li>{t}</li>)}</ul>}
+                  {s.row ? <h2 class="pt-card-title eu-card-title">{c.name}</h2> : <h3 class="pt-card-title eu-card-title">{c.name}</h3>}
+                  <div class="sv-body sv-clamp" data-sv-more>
+                    {c.ps.map((p) => <p class="pt-card-text">{p.text}</p>)}
+                    {c.list && c.list.length > 0 && <ul role="list" class:list={["sv-list", { "sv-list-long": c.list.some((t) => t.length > 40) }]}>{c.list.map((t) => <li>{t}</li>)}</ul>}
+                    {c.after?.map((t) => <p class="pt-card-text">{t}</p>)}
+                  </div>
+                  <button type="button" class="pt-more-btn" aria-expanded="false" hidden><span class="sa-more-open">Leggi di più</span><span class="sa-more-close">Mostra meno</span></button>
                   {c.btns.length > 0 && <div class="btn-row pt-card-btns">{c.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
                 </li>
               ))}
@@ -133,12 +145,12 @@ const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(
               <li class="pt-card">
                 <span class="pt-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span>
                 {s.row ? <h2 class="pt-card-title eu-card-title">{c.name}</h2> : <h3 class="pt-card-title eu-card-title">{c.name}</h3>}
-                <div class:list={['sv-body', { 'sv-clamp': s.row }]} data-sv-more={s.row ? '' : undefined}>
+                <div class:list={['sv-body', { 'sv-clamp': s.row || clampLong(c) }]} data-sv-more={s.row || clampLong(c) ? '' : undefined}>
                   {c.ps.map((p) => <p class="pt-card-text">{p.text}</p>)}
                   {c.list && c.list.length > 0 && <ul role="list" class:list={["sv-list", { "sv-list-long": c.list.some((t) => t.length > 40) }]}>{c.list.map((t) => <li>{t}</li>)}</ul>}
                   {c.after?.map((t) => <p class="pt-card-text">{t}</p>)}
                 </div>
-                {s.row && <button type="button" class="pt-more-btn" aria-expanded="false" hidden><span class="sa-more-open">Leggi di più</span><span class="sa-more-close">Mostra meno</span></button>}
+                {(s.row || clampLong(c)) && <button type="button" class="pt-more-btn" aria-expanded="false" hidden><span class="sa-more-open">Leggi di più</span><span class="sa-more-close">Mostra meno</span></button>}
                 {c.btns.length > 0 && <div class="btn-row pt-card-btns">{c.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
               </li>
             ))}
