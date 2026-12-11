@@ -1,0 +1,34 @@
+/* Pagina «Prodotti One Team» (LU3G 11/12): struttura ispirata alle pagine prodotto IBM */
+.tpl-family .pf-hero { min-height: 0; }
+.tpl-family .pf-hero .sa-hero-grid { margin-top: clamp(1rem, 4vh, 3rem); }
+.tpl-family .pf-hero .sa-h1 { max-width: 13ch; font-size: clamp(2.4rem, 1.3rem + 3.6vw, 4.8rem); }
+.pf-sec { padding-block: clamp(3.5rem, 2.5rem + 3vw, 6rem); }
+[data-theme='dark'] .pf-white, .pf-white { background: #fff; color: #161616; }
+[data-theme='dark'] .pf-blue, .pf-blue { background: #041e42; color: #fff; }
+.pf-head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--col-gap); margin-bottom: clamp(1.75rem, 1.2rem + 1.5vw, 3rem); }
+.pf-title { grid-column: 1 / span 7; margin: 0; font-size: clamp(2rem, 1.2rem + 2.6vw, 3.4rem); line-height: 1.05; letter-spacing: -0.02em; font-weight: 400; text-wrap: balance; color: #041e42; }
+.pf-blue .pf-title { color: #fff; }
+.pf-lead { grid-column: 8 / -1; align-self: end; color: #525252; }
+.pf-blue .pf-lead { color: rgba(255, 255, 255, 0.78); }
+.pf-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; }
+.pf-grid.pf-n4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.pf-grid.pf-n1 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.pf-card { height: 100%; min-height: 280px; display: flex; flex-direction: column; gap: 0.6rem; padding: 1.25rem 1.25rem 1.1rem; border: 1px solid #c6c6c6; border-radius: 0; background: #fff; color: #161616; text-decoration: none; transition: background-color 110ms cubic-bezier(0.2, 0, 0.38, 0.9), border-color 110ms; }
+.pf-link:hover { background: #f4f4f4; border-color: #8d8d8d; }
+.pf-name { margin: 0; font-size: 1.25rem; line-height: 1.3; font-weight: 500; letter-spacing: 0; color: #041e42; }
+.pf-text { margin: 0; font-size: 0.95rem; line-height: 1.5; color: #525252; }
+.pf-foot { margin-top: auto; padding-top: 1.25rem; display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; min-height: 44px; }
+.pf-logo img { display: block; width: auto; height: auto; max-height: 44px; max-width: 120px; object-fit: contain; }
+.pf-go { flex: none; display: inline-flex; color: #005bc4; transition: transform 110ms; }
+.pf-link:hover .pf-go { transform: translateX(4px); }
+.pf-link:focus-visible { outline: 2px solid #005bc4; outline-offset: -2px; }
+/* card sulle sezioni blu */
+.pf-blue .pf-card { background: rgba(255, 255, 255, 0.04); border-color: rgba(255, 255, 255, 0.22); color: #fff; }
+.pf-blue .pf-link:hover { background: rgba(255, 255, 255, 0.09); border-color: rgba(255, 255, 255, 0.5); }
+.pf-blue .pf-name { color: #fff; }
+.pf-blue .pf-text { color: rgba(255, 255, 255, 0.78); }
+.pf-blue .pf-go { color: #7fb6f8; }
+.pf-blue .pf-logo { display: inline-flex; padding: 0.4rem 0.55rem; background: #fff; }
+.pf-blue .pf-logo img { max-height: 36px; }
+@media (max-width: 1100px) { .pf-grid, .pf-grid.pf-n4, .pf-grid.pf-n1 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .pf-title { grid-column: 1 / -1; } .pf-lead { grid-column: 1 / -1; margin-top: 1rem; } }
+@media (max-width: 600px) { .pf-grid, .pf-grid.pf-n4, .pf-grid.pf-n1 { grid-template-columns: 1fr; } .pf-card { min-height: 0; } }

@@ -262,3 +262,18 @@
 .ot-card:focus-visible { outline: 2px solid #005bc4; outline-offset: -2px; }
 @media (max-width: 1100px) { .ot-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .ot-cards { grid-template-columns: 1fr; } .ot-card { min-height: 200px; } }
+
+/* Sottomenu sulle sezioni blu (LU3G 11/12): la barra prende il colore dello sfondo sotto di essa */
+.anav { transition: background-color 200ms ease, border-color 200ms ease; }
+.anav.is-dark { background: #041e42; border-bottom-color: rgba(255, 255, 255, 0.16); color: #fff; }
+.anav.is-dark.is-stuck { box-shadow: 0 1px 0 rgba(255, 255, 255, 0.12); }
+.anav.is-dark .anav-list a, .anav.is-dark .anav-more-btn { color: rgba(255, 255, 255, 0.72); }
+.anav.is-dark .anav-list a:hover, .anav.is-dark .anav-more-btn:hover, .anav.is-dark .anav-more.is-open .anav-more-btn { background: rgba(255, 255, 255, 0.08); color: #fff; }
+.anav.is-dark .anav-list a[aria-current], .anav.is-dark .anav-more.is-active .anav-more-btn { color: #fff; }
+.anav.is-dark .anav-list a::after, .anav.is-dark .anav-more-btn::after { background: #7fb6f8; }
+.anav.is-dark .anav-more { border-left-color: rgba(255, 255, 255, 0.16); }
+.anav.is-dark .anav-arrow { color: #fff; }
+.anav.is-dark .anav-prev { background: linear-gradient(90deg, #041e42 60%, rgba(4, 30, 66, 0)); }
+.anav.is-dark .anav-next { background: linear-gradient(270deg, #041e42 60%, rgba(4, 30, 66, 0)); }
+.anav.is-dark .anav-toggle { background: #041e42; color: #fff; }
+.anav.is-dark.is-open .anav-toggle { background: #0b2a55; }

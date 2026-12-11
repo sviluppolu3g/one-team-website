@@ -1,6 +1,7 @@
 ---
 // Sottomenu della pagina sotto l'header (LU3G 10-11/12): voci e «Altre sezioni» dal file del cliente (content/anchors.json).
 // Solo voci principali, senza tendine delle sottovoci (LU3G 11/12); gli ID delle sottovoci restano sui titoli.
+// Colore dinamico: bianca sulle sezioni chiare ([data-hdr-light]), blu sulle sezioni blu (LU3G 11/12).
 // Stile ripreso dal sottomenu delle pagine prodotto IBM (richiesta LU3G 11/12): barra bianca alta 48px, voci con
 // sottolineatura blu della sezione attiva, frecce quando le voci non entrano; su mobile selettore «In questa pagina».
 import { anchorMenu } from '../lib/anchors';
@@ -86,6 +87,14 @@ const arrow = (d: string) => `<svg width="16" height="16" viewBox="0 0 16 16" ar
       targets.forEach((t, k) => { if (!t) return; const top = t.getBoundingClientRect().top; if (top <= y && top > best) { best = top; idx = k; } });
       setActive(idx);
       nav.classList.toggle('is-stuck', nav.getBoundingClientRect().top <= (header?.offsetHeight ?? 0) + 1);
+      tone();
+    };
+    // colore della barra secondo lo sfondo sotto di essa (LU3G 11/12): bianca sulle sezioni chiare, blu sulle sezioni blu
+    const tone = () => {
+      const r = nav.getBoundingClientRect(); const y = Math.min(innerHeight - 1, r.bottom + 2);
+      const under = document.elementsFromPoint(innerWidth / 2, y).find((el) => !nav.contains(el));
+      const light = !!under?.closest('[data-hdr-light]') || !under?.closest('main');
+      nav.classList.toggle('is-dark', !light);
     };
     links.forEach((a, k) => a.addEventListener('click', (e) => {
       const t = targets[k]; if (!t) return;
