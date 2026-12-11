@@ -48,7 +48,12 @@ const arrow = (d: string) => `<svg width="16" height="16" viewBox="0 0 16 16" ar
     const moreBtn = moreBox?.querySelector<HTMLButtonElement>('.anav-more-btn');
     const header = document.querySelector<HTMLElement>('[data-header]');
     const links = [...nav.querySelectorAll<HTMLAnchorElement>('[data-anav-link]')].filter((a) => !a.closest('[hidden]'));
-    const targets = links.map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1))));
+    const targets = links.map((a) => {
+      const t = document.getElementById(decodeURIComponent(a.hash.slice(1)));
+      /* destinazione dentro una scheda: si usa il pulsante della scheda */
+      const panel = t?.closest<HTMLElement>('[role="tabpanel"]');
+      return panel ? document.querySelector<HTMLElement>(`[aria-controls="${panel.id}"]`) ?? t : t;
+    });
     const mobile = matchMedia('(max-width: 759px)');
     const barH = () => (mobile.matches ? toggle.offsetHeight : nav.offsetHeight);
     const offset = () => (header && !header.classList.contains('is-hidden') ? header.offsetHeight : 0) + barH();
@@ -84,7 +89,7 @@ const arrow = (d: string) => `<svg width="16" height="16" viewBox="0 0 16 16" ar
     };
     const update = () => {
       const y = offset() + 32; let idx = -1, best = -Infinity;
-      targets.forEach((t, k) => { if (!t) return; const top = t.getBoundingClientRect().top; if (top <= y && top > best) { best = top; idx = k; } });
+      targets.forEach((t, k) => { if (!t) return; let el: HTMLElement = t; if (t.getAttribute('role') === 'tab') { if (t.getAttribute('aria-selected') !== 'true') return; el = t.closest<HTMLElement>('[data-pf-tabs]') ?? t; } const top = el.getBoundingClientRect().top; if (top <= y && top > best) { best = top; idx = k; } });
       setActive(idx);
       nav.classList.toggle('is-stuck', nav.getBoundingClientRect().top <= (header?.offsetHeight ?? 0) + 1);
       tone();
@@ -99,10 +104,12 @@ const arrow = (d: string) => `<svg width="16" height="16" viewBox="0 0 16 16" ar
     links.forEach((a, k) => a.addEventListener('click', (e) => {
       const t = targets[k]; if (!t) return;
       e.preventDefault(); setPanel(false); setMore(false);
+      if (t.getAttribute('role') === 'tab') t.click();
       const track = t.closest<HTMLElement>('[data-car-track]'); const card = t.closest<HTMLElement>('li');
       if (track && card) track.scrollTo({ left: card.offsetLeft - track.offsetLeft, behavior: 'auto' });
       const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-      scrollTo({ top: t.getBoundingClientRect().top + scrollY - offset() - 20, behavior: reduce ? 'auto' : 'smooth' });
+      const st = t.getAttribute('role') === 'tab' ? t.closest<HTMLElement>('[data-pf-tabs]') ?? t : t;
+      scrollTo({ top: st.getBoundingClientRect().top + scrollY - offset() - 20, behavior: reduce ? 'auto' : 'smooth' });
       history.replaceState(null, '', a.hash);
       setActive(k);
     }));

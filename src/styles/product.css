@@ -132,3 +132,10 @@
 .tpl-prod .pdx-blue .pdx-h2, .tpl-prod .pdx-blue .pdx-h2.pdx-h2-sm { color: #fff; }
 .tpl-prod .pdx-blue .pdx-body p, .tpl-prod .pdx-blue .pdx-body p.pdx-lead { font-size: 1rem; line-height: 1.62; font-weight: 400; color: rgba(255, 255, 255, 0.82); }
 .tpl-prod .pdx-blue .sv-list li { color: rgba(255, 255, 255, 0.82); }
+/* card affiancate e blocco a schede nelle pagine prodotto (LU3G 11/12) */
+.tpl-prod .pdx-rowcards + .pdx-sec.pdx-white, .tpl-prod .pdx-white + .pdx-rowcards { border-top: 1px solid #e0e0e0; }
+.tpl-prod .pdx-tabsec .pf-panel .sv-list li { color: rgba(255, 255, 255, 0.82); }
+.tpl-prod .pdx-tabsec .pf-panel .sv-list { display: block; margin: 0 0 1rem; }
+.tpl-prod .pdx-tabsec .pf-panel .sv-list li { position: relative; padding: 0.75rem 0 0.75rem 1.3rem; border: 0; border-top: 1px solid rgba(255, 255, 255, 0.16); border-radius: 0; font-size: 1.05rem; line-height: 1.55; }
+.tpl-prod .pdx-tabsec .pf-panel .sv-list li:first-child { border-top: 0; }
+.tpl-prod .pdx-tabsec .pf-panel .sv-list li::before { content: ''; position: absolute; left: 0; top: 1.4rem; width: 6px; height: 6px; border-radius: 50%; background: #7fb6f8; }

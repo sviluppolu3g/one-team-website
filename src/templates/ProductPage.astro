@@ -9,6 +9,7 @@ import '../styles/home.css';
 import '../styles/servizi-hub.css';
 import '../styles/about.css';
 import '../styles/partner.css';
+import '../styles/product-family.css';
 import '../styles/product.css';
 import AnchorNav from '../components/AnchorNav.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
@@ -69,6 +70,8 @@ const desc = (p: Page) => (p.blocks.find((b) => b.type === 'p') as any)?.text as
 const services = svcRoutes.map((r) => byRoute[r]).map((p) => ({ href: p.route, name: p.navLabel, desc: desc(p), cat: p.parent && p.parent !== '/servizi' ? byRoute[p.parent]?.navLabel : undefined }));
 // impaginazione ispirata alla pagina IBM Cloud Pak for Data (LU3G 11/12), per ora solo su BIP; testi invariati
 const IBM = true;
+const ROWCARDS = ['forma-reflect', 'autodoks', 'planmaster'].includes(page.slug);
+const ROWTABS = page.slug === 'transmittal';
 // industrie correlate (componente del PDF) con le foto scelte da LU3G
 const indPages = all.filter((p) => /^\/industrie\/[^/]+$/.test(p.route));
 const industries = comp ? indPages.filter((p) => comp.text.includes(p.navLabel)).map((p) => ({ href: p.route, name: p.navLabel, img: HERO_IMAGE[p.route] ? asset(HERO_IMAGE[p.route]) : undefined })) : [];
@@ -129,6 +132,46 @@ const others = ((family?.children ?? []) as string[]).filter((r) => r !== page.r
               </li>
             ))}
           </ul>
+        </div>
+      </section>
+    ) : ROWCARDS ? (
+      /* approfondimenti come 3 card affiancate su bianco (LU3G 11/12: Forma Reflect, AutoDoks, PlanMaster) */
+      <section class="pdx-sec pdx-white pdx-rowcards" data-hdr-light aria-label={s.cards.map((c) => c.name).join(', ')}>
+        <div class="container">
+          <ul role="list" class:list={['pt-cards', `sv-n${s.cards.length}`]}>
+            {s.cards.map((c) => (
+              <li class="pt-card">
+                <h2 class="pt-card-title eu-card-title">{c.name}</h2>
+                <div class="sv-body sv-clamp" data-sv-more>
+                  {c.ps.map((p) => <p class="pt-card-text">{p.text}</p>)}
+                  {c.list && c.list.length > 0 && <ul role="list" class="sv-list">{c.list.map((t) => <li>{t}</li>)}</ul>}
+                </div>
+                <button type="button" class="pt-more-btn" aria-expanded="false" hidden><span class="sa-more-open">Leggi di più</span><span class="sa-more-close">Mostra meno</span></button>
+                {c.btns.length > 0 && <div class="btn-row pt-card-btns">{c.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    ) : ROWTABS ? (
+      /* approfondimenti come blocco unico a schede, come le famiglie della pagina Prodotti One Team (LU3G 11/12: Transmittal) */
+      <section class="pdx-sec pdx-blue pdx-tabsec pf-blue" aria-label={s.cards.map((c) => c.name).join(', ')}>
+        <div class="container">
+          <div class="pf-tabs" data-pf-tabs>
+            <div class="pf-tablist" role="tablist" aria-orientation="vertical" aria-label={s.cards.map((c) => c.name).join(', ')}>
+              {s.cards.map((c, j) => <button type="button" role="tab" class="pf-tab" id={`pd-t${i}-${j}`} aria-controls={`pd-p${i}-${j}`} aria-selected={j === 0 ? 'true' : 'false'} tabindex={j === 0 ? 0 : -1}>{c.name}</button>)}
+            </div>
+            <div class="pf-panels">
+              {s.cards.map((c, j) => (
+                <div class="pf-panel" role="tabpanel" id={`pd-p${i}-${j}`} aria-labelledby={`pd-t${i}-${j}`} hidden={j !== 0} tabindex="0">
+                  <h3 class="pf-panel-name">{c.name}</h3>
+                  {c.ps.map((p) => <p class="pf-panel-text">{p.text}</p>)}
+                  {c.list && c.list.length > 0 && <ul role="list" class="sv-list">{c.list.map((t) => <li>{t}</li>)}</ul>}
+                  {c.btns.length > 0 && <div class="btn-row pf-panel-btn">{c.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="on-dark" />)}</div>}
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
     ) : (
@@ -274,6 +317,21 @@ const others = ((family?.children ?? []) as string[]).filter((r) => r !== page.r
   )}
 </Base>
 <script>
+  // schede (Transmittal): clic, frecce, Home/Fine
+  document.querySelectorAll<HTMLElement>('[data-pf-tabs]').forEach((box) => {
+    const tabs = [...box.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
+    const select = (k: number, focus = false) => tabs.forEach((t, n) => {
+      const on = n === k; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')!)!.hidden = !on; if (on && focus) t.focus();
+    });
+    tabs.forEach((t, k) => {
+      t.addEventListener('click', () => select(k));
+      t.addEventListener('keydown', (e) => {
+        const m: Record<string, number> = { ArrowDown: k + 1, ArrowRight: k + 1, ArrowUp: k - 1, ArrowLeft: k - 1, Home: 0, End: tabs.length - 1 };
+        if (e.key in m) { e.preventDefault(); select((m[e.key] + tabs.length) % tabs.length, true); }
+      });
+    });
+  });
   import '../motion/home'; // caroselli
   import { initRays } from '../motion/rays';
   document.querySelectorAll<HTMLCanvasElement>('[data-hero-rays]').forEach((c) => initRays(c));
