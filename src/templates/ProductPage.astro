@@ -66,7 +66,9 @@ const svcRoutes = [...new Set([
   ...all.filter((p) => (p.template === 'service' || p.template === 'service-area') && (J(p).includes(`"${page.route}"`) || J(p).includes(`"${page.route}#`))).map((p) => p.route),
 ])].filter((r) => byRoute[r]);
 const desc = (p: Page) => (p.blocks.find((b) => b.type === 'p') as any)?.text as string | undefined;
-const services = svcRoutes.map((r) => byRoute[r]).map((p) => ({ href: p.route, name: p.navLabel, desc: desc(p) }));
+const services = svcRoutes.map((r) => byRoute[r]).map((p) => ({ href: p.route, name: p.navLabel, desc: desc(p), cat: p.parent && p.parent !== '/servizi' ? byRoute[p.parent]?.navLabel : undefined }));
+// impaginazione ispirata alla pagina IBM Cloud Pak for Data (LU3G 11/12), per ora solo su BIP; testi invariati
+const IBM = page.slug === 'bip';
 // industrie correlate (componente del PDF) con le foto scelte da LU3G
 const indPages = all.filter((p) => /^\/industrie\/[^/]+$/.test(p.route));
 const industries = comp ? indPages.filter((p) => comp.text.includes(p.navLabel)).map((p) => ({ href: p.route, name: p.navLabel, img: HERO_IMAGE[p.route] ? asset(HERO_IMAGE[p.route]) : undefined })) : [];
@@ -95,7 +97,79 @@ const others = ((family?.children ?? []) as string[]).filter((r) => r !== page.r
   </section>
   <AnchorNav route={page.route} />
 
-  {PAIR_FIX.map((s, i) => { const id = `pd-s${i}`; return (
+  {IBM && PAIR_FIX.map((s, i) => { const id = `pd-s${i}`; return (
+    s.kind === 'center' ? (
+      /* Panoramica: titolo a sinistra, testo introduttivo grande a destra */
+      <section class="pdx-sec pdx-white pdx-overview" data-hdr-light aria-labelledby={id}>
+        <div class="container pdx-split">
+          <h2 id={id} class="pdx-h2">{s.heading}</h2>
+          <div class="pdx-body">
+            {s.ps.map((p, k) => <p class:list={{ 'pdx-lead': k === 0 }}>{p.text}</p>)}
+            {s.list.length > 0 && <ul role="list" class="sv-list">{s.list.map((t) => <li>{t}</li>)}</ul>}
+            {s.btns.length > 0 && <div class="btn-row">{s.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+          </div>
+        </div>
+      </section>
+    ) : s.kind === 'cards' ? (
+      /* Funzionalità: blocchi di testo con filetto in alto, come i casi d'uso IBM */
+      <section class="pdx-sec pdx-blue pdx-features" aria-labelledby={id}>
+        <div class="container">
+          <div class="pdx-head">
+            <h2 id={id} class="pdx-h2">{s.heading}</h2>
+            {s.ps.length > 0 && <div class="pdx-body">{s.ps.map((p) => <p>{p.text}</p>)}</div>}
+          </div>
+          <ul role="list" class:list={['pdx-blocks', `pdx-n${Math.min(s.cards.length, 4)}`]}>
+            {s.cards.map((c, j) => (
+              <li class="pdx-block">
+                <span class="pdx-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span>
+                <h3 class="pdx-h3">{c.name}</h3>
+                {c.ps.map((p) => <p>{p.text}</p>)}
+                {c.list && c.list.length > 0 && <ul role="list" class="sv-list">{c.list.map((t) => <li>{t}</li>)}</ul>}
+                {c.btns.length > 0 && <div class="btn-row">{c.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="on-dark" />)}</div>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    ) : (
+      /* approfondimenti: righe titolo a sinistra, testo e link a destra, come i blocchi case study IBM */
+      <section class="pdx-sec pdx-white pdx-rows" data-hdr-light aria-label={s.cards.map((c) => c.name).join(', ')}>
+        <div class="container">
+          {s.cards.map((c) => (
+            <div class="pdx-split pdx-row">
+              <h2 class="pdx-h2 pdx-h2-sm">{c.name}</h2>
+              <div class="pdx-body">
+                {c.ps.map((p) => <p>{p.text}</p>)}
+                {c.list && c.list.length > 0 && <ul role="list" class="sv-list">{c.list.map((t) => <li>{t}</li>)}</ul>}
+                {c.btns.length > 0 && <div class="btn-row">{c.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant="secondary" />)}</div>}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+    )
+  ); })}
+
+  {IBM && services.length > 0 && (
+    /* Servizi: elenco verticale di link con categoria, nome e descrizione, come l'elenco prodotti IBM */
+    <section class="pdx-sec pdx-blue pdx-services" aria-labelledby="pd-svc-h">
+      <div class="container">
+        <div class="pdx-head"><h2 id="pd-svc-h" class="pdx-h2">{byRoute['/servizi']?.navLabel ?? 'Servizi'}</h2></div>
+        <ul role="list" class="pdx-list">
+          {services.map((p) => (
+            <li><a href={p.href} class="pdx-item">
+              {p.cat && <span class="pdx-cat">{p.cat}</span>}
+              <span class="pdx-name">{p.name}</span>
+              {p.desc && <span class="pdx-desc">{p.desc}</span>}
+              <Icon name="arrow" size={22} class="pdx-go" />
+            </a></li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  {!IBM && PAIR_FIX.map((s, i) => { const id = `pd-s${i}`; return (
     s.kind === 'center' ? (
       <section class="ab-white pt-sec pd-center" data-hdr-light aria-labelledby={id}>
         <div class="container">
@@ -155,7 +229,7 @@ const others = ((family?.children ?? []) as string[]).filter((r) => r !== page.r
     )
   ); })}
 
-  {services.length > 0 && (
+  {!IBM && services.length > 0 && (
     <section class="ab-white pt-sec pd-services" data-hdr-light aria-labelledby="pd-svc-h">
       <div class="container">
         <div class="pt-head">
