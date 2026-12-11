@@ -260,13 +260,16 @@ const indImg: Record<string, string | undefined> = Object.fromEntries(industryBt
       </div>
       <div class="htech-band">
         <h3 class="t-h3 htech-sub">{prodGroup?.heading}</h3>
-        <ul role="list" class="htech-cards" data-reveal="stagger">
+        {/* card uniformate a quelle «Prodotti One Team» delle pagine prodotto (LU3G 11/12): nome e testo in alto, logo in basso a sinistra, freccia in basso a destra */}
+        <ul role="list" class="ot-cards" data-reveal="stagger">
           {prodBtns.filter((b: any) => !/tutti/.test(b.text)).map((b: any) => { const lg = PROD_LOGO[b.text] ? asset(PROD_LOGO[b.text]) : undefined; const pg = byRoute[b.href]; return (
-            <li><a href={b.href} class="htech-card">
-              <span class="htech-card-mark">{lg && <img src={lg.src} alt="" width={lg.width} height={lg.height} loading="lazy" />}</span>
-              <span class="htech-card-name">{pg?.h1.split(' – ')[0] ?? b.text}</span>
-              <span class="htech-card-claim">{pg?.h1.split(' – ')[1]}</span>
-              <span class="htech-card-go"><Icon name="arrow" size={20} /></span>
+            <li><a href={b.href} class="ot-card">
+              <span class="ot-card-name">{pg?.h1.split(' – ')[0] ?? b.text}</span>
+              {pg?.h1.split(' – ')[1] && <span class="ot-card-desc">{pg?.h1.split(' – ')[1]}</span>}
+              <span class="ot-card-foot">
+                {lg ? <img class="ot-card-logo" src={lg.src} alt="" width={lg.width} height={lg.height} loading="lazy" /> : <span />}
+                <Icon name="arrow" size={22} class="ot-card-go" />
+              </span>
             </a></li>
           ); })}
         </ul>
