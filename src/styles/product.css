@@ -127,3 +127,8 @@
 .tpl-prod .pdx-h2.pdx-h2-sm, .tpl-prod .pdx-h3 { font-size: clamp(1.25rem, 1rem + 0.85vw, 1.59rem); line-height: 1.22; font-weight: 620; font-stretch: normal; letter-spacing: -0.015em; }
 .tpl-prod .pdx-white .pdx-body p, .tpl-prod .pdx-white .pdx-body p.pdx-lead { font-size: 1rem; line-height: 1.62; font-weight: 400; color: #152334; }
 .tpl-prod .pdx-split > .pdx-h2:not(.pdx-h2-sm) { grid-column: 1 / span 6; }
+/* righe e panoramica anche su fondo blu, per l'alternanza bianco/blu (LU3G 11/12) */
+.tpl-prod .pdx-blue .pdx-row { border-top-color: rgba(255, 255, 255, 0.24); }
+.tpl-prod .pdx-blue .pdx-h2, .tpl-prod .pdx-blue .pdx-h2.pdx-h2-sm { color: #fff; }
+.tpl-prod .pdx-blue .pdx-body p, .tpl-prod .pdx-blue .pdx-body p.pdx-lead { font-size: 1rem; line-height: 1.62; font-weight: 400; color: rgba(255, 255, 255, 0.82); }
+.tpl-prod .pdx-blue .sv-list li { color: rgba(255, 255, 255, 0.82); }
