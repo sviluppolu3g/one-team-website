@@ -1,45 +1,37 @@
 ---
-// Sottomenu della pagina sotto l'header (LU3G 10-11/12): voci, sottovoci e «Altre sezioni» dal file del cliente
-// (content/anchors.json). Resta visibile sotto il menu durante lo scorrimento e sottolinea la sezione in vista.
-// Su schermi stretti, o quando le voci non entrano in una riga, diventa un controllo «In questa pagina».
+// Sottomenu della pagina sotto l'header (LU3G 10-11/12): voci e «Altre sezioni» dal file del cliente (content/anchors.json).
+// Solo voci principali, senza tendine delle sottovoci (LU3G 11/12); gli ID delle sottovoci restano sui titoli.
+// Stile ripreso dal sottomenu delle pagine prodotto IBM (richiesta LU3G 11/12): barra bianca alta 48px, voci con
+// sottolineatura blu della sezione attiva, frecce quando le voci non entrano; su mobile selettore «In questa pagina».
 import { anchorMenu } from '../lib/anchors';
 interface Props { route: string }
 const { main, more } = anchorMenu(Astro.props.route);
-const caret = '<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-let n = 0;
+const chev = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>';
+const arrow = (d: string) => `<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="${d}" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>`;
 ---
 {main.length + more.length > 0 && (
   <nav class="anav" aria-label="In questa pagina" data-anav>
     <div class="container anav-inner">
-      <button type="button" class="anav-toggle" aria-expanded="false" data-anav-toggle>
-        <span class="anav-toggle-k">In questa pagina</span><span class="anav-toggle-v" data-anav-current></span><span class="anav-toggle-i" set:html={caret} />
+      <button type="button" class="anav-toggle" aria-expanded="false" aria-controls="anav-panel" data-anav-toggle>
+        <span class="anav-toggle-v" data-anav-current>{main[0]?.label}</span><span class="anav-toggle-i" set:html={chev} />
       </button>
-      <ul role="list" class="anav-list" data-anav-list>
-        {main.map((it) => (
-          <li class:list={['anav-item', { 'has-sub': it.subs.length }]} data-anav-for={it.id}>
-            <a href={`#${it.id}`} data-anav-link>{it.label}</a>
-            {it.subs.length > 0 && (<>
-              <button type="button" class="anav-caret" aria-expanded="false" aria-controls={`anav-sub-${++n}`} aria-label={`Sottovoci di ${it.label}`} data-anav-caret set:html={caret} />
-              <ul role="list" class="anav-sub" id={`anav-sub-${n}`}>
-                {it.subs.map((s) => <li data-anav-for={s.id}><a href={`#${s.id}`} data-anav-link data-anav-parent={it.id}>{s.label}</a></li>)}
-              </ul>
-            </>)}
-          </li>
-        ))}
+      <div class="anav-row" id="anav-panel">
+        <div class="anav-scroll">
+        <button type="button" class="anav-arrow anav-prev" aria-label="Voci precedenti" tabindex="-1" data-anav-prev hidden set:html={arrow('M10 4L6 8l4 4')} />
+        <ul role="list" class="anav-list" data-anav-list>
+          {main.map((it) => <li class="anav-item" data-anav-for={it.id}><a href={`#${it.id}`} data-anav-link>{it.label}</a></li>)}
+        </ul>
+        <button type="button" class="anav-arrow anav-next" aria-label="Voci successive" tabindex="-1" data-anav-next hidden set:html={arrow('M6 4l4 4-4 4')} />
+        </div>
         {more.length > 0 && (
-          <li class="anav-item has-sub anav-more">
-            <button type="button" class="anav-more-btn" aria-expanded="false" aria-controls="anav-more" data-anav-caret>Altre sezioni<span set:html={caret} /></button>
-            <ul role="list" class="anav-sub" id="anav-more">
-              {more.map((it) => (
-                <li data-anav-for={it.id}>
-                  <a href={`#${it.id}`} data-anav-link data-anav-parent="anav-more">{it.label}</a>
-                  {it.subs.length > 0 && <ul role="list" class="anav-sub2">{it.subs.map((s) => <li data-anav-for={s.id}><a href={`#${s.id}`} data-anav-link data-anav-parent="anav-more">{s.label}</a></li>)}</ul>}
-                </li>
-              ))}
+          <div class="anav-more" data-anav-more>
+            <button type="button" class="anav-more-btn" aria-expanded="false" aria-controls="anav-more">Altre sezioni<span set:html={chev} /></button>
+            <ul role="list" class="anav-more-list" id="anav-more">
+              {more.map((it) => <li data-anav-for={it.id}><a href={`#${it.id}`} data-anav-link data-anav-more-link>{it.label}</a></li>)}
             </ul>
-          </li>
+          </div>
         )}
-      </ul>
+      </div>
     </div>
   </nav>
 )}
@@ -49,53 +41,55 @@ let n = 0;
     const list = nav.querySelector<HTMLElement>('[data-anav-list]')!;
     const toggle = nav.querySelector<HTMLButtonElement>('[data-anav-toggle]')!;
     const currentEl = nav.querySelector<HTMLElement>('[data-anav-current]')!;
+    const prev = nav.querySelector<HTMLButtonElement>('[data-anav-prev]')!;
+    const next = nav.querySelector<HTMLButtonElement>('[data-anav-next]')!;
+    const moreBox = nav.querySelector<HTMLElement>('[data-anav-more]');
+    const moreBtn = moreBox?.querySelector<HTMLButtonElement>('.anav-more-btn');
     const header = document.querySelector<HTMLElement>('[data-header]');
     const links = [...nav.querySelectorAll<HTMLAnchorElement>('[data-anav-link]')].filter((a) => !a.closest('[hidden]'));
     const targets = links.map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1))));
-    const tops = [...nav.querySelectorAll<HTMLAnchorElement>('.anav-list > .anav-item > a')];
-    const offset = () => (header && !header.classList.contains('is-hidden') ? header.offsetHeight : 0) + (nav.classList.contains('is-compact') ? toggle.offsetHeight + 2 : nav.offsetHeight);
-    // voci su una riga solo se entrano; altrimenti controllo compatto
-    const fit = () => {
-      nav.classList.remove('is-compact');
-      const compact = innerWidth < 900 || list.scrollWidth > list.clientWidth + 1;
-      nav.classList.toggle('is-compact', compact);
-      if (!compact) closeAll();
-    };
-    const closeAll = (except?: Element) => {
-      nav.querySelectorAll<HTMLElement>('.anav-item.is-open').forEach((li) => { if (li !== except) { li.classList.remove('is-open'); li.querySelector('[data-anav-caret]')?.setAttribute('aria-expanded', 'false'); } });
-    };
+    const mobile = matchMedia('(max-width: 759px)');
+    const barH = () => (mobile.matches ? toggle.offsetHeight : nav.offsetHeight);
+    const offset = () => (header && !header.classList.contains('is-hidden') ? header.offsetHeight : 0) + barH();
     const setPanel = (open: boolean) => { nav.classList.toggle('is-open', open); toggle.setAttribute('aria-expanded', String(open)); };
+    const setMore = (open: boolean) => { moreBox?.classList.toggle('is-open', open); moreBtn?.setAttribute('aria-expanded', String(open)); };
     toggle.addEventListener('click', () => setPanel(!nav.classList.contains('is-open')));
-    nav.querySelectorAll<HTMLButtonElement>('[data-anav-caret]').forEach((b) => b.addEventListener('click', (e) => {
-      e.stopPropagation();
-      const li = b.closest('.anav-item')!; const open = !li.classList.contains('is-open');
-      closeAll(li); li.classList.toggle('is-open', open); b.setAttribute('aria-expanded', String(open));
-    }));
-    document.addEventListener('click', (e) => { if (!nav.contains(e.target as Node)) { closeAll(); setPanel(false); } });
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeAll(); setPanel(false); } });
+    moreBtn?.addEventListener('click', (e) => { e.stopPropagation(); setMore(!moreBox!.classList.contains('is-open')); });
+    document.addEventListener('click', (e) => { if (!nav.contains(e.target as Node)) { setPanel(false); setMore(false); } });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { setPanel(false); setMore(false); } });
+    // frecce di scorrimento quando le voci non entrano nella riga
+    const arrows = () => {
+      const over = !mobile.matches && list.scrollWidth > list.clientWidth + 1;
+      prev.hidden = !over || list.scrollLeft <= 1; next.hidden = !over || list.scrollLeft + list.clientWidth >= list.scrollWidth - 1;
+      nav.classList.toggle('has-prev', !prev.hidden); nav.classList.toggle('has-next', !next.hidden);
+    };
+    prev.addEventListener('click', () => list.scrollBy({ left: -list.clientWidth * 0.6, behavior: 'smooth' }));
+    next.addEventListener('click', () => list.scrollBy({ left: list.clientWidth * 0.6, behavior: 'smooth' }));
+    list.addEventListener('scroll', () => requestAnimationFrame(arrows), { passive: true });
     let current = -2;
     const setActive = (i: number) => {
       if (i === current) return; current = i;
-      links.forEach((a) => a.removeAttribute('aria-current')); tops.forEach((a) => a.classList.remove('is-parent'));
-      nav.querySelector('.anav-more')?.classList.remove('is-parent');
+      links.forEach((a) => a.removeAttribute('aria-current'));
+      moreBox?.classList.remove('is-active');
       const a = links[i];
       currentEl.textContent = a ? a.textContent : (links[0]?.textContent ?? '');
       if (!a) return;
       a.setAttribute('aria-current', 'location');
-      const p = a.dataset.anavParent;
-      if (p === 'anav-more') nav.querySelector('.anav-more')?.classList.add('is-parent');
-      else if (p) tops.find((t) => t.hash === `#${p}`)?.classList.add('is-parent');
+      if (a.hasAttribute('data-anav-more-link')) moreBox?.classList.add('is-active');
+      else if (!mobile.matches && list.scrollWidth > list.clientWidth) {
+        const li = a.parentElement!; const l = li.offsetLeft - list.offsetLeft;
+        if (l < list.scrollLeft || l + li.offsetWidth > list.scrollLeft + list.clientWidth) list.scrollTo({ left: l - 40, behavior: 'smooth' });
+      }
     };
     const update = () => {
-      const y = offset() + 32; let idx = -1;
-      targets.forEach((t, k) => { if (t && t.getBoundingClientRect().top <= y && (idx < 0 || t.getBoundingClientRect().top >= targets[idx]!.getBoundingClientRect().top - 1)) idx = k; });
+      const y = offset() + 32; let idx = -1, best = -Infinity;
+      targets.forEach((t, k) => { if (!t) return; const top = t.getBoundingClientRect().top; if (top <= y && top > best) { best = top; idx = k; } });
       setActive(idx);
       nav.classList.toggle('is-stuck', nav.getBoundingClientRect().top <= (header?.offsetHeight ?? 0) + 1);
     };
     links.forEach((a, k) => a.addEventListener('click', (e) => {
       const t = targets[k]; if (!t) return;
-      e.preventDefault(); closeAll(); setPanel(false);
-      // destinazione dentro un carosello: la scheda viene portata in vista anche in orizzontale
+      e.preventDefault(); setPanel(false); setMore(false);
       const track = t.closest<HTMLElement>('[data-car-track]'); const card = t.closest<HTMLElement>('li');
       if (track && card) track.scrollTo({ left: card.offsetLeft - track.offsetLeft, behavior: 'auto' });
       const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -104,7 +98,7 @@ let n = 0;
       setActive(k);
     }));
     addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
-    addEventListener('resize', () => { fit(); update(); });
-    fit(); update(); document.fonts?.ready.then(() => { fit(); update(); });
+    addEventListener('resize', () => { arrows(); update(); });
+    arrows(); update(); document.fonts?.ready.then(() => { arrows(); update(); });
   }
 </script>
