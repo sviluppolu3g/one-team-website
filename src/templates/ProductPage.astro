@@ -150,24 +150,6 @@ const others = ((family?.children ?? []) as string[]).filter((r) => r !== page.r
     )
   ); })}
 
-  {IBM && services.length > 0 && (
-    /* Servizi: elenco verticale di link con categoria, nome e descrizione, come l'elenco prodotti IBM */
-    <section class="pdx-sec pdx-blue pdx-services" aria-labelledby="pd-svc-h">
-      <div class="container">
-        <div class="pdx-head"><h2 id="pd-svc-h" class="pdx-h2">{byRoute['/servizi']?.navLabel ?? 'Servizi'}</h2></div>
-        <ul role="list" class="pdx-list">
-          {services.map((p) => (
-            <li><a href={p.href} class="pdx-item">
-              {p.cat && <span class="pdx-cat">{p.cat}</span>}
-              <span class="pdx-name">{p.name}</span>
-              {p.desc && <span class="pdx-desc">{p.desc}</span>}
-              <Icon name="arrow" size={22} class="pdx-go" />
-            </a></li>
-          ))}
-        </ul>
-      </div>
-    </section>
-  )}
 
   {!IBM && PAIR_FIX.map((s, i) => { const id = `pd-s${i}`; return (
     s.kind === 'center' ? (
@@ -229,7 +211,7 @@ const others = ((family?.children ?? []) as string[]).filter((r) => r !== page.r
     )
   ); })}
 
-  {!IBM && services.length > 0 && (
+  {services.length > 0 && (
     <section class="ab-white pt-sec pd-services" data-hdr-light aria-labelledby="pd-svc-h">
       <div class="container">
         <div class="pt-head">
