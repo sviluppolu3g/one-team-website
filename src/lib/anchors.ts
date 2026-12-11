@@ -1,180 +1,58 @@
-// Barra di ancore sotto l'header (richiesta LU3G 10/12) per pagine di servizi, sottoservizi e prodotti.
-// Le etichette brevi sono testi nuovi richiesti esplicitamente da LU3G ("trova delle etichette brevi che facciano
-// riferimento alle sezioni"): una per sezione, ricavata dal titolo della sezione nel PDF.
-// Chiave: titolo della sezione (o nome della prima card per le sezioni a colonne senza titolo).
-const L: Record<string, string> = {
-  // --- aree di servizio ---
-  'Piattaforme per impianti e patrimoni distribuiti': 'Piattaforme',
-  "Dall'anagrafica dell'asset all'intervento sul campo": 'Servizi',
-  'Dal cantiere al Digital Twin con Autodesk Forma Build e Tandem': 'Digital Twin',
-  'Dal modello BIM a un processo informativo condiviso': 'Processo BIM',
-  'Servizi BIM per edifici e infrastrutture': 'Servizi',
-  'Tecnologie e competenze per la commessa': 'Tecnologie',
-  'Certificare le competenze professionali': 'Competenze',
-  "Preparare l'organizzazione alla verifica del sistema di gestione": 'Sistemi di gestione',
-  'Preparazione dei team': 'Team',
-  'In aula, a distanza o sul progetto': 'Modalità',
-  'Scegli il percorso formativo': 'Percorsi',
-  'Dal dato geografico alla gestione del territorio': 'Dato geografico',
-  'I servizi GIS': 'Servizi',
-  'Tecnologie e prodotti per il GIS': 'Tecnologie',
-  'Dal GIS al Digital Twin territoriale': 'Digital Twin',
-  'Gestire produzione e manutenzione in stabilimento': 'Stabilimento',
-  'Progettare, verificare e preparare il prodotto': 'Progettazione',
-  'Governare dati tecnici, modifiche e documentazione': 'Dati tecnici',
-  'Portare il modello in officina': 'Officina',
-  'Collegare ufficio tecnico, gestionale e reparto': 'Integrazione',
-  "Proteggere l'infrastruttura IT e la continuità operativa": 'Infrastruttura IT',
-  'Soluzioni IT per le aziende': 'Soluzioni',
-  "Dall'infrastruttura alla continuità operativa": 'Continuità',
-  'Tecnologie e prodotti per le Soluzioni IT': 'Tecnologie',
-  "I vantaggi di un'infrastruttura IT più sicura e gestibile": 'Vantaggi',
-  "Proteggere l'ecosistema digitale nel suo insieme": 'Ecosistema digitale',
-  'Connettere sistemi, dati e processi aziendali': 'Sistemi e dati',
-  'I servizi di System Integration e sviluppo software': 'Servizi',
-  'Dal modello di progetto ai dati di esercizio': 'Dati di esercizio',
-  'Tecnologie e piattaforme integrate': 'Tecnologie',
-  'La System Integration in un progetto di ricerca': 'Ricerca',
-  // --- comuni ---
-  "Applicazioni e casi d'uso": "Casi d'uso",
-  // --- Asset Management ---
-  'Definire come circolano i dati': 'Flussi di dati',
-  'Collegare manutenzione, documentazione e cartografia': 'Integrazioni',
-  'Realizzare e verificare i collegamenti': 'Realizzazione',
-  'Quale ambiente documentale serve ai reparti?': 'Ambiente documentale',
-  "Dati di cantiere e documentazione dell'opera": 'Dati di cantiere',
-  "Dalla segnalazione allo storico dell'asset": 'Manutenzione',
-  // --- BIM ---
-  "Scegliere l'attività e la tecnologia": 'Attività',
-  "Mettere l'automazione in esercizio": 'Messa in esercizio',
-  "Le regole che valgono per tutta l'organizzazione": 'Regole e documenti',
-  'Dal metodo alla prima commessa': 'Prima commessa',
-  "Evolvere un'organizzazione che lavora già in BIM": 'Evoluzione',
-  "Progettare l'ambiente di condivisione": 'Progettazione CDE',
-  'CDE Management durante la commessa': 'CDE Management',
-  'Per la committenza': 'Supporto alla gara',
-  'Dal sistema di riferimento allo scambio dei dati': 'Dati e WebGIS',
-  'Dal requisito alla regola di verifica': 'Regole di verifica',
-  "Dall'esito del controllo alla consegna": 'Consegna',
-  'Modelli disciplinari e coordinamento': 'Coordinamento',
-  'Modelli as-built e famiglie BIM': 'As-built',
-  'Definire un obiettivo verificabile': 'Percorso',
-  'Revisione del progetto in realtà virtuale': 'Realtà virtuale',
-  'Dal rilievo alla nuvola di punti': 'Rilievo e modello',
-  // --- Certificazioni ---
-  'Dal coordinamento alla verifica': 'Profilo',
-  'Quali attività caratterizzano il profilo': 'Profilo',
-  'Dal modello agli elaborati di progetto': 'Profilo',
-  'Che cosa gestisce il CDE Manager': 'Profilo',
-  'I quattro profili professionali': 'Profili',
-  "Informazioni sull'esame": 'Esame',
-  // --- Formazione ---
-  'Progettazione edilizia': 'Corsi',
-  'Progettare e gestire varianti': 'Corsi',
-  'Dalle basi di ArcGIS alle applicazioni specialistiche': 'Corsi',
-  'Un metodo in cinque fasi': 'Metodo',
-  // --- GIS ---
-  'Ricostruire il percorso delle informazioni': 'Analisi',
-  'Dal piano delle attività alla gestione delle segnalazioni': 'Attività sul campo',
-  'Configurare il flusso insieme alle squadre': 'Configurazione',
-  'Preparare i dati per la consegna al SINFI': 'SINFI',
-  'Implementare Esri Utility Network': 'Utility Network',
-  'Dalle fonti alla struttura della banca dati': 'Struttura dati',
-  'Scegliere dove gestire i dati': 'Piattaforma',
-  'Portare la banca dati agli utenti': 'Accesso utenti',
-  'Automatizzare elaborazioni e controlli': 'Automazione',
-  'Sviluppare strumenti per il web e per il campo': 'Web e campo',
-  'Portare dati e mappe dal GIS al web': 'Dal GIS al web',
-  'Uno stesso patrimonio cartografico, accessi diversi': 'Accessi',
-  'Geomaster, ArcGIS Online e ArcGIS Enterprise': 'Piattaforme',
-  // --- Manufacturing ---
-  'Quale analisi serve al progetto': 'Analisi',
-  'Dal modello Inventor a Revit e IFC': 'Inventor e Revit',
-  "Scegliere l'ambiente CAM in base al lavoro": 'Ambienti CAM',
-  'Formazione in aula, in azienda o a bordo macchina': 'Modalità',
-  'Dal primo modello agli ambienti specialistici': 'Percorso',
-  'Dai modelli CAD alle istruzioni e ai ricambi': 'Manuali e ricambi',
-  'Fusion Operations per pianificare e seguire la produzione': 'Fusion e FlexSim',
-  "Dall'archivio esistente al rilascio controllato": 'Rilascio',
-  'Dalla distinta tecnica al gestionale': 'Distinta e ERP',
-  'Quali processi gestire con Fusion Manage': 'Processi',
-  "Progettare il pezzo per l'additivo": 'Progettazione',
-  'Configurazione e funzioni del controllo': 'Configurazione',
-  // --- Soluzioni IT ---
-  "Ridurre le criticità nella gestione quotidiana dell'IT": 'Contesto',
-  'Proteggere un ecosistema digitale sempre più connesso': 'Contesto',
-  "Proteggere un patrimonio essenziale per l'azienda": 'Contesto',
-  'Proteggere il punto di accesso ai sistemi aziendali': 'Contesto',
-  'Servizi di assistenza IT per le aziende': 'Servizi',
-  'Soluzioni di Cybersecurity per le aziende': 'Soluzioni',
-  'Soluzioni per la protezione dei dati aziendali': 'Soluzioni',
-  'Soluzioni per la sicurezza della rete': 'Soluzioni',
-  'Dal problema tecnico alla continuità operativa': 'Approccio',
-  'Dalla prevenzione alla gestione della sicurezza': 'Approccio',
-  'Dal dato alla continuità dei processi aziendali': 'Approccio',
-  'Dal perimetro alla sicurezza degli accessi': 'Approccio',
-  'Tecnologie per monitoraggio e assistenza IT': 'Tecnologie',
-  'Tecnologie per la Cybersecurity': 'Tecnologie',
-  'Tecnologie per la protezione del dato': 'Tecnologie',
-  'WatchGuard per la sicurezza perimetrale': 'Tecnologie',
-  'Supporto Online': 'Supporto online',
-  'Cybersecurity e sicurezza perimetrale': 'Servizi correlati',
-  'Protezione del dato e Cybersecurity': 'Servizi correlati',
-  'Sicurezza perimetrale e Cybersecurity': 'Servizi correlati',
-  "Perché scegliere One Team per l'assistenza IT": 'Perché One Team',
-  'Perché scegliere One Team per la Cybersecurity': 'Perché One Team',
-  'Perché scegliere One Team per la protezione dei dati': 'Perché One Team',
-  'Perché scegliere One Team per la sicurezza perimetrale': 'Perché One Team',
-  'Dalla protezione del dato alla continuità operativa': 'Continuità',
-  "Dal perimetro alla protezione dell'intera infrastruttura": 'Infrastruttura',
-  // --- System Integration ---
-  'Come funziona il Model Context Protocol': 'Come funziona',
-  'Assistenti specializzati per i processi tecnici': 'Assistenti',
-  'Permessi, tracciabilità e controllo delle operazioni': 'Controllo e LLM',
-  "Progettare l'applicazione a partire dal lavoro delle persone": 'Progettazione',
-  'Portali, mappe e dashboard per gli uffici tecnici': 'Portali e dashboard',
-  'Dalla prima integrazione alla messa in esercizio': 'Messa in esercizio',
-  "Dall'opera fisica a una scheda utilizzabile in manutenzione": "Scheda dell'opera",
-  'Tre modi di lavorare con il gemello digitale': 'Modalità',
-  'Il contributo di One Team nei progetti europei': 'Progetti europei',
-  // --- Prodotti One Team ---
-  'Dal modello CAD alla manualistica': 'Manualistica',
-  'Manuali, varianti di prodotto e traduzioni': 'Funzionalità',
-  'Verificare un modello rispetto ai requisiti informativi': 'Verifica',
-  'Come avviene la validazione': 'Validazione',
-  "Dal controllo alla gestione dell'opera": "Gestione dell'opera",
-  "Collegare i dati dell'ufficio tecnico con il sistema gestionale": 'Collegamento',
-  'Dal dato CAD al gestionale': 'Funzionamento',
-  "Un'applicazione in produzione": 'In produzione',
-  "Organizzare le codifiche dell'ufficio tecnico": 'Codifiche',
-  'Encoder nel processo PDM': 'Processo PDM',
-  'Scegliere che cosa conservare': 'Conservazione',
-  'Automatizzare il backup di file e versioni': 'Backup',
-  'Portare dati GIS e cartografie direttamente sul web': 'WebGIS',
-  'Una mappa per ciascun processo': 'Mappe',
-  'Applicazioni verticali e sviluppo GIS': 'Applicazioni',
-  'Dalla pianificazione al controllo della commessa': 'Pianificazione',
-  'Timesheet per risorse interne ed esterne': 'Timesheet',
-  'PlanMaster e System Integration': 'Integrazione',
-  'Governare lo scambio della documentazione di progetto': 'Scambio documenti',
-  'Dal documento alla trasmissione': 'Trasmissione',
-  'Dal PDM al catalogo web': 'Catalogo web',
-  'Scegliere quali informazioni rendere disponibili': 'Informazioni',
-  'Condivisione operativa dei dati di progetto': 'Condivisione',
-};
-const norm = (s: string) => s.replace(/[’‘]/g, "'").replace(/\s+/g, ' ').trim();
-const MAP = new Map(Object.entries(L).map(([k, v]) => [norm(k), v]));
-/** etichetta breve per un titolo di sezione; se manca nel dizionario, le prime parole del titolo */
-export const anchorLabel = (heading: string) => MAP.get(norm(heading)) ?? norm(heading).split(' ').slice(0, 3).join(' ');
-const slug = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-/** voci della barra con id univoci ricavati dall'etichetta; etichette ripetute nella stessa pagina vengono unite */
-export function anchorItems(list: { heading?: string; label?: string; id?: string }[]) {
-  const used = new Set<string>();
-  return list.map((it) => {
-    const label = it.label ?? anchorLabel(it.heading ?? '');
-    let id = it.id ?? slug(label) ?? 'sezione';
-    if (!it.id) { const base = id; let n = 2; while (used.has(id)) id = `${base}-${n++}`; }
-    used.add(id);
-    return { id, label };
-  });
+// Sottomenu e ancore per pagina (LU3G 11/12): fonte unica il file del cliente
+// materials/One-Team-Sottomenu-e-ancore.xlsx, convertito in content/anchors.json (etichette, livelli e ID come da file).
+import data from '../../content/anchors.json';
+
+export interface AnchorRow { level: string; title: string; label: string; pos: 'main' | 'sub' | 'more' | 'opt'; parent: string | null; id: string }
+export interface AnchorItem { id: string; label: string; subs: { id: string; label: string }[] }
+
+const ALL = data as Record<string, AnchorRow[]>;
+export const anchorRows = (route: string): AnchorRow[] => ALL[route] ?? [];
+
+/** voci di primo livello (sottomenu + «Se presente»), gruppo «Altre sezioni», sottovoci sotto la voce madre */
+export function anchorMenu(route: string) {
+  const rows = anchorRows(route);
+  const item = (r: AnchorRow): AnchorItem => ({ id: r.id, label: r.label, subs: [] });
+  const main = rows.filter((r) => r.pos === 'main' || r.pos === 'opt').map(item);
+  const more = rows.filter((r) => r.pos === 'more').map(item);
+  const byLabel = new Map([...main, ...more].map((i) => [i.label, i]));
+  for (const r of rows.filter((r) => r.pos === 'sub')) byLabel.get(r.parent ?? '')?.subs.push({ id: r.id, label: r.label });
+  return { main, more };
+}
+
+const ENT: Record<string, string> = { amp: '&', quot: '"', apos: "'", lt: '<', gt: '>', nbsp: ' ', rsquo: "'", lsquo: "'", ndash: '–', mdash: '—', egrave: 'è', agrave: 'à' };
+const decode = (s: string) => s.replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16))).replace(/&(\w+);/g, (m, n) => ENT[n] ?? m);
+const norm = (s: string) => decode(s.replace(/<[^>]+>/g, '')).replace(/[’‘]/g, "'").replace(/\s+/g, ' ').trim().toLowerCase();
+
+/**
+ * Assegna gli ID del file ai titoli della pagina già generata (H2/H3 con lo stesso testo del PDF, nell'ordine della pagina);
+ * le voci del sottomenu senza destinazione nella pagina vengono nascoste. Restituisce l'HTML e gli ID non trovati.
+ */
+export function applyAnchors(route: string, html: string) {
+  const rows = anchorRows(route);
+  if (!rows.length) return { html, missing: [] as AnchorRow[] };
+  // destinazioni dopo il sottomenu: prima i titoli H2-H4, in mancanza i nomi nelle card/elenchi (es. catalogo Prodotti)
+  const navAt = html.indexOf('class="anav"');
+  const start = navAt > 0 ? html.indexOf('</nav>', navAt) : html.indexOf('<main');
+  const heads = [...html.matchAll(/<(h[2-4])\b([^>]*)>([\s\S]*?)<\/\1>/g)].filter((m) => (m.index ?? 0) > start);
+  const names = [...html.matchAll(/<(span)\b([^>]*class="[^"]*-name\b[^"]*"[^>]*)>([^<]*)<\/span>/g)].filter((m) => (m.index ?? 0) > start);
+  const used = new Set<number>();
+  const edits: { at: number; len: number; text: string; oldId?: string; newId: string }[] = [];
+  const missing: AnchorRow[] = [];
+  for (const r of rows) {
+    if (html.includes(`id="${r.id}"`)) continue; // già presente nel template (es. «Industrie correlate»)
+    const t = norm(r.title);
+    let k = heads.findIndex((m, i) => !used.has(i) && norm(m[3]) === t);
+    let m = heads[k];
+    if (k >= 0) used.add(k);
+    else { const j = names.findIndex((x) => norm(x[3]) === t && !edits.some((e) => e.at === x.index)); m = names[j]; if (j < 0) { missing.push(r); continue; } }
+    const attrs = m[2];
+    const old = attrs.match(/\sid="([^"]*)"/)?.[1];
+    const nextAttrs = old ? attrs.replace(/\sid="[^"]*"/, ` id="${r.id}"`) : ` id="${r.id}"${attrs}`;
+    edits.push({ at: m.index!, len: `<${m[1]}${attrs}>`.length, text: `<${m[1]}${nextAttrs}>`, oldId: old, newId: r.id });
+  }
+  let out = html;
+  for (const e of edits.sort((a, b) => b.at - a.at)) out = out.slice(0, e.at) + e.text + out.slice(e.at + e.len);
+  for (const e of edits) if (e.oldId) out = out.split(`aria-labelledby="${e.oldId}"`).join(`aria-labelledby="${e.newId}"`);
+  for (const r of missing) out = out.split(`data-anav-for="${r.id}"`).join(`data-anav-for="${r.id}" hidden`);
+  return { html: out, missing };
 }

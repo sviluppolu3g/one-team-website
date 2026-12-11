@@ -11,7 +11,6 @@ import '../styles/about.css';
 import '../styles/partner.css';
 import '../styles/product.css';
 import AnchorNav from '../components/AnchorNav.astro';
-import { anchorItems } from '../lib/anchors';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import Flow from '../components/Flow.astro';
 import Button from '../components/Button.astro';
@@ -74,9 +73,6 @@ const industries = comp ? indPages.filter((p) => comp.text.includes(p.navLabel))
 // altri prodotti One Team
 const family = page.parent ? byRoute[page.parent] : undefined;
 const others = ((family?.children ?? []) as string[]).filter((r) => r !== page.route).map((r) => byRoute[r]).filter(Boolean).map((p) => ({ href: p.route, name: p.navLabel, desc: desc(p), logo: logoOf(p.slug) }));
-// barra di ancore sotto l'header (LU3G 10/12): etichette brevi in src/lib/anchors.ts
-const anc = anchorItems([...PAIR_FIX.map((s: any) => ({ heading: s.heading || s.cards?.[0]?.name || '' })), ...(services.length ? [{ label: 'Servizi' }] : []), ...(industries.length ? [{ label: 'Industrie' }] : []), ...(family && others.length ? [{ label: 'Altri prodotti' }] : [])]);
-const ancId = (label: string) => anc.find((a) => a.label === label)?.id;
 ---
 <Base page={page} bodyClass={`tpl-servizi tpl-about tpl-partner tpl-eu tpl-svc tpl-prod prod-${page.slug}`}>
   <section class="pd-hero" aria-labelledby="pd-h1">
@@ -97,11 +93,11 @@ const ancId = (label: string) => anc.find((a) => a.label === label)?.id;
       </div>
     </div>
   </section>
-  <AnchorNav items={anc} />
+  <AnchorNav route={page.route} />
 
   {PAIR_FIX.map((s, i) => { const id = `pd-s${i}`; return (
     s.kind === 'center' ? (
-      <section id={anc[i].id} data-anav-target class="ab-white pt-sec pd-center" data-hdr-light aria-labelledby={id}>
+      <section class="ab-white pt-sec pd-center" data-hdr-light aria-labelledby={id}>
         <div class="container">
           <div class="pd-center-box">
             <h2 id={id} class="sh-title ab-title">{s.heading}</h2>
@@ -112,7 +108,7 @@ const ancId = (label: string) => anc.find((a) => a.label === label)?.id;
         </div>
       </section>
     ) : s.kind === 'cards' ? (
-      <section id={anc[i].id} data-anav-target class="ab-white pt-sec pd-cards" data-hdr-light aria-labelledby={id}>
+      <section class="ab-white pt-sec pd-cards" data-hdr-light aria-labelledby={id}>
         <div class="container">
           <div class="pt-head">
             <h2 id={id} class="sh-title ab-title">{s.heading}</h2>
@@ -139,7 +135,7 @@ const ancId = (label: string) => anc.find((a) => a.label === label)?.id;
         </div>
       </section>
     ) : (
-      <section id={anc[i].id} data-anav-target class="ab-white pt-sec sv-row pd-row" data-hdr-light aria-label={s.cards.map((c) => c.name).join(', ')}>
+      <section class="ab-white pt-sec sv-row pd-row" data-hdr-light aria-label={s.cards.map((c) => c.name).join(', ')}>
         <div class="container">
           <ul role="list" class:list={['pt-cards', `sv-n${s.cards.length}`]}>
             {s.cards.map((c) => (
@@ -160,7 +156,7 @@ const ancId = (label: string) => anc.find((a) => a.label === label)?.id;
   ); })}
 
   {services.length > 0 && (
-    <section id={ancId('Servizi')} data-anav-target class="ab-white pt-sec pd-services" data-hdr-light aria-labelledby="pd-svc-h">
+    <section class="ab-white pt-sec pd-services" data-hdr-light aria-labelledby="pd-svc-h">
       <div class="container">
         <div class="pt-head">
           <h2 id="pd-svc-h" class="sh-title ab-title">{byRoute['/servizi']?.navLabel ?? 'Servizi'}</h2>
@@ -182,7 +178,7 @@ const ancId = (label: string) => anc.find((a) => a.label === label)?.id;
   )}
 
   {industries.length > 0 && (
-    <section id={ancId('Industrie')} data-anav-target class="ab-white pt-sec pd-ind" data-hdr-light aria-labelledby="pd-ind-h">
+    <section id="industrie-correlate" class="ab-white pt-sec pd-ind" data-hdr-light aria-labelledby="pd-ind-h">
       <div class="container">
         <div class="sv-rel-head"><h2 id="pd-ind-h" class="sv-rel-title">{byRoute['/industrie']?.navLabel}</h2><a class="sv-rel-all" href="/industrie">{byRoute['/industrie']?.navLabel}<Icon name="arrow" size={18} /></a></div>
         <ul role="list" class="pd-ind-grid">
@@ -199,7 +195,7 @@ const ancId = (label: string) => anc.find((a) => a.label === label)?.id;
   )}
 
   {family && others.length > 0 && (
-    <section id={ancId('Altri prodotti')} data-anav-target class="ab-white pt-sec pd-others" data-hdr-light aria-labelledby="pd-oth-h">
+    <section class="ab-white pt-sec pd-others" data-hdr-light aria-labelledby="pd-oth-h">
       <div class="container">
         <div class="sv-rel-head"><h2 id="pd-oth-h" class="sv-rel-title">{family.navLabel}</h2><a class="sv-rel-all" href={family.route}>{family.navLabel}<Icon name="arrow" size={18} /></a></div>
         <div class="pd-oth-car" data-carousel role="region" aria-roledescription="carosello" aria-label={family.navLabel}>

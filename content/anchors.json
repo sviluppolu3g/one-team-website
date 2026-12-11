@@ -1,0 +1,3316 @@
+{
+ "/servizi/bim/bim-implementation": [
+  {
+   "level": "H2",
+   "title": "Da dove iniziare",
+   "label": "Analisi dei processi BIM",
+   "pos": "main",
+   "parent": null,
+   "id": "analisi-dei-processi-bim"
+  },
+  {
+   "level": "H2",
+   "title": "Dal metodo alla prima commessa",
+   "label": "Prima commessa BIM",
+   "pos": "main",
+   "parent": null,
+   "id": "prima-commessa-bim"
+  },
+  {
+   "level": "H3",
+   "title": "Regole, standard e strumenti",
+   "label": "Standard e procedure BIM",
+   "pos": "sub",
+   "parent": "Prima commessa BIM",
+   "id": "standard-e-procedure-bim"
+  },
+  {
+   "level": "H3",
+   "title": "Progetto pilota e formazione",
+   "label": "Progetto pilota e formazione",
+   "pos": "sub",
+   "parent": "Prima commessa BIM",
+   "id": "progetto-pilota-e-formazione"
+  },
+  {
+   "level": "H2",
+   "title": "Evolvere un’organizzazione che lavora già in BIM",
+   "label": "Evoluzione del metodo BIM",
+   "pos": "main",
+   "parent": null,
+   "id": "evoluzione-del-metodo-bim"
+  }
+ ],
+ "/servizi/bim/project-coaching-e-training-on-the-job-bim": [
+  {
+   "level": "H2",
+   "title": "Definire un obiettivo verificabile",
+   "label": "Obiettivi del coaching",
+   "pos": "main",
+   "parent": null,
+   "id": "obiettivi-del-coaching"
+  },
+  {
+   "level": "H2",
+   "title": "L’affiancamento durante la commessa",
+   "label": "Affiancamento in commessa",
+   "pos": "main",
+   "parent": null,
+   "id": "affiancamento-in-commessa"
+  },
+  {
+   "level": "H2",
+   "title": "Verificare i progressi e consolidare il metodo",
+   "label": "Verifica dei progressi",
+   "pos": "main",
+   "parent": null,
+   "id": "verifica-dei-progressi"
+  }
+ ],
+ "/servizi/bim/modellazione-bim-per-edifici-e-infrastrutture": [
+  {
+   "level": "H2",
+   "title": "Modelli disciplinari e coordinamento",
+   "label": "Modellazione e coordinamento disciplinare",
+   "pos": "main",
+   "parent": null,
+   "id": "modellazione-e-coordinamento-disciplinare"
+  },
+  {
+   "level": "H2",
+   "title": "Modelli as-built e famiglie BIM",
+   "label": "Modelli as-built e famiglie BIM",
+   "pos": "main",
+   "parent": null,
+   "id": "modelli-as-built-e-famiglie-bim"
+  },
+  {
+   "level": "H3",
+   "title": "Restituire lo stato di fatto",
+   "label": "Modellazione dello stato di fatto",
+   "pos": "sub",
+   "parent": "Modelli as-built e famiglie BIM",
+   "id": "modellazione-dello-stato-di-fatto"
+  },
+  {
+   "level": "H3",
+   "title": "Rendere disponibili i componenti dei produttori",
+   "label": "Cataloghi BIM dei produttori",
+   "pos": "sub",
+   "parent": "Modelli as-built e famiglie BIM",
+   "id": "cataloghi-bim-dei-produttori"
+  }
+ ],
+ "/servizi/bim/scan-to-bim": [
+  {
+   "level": "H2",
+   "title": "Dal rilievo alla nuvola di punti",
+   "label": "Rilievi e nuvole di punti",
+   "pos": "main",
+   "parent": null,
+   "id": "rilievi-e-nuvole-di-punti"
+  },
+  {
+   "level": "H2",
+   "title": "Dalla nuvola al modello informativo",
+   "label": "Modellazione da nuvole di punti",
+   "pos": "main",
+   "parent": null,
+   "id": "modellazione-da-nuvole-di-punti"
+  },
+  {
+   "level": "H2",
+   "title": "Uno stato di fatto utilizzabile nel tempo",
+   "label": "Usi del modello as-built",
+   "pos": "main",
+   "parent": null,
+   "id": "usi-del-modello-as-built"
+  }
+ ],
+ "/servizi/bim/model-checking-bim-e-data-validation": [
+  {
+   "level": "H2",
+   "title": "Dal requisito alla regola di verifica",
+   "label": "Requisiti e regole di verifica",
+   "pos": "main",
+   "parent": null,
+   "id": "requisiti-e-regole-di-verifica"
+  },
+  {
+   "level": "H3",
+   "title": "Interferenze e coordinamento",
+   "label": "Coordinamento e interferenze",
+   "pos": "sub",
+   "parent": "Requisiti e regole di verifica",
+   "id": "coordinamento-e-interferenze"
+  },
+  {
+   "level": "H3",
+   "title": "Qualità dei dati",
+   "label": "Qualità dei dati BIM",
+   "pos": "sub",
+   "parent": "Requisiti e regole di verifica",
+   "id": "qualita-dei-dati-bim"
+  },
+  {
+   "level": "H2",
+   "title": "Dall’esito del controllo alla consegna",
+   "label": "Report, correzioni e consegna",
+   "pos": "main",
+   "parent": null,
+   "id": "report-correzioni-e-consegna"
+  }
+ ],
+ "/servizi/bim/bim-document-management": [
+  {
+   "level": "H2",
+   "title": "Le regole che valgono per tutta l’organizzazione",
+   "label": "Regole e requisiti aziendali",
+   "pos": "main",
+   "parent": null,
+   "id": "regole-e-requisiti-aziendali"
+  },
+  {
+   "level": "H2",
+   "title": "I documenti della singola commessa",
+   "label": "Documenti BIM di commessa",
+   "pos": "main",
+   "parent": null,
+   "id": "documenti-bim-di-commessa"
+  }
+ ],
+ "/servizi/bim/consulenza-per-bandi-di-gara-bim": [
+  {
+   "level": "H2",
+   "title": "Per la committenza",
+   "label": "Supporto alla committenza",
+   "pos": "main",
+   "parent": null,
+   "id": "supporto-alla-committenza"
+  },
+  {
+   "level": "H2",
+   "title": "Per l’offerente",
+   "label": "Supporto a chi presenta l’offerta",
+   "pos": "main",
+   "parent": null,
+   "id": "supporto-a-chi-presenta-l-offerta"
+  },
+  {
+   "level": "H2",
+   "title": "Dopo l’aggiudicazione",
+   "label": "Assistenza dopo l’aggiudicazione",
+   "pos": "main",
+   "parent": null,
+   "id": "assistenza-dopo-l-aggiudicazione"
+  }
+ ],
+ "/servizi/bim/bim-management-e-cde": [
+  {
+   "level": "H2",
+   "title": "Progettare l’ambiente di condivisione",
+   "label": "Progettazione del CDE",
+   "pos": "main",
+   "parent": null,
+   "id": "progettazione-del-cde"
+  },
+  {
+   "level": "H2",
+   "title": "CDE Implementation",
+   "label": "Configurazione del CDE",
+   "pos": "main",
+   "parent": null,
+   "id": "configurazione-del-cde"
+  },
+  {
+   "level": "H2",
+   "title": "CDE Management durante la commessa",
+   "label": "Gestione operativa del CDE",
+   "pos": "main",
+   "parent": null,
+   "id": "gestione-operativa-del-cde"
+  },
+  {
+   "level": "H3",
+   "title": "Consegna e integrazioni",
+   "label": "Consegna dei dati e integrazioni",
+   "pos": "sub",
+   "parent": "Gestione operativa del CDE",
+   "id": "consegna-dei-dati-e-integrazioni"
+  }
+ ],
+ "/servizi/bim/integrazione-bim-gis": [
+  {
+   "level": "H2",
+   "title": "Dal sistema di riferimento allo scambio dei dati",
+   "label": "Georeferenziazione e scambio dei dati",
+   "pos": "main",
+   "parent": null,
+   "id": "georeferenziazione-e-scambio-dei-dati"
+  },
+  {
+   "level": "H2",
+   "title": "Pubblicare e consultare nel WebGIS",
+   "label": "Modelli BIM nel WebGIS",
+   "pos": "main",
+   "parent": null,
+   "id": "modelli-bim-nel-webgis"
+  },
+  {
+   "level": "H2",
+   "title": "Dal contesto territoriale al GEO Digital Twin",
+   "label": "GEO Digital Twin",
+   "pos": "main",
+   "parent": null,
+   "id": "geo-digital-twin"
+  }
+ ],
+ "/servizi/bim/automation-engineering-per-il-bim": [
+  {
+   "level": "H2",
+   "title": "Scegliere l’attività e la tecnologia",
+   "label": "Attività BIM da automatizzare",
+   "pos": "main",
+   "parent": null,
+   "id": "attivita-bim-da-automatizzare"
+  },
+  {
+   "level": "H3",
+   "title": "Script Dynamo e nodi personalizzati",
+   "label": "Script e nodi Dynamo",
+   "pos": "sub",
+   "parent": "Attività BIM da automatizzare",
+   "id": "script-e-nodi-dynamo"
+  },
+  {
+   "level": "H3",
+   "title": "Plugin e integrazioni",
+   "label": "Plugin e integrazioni",
+   "pos": "sub",
+   "parent": "Attività BIM da automatizzare",
+   "id": "plugin-e-integrazioni"
+  },
+  {
+   "level": "H2",
+   "title": "Mettere l’automazione in esercizio",
+   "label": "Collaudo e messa in esercizio",
+   "pos": "main",
+   "parent": null,
+   "id": "collaudo-e-messa-in-esercizio"
+  }
+ ],
+ "/servizi/bim/realta-virtuale-e-xr-per-il-bim": [
+  {
+   "level": "H2",
+   "title": "Revisione del progetto in realtà virtuale",
+   "label": "Revisione del progetto in VR",
+   "pos": "main",
+   "parent": null,
+   "id": "revisione-del-progetto-in-vr"
+  },
+  {
+   "level": "H2",
+   "title": "Applicazioni immersive con Unity",
+   "label": "Applicazioni immersive con Unity",
+   "pos": "main",
+   "parent": null,
+   "id": "applicazioni-immersive-con-unity"
+  },
+  {
+   "level": "H2",
+   "title": "Dal modello all’esperienza",
+   "label": "Progettazione dell’esperienza immersiva",
+   "pos": "main",
+   "parent": null,
+   "id": "progettazione-dell-esperienza-immersiva"
+  }
+ ],
+ "/servizi/gis/analisi-dei-processi-e-dei-sistemi-gis": [
+  {
+   "level": "H2",
+   "title": "Ricostruire il percorso delle informazioni",
+   "label": "Analisi dei flussi informativi",
+   "pos": "main",
+   "parent": null,
+   "id": "analisi-dei-flussi-informativi"
+  },
+  {
+   "level": "H2",
+   "title": "Integrare cartografia e applicazioni aziendali",
+   "label": "Cartografia e sistemi aziendali",
+   "pos": "main",
+   "parent": null,
+   "id": "cartografia-e-sistemi-aziendali"
+  },
+  {
+   "level": "H2",
+   "title": "Dall’analisi al primo intervento",
+   "label": "Priorità di intervento",
+   "pos": "main",
+   "parent": null,
+   "id": "priorita-di-intervento"
+  }
+ ],
+ "/servizi/gis/progettazione-di-banche-dati-gis": [
+  {
+   "level": "H2",
+   "title": "Dalle fonti alla struttura della banca dati",
+   "label": "Fonti e struttura dei dati",
+   "pos": "main",
+   "parent": null,
+   "id": "fonti-e-struttura-dei-dati"
+  },
+  {
+   "level": "H2",
+   "title": "Scegliere dove gestire i dati",
+   "label": "Ambienti di gestione GIS",
+   "pos": "main",
+   "parent": null,
+   "id": "ambienti-di-gestione-gis"
+  },
+  {
+   "level": "H3",
+   "title": "Banche dati e servizi in ArcGIS Online",
+   "label": "ArcGIS Online",
+   "pos": "sub",
+   "parent": "Ambienti di gestione GIS",
+   "id": "arcgis-online"
+  },
+  {
+   "level": "H3",
+   "title": "Banche dati condivise con ArcGIS Enterprise",
+   "label": "ArcGIS Enterprise",
+   "pos": "sub",
+   "parent": "Ambienti di gestione GIS",
+   "id": "arcgis-enterprise"
+  },
+  {
+   "level": "H3",
+   "title": "Enterprise Geodatabase",
+   "label": "Enterprise Geodatabase",
+   "pos": "sub",
+   "parent": "Ambienti di gestione GIS",
+   "id": "enterprise-geodatabase"
+  },
+  {
+   "level": "H2",
+   "title": "Portare la banca dati agli utenti",
+   "label": "Accesso web e mobile",
+   "pos": "main",
+   "parent": null,
+   "id": "accesso-web-e-mobile"
+  }
+ ],
+ "/servizi/gis/webgis-e-geoportali": [
+  {
+   "level": "H2",
+   "title": "Portare dati e mappe dal GIS al web",
+   "label": "Pubblicazione delle mappe",
+   "pos": "main",
+   "parent": null,
+   "id": "pubblicazione-delle-mappe"
+  },
+  {
+   "level": "H2",
+   "title": "Uno stesso patrimonio cartografico, accessi diversi",
+   "label": "Utenti e applicazioni WebGIS",
+   "pos": "main",
+   "parent": null,
+   "id": "utenti-e-applicazioni-webgis"
+  },
+  {
+   "level": "H3",
+   "title": "WebGIS aziendali",
+   "label": "WebGIS aziendali",
+   "pos": "sub",
+   "parent": "Utenti e applicazioni WebGIS",
+   "id": "webgis-aziendali"
+  },
+  {
+   "level": "H3",
+   "title": "Geoportali per il territorio",
+   "label": "Geoportali territoriali",
+   "pos": "sub",
+   "parent": "Utenti e applicazioni WebGIS",
+   "id": "geoportali-territoriali"
+  },
+  {
+   "level": "H3",
+   "title": "Mappe operative e cruscotti",
+   "label": "Mappe operative e cruscotti",
+   "pos": "sub",
+   "parent": "Utenti e applicazioni WebGIS",
+   "id": "mappe-operative-e-cruscotti"
+  },
+  {
+   "level": "H2",
+   "title": "Geomaster, ArcGIS Online e ArcGIS Enterprise",
+   "label": "Geomaster e piattaforme ArcGIS",
+   "pos": "main",
+   "parent": null,
+   "id": "geomaster-e-piattaforme-arcgis"
+  },
+  {
+   "level": "H2",
+   "title": "Collegare il WebGIS agli altri sistemi",
+   "label": "Integrazioni del WebGIS",
+   "pos": "main",
+   "parent": null,
+   "id": "integrazioni-del-webgis"
+  }
+ ],
+ "/servizi/gis/consulenza-per-le-field-operations": [
+  {
+   "level": "H2",
+   "title": "Dal piano delle attività alla gestione delle segnalazioni",
+   "label": "Rilievi e segnalazioni sul campo",
+   "pos": "main",
+   "parent": null,
+   "id": "rilievi-e-segnalazioni-sul-campo"
+  },
+  {
+   "level": "H2",
+   "title": "Ispezionare infrastrutture con GEMON",
+   "label": "Ispezioni con GEMON",
+   "pos": "main",
+   "parent": null,
+   "id": "ispezioni-con-gemon"
+  },
+  {
+   "level": "H2",
+   "title": "Documentare un Piano di Monitoraggio Ambientale",
+   "label": "Monitoraggio ambientale con Geomaster",
+   "pos": "main",
+   "parent": null,
+   "id": "monitoraggio-ambientale-con-geomaster"
+  },
+  {
+   "level": "H2",
+   "title": "Configurare il flusso insieme alle squadre",
+   "label": "Configurazione del lavoro sul campo",
+   "pos": "main",
+   "parent": null,
+   "id": "configurazione-del-lavoro-sul-campo"
+  }
+ ],
+ "/servizi/gis/sviluppo-di-soluzioni-gis-personalizzate": [
+  {
+   "level": "H2",
+   "title": "Automatizzare elaborazioni e controlli",
+   "label": "Automazione di elaborazioni e controlli",
+   "pos": "main",
+   "parent": null,
+   "id": "automazione-di-elaborazioni-e-controlli"
+  },
+  {
+   "level": "H3",
+   "title": "Python, ArcPy e toolbox GIS",
+   "label": "Python, ArcPy e toolbox",
+   "pos": "sub",
+   "parent": "Automazione di elaborazioni e controlli",
+   "id": "python-arcpy-e-toolbox"
+  },
+  {
+   "level": "H3",
+   "title": "Servizi di geoprocessing e strumenti web",
+   "label": "Servizi di geoprocessing",
+   "pos": "sub",
+   "parent": "Automazione di elaborazioni e controlli",
+   "id": "servizi-di-geoprocessing"
+  },
+  {
+   "level": "H3",
+   "title": "ArcGIS API for Python e Arcade",
+   "label": "ArcGIS API for Python e Arcade",
+   "pos": "sub",
+   "parent": "Automazione di elaborazioni e controlli",
+   "id": "arcgis-api-for-python-e-arcade"
+  },
+  {
+   "level": "H2",
+   "title": "Sviluppare strumenti per il web e per il campo",
+   "label": "Applicazioni web e mobili",
+   "pos": "main",
+   "parent": null,
+   "id": "applicazioni-web-e-mobili"
+  },
+  {
+   "level": "H2",
+   "title": "Dal requisito all’integrazione",
+   "label": "Requisiti e integrazioni",
+   "pos": "main",
+   "parent": null,
+   "id": "requisiti-e-integrazioni"
+  }
+ ],
+ "/servizi/gis/gis-per-utilities-sinfi-e-utility-network": [
+  {
+   "level": "H2",
+   "title": "Preparare i dati per la consegna al SINFI",
+   "label": "Consegna dei dati al SINFI",
+   "pos": "main",
+   "parent": null,
+   "id": "consegna-dei-dati-al-sinfi"
+  },
+  {
+   "level": "H2",
+   "title": "Implementare Esri Utility Network",
+   "label": "Implementazione di Esri Utility Network",
+   "pos": "main",
+   "parent": null,
+   "id": "implementazione-di-esri-utility-network"
+  },
+  {
+   "level": "H3",
+   "title": "Progettazione e migrazione",
+   "label": "Modello dati e migrazione",
+   "pos": "sub",
+   "parent": "Implementazione di Esri Utility Network",
+   "id": "modello-dati-e-migrazione"
+  },
+  {
+   "level": "H3",
+   "title": "Controlli, applicazioni e accesso ai dati",
+   "label": "Controlli e accesso ai dati",
+   "pos": "sub",
+   "parent": "Implementazione di Esri Utility Network",
+   "id": "controlli-e-accesso-ai-dati"
+  },
+  {
+   "level": "H2",
+   "title": "Da quale rete stai partendo?",
+   "label": "Valutazione della rete esistente",
+   "pos": "main",
+   "parent": null,
+   "id": "valutazione-della-rete-esistente"
+  }
+ ],
+ "/servizi/manufacturing/formazione-e-assistenza-cad": [
+  {
+   "level": "H2",
+   "title": "Dal primo modello agli ambienti specialistici",
+   "label": "Corsi di modellazione CAD",
+   "pos": "main",
+   "parent": null,
+   "id": "corsi-di-modellazione-cad"
+  },
+  {
+   "level": "H2",
+   "title": "Varianti e standard dell’ufficio tecnico",
+   "label": "Varianti e standard CAD",
+   "pos": "main",
+   "parent": null,
+   "id": "varianti-e-standard-cad"
+  },
+  {
+   "level": "H2",
+   "title": "Come si svolgono formazione e assistenza",
+   "label": "Modalità di formazione e assistenza",
+   "pos": "main",
+   "parent": null,
+   "id": "modalita-di-formazione-e-assistenza"
+  }
+ ],
+ "/servizi/manufacturing/implementazione-pdm": [
+  {
+   "level": "H2",
+   "title": "Dall’archivio esistente al rilascio controllato",
+   "label": "Gestione dell’archivio PDM",
+   "pos": "main",
+   "parent": null,
+   "id": "gestione-dell-archivio-pdm"
+  },
+  {
+   "level": "H3",
+   "title": "Analisi e migrazione",
+   "label": "Analisi e migrazione dei dati",
+   "pos": "sub",
+   "parent": "Gestione dell’archivio PDM",
+   "id": "analisi-e-migrazione-dei-dati"
+  },
+  {
+   "level": "H3",
+   "title": "Proprietà, versioni e revisioni",
+   "label": "Proprietà, versioni e revisioni",
+   "pos": "sub",
+   "parent": "Gestione dell’archivio PDM",
+   "id": "proprieta-versioni-e-revisioni"
+  },
+  {
+   "level": "H3",
+   "title": "Pubblicazione per gli altri reparti",
+   "label": "Pubblicazione degli elaborati",
+   "pos": "sub",
+   "parent": "Gestione dell’archivio PDM",
+   "id": "pubblicazione-degli-elaborati"
+  },
+  {
+   "level": "H2",
+   "title": "Dalla distinta tecnica al gestionale",
+   "label": "Distinte base nell’ERP",
+   "pos": "main",
+   "parent": null,
+   "id": "distinte-base-nell-erp"
+  },
+  {
+   "level": "H2",
+   "title": "Avviare Vault in ufficio tecnico",
+   "label": "Avvio di Autodesk Vault",
+   "pos": "main",
+   "parent": null,
+   "id": "avvio-di-autodesk-vault"
+  }
+ ],
+ "/servizi/manufacturing/implementazione-plm": [
+  {
+   "level": "H2",
+   "title": "Quali processi gestire con Fusion Manage",
+   "label": "Processi in Fusion Manage",
+   "pos": "main",
+   "parent": null,
+   "id": "processi-in-fusion-manage"
+  },
+  {
+   "level": "H2",
+   "title": "Collegare PDM, PLM ed ERP",
+   "label": "Integrazione PDM, PLM ed ERP",
+   "pos": "main",
+   "parent": null,
+   "id": "integrazione-pdm-plm-ed-erp"
+  },
+  {
+   "level": "H2",
+   "title": "Avviare il progetto per fasi",
+   "label": "Fasi di implementazione",
+   "pos": "main",
+   "parent": null,
+   "id": "fasi-di-implementazione"
+  }
+ ],
+ "/servizi/manufacturing/analisi-fem": [
+  {
+   "level": "H2",
+   "title": "Quale analisi serve al progetto",
+   "label": "Tipi di analisi FEM",
+   "pos": "main",
+   "parent": null,
+   "id": "tipi-di-analisi-fem"
+  },
+  {
+   "level": "H2",
+   "title": "Dal modello CAD ai risultati di calcolo",
+   "label": "Modello di calcolo e risultati",
+   "pos": "main",
+   "parent": null,
+   "id": "modello-di-calcolo-e-risultati"
+  },
+  {
+   "level": "H2",
+   "title": "Servizio di calcolo o competenza interna",
+   "label": "Servizi di calcolo e formazione",
+   "pos": "main",
+   "parent": null,
+   "id": "servizi-di-calcolo-e-formazione"
+  }
+ ],
+ "/servizi/manufacturing/formazione-cam": [
+  {
+   "level": "H2",
+   "title": "Dal modello CAD al programma verificato",
+   "label": "Programmazione e verifica CAM",
+   "pos": "main",
+   "parent": null,
+   "id": "programmazione-e-verifica-cam"
+  },
+  {
+   "level": "H2",
+   "title": "Scegliere l’ambiente CAM in base al lavoro",
+   "label": "Scelta del software CAM",
+   "pos": "main",
+   "parent": null,
+   "id": "scelta-del-software-cam"
+  },
+  {
+   "level": "H3",
+   "title": "Autodesk Fusion e Inventor CAM",
+   "label": "Autodesk Fusion e Inventor CAM",
+   "pos": "sub",
+   "parent": "Scelta del software CAM",
+   "id": "autodesk-fusion-e-inventor-cam"
+  },
+  {
+   "level": "H3",
+   "title": "PowerMill e FeatureCAM",
+   "label": "PowerMill e FeatureCAM",
+   "pos": "sub",
+   "parent": "Scelta del software CAM",
+   "id": "powermill-e-featurecam"
+  },
+  {
+   "level": "H2",
+   "title": "Formazione in aula, in azienda o a bordo macchina",
+   "label": "Modalità di formazione CAM",
+   "pos": "main",
+   "parent": null,
+   "id": "modalita-di-formazione-cam"
+  }
+ ],
+ "/servizi/manufacturing/sviluppo-di-post-processor": [
+  {
+   "level": "H2",
+   "title": "Configurazione e funzioni del controllo",
+   "label": "Configurazione del post processor",
+   "pos": "main",
+   "parent": null,
+   "id": "configurazione-del-post-processor"
+  },
+  {
+   "level": "H2",
+   "title": "Simulazione e collaudo con l’operatore",
+   "label": "Simulazione e collaudo in macchina",
+   "pos": "main",
+   "parent": null,
+   "id": "simulazione-e-collaudo-in-macchina"
+  }
+ ],
+ "/servizi/manufacturing/bim-for-manufacturing": [
+  {
+   "level": "H2",
+   "title": "Dal modello Inventor a Revit e IFC",
+   "label": "Modelli Revit e IFC da Inventor",
+   "pos": "main",
+   "parent": null,
+   "id": "modelli-revit-e-ifc-da-inventor"
+  },
+  {
+   "level": "H2",
+   "title": "Cataloghi per i progettisti e layout di stabilimento",
+   "label": "Cataloghi BIM e layout industriali",
+   "pos": "main",
+   "parent": null,
+   "id": "cataloghi-bim-e-layout-industriali"
+  }
+ ],
+ "/servizi/manufacturing/gestione-della-manualistica-e-spare-parts": [
+  {
+   "level": "H2",
+   "title": "Dai modelli CAD alle istruzioni e ai ricambi",
+   "label": "Manuali e ricambi con AutoDoks",
+   "pos": "main",
+   "parent": null,
+   "id": "manuali-e-ricambi-con-autodoks"
+  },
+  {
+   "level": "H2",
+   "title": "Revisioni, consultazione e archiviazione",
+   "label": "Revisioni e archivio documentale",
+   "pos": "main",
+   "parent": null,
+   "id": "revisioni-e-archivio-documentale"
+  },
+  {
+   "level": "H2",
+   "title": "Cataloghi CAD e post-vendita con TraceParts",
+   "label": "Cataloghi CAD con TraceParts",
+   "pos": "main",
+   "parent": null,
+   "id": "cataloghi-cad-con-traceparts"
+  }
+ ],
+ "/servizi/manufacturing/stampa-3d": [
+  {
+   "level": "H2",
+   "title": "Progettare il pezzo per l’additivo",
+   "label": "Progettazione per la stampa 3D",
+   "pos": "main",
+   "parent": null,
+   "id": "progettazione-per-la-stampa-3d"
+  },
+  {
+   "level": "H2",
+   "title": "Dalle varianti alla preparazione della stampa",
+   "label": "Ottimizzazione e preparazione alla stampa",
+   "pos": "main",
+   "parent": null,
+   "id": "ottimizzazione-e-preparazione-alla-stampa"
+  },
+  {
+   "level": "H2",
+   "title": "Dove applicarla in azienda",
+   "label": "Prototipi, attrezzature e ricambi",
+   "pos": "main",
+   "parent": null,
+   "id": "prototipi-attrezzature-e-ricambi"
+  }
+ ],
+ "/servizi/manufacturing/implementazione-fusion-operations-e-flexsim": [
+  {
+   "level": "H2",
+   "title": "Fusion Operations per pianificare e seguire la produzione",
+   "label": "Produzione con Fusion Operations",
+   "pos": "main",
+   "parent": null,
+   "id": "produzione-con-fusion-operations"
+  },
+  {
+   "level": "H2",
+   "title": "FlexSim per verificare layout, turni e investimenti",
+   "label": "Simulazione di fabbrica con FlexSim",
+   "pos": "main",
+   "parent": null,
+   "id": "simulazione-di-fabbrica-con-flexsim"
+  },
+  {
+   "level": "H2",
+   "title": "Definire il risultato prima dell’implementazione",
+   "label": "Obiettivi e avvio del MES",
+   "pos": "main",
+   "parent": null,
+   "id": "obiettivi-e-avvio-del-mes"
+  }
+ ],
+ "/servizi/asset-management/gestione-della-manutenzione-degli-asset-cmms-eam": [
+  {
+   "level": "H2",
+   "title": "Dalla segnalazione allo storico dell’asset",
+   "label": "Ordini di lavoro e storico manutentivo",
+   "pos": "main",
+   "parent": null,
+   "id": "ordini-di-lavoro-e-storico-manutentivo"
+  },
+  {
+   "level": "H3",
+   "title": "Manutenzione correttiva e preventiva",
+   "label": "Manutenzione correttiva e preventiva",
+   "pos": "sub",
+   "parent": "Ordini di lavoro e storico manutentivo",
+   "id": "manutenzione-correttiva-e-preventiva"
+  },
+  {
+   "level": "H3",
+   "title": "Ricambi, risorse e più sedi",
+   "label": "Ricambi e risorse multisito",
+   "pos": "sub",
+   "parent": "Ordini di lavoro e storico manutentivo",
+   "id": "ricambi-e-risorse-multisito"
+  },
+  {
+   "level": "H2",
+   "title": "Misurare il lavoro di manutenzione",
+   "label": "Indicatori di manutenzione",
+   "pos": "main",
+   "parent": null,
+   "id": "indicatori-di-manutenzione"
+  },
+  {
+   "level": "H2",
+   "title": "Attivazione e integrazioni di Maintenance Connection",
+   "label": "Avvio e integrazioni del CMMS",
+   "pos": "main",
+   "parent": null,
+   "id": "avvio-e-integrazioni-del-cmms"
+  }
+ ],
+ "/servizi/asset-management/gestione-della-documentazione-tecnica": [
+  {
+   "level": "H2",
+   "title": "Dal documento di progetto alla copia approvata per l’esercizio",
+   "label": "Revisione e approvazione",
+   "pos": "main",
+   "parent": null,
+   "id": "revisione-e-approvazione"
+  },
+  {
+   "level": "H2",
+   "title": "Quale ambiente documentale serve ai reparti?",
+   "label": "Piattaforme di gestione documentale",
+   "pos": "main",
+   "parent": null,
+   "id": "piattaforme-di-gestione-documentale"
+  },
+  {
+   "level": "H3",
+   "title": "Accruent Meridian per revisioni e processi controllati",
+   "label": "Accruent Meridian",
+   "pos": "sub",
+   "parent": "Piattaforme di gestione documentale",
+   "id": "accruent-meridian"
+  },
+  {
+   "level": "H3",
+   "title": "Accruent RedEye per la collaborazione sul campo",
+   "label": "Accruent RedEye",
+   "pos": "sub",
+   "parent": "Piattaforme di gestione documentale",
+   "id": "accruent-redeye"
+  },
+  {
+   "level": "H2",
+   "title": "Dati di cantiere e documentazione dell’opera",
+   "label": "Documenti dal cantiere all’esercizio",
+   "pos": "main",
+   "parent": null,
+   "id": "documenti-dal-cantiere-all-esercizio"
+  }
+ ],
+ "/servizi/asset-management/consulenza-e-integrazione-dei-sistemi": [
+  {
+   "level": "H2",
+   "title": "Definire come circolano i dati",
+   "label": "Analisi dei flussi informativi",
+   "pos": "main",
+   "parent": null,
+   "id": "analisi-dei-flussi-informativi"
+  },
+  {
+   "level": "H2",
+   "title": "Collegare manutenzione, documentazione e cartografia",
+   "label": "Manutenzione, documenti e cartografia",
+   "pos": "main",
+   "parent": null,
+   "id": "manutenzione-documenti-e-cartografia"
+  },
+  {
+   "level": "H3",
+   "title": "Integrare ERP, MES e sistemi di campo",
+   "label": "ERP, MES e sistemi di campo",
+   "pos": "sub",
+   "parent": "Manutenzione, documenti e cartografia",
+   "id": "erp-mes-e-sistemi-di-campo"
+  },
+  {
+   "level": "H2",
+   "title": "Realizzare e verificare i collegamenti",
+   "label": "Sviluppo e collaudo delle integrazioni",
+   "pos": "main",
+   "parent": null,
+   "id": "sviluppo-e-collaudo-delle-integrazioni"
+  }
+ ],
+ "/servizi/system-integration-sviluppo/digital-twin": [
+  {
+   "level": "H2",
+   "title": "Dall’opera fisica a una scheda utilizzabile in manutenzione",
+   "label": "Anagrafiche e dati degli asset",
+   "pos": "main",
+   "parent": null,
+   "id": "anagrafiche-e-dati-degli-asset"
+  },
+  {
+   "level": "H2",
+   "title": "Tre modi di lavorare con il gemello digitale",
+   "label": "Applicazioni del Digital Twin",
+   "pos": "main",
+   "parent": null,
+   "id": "applicazioni-del-digital-twin"
+  },
+  {
+   "level": "H3",
+   "title": "Gestire un edificio o un impianto",
+   "label": "Gestione di edifici e impianti",
+   "pos": "sub",
+   "parent": "Applicazioni del Digital Twin",
+   "id": "gestione-di-edifici-e-impianti"
+  },
+  {
+   "level": "H3",
+   "title": "Individuare le priorità su reti e infrastrutture",
+   "label": "Priorità d’intervento sulle reti",
+   "pos": "sub",
+   "parent": "Applicazioni del Digital Twin",
+   "id": "priorita-d-intervento-sulle-reti"
+  },
+  {
+   "level": "H3",
+   "title": "Interpretare misure, consumi e anomalie",
+   "label": "Monitoraggio di consumi e anomalie",
+   "pos": "sub",
+   "parent": "Applicazioni del Digital Twin",
+   "id": "monitoraggio-di-consumi-e-anomalie"
+  },
+  {
+   "level": "H2",
+   "title": "Il contributo di One Team nei progetti europei",
+   "label": "Progetti europei",
+   "pos": "main",
+   "parent": null,
+   "id": "progetti-europei"
+  },
+  {
+   "level": "H3",
+   "title": "Quali decisioni vuoi prendere a partire dagli asset?",
+   "label": "Contatti",
+   "pos": "main",
+   "parent": null,
+   "id": "contatti"
+  }
+ ],
+ "/servizi/system-integration-sviluppo/applicazioni-web-enterprise": [
+  {
+   "level": "H2",
+   "title": "Progettare l’applicazione a partire dal lavoro delle persone",
+   "label": "Requisiti degli utenti",
+   "pos": "main",
+   "parent": null,
+   "id": "requisiti-degli-utenti"
+  },
+  {
+   "level": "H2",
+   "title": "Portali, mappe e dashboard per gli uffici tecnici",
+   "label": "Applicazioni per gli uffici tecnici",
+   "pos": "main",
+   "parent": null,
+   "id": "applicazioni-per-gli-uffici-tecnici"
+  },
+  {
+   "level": "H3",
+   "title": "Portali per asset, manutenzioni e ispezioni",
+   "label": "Portali per manutenzione e ispezioni",
+   "pos": "sub",
+   "parent": "Applicazioni per gli uffici tecnici",
+   "id": "portali-per-manutenzione-e-ispezioni"
+  },
+  {
+   "level": "H3",
+   "title": "Portali BIM e geoportali",
+   "label": "Portali BIM e geoportali",
+   "pos": "sub",
+   "parent": "Applicazioni per gli uffici tecnici",
+   "id": "portali-bim-e-geoportali"
+  },
+  {
+   "level": "H3",
+   "title": "Gestione documentale e controllo dei dati",
+   "label": "Documenti e qualità dei dati",
+   "pos": "sub",
+   "parent": "Applicazioni per gli uffici tecnici",
+   "id": "documenti-e-qualita-dei-dati"
+  },
+  {
+   "level": "H2",
+   "title": "Dalla prima integrazione alla messa in esercizio",
+   "label": "Integrazione e messa in esercizio",
+   "pos": "main",
+   "parent": null,
+   "id": "integrazione-e-messa-in-esercizio"
+  },
+  {
+   "level": "H3",
+   "title": "Quale passaggio del tuo processo richiede ancora un trasferimento manuale?",
+   "label": "Contatti",
+   "pos": "main",
+   "parent": null,
+   "id": "contatti"
+  }
+ ],
+ "/servizi/system-integration-sviluppo/ai-e-mcp-server": [
+  {
+   "level": "H2",
+   "title": "Come funziona il Model Context Protocol",
+   "label": "Come funziona MCP",
+   "pos": "main",
+   "parent": null,
+   "id": "come-funziona-mcp"
+  },
+  {
+   "level": "H2",
+   "title": "Assistenti specializzati per i processi tecnici",
+   "label": "Applicazioni degli assistenti AI",
+   "pos": "main",
+   "parent": null,
+   "id": "applicazioni-degli-assistenti-ai"
+  },
+  {
+   "level": "H3",
+   "title": "Controllare i dati BIM",
+   "label": "Verifica dei dati BIM",
+   "pos": "sub",
+   "parent": "Applicazioni degli assistenti AI",
+   "id": "verifica-dei-dati-bim"
+  },
+  {
+   "level": "H3",
+   "title": "Interrogare mappe e reti",
+   "label": "Interrogazione di mappe e reti",
+   "pos": "sub",
+   "parent": "Applicazioni degli assistenti AI",
+   "id": "interrogazione-di-mappe-e-reti"
+  },
+  {
+   "level": "H3",
+   "title": "Collegare manutenzione e documenti",
+   "label": "Dati manutentivi e documentazione",
+   "pos": "sub",
+   "parent": "Applicazioni degli assistenti AI",
+   "id": "dati-manutentivi-e-documentazione"
+  },
+  {
+   "level": "H2",
+   "title": "Permessi, tracciabilità e controllo delle operazioni",
+   "label": "Permessi e tracciabilità",
+   "pos": "main",
+   "parent": null,
+   "id": "permessi-e-tracciabilita"
+  },
+  {
+   "level": "H2",
+   "title": "LLM on-premise, cloud e architetture ibride",
+   "label": "LLM locali, cloud e ibridi",
+   "pos": "main",
+   "parent": null,
+   "id": "llm-locali-cloud-e-ibridi"
+  },
+  {
+   "level": "H3",
+   "title": "Da quale domanda partire?",
+   "label": "Contatti",
+   "pos": "main",
+   "parent": null,
+   "id": "contatti"
+  }
+ ],
+ "/servizi/soluzioni-it/protezione-del-dato": [
+  {
+   "level": "H2",
+   "title": "Proteggere un patrimonio essenziale per l’azienda",
+   "label": "Rischi per i dati",
+   "pos": "more",
+   "parent": null,
+   "id": "rischi-per-i-dati"
+  },
+  {
+   "level": "H2",
+   "title": "Soluzioni per la protezione dei dati aziendali",
+   "label": "Servizi di protezione dei dati",
+   "pos": "main",
+   "parent": null,
+   "id": "servizi-di-protezione-dei-dati"
+  },
+  {
+   "level": "H3",
+   "title": "Backup dei dati",
+   "label": "Backup dei dati",
+   "pos": "sub",
+   "parent": "Servizi di protezione dei dati",
+   "id": "backup-dei-dati"
+  },
+  {
+   "level": "H3",
+   "title": "Replica",
+   "label": "Replica di dati e sistemi",
+   "pos": "sub",
+   "parent": "Servizi di protezione dei dati",
+   "id": "replica-di-dati-e-sistemi"
+  },
+  {
+   "level": "H3",
+   "title": "Ripristino dei dati",
+   "label": "Ripristino dei dati",
+   "pos": "sub",
+   "parent": "Servizi di protezione dei dati",
+   "id": "ripristino-dei-dati"
+  },
+  {
+   "level": "H3",
+   "title": "Continuità operativa",
+   "label": "Continuità operativa",
+   "pos": "sub",
+   "parent": "Servizi di protezione dei dati",
+   "id": "continuita-operativa"
+  },
+  {
+   "level": "H3",
+   "title": "Protezione dell’infrastruttura",
+   "label": "Protezione dell’infrastruttura",
+   "pos": "sub",
+   "parent": "Servizi di protezione dei dati",
+   "id": "protezione-dell-infrastruttura"
+  },
+  {
+   "level": "H3",
+   "title": "Monitoraggio",
+   "label": "Monitoraggio dei sistemi",
+   "pos": "sub",
+   "parent": "Servizi di protezione dei dati",
+   "id": "monitoraggio-dei-sistemi"
+  },
+  {
+   "level": "H2",
+   "title": "Dal dato alla continuità dei processi aziendali",
+   "label": "Piano di protezione",
+   "pos": "main",
+   "parent": null,
+   "id": "piano-di-protezione"
+  },
+  {
+   "level": "H3",
+   "title": "Analisi",
+   "label": "Analisi dei dati critici",
+   "pos": "sub",
+   "parent": "Piano di protezione",
+   "id": "analisi-dei-dati-critici"
+  },
+  {
+   "level": "H3",
+   "title": "Protezione",
+   "label": "Strategia di backup",
+   "pos": "sub",
+   "parent": "Piano di protezione",
+   "id": "strategia-di-backup"
+  },
+  {
+   "level": "H3",
+   "title": "Replica",
+   "label": "Copie e ridondanza",
+   "pos": "sub",
+   "parent": "Piano di protezione",
+   "id": "copie-e-ridondanza"
+  },
+  {
+   "level": "H3",
+   "title": "Monitoraggio",
+   "label": "Rilevamento delle anomalie",
+   "pos": "sub",
+   "parent": "Piano di protezione",
+   "id": "rilevamento-delle-anomalie"
+  },
+  {
+   "level": "H3",
+   "title": "Ripristino",
+   "label": "Procedure di ripristino",
+   "pos": "sub",
+   "parent": "Piano di protezione",
+   "id": "procedure-di-ripristino"
+  },
+  {
+   "level": "H3",
+   "title": "Continuità",
+   "label": "Continuità dei processi",
+   "pos": "sub",
+   "parent": "Piano di protezione",
+   "id": "continuita-dei-processi"
+  },
+  {
+   "level": "H2",
+   "title": "Applicazioni e casi d’uso",
+   "label": "Casi d’uso",
+   "pos": "main",
+   "parent": null,
+   "id": "casi-d-uso"
+  },
+  {
+   "level": "H2",
+   "title": "Tecnologie per la protezione del dato",
+   "label": "Tecnologie di protezione dati",
+   "pos": "main",
+   "parent": null,
+   "id": "tecnologie-di-protezione-dati"
+  },
+  {
+   "level": "H3",
+   "title": "Syneto",
+   "label": "Syneto",
+   "pos": "sub",
+   "parent": "Tecnologie di protezione dati",
+   "id": "syneto"
+  },
+  {
+   "level": "H3",
+   "title": "WatchGuard",
+   "label": "WatchGuard",
+   "pos": "sub",
+   "parent": "Tecnologie di protezione dati",
+   "id": "watchguard"
+  },
+  {
+   "level": "H3",
+   "title": "Orizon",
+   "label": "Orizon",
+   "pos": "sub",
+   "parent": "Tecnologie di protezione dati",
+   "id": "orizon"
+  },
+  {
+   "level": "H3",
+   "title": "N-able",
+   "label": "N-able",
+   "pos": "sub",
+   "parent": "Tecnologie di protezione dati",
+   "id": "n-able"
+  },
+  {
+   "level": "H2",
+   "title": "Protezione del dato e Cybersecurity",
+   "label": "Backup e cybersecurity",
+   "pos": "more",
+   "parent": null,
+   "id": "backup-e-cybersecurity"
+  },
+  {
+   "level": "H2",
+   "title": "I vantaggi di una strategia di protezione dei dati",
+   "label": "Vantaggi per l’azienda",
+   "pos": "more",
+   "parent": null,
+   "id": "vantaggi-per-l-azienda"
+  },
+  {
+   "level": "H2",
+   "title": "Perché scegliere One Team per la protezione dei dati",
+   "label": "Competenze One Team",
+   "pos": "more",
+   "parent": null,
+   "id": "competenze-one-team"
+  },
+  {
+   "level": "H2",
+   "title": "Dalla protezione del dato alla continuità operativa",
+   "label": "Disponibilità delle applicazioni",
+   "pos": "more",
+   "parent": null,
+   "id": "disponibilita-delle-applicazioni"
+  },
+  {
+   "level": "H3",
+   "title": "Proteggi i dati e la continuità della tua azienda",
+   "label": "Contatti",
+   "pos": "main",
+   "parent": null,
+   "id": "contatti"
+  }
+ ],
+ "/servizi/soluzioni-it/cybersecurity": [
+  {
+   "level": "H2",
+   "title": "Proteggere un ecosistema digitale sempre più connesso",
+   "label": "Rischi informatici aziendali",
+   "pos": "more",
+   "parent": null,
+   "id": "rischi-informatici-aziendali"
+  },
+  {
+   "level": "H2",
+   "title": "Soluzioni di Cybersecurity per le aziende",
+   "label": "Servizi di cybersecurity",
+   "pos": "main",
+   "parent": null,
+   "id": "servizi-di-cybersecurity"
+  },
+  {
+   "level": "H3",
+   "title": "Protezione degli utenti",
+   "label": "Protezione degli utenti",
+   "pos": "sub",
+   "parent": "Servizi di cybersecurity",
+   "id": "protezione-degli-utenti"
+  },
+  {
+   "level": "H3",
+   "title": "Protezione degli endpoint",
+   "label": "Sicurezza degli endpoint",
+   "pos": "sub",
+   "parent": "Servizi di cybersecurity",
+   "id": "sicurezza-degli-endpoint"
+  },
+  {
+   "level": "H3",
+   "title": "Protezione da malware e minacce informatiche",
+   "label": "Protezione antimalware",
+   "pos": "sub",
+   "parent": "Servizi di cybersecurity",
+   "id": "protezione-antimalware"
+  },
+  {
+   "level": "H3",
+   "title": "Sicurezza degli ambienti di lavoro",
+   "label": "Sicurezza degli ambienti di lavoro",
+   "pos": "sub",
+   "parent": "Servizi di cybersecurity",
+   "id": "sicurezza-degli-ambienti-di-lavoro"
+  },
+  {
+   "level": "H3",
+   "title": "Monitoraggio della sicurezza",
+   "label": "Monitoraggio della sicurezza",
+   "pos": "sub",
+   "parent": "Servizi di cybersecurity",
+   "id": "monitoraggio-della-sicurezza"
+  },
+  {
+   "level": "H3",
+   "title": "Integrazione con protezione del dato",
+   "label": "Backup e protezione dei dati",
+   "pos": "sub",
+   "parent": "Servizi di cybersecurity",
+   "id": "backup-e-protezione-dei-dati"
+  },
+  {
+   "level": "H2",
+   "title": "Dalla prevenzione alla gestione della sicurezza",
+   "label": "Strategia di sicurezza",
+   "pos": "main",
+   "parent": null,
+   "id": "strategia-di-sicurezza"
+  },
+  {
+   "level": "H3",
+   "title": "Analisi",
+   "label": "Analisi dei sistemi",
+   "pos": "sub",
+   "parent": "Strategia di sicurezza",
+   "id": "analisi-dei-sistemi"
+  },
+  {
+   "level": "H3",
+   "title": "Prevenzione",
+   "label": "Prevenzione delle minacce",
+   "pos": "sub",
+   "parent": "Strategia di sicurezza",
+   "id": "prevenzione-delle-minacce"
+  },
+  {
+   "level": "H3",
+   "title": "Controllo degli accessi",
+   "label": "Controllo degli accessi",
+   "pos": "sub",
+   "parent": "Strategia di sicurezza",
+   "id": "controllo-degli-accessi"
+  },
+  {
+   "level": "H3",
+   "title": "Monitoraggio",
+   "label": "Rilevamento delle anomalie",
+   "pos": "sub",
+   "parent": "Strategia di sicurezza",
+   "id": "rilevamento-delle-anomalie"
+  },
+  {
+   "level": "H3",
+   "title": "Protezione del dato",
+   "label": "Backup e ripristino",
+   "pos": "sub",
+   "parent": "Strategia di sicurezza",
+   "id": "backup-e-ripristino"
+  },
+  {
+   "level": "H3",
+   "title": "Assistenza",
+   "label": "Assistenza tecnica",
+   "pos": "sub",
+   "parent": "Strategia di sicurezza",
+   "id": "assistenza-tecnica"
+  },
+  {
+   "level": "H2",
+   "title": "Applicazioni e casi d’uso",
+   "label": "Casi d’uso",
+   "pos": "main",
+   "parent": null,
+   "id": "casi-d-uso"
+  },
+  {
+   "level": "H2",
+   "title": "Tecnologie per la Cybersecurity",
+   "label": "Tecnologie di cybersecurity",
+   "pos": "main",
+   "parent": null,
+   "id": "tecnologie-di-cybersecurity"
+  },
+  {
+   "level": "H3",
+   "title": "WatchGuard",
+   "label": "WatchGuard",
+   "pos": "sub",
+   "parent": "Tecnologie di cybersecurity",
+   "id": "watchguard"
+  },
+  {
+   "level": "H3",
+   "title": "Orizon",
+   "label": "Orizon",
+   "pos": "sub",
+   "parent": "Tecnologie di cybersecurity",
+   "id": "orizon"
+  },
+  {
+   "level": "H3",
+   "title": "N-able",
+   "label": "N-able",
+   "pos": "sub",
+   "parent": "Tecnologie di cybersecurity",
+   "id": "n-able"
+  },
+  {
+   "level": "H2",
+   "title": "Cybersecurity e sicurezza perimetrale",
+   "label": "Sicurezza perimetrale",
+   "pos": "more",
+   "parent": null,
+   "id": "sicurezza-perimetrale"
+  },
+  {
+   "level": "H2",
+   "title": "Cybersecurity e protezione del dato",
+   "label": "Protezione dei dati",
+   "pos": "more",
+   "parent": null,
+   "id": "protezione-dei-dati"
+  },
+  {
+   "level": "H2",
+   "title": "I vantaggi di una strategia di Cybersecurity integrata",
+   "label": "Vantaggi per l’azienda",
+   "pos": "more",
+   "parent": null,
+   "id": "vantaggi-per-l-azienda"
+  },
+  {
+   "level": "H2",
+   "title": "Perché scegliere One Team per la Cybersecurity",
+   "label": "Competenze One Team",
+   "pos": "more",
+   "parent": null,
+   "id": "competenze-one-team"
+  },
+  {
+   "level": "H2",
+   "title": "Dalla Cybersecurity alla continuità operativa",
+   "label": "Continuità operativa",
+   "pos": "more",
+   "parent": null,
+   "id": "continuita-operativa"
+  },
+  {
+   "level": "H3",
+   "title": "Proteggi sistemi, utenti e informazioni aziendali",
+   "label": "Contatti",
+   "pos": "main",
+   "parent": null,
+   "id": "contatti"
+  }
+ ],
+ "/servizi/soluzioni-it/sicurezza-perimetrale": [
+  {
+   "level": "H2",
+   "title": "Proteggere il punto di accesso ai sistemi aziendali",
+   "label": "Accessi alla rete aziendale",
+   "pos": "more",
+   "parent": null,
+   "id": "accessi-alla-rete-aziendale"
+  },
+  {
+   "level": "H2",
+   "title": "Soluzioni per la sicurezza della rete",
+   "label": "Servizi di sicurezza della rete",
+   "pos": "main",
+   "parent": null,
+   "id": "servizi-di-sicurezza-della-rete"
+  },
+  {
+   "level": "H3",
+   "title": "Protezione perimetrale",
+   "label": "Difesa del perimetro",
+   "pos": "sub",
+   "parent": "Servizi di sicurezza della rete",
+   "id": "difesa-del-perimetro"
+  },
+  {
+   "level": "H3",
+   "title": "Firewall e controllo del traffico",
+   "label": "Firewall e controllo del traffico",
+   "pos": "sub",
+   "parent": "Servizi di sicurezza della rete",
+   "id": "firewall-e-controllo-del-traffico"
+  },
+  {
+   "level": "H3",
+   "title": "Gestione degli accessi alla rete",
+   "label": "Gestione degli accessi",
+   "pos": "sub",
+   "parent": "Servizi di sicurezza della rete",
+   "id": "gestione-degli-accessi"
+  },
+  {
+   "level": "H3",
+   "title": "Autenticazione",
+   "label": "Autenticazione degli utenti",
+   "pos": "sub",
+   "parent": "Servizi di sicurezza della rete",
+   "id": "autenticazione-degli-utenti"
+  },
+  {
+   "level": "H3",
+   "title": "Sicurezza Wi-Fi",
+   "label": "Sicurezza Wi-Fi",
+   "pos": "sub",
+   "parent": "Servizi di sicurezza della rete",
+   "id": "sicurezza-wi-fi"
+  },
+  {
+   "level": "H3",
+   "title": "Connessioni tra sedi e ambienti distribuiti",
+   "label": "Connessioni tra sedi",
+   "pos": "sub",
+   "parent": "Servizi di sicurezza della rete",
+   "id": "connessioni-tra-sedi"
+  },
+  {
+   "level": "H2",
+   "title": "Dal perimetro alla sicurezza degli accessi",
+   "label": "Strategia di sicurezza",
+   "pos": "main",
+   "parent": null,
+   "id": "strategia-di-sicurezza"
+  },
+  {
+   "level": "H3",
+   "title": "Analisi",
+   "label": "Analisi della rete",
+   "pos": "sub",
+   "parent": "Strategia di sicurezza",
+   "id": "analisi-della-rete"
+  },
+  {
+   "level": "H3",
+   "title": "Segmentazione e controllo",
+   "label": "Segmentazione e controllo",
+   "pos": "sub",
+   "parent": "Strategia di sicurezza",
+   "id": "segmentazione-e-controllo"
+  },
+  {
+   "level": "H3",
+   "title": "Protezione delle connessioni",
+   "label": "Protezione delle connessioni",
+   "pos": "sub",
+   "parent": "Strategia di sicurezza",
+   "id": "protezione-delle-connessioni"
+  },
+  {
+   "level": "H3",
+   "title": "Autenticazione",
+   "label": "Verifica delle identità",
+   "pos": "sub",
+   "parent": "Strategia di sicurezza",
+   "id": "verifica-delle-identita"
+  },
+  {
+   "level": "H3",
+   "title": "Monitoraggio",
+   "label": "Monitoraggio della rete",
+   "pos": "sub",
+   "parent": "Strategia di sicurezza",
+   "id": "monitoraggio-della-rete"
+  },
+  {
+   "level": "H3",
+   "title": "Integrazione",
+   "label": "Integrazione con i sistemi IT",
+   "pos": "sub",
+   "parent": "Strategia di sicurezza",
+   "id": "integrazione-con-i-sistemi-it"
+  },
+  {
+   "level": "H2",
+   "title": "Applicazioni e casi d’uso",
+   "label": "Casi d’uso",
+   "pos": "main",
+   "parent": null,
+   "id": "casi-d-uso"
+  },
+  {
+   "level": "H2",
+   "title": "WatchGuard per la sicurezza perimetrale",
+   "label": "Tecnologie WatchGuard",
+   "pos": "main",
+   "parent": null,
+   "id": "tecnologie-watchguard"
+  },
+  {
+   "level": "H3",
+   "title": "Protezione della rete",
+   "label": "Protezione della rete",
+   "pos": "sub",
+   "parent": "Tecnologie WatchGuard",
+   "id": "protezione-della-rete"
+  },
+  {
+   "level": "H3",
+   "title": "Sicurezza Wi-Fi",
+   "label": "Protezione delle reti Wi-Fi",
+   "pos": "sub",
+   "parent": "Tecnologie WatchGuard",
+   "id": "protezione-delle-reti-wi-fi"
+  },
+  {
+   "level": "H3",
+   "title": "Autenticazione",
+   "label": "Strumenti di autenticazione",
+   "pos": "sub",
+   "parent": "Tecnologie WatchGuard",
+   "id": "strumenti-di-autenticazione"
+  },
+  {
+   "level": "H2",
+   "title": "Sicurezza perimetrale e Cybersecurity",
+   "label": "Cybersecurity aziendale",
+   "pos": "more",
+   "parent": null,
+   "id": "cybersecurity-aziendale"
+  },
+  {
+   "level": "H2",
+   "title": "I vantaggi di una rete più protetta",
+   "label": "Vantaggi per l’azienda",
+   "pos": "more",
+   "parent": null,
+   "id": "vantaggi-per-l-azienda"
+  },
+  {
+   "level": "H2",
+   "title": "Perché scegliere One Team per la sicurezza perimetrale",
+   "label": "Competenze One Team",
+   "pos": "more",
+   "parent": null,
+   "id": "competenze-one-team"
+  },
+  {
+   "level": "H2",
+   "title": "Dal perimetro alla protezione dell’intera infrastruttura",
+   "label": "Protezione dell’infrastruttura",
+   "pos": "more",
+   "parent": null,
+   "id": "protezione-dell-infrastruttura"
+  },
+  {
+   "level": "H3",
+   "title": "Proteggi rete, accessi e connessioni aziendali",
+   "label": "Contatti",
+   "pos": "main",
+   "parent": null,
+   "id": "contatti"
+  }
+ ],
+ "/servizi/soluzioni-it/assistenza-it": [
+  {
+   "level": "H2",
+   "title": "Ridurre le criticità nella gestione quotidiana dell’IT",
+   "label": "Criticità operative IT",
+   "pos": "more",
+   "parent": null,
+   "id": "criticita-operative-it"
+  },
+  {
+   "level": "H2",
+   "title": "Servizi di assistenza IT per le aziende",
+   "label": "Servizi di assistenza IT",
+   "pos": "main",
+   "parent": null,
+   "id": "servizi-di-assistenza-it"
+  },
+  {
+   "level": "H3",
+   "title": "Supporto agli utenti",
+   "label": "Supporto agli utenti",
+   "pos": "sub",
+   "parent": "Servizi di assistenza IT",
+   "id": "supporto-agli-utenti"
+  },
+  {
+   "level": "H3",
+   "title": "Assistenza su infrastruttura e dispositivi",
+   "label": "Assistenza su sistemi e dispositivi",
+   "pos": "sub",
+   "parent": "Servizi di assistenza IT",
+   "id": "assistenza-su-sistemi-e-dispositivi"
+  },
+  {
+   "level": "H3",
+   "title": "Monitoraggio dei sistemi",
+   "label": "Monitoraggio dei sistemi",
+   "pos": "sub",
+   "parent": "Servizi di assistenza IT",
+   "id": "monitoraggio-dei-sistemi"
+  },
+  {
+   "level": "H3",
+   "title": "Supporto remoto",
+   "label": "Interventi da remoto",
+   "pos": "sub",
+   "parent": "Servizi di assistenza IT",
+   "id": "interventi-da-remoto"
+  },
+  {
+   "level": "H3",
+   "title": "Gestione delle tecnologie aziendali",
+   "label": "Gestione delle tecnologie",
+   "pos": "sub",
+   "parent": "Servizi di assistenza IT",
+   "id": "gestione-delle-tecnologie"
+  },
+  {
+   "level": "H3",
+   "title": "Assistenza modulabile",
+   "label": "Livelli di assistenza",
+   "pos": "sub",
+   "parent": "Servizi di assistenza IT",
+   "id": "livelli-di-assistenza"
+  },
+  {
+   "level": "H2",
+   "title": "Dal problema tecnico alla continuità operativa",
+   "label": "Gestione degli interventi",
+   "pos": "main",
+   "parent": null,
+   "id": "gestione-degli-interventi"
+  },
+  {
+   "level": "H3",
+   "title": "Monitoraggio",
+   "label": "Rilevamento delle anomalie",
+   "pos": "sub",
+   "parent": "Gestione degli interventi",
+   "id": "rilevamento-delle-anomalie"
+  },
+  {
+   "level": "H3",
+   "title": "Segnalazione",
+   "label": "Segnalazione del problema",
+   "pos": "sub",
+   "parent": "Gestione degli interventi",
+   "id": "segnalazione-del-problema"
+  },
+  {
+   "level": "H3",
+   "title": "Analisi",
+   "label": "Analisi tecnica",
+   "pos": "sub",
+   "parent": "Gestione degli interventi",
+   "id": "analisi-tecnica"
+  },
+  {
+   "level": "H3",
+   "title": "Intervento",
+   "label": "Intervento tecnico",
+   "pos": "sub",
+   "parent": "Gestione degli interventi",
+   "id": "intervento-tecnico"
+  },
+  {
+   "level": "H3",
+   "title": "Verifica",
+   "label": "Verifica della soluzione",
+   "pos": "sub",
+   "parent": "Gestione degli interventi",
+   "id": "verifica-della-soluzione"
+  },
+  {
+   "level": "H3",
+   "title": "Prevenzione",
+   "label": "Prevenzione dei guasti",
+   "pos": "sub",
+   "parent": "Gestione degli interventi",
+   "id": "prevenzione-dei-guasti"
+  },
+  {
+   "level": "H2",
+   "title": "Applicazioni e casi d’uso",
+   "label": "Casi d’uso",
+   "pos": "main",
+   "parent": null,
+   "id": "casi-d-uso"
+  },
+  {
+   "level": "H2",
+   "title": "Tecnologie per monitoraggio e assistenza IT",
+   "label": "Tecnologie per l’assistenza",
+   "pos": "more",
+   "parent": null,
+   "id": "tecnologie-per-l-assistenza"
+  },
+  {
+   "level": "H3",
+   "title": "N-able",
+   "label": "N-able",
+   "pos": "sub",
+   "parent": "Tecnologie per l’assistenza",
+   "id": "n-able"
+  },
+  {
+   "level": "H3",
+   "title": "HP e Lenovo",
+   "label": "HP e Lenovo",
+   "pos": "sub",
+   "parent": "Tecnologie per l’assistenza",
+   "id": "hp-e-lenovo"
+  },
+  {
+   "level": "H3",
+   "title": "Tecnologie di sicurezza",
+   "label": "Tecnologie di sicurezza",
+   "pos": "sub",
+   "parent": "Tecnologie per l’assistenza",
+   "id": "tecnologie-di-sicurezza"
+  },
+  {
+   "level": "H2",
+   "title": "Supporto Online",
+   "label": "Supporto online",
+   "pos": "main",
+   "parent": null,
+   "id": "supporto-online"
+  },
+  {
+   "level": "H2",
+   "title": "Assistenza IT e monitoraggio",
+   "label": "Monitoraggio e assistenza",
+   "pos": "more",
+   "parent": null,
+   "id": "monitoraggio-e-assistenza"
+  },
+  {
+   "level": "H2",
+   "title": "I vantaggi di un servizio di assistenza IT strutturato",
+   "label": "Vantaggi per l’azienda",
+   "pos": "more",
+   "parent": null,
+   "id": "vantaggi-per-l-azienda"
+  },
+  {
+   "level": "H2",
+   "title": "Perché scegliere One Team per l’assistenza IT",
+   "label": "Competenze One Team",
+   "pos": "more",
+   "parent": null,
+   "id": "competenze-one-team"
+  },
+  {
+   "level": "H2",
+   "title": "Dall’assistenza alla gestione integrata dell’infrastruttura",
+   "label": "Gestione integrata dell’infrastruttura",
+   "pos": "more",
+   "parent": null,
+   "id": "gestione-integrata-dell-infrastruttura"
+  },
+  {
+   "level": "H3",
+   "title": "Mantieni operativa la tua infrastruttura IT",
+   "label": "Contatti",
+   "pos": "main",
+   "parent": null,
+   "id": "contatti"
+  }
+ ],
+ "/servizi/formazione/formazione-per-il-bim-management": [
+  {
+   "level": "H2",
+   "title": "Un metodo in cinque fasi",
+   "label": "Metodo in cinque fasi",
+   "pos": "main",
+   "parent": null,
+   "id": "metodo-in-cinque-fasi"
+  },
+  {
+   "level": "H2",
+   "title": "A chi si rivolge",
+   "label": "Destinatari",
+   "pos": "main",
+   "parent": null,
+   "id": "destinatari"
+  }
+ ],
+ "/servizi/formazione/formazione-autodesk-per-il-building-e-le-infrastrutture": [
+  {
+   "level": "H2",
+   "title": "Progettazione edilizia",
+   "label": "Progettazione edilizia",
+   "pos": "main",
+   "parent": null,
+   "id": "progettazione-edilizia"
+  },
+  {
+   "level": "H2",
+   "title": "Progettazione civile e opere lineari",
+   "label": "Infrastrutture e opere lineari",
+   "pos": "main",
+   "parent": null,
+   "id": "infrastrutture-e-opere-lineari"
+  },
+  {
+   "level": "H2",
+   "title": "Definisci il programma sul tuo progetto",
+   "label": "Programma su misura",
+   "pos": "main",
+   "parent": null,
+   "id": "programma-su-misura"
+  }
+ ],
+ "/servizi/formazione/formazione-autodesk-per-la-progettazione-meccanica-e-la-produzione": [
+  {
+   "level": "H2",
+   "title": "Progettare e gestire varianti",
+   "label": "Progettazione e varianti",
+   "pos": "main",
+   "parent": null,
+   "id": "progettazione-e-varianti"
+  },
+  {
+   "level": "H2",
+   "title": "Verificare il progetto e preparare la produzione",
+   "label": "Simulazione e produzione",
+   "pos": "main",
+   "parent": null,
+   "id": "simulazione-e-produzione"
+  }
+ ],
+ "/servizi/formazione/formazione-esri-per-il-gis": [
+  {
+   "level": "H2",
+   "title": "Dalle basi di ArcGIS alle applicazioni specialistiche",
+   "label": "Corsi ArcGIS",
+   "pos": "main",
+   "parent": null,
+   "id": "corsi-arcgis"
+  },
+  {
+   "level": "H2",
+   "title": "Project coaching su dati reali",
+   "label": "Project coaching GIS",
+   "pos": "main",
+   "parent": null,
+   "id": "project-coaching-gis"
+  }
+ ],
+ "/servizi/certificazioni/certificazioni-bim": [
+  {
+   "level": "H2",
+   "title": "I quattro profili professionali",
+   "label": "Profili professionali BIM",
+   "pos": "main",
+   "parent": null,
+   "id": "profili-professionali-bim"
+  },
+  {
+   "level": "H3",
+   "title": "BIM Manager",
+   "label": "BIM Manager",
+   "pos": "sub",
+   "parent": "Profili professionali BIM",
+   "id": "bim-manager"
+  },
+  {
+   "level": "H3",
+   "title": "BIM Coordinator",
+   "label": "BIM Coordinator",
+   "pos": "sub",
+   "parent": "Profili professionali BIM",
+   "id": "bim-coordinator"
+  },
+  {
+   "level": "H3",
+   "title": "CDE Manager",
+   "label": "CDE Manager",
+   "pos": "sub",
+   "parent": "Profili professionali BIM",
+   "id": "cde-manager"
+  },
+  {
+   "level": "H3",
+   "title": "BIM Specialist",
+   "label": "BIM Specialist",
+   "pos": "sub",
+   "parent": "Profili professionali BIM",
+   "id": "bim-specialist"
+  },
+  {
+   "level": "H2",
+   "title": "Informazioni sull’esame",
+   "label": "Informazioni sull’esame",
+   "pos": "main",
+   "parent": null,
+   "id": "informazioni-sull-esame"
+  }
+ ],
+ "/servizi/certificazioni/bim-manager": [
+  {
+   "level": "H2",
+   "title": "Quali attività caratterizzano il profilo",
+   "label": "Ruolo e responsabilità",
+   "pos": "main",
+   "parent": null,
+   "id": "ruolo-e-responsabilita"
+  },
+  {
+   "level": "H2",
+   "title": "Il percorso con One Team",
+   "label": "Percorso di certificazione",
+   "pos": "main",
+   "parent": null,
+   "id": "percorso-di-certificazione"
+  }
+ ],
+ "/servizi/certificazioni/bim-coordinator": [
+  {
+   "level": "H2",
+   "title": "Dal coordinamento alla verifica",
+   "label": "Ruolo e responsabilità",
+   "pos": "main",
+   "parent": null,
+   "id": "ruolo-e-responsabilita"
+  },
+  {
+   "level": "H2",
+   "title": "Informazioni sulla certificazione",
+   "label": "Percorso di certificazione",
+   "pos": "main",
+   "parent": null,
+   "id": "percorso-di-certificazione"
+  }
+ ],
+ "/servizi/certificazioni/cde-manager": [
+  {
+   "level": "H2",
+   "title": "Che cosa gestisce il CDE Manager",
+   "label": "Ruolo e responsabilità",
+   "pos": "main",
+   "parent": null,
+   "id": "ruolo-e-responsabilita"
+  },
+  {
+   "level": "H2",
+   "title": "Il percorso con One Team",
+   "label": "Percorso di certificazione",
+   "pos": "main",
+   "parent": null,
+   "id": "percorso-di-certificazione"
+  }
+ ],
+ "/servizi/certificazioni/bim-specialist": [
+  {
+   "level": "H2",
+   "title": "Dal modello agli elaborati di progetto",
+   "label": "Ruolo e responsabilità",
+   "pos": "main",
+   "parent": null,
+   "id": "ruolo-e-responsabilita"
+  },
+  {
+   "level": "H2",
+   "title": "Individuare il percorso disciplinare",
+   "label": "Certificazione per disciplina",
+   "pos": "main",
+   "parent": null,
+   "id": "certificazione-per-disciplina"
+  }
+ ],
+ "/prodotti": [
+  {
+   "level": "H2",
+   "title": "Esplora i prodotti e le tecnologie",
+   "label": "Catalogo prodotti",
+   "pos": "main",
+   "parent": null,
+   "id": "catalogo-prodotti"
+  },
+  {
+   "level": "H3",
+   "title": "Prodotti One Team",
+   "label": "Prodotti One Team",
+   "pos": "sub",
+   "parent": "Catalogo prodotti",
+   "id": "prodotti-one-team"
+  },
+  {
+   "level": "H3",
+   "title": "Autodesk",
+   "label": "Autodesk",
+   "pos": "sub",
+   "parent": "Catalogo prodotti",
+   "id": "autodesk"
+  },
+  {
+   "level": "H3",
+   "title": "Esri",
+   "label": "Esri",
+   "pos": "sub",
+   "parent": "Catalogo prodotti",
+   "id": "esri"
+  },
+  {
+   "level": "H3",
+   "title": "Accruent",
+   "label": "Accruent",
+   "pos": "sub",
+   "parent": "Catalogo prodotti",
+   "id": "accruent"
+  },
+  {
+   "level": "H3",
+   "title": "Tecnologie IT",
+   "label": "Tecnologie IT",
+   "pos": "sub",
+   "parent": "Catalogo prodotti",
+   "id": "tecnologie-it"
+  },
+  {
+   "level": "H2",
+   "title": "Strumenti specialistici per le infrastrutture",
+   "label": "Transoft per le infrastrutture",
+   "pos": "main",
+   "parent": null,
+   "id": "transoft-per-le-infrastrutture"
+  },
+  {
+   "level": "H2",
+   "title": "Dal prodotto al processo",
+   "label": "Integrazione tra prodotti",
+   "pos": "main",
+   "parent": null,
+   "id": "integrazione-tra-prodotti"
+  }
+ ],
+ "/prodotti/one-team": [
+  {
+   "level": "H2",
+   "title": "Modelli BIM, automazione e protezione dei dati",
+   "label": "Modelli, dati e automazione BIM",
+   "pos": "main",
+   "parent": null,
+   "id": "modelli-dati-e-automazione-bim"
+  },
+  {
+   "level": "H3",
+   "title": "BIP – BIM Inspect Platform",
+   "label": "BIP – BIM Inspect Platform",
+   "pos": "sub",
+   "parent": "Modelli, dati e automazione BIM",
+   "id": "bip-bim-inspect-platform"
+  },
+  {
+   "level": "H3",
+   "title": "Forma Reflect",
+   "label": "Forma Reflect",
+   "pos": "sub",
+   "parent": "Modelli, dati e automazione BIM",
+   "id": "forma-reflect"
+  },
+  {
+   "level": "H3",
+   "title": "Infrastructure Kit for Revit",
+   "label": "Infrastructure Kit for Revit",
+   "pos": "sub",
+   "parent": "Modelli, dati e automazione BIM",
+   "id": "infrastructure-kit-for-revit"
+  },
+  {
+   "level": "H3",
+   "title": "Hyper Nodes Package",
+   "label": "Hyper Nodes Package",
+   "pos": "sub",
+   "parent": "Modelli, dati e automazione BIM",
+   "id": "hyper-nodes-package"
+  },
+  {
+   "level": "H2",
+   "title": "Cartografia, reti e attività sul territorio",
+   "label": "Cartografia e reti",
+   "pos": "main",
+   "parent": null,
+   "id": "cartografia-e-reti"
+  },
+  {
+   "level": "H3",
+   "title": "Geomaster",
+   "label": "Geomaster",
+   "pos": "sub",
+   "parent": "Cartografia e reti",
+   "id": "geomaster"
+  },
+  {
+   "level": "H3",
+   "title": "ExportSINFI",
+   "label": "ExportSINFI",
+   "pos": "sub",
+   "parent": "Cartografia e reti",
+   "id": "exportsinfi"
+  },
+  {
+   "level": "H3",
+   "title": "GEMON",
+   "label": "GEMON",
+   "pos": "sub",
+   "parent": "Cartografia e reti",
+   "id": "gemon"
+  },
+  {
+   "level": "H3",
+   "title": "CiviMap",
+   "label": "CiviMap",
+   "pos": "sub",
+   "parent": "Cartografia e reti",
+   "id": "civimap"
+  },
+  {
+   "level": "H3",
+   "title": "ArcUtilities Reti e ArcUtilities Strade",
+   "label": "ArcUtilities Reti e ArcUtilities Strade",
+   "pos": "sub",
+   "parent": "Cartografia e reti",
+   "id": "arcutilities-reti-e-arcutilities-strade"
+  },
+  {
+   "level": "H3",
+   "title": "ArcFalda",
+   "label": "ArcFalda",
+   "pos": "sub",
+   "parent": "Cartografia e reti",
+   "id": "arcfalda"
+  },
+  {
+   "level": "H2",
+   "title": "Progettazione meccanica, dati tecnici e commesse",
+   "label": "Progettazione meccanica e commesse",
+   "pos": "main",
+   "parent": null,
+   "id": "progettazione-meccanica-e-commesse"
+  },
+  {
+   "level": "H3",
+   "title": "AutoDoks",
+   "label": "AutoDoks",
+   "pos": "sub",
+   "parent": "Progettazione meccanica e commesse",
+   "id": "autodoks"
+  },
+  {
+   "level": "H3",
+   "title": "BOMer",
+   "label": "BOMer",
+   "pos": "sub",
+   "parent": "Progettazione meccanica e commesse",
+   "id": "bomer"
+  },
+  {
+   "level": "H3",
+   "title": "Encoder",
+   "label": "Encoder",
+   "pos": "sub",
+   "parent": "Progettazione meccanica e commesse",
+   "id": "encoder"
+  },
+  {
+   "level": "H3",
+   "title": "Vault Catalog",
+   "label": "Vault Catalog",
+   "pos": "sub",
+   "parent": "Progettazione meccanica e commesse",
+   "id": "vault-catalog"
+  },
+  {
+   "level": "H3",
+   "title": "ERP Integration",
+   "label": "ERP Integration",
+   "pos": "sub",
+   "parent": "Progettazione meccanica e commesse",
+   "id": "erp-integration"
+  },
+  {
+   "level": "H3",
+   "title": "PlanMaster",
+   "label": "PlanMaster",
+   "pos": "sub",
+   "parent": "Progettazione meccanica e commesse",
+   "id": "planmaster"
+  },
+  {
+   "level": "H2",
+   "title": "Trasmissioni documentali",
+   "label": "Trasmissioni documentali",
+   "pos": "main",
+   "parent": null,
+   "id": "trasmissioni-documentali"
+  },
+  {
+   "level": "H3",
+   "title": "Transmittal",
+   "label": "Transmittal",
+   "pos": "sub",
+   "parent": "Trasmissioni documentali",
+   "id": "transmittal"
+  },
+  {
+   "level": "H2",
+   "title": "Integrare un’applicazione nel tuo processo",
+   "label": "Integrazione delle applicazioni",
+   "pos": "main",
+   "parent": null,
+   "id": "integrazione-delle-applicazioni"
+  }
+ ],
+ "/prodotti/autodesk": [
+  {
+   "level": "H2",
+   "title": "Prodotti Autodesk per Building e BIM",
+   "label": "Edifici e BIM",
+   "pos": "main",
+   "parent": null,
+   "id": "edifici-e-bim"
+  },
+  {
+   "level": "H3",
+   "title": "Autodesk Revit",
+   "label": "Autodesk Revit",
+   "pos": "sub",
+   "parent": "Edifici e BIM",
+   "id": "autodesk-revit"
+  },
+  {
+   "level": "H3",
+   "title": "AutoCAD e AEC Collection",
+   "label": "AutoCAD e AEC Collection",
+   "pos": "sub",
+   "parent": "Edifici e BIM",
+   "id": "autocad-e-aec-collection"
+  },
+  {
+   "level": "H3",
+   "title": "Autodesk Forma",
+   "label": "Autodesk Forma",
+   "pos": "sub",
+   "parent": "Edifici e BIM",
+   "id": "autodesk-forma"
+  },
+  {
+   "level": "H3",
+   "title": "Autodesk Navisworks",
+   "label": "Autodesk Navisworks",
+   "pos": "sub",
+   "parent": "Edifici e BIM",
+   "id": "autodesk-navisworks"
+  },
+  {
+   "level": "H3",
+   "title": "Autodesk ReCap Pro",
+   "label": "Autodesk ReCap Pro",
+   "pos": "sub",
+   "parent": "Edifici e BIM",
+   "id": "autodesk-recap-pro"
+  },
+  {
+   "level": "H2",
+   "title": "Prodotti Autodesk per infrastrutture e territorio",
+   "label": "Infrastrutture e territorio",
+   "pos": "main",
+   "parent": null,
+   "id": "infrastrutture-e-territorio"
+  },
+  {
+   "level": "H3",
+   "title": "Autodesk Civil 3D",
+   "label": "Autodesk Civil 3D",
+   "pos": "sub",
+   "parent": "Infrastrutture e territorio",
+   "id": "autodesk-civil-3d"
+  },
+  {
+   "level": "H3",
+   "title": "Autodesk InfraWorks",
+   "label": "Autodesk InfraWorks",
+   "pos": "sub",
+   "parent": "Infrastrutture e territorio",
+   "id": "autodesk-infraworks"
+  },
+  {
+   "level": "H3",
+   "title": "Autodesk Forma Site Design",
+   "label": "Autodesk Forma Site Design",
+   "pos": "sub",
+   "parent": "Infrastrutture e territorio",
+   "id": "autodesk-forma-site-design"
+  },
+  {
+   "level": "H3",
+   "title": "Analisi idraulica e reti",
+   "label": "Analisi idraulica delle reti",
+   "pos": "sub",
+   "parent": "Infrastrutture e territorio",
+   "id": "analisi-idraulica-delle-reti"
+  },
+  {
+   "level": "H2",
+   "title": "Prodotti Autodesk per il Manufacturing",
+   "label": "Progettazione meccanica e dati di prodotto",
+   "pos": "main",
+   "parent": null,
+   "id": "progettazione-meccanica-e-dati-di-prodotto"
+  },
+  {
+   "level": "H3",
+   "title": "Autodesk Inventor Professional",
+   "label": "Autodesk Inventor Professional",
+   "pos": "sub",
+   "parent": "Progettazione meccanica e dati di prodotto",
+   "id": "autodesk-inventor-professional"
+  },
+  {
+   "level": "H3",
+   "title": "Autodesk Fusion",
+   "label": "Autodesk Fusion",
+   "pos": "sub",
+   "parent": "Progettazione meccanica e dati di prodotto",
+   "id": "autodesk-fusion"
+  },
+  {
+   "level": "H3",
+   "title": "Autodesk Vault",
+   "label": "Autodesk Vault",
+   "pos": "sub",
+   "parent": "Progettazione meccanica e dati di prodotto",
+   "id": "autodesk-vault"
+  },
+  {
+   "level": "H3",
+   "title": "Autodesk Fusion Manage",
+   "label": "Autodesk Fusion Manage",
+   "pos": "sub",
+   "parent": "Progettazione meccanica e dati di prodotto",
+   "id": "autodesk-fusion-manage"
+  },
+  {
+   "level": "H3",
+   "title": "Product Design & Manufacturing Collection",
+   "label": "Product Design & Manufacturing Collection",
+   "pos": "sub",
+   "parent": "Progettazione meccanica e dati di prodotto",
+   "id": "product-design-e-manufacturing-collection"
+  },
+  {
+   "level": "H2",
+   "title": "Software Autodesk per CAM e produzione",
+   "label": "CAM e lavorazioni CNC",
+   "pos": "main",
+   "parent": null,
+   "id": "cam-e-lavorazioni-cnc"
+  },
+  {
+   "level": "H2",
+   "title": "Software Autodesk per simulazione",
+   "label": "Simulazione e stampa 3D",
+   "pos": "main",
+   "parent": null,
+   "id": "simulazione-e-stampa-3d"
+  },
+  {
+   "level": "H2",
+   "title": "Gestione e simulazione della produzione",
+   "label": "Gestione e simulazione della produzione",
+   "pos": "more",
+   "parent": null,
+   "id": "gestione-e-simulazione-della-produzione"
+  },
+  {
+   "level": "H2",
+   "title": "Autodesk Forma Build e Tandem, dal cantiere alla gestione",
+   "label": "Forma Build e Tandem",
+   "pos": "more",
+   "parent": null,
+   "id": "forma-build-e-tandem"
+  },
+  {
+   "level": "H3",
+   "title": "Registrare gli asset sul campo con Forma Build",
+   "label": "Asset in Forma Build",
+   "pos": "sub",
+   "parent": "Forma Build e Tandem",
+   "id": "asset-in-forma-build"
+  },
+  {
+   "level": "H3",
+   "title": "Consegnare al gestore un gemello digitale consultabile",
+   "label": "Digital Twin con Autodesk Tandem",
+   "pos": "sub",
+   "parent": "Forma Build e Tandem",
+   "id": "digital-twin-con-autodesk-tandem"
+  },
+  {
+   "level": "H3",
+   "title": "Collegare piattaforme e sistemi aziendali",
+   "label": "Forma Connect e Tandem Connect",
+   "pos": "sub",
+   "parent": "Forma Build e Tandem",
+   "id": "forma-connect-e-tandem-connect"
+  },
+  {
+   "level": "H2",
+   "title": "Estensioni e integrazioni One Team",
+   "label": "Estensioni One Team",
+   "pos": "more",
+   "parent": null,
+   "id": "estensioni-one-team"
+  },
+  {
+   "level": "H2",
+   "title": "Consulenza, implementazione e formazione Autodesk",
+   "label": "Consulenza, implementazione e formazione",
+   "pos": "more",
+   "parent": null,
+   "id": "consulenza-implementazione-e-formazione"
+  }
+ ],
+ "/prodotti/esri": [
+  {
+   "level": "H2",
+   "title": "Prodotti Esri per il GIS",
+   "label": "Piattaforme e applicazioni Esri",
+   "pos": "main",
+   "parent": null,
+   "id": "piattaforme-e-applicazioni-esri"
+  },
+  {
+   "level": "H3",
+   "title": "ArcGIS Pro",
+   "label": "ArcGIS Pro",
+   "pos": "sub",
+   "parent": "Piattaforme e applicazioni Esri",
+   "id": "arcgis-pro"
+  },
+  {
+   "level": "H3",
+   "title": "ArcGIS Enterprise",
+   "label": "ArcGIS Enterprise",
+   "pos": "sub",
+   "parent": "Piattaforme e applicazioni Esri",
+   "id": "arcgis-enterprise"
+  },
+  {
+   "level": "H3",
+   "title": "ArcGIS Online",
+   "label": "ArcGIS Online",
+   "pos": "sub",
+   "parent": "Piattaforme e applicazioni Esri",
+   "id": "arcgis-online"
+  },
+  {
+   "level": "H3",
+   "title": "ArcGIS Utility Network",
+   "label": "ArcGIS Utility Network",
+   "pos": "sub",
+   "parent": "Piattaforme e applicazioni Esri",
+   "id": "arcgis-utility-network"
+  },
+  {
+   "level": "H3",
+   "title": "App Esri, dalla raccolta al monitoraggio",
+   "label": "Rilievi e monitoraggio sul campo",
+   "pos": "sub",
+   "parent": "Piattaforme e applicazioni Esri",
+   "id": "rilievi-e-monitoraggio-sul-campo"
+  },
+  {
+   "level": "H3",
+   "title": "ArcGIS GeoBIM",
+   "label": "ArcGIS GeoBIM",
+   "pos": "sub",
+   "parent": "Piattaforme e applicazioni Esri",
+   "id": "arcgis-geobim"
+  },
+  {
+   "level": "H2",
+   "title": "Mappe web e applicazioni su misura",
+   "label": "WebGIS e geoportali personalizzati",
+   "pos": "main",
+   "parent": null,
+   "id": "webgis-e-geoportali-personalizzati"
+  },
+  {
+   "level": "H2",
+   "title": "Estensioni One Team per l’ecosistema Esri",
+   "label": "Estensioni One Team",
+   "pos": "main",
+   "parent": null,
+   "id": "estensioni-one-team"
+  },
+  {
+   "level": "H2",
+   "title": "Dall’applicazione al sistema informativo territoriale",
+   "label": "Implementazione del GIS",
+   "pos": "main",
+   "parent": null,
+   "id": "implementazione-del-gis"
+  }
+ ],
+ "/prodotti/accruent": [
+  {
+   "level": "H2",
+   "title": "Prodotti Accruent",
+   "label": "Prodotti Accruent",
+   "pos": "main",
+   "parent": null,
+   "id": "prodotti-accruent"
+  },
+  {
+   "level": "H3",
+   "title": "Maintenance Connection",
+   "label": "Maintenance Connection",
+   "pos": "sub",
+   "parent": "Prodotti Accruent",
+   "id": "maintenance-connection"
+  },
+  {
+   "level": "H3",
+   "title": "Meridian",
+   "label": "Meridian",
+   "pos": "sub",
+   "parent": "Prodotti Accruent",
+   "id": "meridian"
+  },
+  {
+   "level": "H3",
+   "title": "RedEye",
+   "label": "RedEye",
+   "pos": "sub",
+   "parent": "Prodotti Accruent",
+   "id": "redeye"
+  },
+  {
+   "level": "H2",
+   "title": "Maintenance Connection per la gestione della manutenzione",
+   "label": "Manutenzione con Maintenance Connection",
+   "pos": "main",
+   "parent": null,
+   "id": "manutenzione-con-maintenance-connection"
+  },
+  {
+   "level": "H2",
+   "title": "Meridian per l’Engineering Document Management",
+   "label": "Revisioni documentali con Meridian",
+   "pos": "main",
+   "parent": null,
+   "id": "revisioni-documentali-con-meridian"
+  },
+  {
+   "level": "H2",
+   "title": "Documentazione accessibile con RedEye",
+   "label": "Documenti sul campo con RedEye",
+   "pos": "main",
+   "parent": null,
+   "id": "documenti-sul-campo-con-redeye"
+  },
+  {
+   "level": "H2",
+   "title": "Integrare Accruent con i sistemi aziendali",
+   "label": "Accruent e sistemi aziendali",
+   "pos": "main",
+   "parent": null,
+   "id": "accruent-e-sistemi-aziendali"
+  }
+ ],
+ "/prodotti/tecnologie-it": [
+  {
+   "level": "H2",
+   "title": "Hardware e workstation professionali",
+   "label": "Hardware e workstation",
+   "pos": "main",
+   "parent": null,
+   "id": "hardware-e-workstation"
+  },
+  {
+   "level": "H2",
+   "title": "Tecnologie per rete, sicurezza e continuità operativa",
+   "label": "Reti, sicurezza e continuità operativa",
+   "pos": "main",
+   "parent": null,
+   "id": "reti-sicurezza-e-continuita-operativa"
+  },
+  {
+   "level": "H3",
+   "title": "WatchGuard",
+   "label": "WatchGuard",
+   "pos": "sub",
+   "parent": "Reti, sicurezza e continuità operativa",
+   "id": "watchguard"
+  },
+  {
+   "level": "H3",
+   "title": "Syneto",
+   "label": "Syneto",
+   "pos": "sub",
+   "parent": "Reti, sicurezza e continuità operativa",
+   "id": "syneto"
+  },
+  {
+   "level": "H3",
+   "title": "Orizon",
+   "label": "Orizon",
+   "pos": "sub",
+   "parent": "Reti, sicurezza e continuità operativa",
+   "id": "orizon"
+  },
+  {
+   "level": "H3",
+   "title": "N-able",
+   "label": "N-able",
+   "pos": "sub",
+   "parent": "Reti, sicurezza e continuità operativa",
+   "id": "n-able"
+  },
+  {
+   "level": "H2",
+   "title": "Dalla scelta dell’hardware alla gestione quotidiana",
+   "label": "Gestione e assistenza IT",
+   "pos": "main",
+   "parent": null,
+   "id": "gestione-e-assistenza-it"
+  }
+ ],
+ "/prodotti/one-team/bip": [
+  {
+   "level": "H2",
+   "title": "Verificare un modello rispetto ai requisiti informativi",
+   "label": "Requisiti informativi BIM",
+   "pos": "main",
+   "parent": null,
+   "id": "requisiti-informativi-bim"
+  },
+  {
+   "level": "H2",
+   "title": "Come avviene la validazione",
+   "label": "Fasi di validazione",
+   "pos": "main",
+   "parent": null,
+   "id": "fasi-di-validazione"
+  },
+  {
+   "level": "H3",
+   "title": "Configurazione",
+   "label": "Configurazione delle regole",
+   "pos": "sub",
+   "parent": "Fasi di validazione",
+   "id": "configurazione-delle-regole"
+  },
+  {
+   "level": "H3",
+   "title": "Estrazione e controllo",
+   "label": "Estrazione e controllo dati",
+   "pos": "sub",
+   "parent": "Fasi di validazione",
+   "id": "estrazione-e-controllo-dati"
+  },
+  {
+   "level": "H3",
+   "title": "Consultazione e verifica delle correzioni",
+   "label": "Verifica delle correzioni",
+   "pos": "sub",
+   "parent": "Fasi di validazione",
+   "id": "verifica-delle-correzioni"
+  },
+  {
+   "level": "H2",
+   "title": "Dal controllo alla gestione dell’opera",
+   "label": "Modulo BIP Asset Management",
+   "pos": "main",
+   "parent": null,
+   "id": "modulo-bip-asset-management"
+  },
+  {
+   "level": "H2",
+   "title": "Implementazione e servizio di Model Checking",
+   "label": "Adozione e Model Checking",
+   "pos": "main",
+   "parent": null,
+   "id": "adozione-e-model-checking"
+  },
+  {
+   "level": "Modulo",
+   "title": "Industrie correlate secondo le matrici. Architettura e Costruzioni, Infrastrutture.",
+   "label": "Industrie correlate",
+   "pos": "opt",
+   "parent": null,
+   "id": "industrie-correlate"
+  }
+ ],
+ "/prodotti/one-team/geomaster": [
+  {
+   "level": "H2",
+   "title": "Portare dati GIS e cartografie direttamente sul web",
+   "label": "Pubblicazione delle mappe web",
+   "pos": "main",
+   "parent": null,
+   "id": "pubblicazione-delle-mappe-web"
+  },
+  {
+   "level": "H2",
+   "title": "Una mappa per ciascun processo",
+   "label": "Mappe per ambito d’uso",
+   "pos": "main",
+   "parent": null,
+   "id": "mappe-per-ambito-d-uso"
+  },
+  {
+   "level": "H3",
+   "title": "Asset, infrastrutture e reti",
+   "label": "Asset, infrastrutture e reti",
+   "pos": "sub",
+   "parent": "Mappe per ambito d’uso",
+   "id": "asset-infrastrutture-e-reti"
+  },
+  {
+   "level": "H3",
+   "title": "Modulo BIM",
+   "label": "Modulo BIM",
+   "pos": "sub",
+   "parent": "Mappe per ambito d’uso",
+   "id": "modulo-bim"
+  },
+  {
+   "level": "H3",
+   "title": "Modulo Monitoraggio Ambientale",
+   "label": "Modulo Monitoraggio Ambientale",
+   "pos": "sub",
+   "parent": "Mappe per ambito d’uso",
+   "id": "modulo-monitoraggio-ambientale"
+  },
+  {
+   "level": "H2",
+   "title": "Applicazioni verticali e sviluppo GIS",
+   "label": "Sviluppo di applicazioni GIS",
+   "pos": "main",
+   "parent": null,
+   "id": "sviluppo-di-applicazioni-gis"
+  },
+  {
+   "level": "H2",
+   "title": "Configurazione e affiancamento",
+   "label": "Configurazione e affiancamento",
+   "pos": "main",
+   "parent": null,
+   "id": "configurazione-e-affiancamento"
+  },
+  {
+   "level": "Modulo",
+   "title": "Industrie correlate secondo le matrici. Territorio e Ambiente.",
+   "label": "Industrie correlate",
+   "pos": "opt",
+   "parent": null,
+   "id": "industrie-correlate"
+  }
+ ],
+ "/prodotti/one-team/forma-reflect": [
+  {
+   "level": "H2",
+   "title": "Scegliere che cosa conservare",
+   "label": "Dati e file da proteggere",
+   "pos": "main",
+   "parent": null,
+   "id": "dati-e-file-da-proteggere"
+  },
+  {
+   "level": "H2",
+   "title": "Automatizzare il backup di file e versioni",
+   "label": "Backup incrementale",
+   "pos": "main",
+   "parent": null,
+   "id": "backup-incrementale"
+  },
+  {
+   "level": "H2",
+   "title": "Dove conservare i dati",
+   "label": "Archiviazione locale o cloud",
+   "pos": "main",
+   "parent": null,
+   "id": "archiviazione-locale-o-cloud"
+  },
+  {
+   "level": "H2",
+   "title": "Come si integra nel processo BIM",
+   "label": "Backup nel processo BIM",
+   "pos": "main",
+   "parent": null,
+   "id": "backup-nel-processo-bim"
+  },
+  {
+   "level": "Modulo",
+   "title": "Industrie correlate secondo le matrici. Architettura e Costruzioni, Infrastrutture.",
+   "label": "Industrie correlate",
+   "pos": "opt",
+   "parent": null,
+   "id": "industrie-correlate"
+  }
+ ],
+ "/prodotti/one-team/autodoks": [
+  {
+   "level": "H2",
+   "title": "Dal modello CAD alla manualistica",
+   "label": "Manualistica da modelli CAD",
+   "pos": "main",
+   "parent": null,
+   "id": "manualistica-da-modelli-cad"
+  },
+  {
+   "level": "H2",
+   "title": "Manuali, varianti di prodotto e traduzioni",
+   "label": "Varianti e traduzioni",
+   "pos": "main",
+   "parent": null,
+   "id": "varianti-e-traduzioni"
+  },
+  {
+   "level": "H2",
+   "title": "Documentazione e post-vendita",
+   "label": "Ricambi e post-vendita",
+   "pos": "main",
+   "parent": null,
+   "id": "ricambi-e-post-vendita"
+  },
+  {
+   "level": "H2",
+   "title": "Integrazione nel processo aziendale",
+   "label": "Integrazione del flusso editoriale",
+   "pos": "main",
+   "parent": null,
+   "id": "integrazione-del-flusso-editoriale"
+  },
+  {
+   "level": "Modulo",
+   "title": "Industrie correlate secondo le matrici. Industria Manifatturiera, Industria Chimica e Farmaceutica.",
+   "label": "Industrie correlate",
+   "pos": "opt",
+   "parent": null,
+   "id": "industrie-correlate"
+  }
+ ],
+ "/prodotti/one-team/bomer": [
+  {
+   "level": "H2",
+   "title": "Collegare i dati dell’ufficio tecnico con il sistema gestionale",
+   "label": "Integrazione tra PDM ed ERP",
+   "pos": "main",
+   "parent": null,
+   "id": "integrazione-tra-pdm-ed-erp"
+  },
+  {
+   "level": "H2",
+   "title": "Dal dato CAD al gestionale",
+   "label": "Trasferimento delle distinte",
+   "pos": "main",
+   "parent": null,
+   "id": "trasferimento-delle-distinte"
+  },
+  {
+   "level": "H3",
+   "title": "Definire i dati da scambiare",
+   "label": "Dati da scambiare",
+   "pos": "sub",
+   "parent": "Trasferimento delle distinte",
+   "id": "dati-da-scambiare"
+  },
+  {
+   "level": "H3",
+   "title": "Trasferire articoli e distinte",
+   "label": "Invio di articoli e distinte",
+   "pos": "sub",
+   "parent": "Trasferimento delle distinte",
+   "id": "invio-di-articoli-e-distinte"
+  },
+  {
+   "level": "H3",
+   "title": "Rendere utilizzabili i dati nel gestionale",
+   "label": "Utilizzo dei dati nell’ERP",
+   "pos": "sub",
+   "parent": "Trasferimento delle distinte",
+   "id": "utilizzo-dei-dati-nell-erp"
+  },
+  {
+   "level": "H2",
+   "title": "Un’applicazione in produzione",
+   "label": "Caso PS Costruzioni Meccaniche",
+   "pos": "main",
+   "parent": null,
+   "id": "caso-ps-costruzioni-meccaniche"
+  },
+  {
+   "level": "Modulo",
+   "title": "Industrie correlate secondo le matrici. Industria Manifatturiera, Industria Chimica e Farmaceutica.",
+   "label": "Industrie correlate",
+   "pos": "opt",
+   "parent": null,
+   "id": "industrie-correlate"
+  }
+ ],
+ "/prodotti/one-team/planmaster": [
+  {
+   "level": "H2",
+   "title": "Dalla pianificazione al controllo della commessa",
+   "label": "Pianificazione della commessa",
+   "pos": "main",
+   "parent": null,
+   "id": "pianificazione-della-commessa"
+  },
+  {
+   "level": "H2",
+   "title": "Timesheet per risorse interne ed esterne",
+   "label": "Timesheet e consuntivi",
+   "pos": "main",
+   "parent": null,
+   "id": "timesheet-e-consuntivi"
+  },
+  {
+   "level": "H2",
+   "title": "Reporting e controllo delle commesse",
+   "label": "Report sulle commesse",
+   "pos": "main",
+   "parent": null,
+   "id": "report-sulle-commesse"
+  },
+  {
+   "level": "H2",
+   "title": "Notifiche e gestione degli accessi",
+   "label": "Notifiche e accessi",
+   "pos": "main",
+   "parent": null,
+   "id": "notifiche-e-accessi"
+  },
+  {
+   "level": "H2",
+   "title": "PlanMaster e System Integration",
+   "label": "Integrazione con i sistemi aziendali",
+   "pos": "main",
+   "parent": null,
+   "id": "integrazione-con-i-sistemi-aziendali"
+  },
+  {
+   "level": "Modulo",
+   "title": "Industrie correlate secondo le matrici. Industria Manifatturiera, Industria Chimica e Farmaceutica.",
+   "label": "Industrie correlate",
+   "pos": "opt",
+   "parent": null,
+   "id": "industrie-correlate"
+  }
+ ],
+ "/prodotti/one-team/vault-catalog": [
+  {
+   "level": "H2",
+   "title": "Dal PDM al catalogo web",
+   "label": "Pubblicazione del catalogo web",
+   "pos": "main",
+   "parent": null,
+   "id": "pubblicazione-del-catalogo-web"
+  },
+  {
+   "level": "H2",
+   "title": "Scegliere quali informazioni rendere disponibili",
+   "label": "Accesso alle informazioni",
+   "pos": "main",
+   "parent": null,
+   "id": "accesso-alle-informazioni"
+  },
+  {
+   "level": "H3",
+   "title": "Approvazione degli accessi",
+   "label": "Abilitazione degli utenti",
+   "pos": "sub",
+   "parent": "Accesso alle informazioni",
+   "id": "abilitazione-degli-utenti"
+  },
+  {
+   "level": "H3",
+   "title": "Profili e dettaglio dei contenuti",
+   "label": "Visibilità per profilo",
+   "pos": "sub",
+   "parent": "Accesso alle informazioni",
+   "id": "visibilita-per-profilo"
+  },
+  {
+   "level": "H2",
+   "title": "Condivisione operativa dei dati di progetto",
+   "label": "Condivisione dei dati di progetto",
+   "pos": "main",
+   "parent": null,
+   "id": "condivisione-dei-dati-di-progetto"
+  },
+  {
+   "level": "Modulo",
+   "title": "Industrie correlate secondo le matrici. Industria Manifatturiera, Industria Chimica e Farmaceutica.",
+   "label": "Industrie correlate",
+   "pos": "opt",
+   "parent": null,
+   "id": "industrie-correlate"
+  }
+ ],
+ "/prodotti/one-team/encoder": [
+  {
+   "level": "H2",
+   "title": "Organizzare le codifiche dell’ufficio tecnico",
+   "label": "Codifica dei componenti",
+   "pos": "main",
+   "parent": null,
+   "id": "codifica-dei-componenti"
+  },
+  {
+   "level": "H2",
+   "title": "Encoder nel processo PDM",
+   "label": "Codifica in Inventor e Vault",
+   "pos": "main",
+   "parent": null,
+   "id": "codifica-in-inventor-e-vault"
+  },
+  {
+   "level": "H2",
+   "title": "Il collegamento con BOMer",
+   "label": "Collegamento con BOMer",
+   "pos": "main",
+   "parent": null,
+   "id": "collegamento-con-bomer"
+  },
+  {
+   "level": "Modulo",
+   "title": "Industrie correlate secondo le matrici. Industria Manifatturiera, Industria Chimica e Farmaceutica.",
+   "label": "Industrie correlate",
+   "pos": "opt",
+   "parent": null,
+   "id": "industrie-correlate"
+  }
+ ],
+ "/prodotti/one-team/transmittal": [
+  {
+   "level": "H2",
+   "title": "Governare lo scambio della documentazione di progetto",
+   "label": "Tracciabilità degli elaborati",
+   "pos": "main",
+   "parent": null,
+   "id": "tracciabilita-degli-elaborati"
+  },
+  {
+   "level": "H2",
+   "title": "Dal documento alla trasmissione",
+   "label": "Fasi della trasmissione",
+   "pos": "main",
+   "parent": null,
+   "id": "fasi-della-trasmissione"
+  },
+  {
+   "level": "H2",
+   "title": "Transmittal e Meridian",
+   "label": "Integrazione con Meridian",
+   "pos": "main",
+   "parent": null,
+   "id": "integrazione-con-meridian"
+  },
+  {
+   "level": "H2",
+   "title": "Integrazione con altri sistemi documentali",
+   "label": "Altri sistemi documentali",
+   "pos": "main",
+   "parent": null,
+   "id": "altri-sistemi-documentali"
+  },
+  {
+   "level": "Modulo",
+   "title": "Industrie correlate secondo le matrici. Industria Manifatturiera, Industria Chimica e Farmaceutica.",
+   "label": "Industrie correlate",
+   "pos": "opt",
+   "parent": null,
+   "id": "industrie-correlate"
+  }
+ ]
+}

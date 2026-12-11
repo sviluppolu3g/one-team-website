@@ -16,7 +16,6 @@ import Img from '../components/Img.astro';
 import { splitSections, groupByH3, byRoute, asset, type Page, type Block } from '../lib/content';
 import { HERO_IMAGE, HERO_LOGO } from '../lib/visuals';
 import AnchorNav from '../components/AnchorNav.astro';
-import { anchorItems } from '../lib/anchors';
 interface Props { page: Page }
 const { page } = Astro.props;
 const { intro, sections } = splitSections(page);
@@ -146,11 +145,6 @@ const hubs = ['/industrie', '/prodotti', '/progetti-innovazione'].map((r) => byR
 // blocco blu finale: titolo e testo del gruppo "Trasformiamo insieme…" della Home, con il bottone di contatto della pagina
 const homeCta = byRoute['/'] ? groupByH3(byRoute['/'].blocks).find((g) => g.heading?.startsWith('Trasformiamo insieme')) : undefined;
 const ctaBtn = heroB.find((b) => b.linkType === 'contact') ?? (homeCta ? { ...B(homeCta.blocks)[0], href: '/contatti?da=' + encodeURIComponent(page.route) } : undefined);
-// barra di ancore sotto l'header (LU3G 10/12): una voce per sezione, etichette brevi in src/lib/anchors.ts
-const hasArea = !!(area && siblings.length > 0);
-const anc = anchorItems([...out.map((s) => ({ heading: s.heading || s.cards[0]?.name || '' })), ...(hasArea ? [{ label: 'Altri servizi' }] : []), { label: 'Industrie e prodotti' }]);
-const ancArea = hasArea ? anc[out.length].id : undefined;
-const ancRel = anc[anc.length - 1].id;
 ---
 <Base page={page} bodyClass={`tpl-servizi tpl-about tpl-partner tpl-eu tpl-svc sv-${page.slug}${COMPACT.includes(page.slug) ? ' sv-compact' : ''}`}>
   <section class="sh-hero ab-hero pt-hero" data-hdr-light aria-labelledby="sv-h1">
@@ -165,13 +159,13 @@ const ancRel = anc[anc.length - 1].id;
       </div>
     </div>
   </section>
-  <AnchorNav items={anc} />
+  <AnchorNav route={page.route} />
 
   {out.map((s, i) => { const id = `sv-s${i}`;
     // alcuni caroselli impostati come "La soluzione parte dai processi" in Home: titolo e testo a sinistra, carosello a destra fino al bordo (LU3G 10/12)
     const side = SIDE.has(i);
     if (side) return (
-    <section id={anc[i].id} data-anav-target class:list={['pt-sec', 'sv-side', BLUE.has(i) ? 'sv-blue' : 'ab-white']} data-hdr-light={BLUE.has(i) ? undefined : ''} aria-labelledby={id}>
+    <section class:list={['pt-sec', 'sv-side', BLUE.has(i) ? 'sv-blue' : 'ab-white']} data-hdr-light={BLUE.has(i) ? undefined : ''} aria-labelledby={id}>
       <div class="container sv-side-grid">
         <div class="sv-side-head">
           <h2 id={id} class="sh-title ab-title">{s.heading}</h2>
@@ -203,7 +197,7 @@ const ancRel = anc[anc.length - 1].id;
     </section>
     );
     return (
-    <section id={anc[i].id} data-anav-target class:list={['pt-sec', BLUE.has(i) ? 'sv-blue' : 'ab-white', { 'sv-row': s.row }]} data-hdr-light={BLUE.has(i) ? undefined : ''} aria-labelledby={s.row ? undefined : id} aria-label={s.row ? s.cards.map((c) => c.name).join(', ') : undefined}>
+    <section class:list={['pt-sec', BLUE.has(i) ? 'sv-blue' : 'ab-white', { 'sv-row': s.row }]} data-hdr-light={BLUE.has(i) ? undefined : ''} aria-labelledby={s.row ? undefined : id} aria-label={s.row ? s.cards.map((c) => c.name).join(', ') : undefined}>
       <div class="container">
         {!s.row && <div class:list={['pt-head', { 'sv-stack': isStack(s.heading), 'sv-wide': WIDE.some((r) => r.test(s.heading)) }]}>
           <h2 id={id} class="sh-title ab-title">{s.heading}</h2>
@@ -267,7 +261,7 @@ const ancRel = anc[anc.length - 1].id;
   ); })}
 
   {area && siblings.length > 0 && (
-    <section id={ancArea} data-anav-target class="pt-sec hprocess eu-others sv-area-blue" aria-labelledby="sv-area-h">
+    <section class="pt-sec hprocess eu-others sv-area-blue" aria-labelledby="sv-area-h">
       <div class="container">
         <div class="pt-head">
           <h2 id="sv-area-h" class="sh-title ab-title">{areaLabel}</h2>
@@ -290,7 +284,7 @@ const ancRel = anc[anc.length - 1].id;
     </section>
   )}
 
-  <section id={ancRel} data-anav-target class="ab-white sv-rel" data-hdr-light aria-label="Industrie e prodotti collegati">
+  <section class="ab-white sv-rel" data-hdr-light aria-label="Industrie e prodotti collegati">
     <div class="container">
       <div class="sv-rel-grid">
         <div class="sv-rel-col">

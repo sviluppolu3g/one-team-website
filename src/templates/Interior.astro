@@ -3,6 +3,7 @@
 // progetto europeo, archivio, istituzionale, contatti) cambiano hero, navigazione locale, superfici e chiusura.
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
+import AnchorNav from '../components/AnchorNav.astro';
 import Section from '../components/Section.astro';
 import LocalNav from '../components/LocalNav.astro';
 import ClosingBand from '../components/ClosingBand.astro';
@@ -35,6 +36,7 @@ const tight = page.template === 'service' || page.template === 'certification';
 ---
 <Base page={page} jsonld={jsonld} bodyClass={`tpl-${page.template} pg-${page.route.slice(1).replace(/\//g, '-')}`}>
   <PageHero page={page} intro={intro} visual={visual} imageKey={imageKey} logoKey={logoKey} />
+  <AnchorNav route={page.route} />
   {showChildren && <LocalNav page={page} />}
   <div class:list={['page-body', { 'page-body-tight': tight }]}>
     {sections.map((s, i) => (

@@ -3,6 +3,7 @@
 // (richiesta LU3G 02/12). Tutti i testi arrivano dal PDF (content/pages.json): qui si decide solo la rappresentazione.
 //   header bianco con card animate → sezioni alternate bianco/blu → ultima sezione blu con fasci di luce che proseguono nel footer.
 import Base from '../layouts/Base.astro';
+import AnchorNav from '../components/AnchorNav.astro';
 import '../styles/home.css';
 import '../styles/servizi-hub.css';
 import Breadcrumb from '../components/Breadcrumb.astro';
@@ -77,6 +78,8 @@ const cols = cards.length === 5 ? 5 : cards.length % 3 === 0 && cards.length <= 
       </ul>}
     </div>
   </section>
+
+  <AnchorNav route={page.route} />
 
   {middle.map((s, i) => isList(s.blocks) && imageCards ? (
     <section class="sh-intro hub-block hub-ind" data-hdr-light aria-labelledby={id(i)}>
