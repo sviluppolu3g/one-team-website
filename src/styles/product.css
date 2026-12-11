@@ -122,3 +122,8 @@
 @media (max-width: 640px) { .tpl-prod .pdx-blocks, .tpl-prod .pdx-blocks.pdx-n2, .tpl-prod .pdx-blocks.pdx-n4 { grid-template-columns: 1fr; } }
 [data-theme='dark'] .tpl-prod .pdx-white .btn-secondary, .tpl-prod .pdx-white .btn-secondary { --btn-fg: #041e42; --btn-line: #041e42; --btn-bg: transparent; background: transparent; color: #041e42; border-color: #041e42; }
 [data-theme='dark'] .tpl-prod .pdx-white .btn-secondary:hover, .tpl-prod .pdx-white .btn-secondary:hover { --btn-bg: #041e42; --btn-fg: #fff; background: #041e42; color: #fff; }
+/* BIP: titoli e testi con le stesse dimensioni delle altre pagine (LU3G 11/12) */
+.tpl-prod .pdx-h2 { font-size: clamp(2.07rem, 1.08rem + 4.14vw, 4.5rem); line-height: 1.02; font-weight: 300; font-stretch: 105%; letter-spacing: -0.035em; }
+.tpl-prod .pdx-h2.pdx-h2-sm, .tpl-prod .pdx-h3 { font-size: clamp(1.25rem, 1rem + 0.85vw, 1.59rem); line-height: 1.22; font-weight: 620; font-stretch: normal; letter-spacing: -0.015em; }
+.tpl-prod .pdx-white .pdx-body p, .tpl-prod .pdx-white .pdx-body p.pdx-lead { font-size: 1rem; line-height: 1.62; font-weight: 400; color: #152334; }
+.tpl-prod .pdx-split > .pdx-h2:not(.pdx-h2-sm) { grid-column: 1 / span 6; }
