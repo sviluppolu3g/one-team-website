@@ -198,24 +198,21 @@ const others = ((family?.children ?? []) as string[]).filter((r) => r !== page.r
     <section class="ab-white pt-sec pd-others" data-hdr-light aria-labelledby="pd-oth-h">
       <div class="container">
         <div class="sv-rel-head"><h2 id="pd-oth-h" class="sv-rel-title">{family.navLabel}</h2><a class="sv-rel-all" href={family.route}>{family.navLabel}<Icon name="arrow" size={18} /></a></div>
-        <div class="pd-oth-car" data-carousel role="region" aria-roledescription="carosello" aria-label={family.navLabel}>
-          <ul role="list" class="hcar-track pd-oth-track" data-car-track tabindex="0">
-            {others.map((o, j) => (
-              <li class="pd-oth" role="group" aria-roledescription="scheda" aria-label={`${j + 1} di ${others.length}`}>
-                <a href={o.href}>
-                  <span class="pd-oth-top"><span class="pd-oth-idx tnum" aria-hidden="true">{String(j + 1).padStart(2, '0')}</span><Icon name="arrow" size={20} class="pd-oth-go" /></span>
-                  <span class="pd-oth-name">{o.name}</span>
-                  {o.desc && <span class="pd-oth-desc">{o.desc}</span>}
-                </a>
-              </li>
-            ))}
-          </ul>
-          <div class="hcar-nav">
-            <button type="button" class="hcar-arrow" data-car-prev aria-label="Precedente"><Icon name="back" size={20} /></button>
-            <button type="button" class="hcar-arrow" data-car-next aria-label="Successiva"><Icon name="arrow" size={20} /></button>
-            <span class="hcar-count tnum" data-car-count aria-live="polite">1 / {others.length}</span>
-          </div>
-        </div>
+        {/* griglia di card come nelle pagine IBM (LU3G 11/12): nome e testo in alto, logo in basso a sinistra, freccia in basso a destra */}
+        <ul role="list" class="pd-oth-grid">
+          {others.map((o) => (
+            <li class="pd-oth">
+              <a href={o.href}>
+                <span class="pd-oth-name">{o.name}</span>
+                {o.desc && <span class="pd-oth-desc">{o.desc}</span>}
+                <span class="pd-oth-foot">
+                  {o.logo ? <img class="pd-oth-logo" src={o.logo.src} alt="" width={o.logo.width} height={o.logo.height} loading="lazy" /> : <span />}
+                  <Icon name="arrow" size={22} class="pd-oth-go" />
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   )}

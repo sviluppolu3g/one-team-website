@@ -44,19 +44,6 @@
 @media (max-width: 760px) { .tpl-prod .pd-ind-grid { grid-template-columns: 1fr; } }
 /* altri prodotti: card numerate con freccia in alto a destra */
 .tpl-prod .pd-others { border-top: 1px solid #e3e9f1; }
-.tpl-prod .pd-oth-car { margin-right: calc(-1 * var(--gutter) - max(0px, (100vw - var(--container)) / 2)); }
-.tpl-prod .pd-oth-track { --card-w: calc((min(100vw, var(--container)) - 2 * var(--gutter) - 4 * var(--col-gap)) / 5); padding-right: var(--gutter); }
-.tpl-prod .pd-oth { scroll-snap-align: start; }
-.tpl-prod .pd-oth a { height: 100%; display: flex; flex-direction: column; gap: var(--s-3); min-height: 210px; padding: clamp(1.2rem, 1rem + 0.6vw, 1.6rem); border: 1px solid #c9d5e3; border-radius: var(--radius-m); background: #fff; color: #041e42; text-decoration: none; user-select: none; transition: border-color var(--dur-2); }
-.tpl-prod .pd-oth a:hover { border-color: #005bc4; }
-.tpl-prod .pd-oth-top { display: flex; justify-content: space-between; align-items: center; }
-.tpl-prod .pd-oth-idx { font-family: var(--font-mono); font-size: 0.85rem; color: #5b6b80; }
-.tpl-prod .pd-oth-go { color: #005bc4; transition: transform var(--dur-2); }
-.tpl-prod .pd-oth a:hover .pd-oth-go { transform: translateX(4px); }
-.tpl-prod .pd-oth-name { font-size: clamp(1.4rem, 1.1rem + 0.9vw, 2rem); font-weight: 300; font-stretch: 105%; letter-spacing: -0.035em; line-height: 1.08; color: #041e42; }
-.tpl-prod .pd-oth-desc { margin-top: auto; color: #44566d; font-size: 0.95rem; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-@media (max-width: 960px) { .tpl-prod .pd-oth-track { --card-w: 62vw; } .tpl-prod .pd-oth-car { margin-right: calc(-1 * var(--gutter)); } }
-@media (max-width: 600px) { .tpl-prod .pd-oth-track { --card-w: 78vw; } }
 /* servizi collegati su bianco, elenco come in Home (LU3G 10/12) */
 .tpl-prod .pd-services .sv-area-list { border-top: 1px solid #c9d5e3; }
 .tpl-prod .pd-services .hsvc-link { border-bottom: 1px solid #c9d5e3; color: #041e42; text-decoration: none; }
@@ -80,3 +67,17 @@
 @media (max-width: 960px) { .pd-hero-copy, .pd-visual { grid-column: 1 / -1; } .pd-ctas { flex-wrap: wrap; } .pd-visual { margin: var(--s-6) 0 0; } }
 /* servizi collegati: niente linea sotto l'ultima voce, resta la linea di divisione della sezione */
 .tpl-prod .pd-services .hsvc:last-child .hsvc-link { border-bottom: 0; }
+
+/* «Prodotti One Team»: griglia di card come nelle pagine IBM (LU3G 11/12) */
+.tpl-prod .pd-oth-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; }
+.tpl-prod .pd-oth a { height: 100%; min-height: 260px; display: flex; flex-direction: column; gap: 0.6rem; padding: 1.25rem 1.25rem 1.1rem; border: 1px solid #c6c6c6; border-radius: 0; background: #fff; color: #161616; text-decoration: none; transition: background-color 110ms cubic-bezier(0.2, 0, 0.38, 0.9), border-color 110ms; }
+.tpl-prod .pd-oth a:hover { background: #f4f4f4; border-color: #8d8d8d; }
+.tpl-prod .pd-oth-name { font-size: 1.25rem; line-height: 1.3; font-weight: 500; color: #041e42; }
+.tpl-prod .pd-oth-desc { font-size: 0.95rem; line-height: 1.45; color: #525252; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.tpl-prod .pd-oth-foot { margin-top: auto; padding-top: 1.25rem; display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; }
+.tpl-prod .pd-oth-logo { display: block; width: auto; height: auto; max-height: 44px; max-width: 120px; object-fit: contain; }
+.tpl-prod .pd-oth-go { flex: none; color: #005bc4; transition: transform 110ms; }
+.tpl-prod .pd-oth a:hover .pd-oth-go { transform: translateX(4px); }
+.tpl-prod .pd-oth a:focus-visible { outline: 2px solid #005bc4; outline-offset: -2px; }
+@media (max-width: 1100px) { .tpl-prod .pd-oth-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .tpl-prod .pd-oth-grid { grid-template-columns: 1fr; } .tpl-prod .pd-oth a { min-height: 200px; } }
