@@ -76,19 +76,38 @@ const closing = sections.filter((s) => !groupByH3(s.blocks).some((g) => g.headin
           <h2 class="pf-title">{f.heading}</h2>
           {f.lead.length > 0 && <div class="pf-lead">{f.lead.map((p) => <p>{p.text}</p>)}</div>}
         </div>
-        <ul role="list" class:list={['pf-grid', `pf-n${Math.min(f.items.length, 4)}`]}>
-          {f.items.map((it) => {
-            const body = (<>
-              <h3 class="pf-name">{it.name}</h3>
-              {it.text.map((t) => <p class="pf-text">{t}</p>)}
-              <span class="pf-foot">
-                {it.logo ? <span class="pf-logo"><img src={it.logo.src} alt="" width={it.logo.width} height={it.logo.height} loading="lazy" /></span> : <span />}
-                {it.href && <span class="pf-go"><Icon name="arrow" size={22} /></span>}
-              </span>
-            </>);
-            return <li>{it.href ? <a class="pf-card pf-link" href={it.href}>{body}</a> : <div class="pf-card">{body}</div>}</li>;
-          })}
-        </ul>
+        {i === 0 ? (
+          <ul role="list" class:list={['pf-grid', `pf-n${Math.min(f.items.length, 4)}`]}>
+            {f.items.map((it) => {
+              const body = (<>
+                <h3 class="pf-name">{it.name}</h3>
+                {it.text.map((t) => <p class="pf-text">{t}</p>)}
+                <span class="pf-foot">
+                  {it.logo ? <span class="pf-logo"><img src={it.logo.src} alt="" width={it.logo.width} height={it.logo.height} loading="lazy" /></span> : <span />}
+                  {it.href && <span class="pf-go"><Icon name="arrow" size={22} /></span>}
+                </span>
+              </>);
+              return <li>{it.href ? <a class="pf-card pf-link" href={it.href}>{body}</a> : <div class="pf-card">{body}</div>}</li>;
+            })}
+          </ul>
+        ) : (
+          /* famiglie successive a schede come i casi d'uso delle pagine IBM (LU3G 11/12) */
+          <div class="pf-tabs" data-pf-tabs>
+            <div class="pf-tablist" role="tablist" aria-orientation="vertical" aria-label={f.heading}>
+              {f.items.map((it, j) => <button type="button" role="tab" class="pf-tab" id={`pf-t${i}-${j}`} aria-controls={`pf-p${i}-${j}`} aria-selected={j === 0 ? 'true' : 'false'} tabindex={j === 0 ? 0 : -1}>{it.name}</button>)}
+            </div>
+            <div class="pf-panels">
+              {f.items.map((it, j) => (
+                <div class="pf-panel" role="tabpanel" id={`pf-p${i}-${j}`} aria-labelledby={`pf-t${i}-${j}`} hidden={j !== 0} tabindex="0">
+                  {it.logo && <span class="pf-logo pf-panel-logo"><img src={it.logo.src} alt="" width={it.logo.width} height={it.logo.height} loading="lazy" /></span>}
+                  <h3 class="pf-panel-name">{it.name}</h3>
+                  {it.text.map((t) => <p class="pf-panel-text">{t}</p>)}
+                  {it.href && <div class="btn-row pf-panel-btn"><Button href={it.href} label={it.label ?? it.name} linkType="internal" context={ctx} variant={blue ? 'on-dark' : 'secondary'} /></div>}
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
     </section>
   ); })}
@@ -109,6 +128,21 @@ const closing = sections.filter((s) => !groupByH3(s.blocks).some((g) => g.headin
 <script>
   import { initRays } from '../motion/rays';
   import '../motion/home';
+  // schede delle famiglie di prodotti: clic, frecce su/giù, Home/Fine
+  document.querySelectorAll<HTMLElement>('[data-pf-tabs]').forEach((box) => {
+    const tabs = [...box.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
+    const select = (k: number, focus = false) => tabs.forEach((t, n) => {
+      const on = n === k; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')!)!.hidden = !on; if (on && focus) t.focus();
+    });
+    tabs.forEach((t, k) => {
+      t.addEventListener('click', () => select(k));
+      t.addEventListener('keydown', (e) => {
+        const m: Record<string, number> = { ArrowDown: k + 1, ArrowRight: k + 1, ArrowUp: k - 1, ArrowLeft: k - 1, Home: 0, End: tabs.length - 1 };
+        if (e.key in m) { e.preventDefault(); select((m[e.key] + tabs.length) % tabs.length, true); }
+      });
+    });
+  });
   document.querySelectorAll<HTMLCanvasElement>('[data-hero-rays]').forEach((c) => initRays(c));
   const header = document.querySelector<HTMLElement>('[data-header]');
   const zones = [...document.querySelectorAll<HTMLElement>('[data-hdr-light]')];
