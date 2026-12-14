@@ -127,6 +127,27 @@ const others = ((family?.children ?? []) as string[]).filter((r) => r !== page.r
           </div>
         </div>
       </section>
+    ) : s.kind === 'cards' && TECH && page.slug === 'autodesk' && i <= 1 ? (
+      /* Autodesk, Building e BIM / Infrastrutture: schede orizzontali come i casi d'uso IBM (LU3G 14/12) */
+      <section class:list={["pdx-sec", "pdx-htabs", dark ? "pdx-blue" : "pdx-white"]} data-hdr-light={dark ? undefined : ""} aria-labelledby={id}>
+        <div class="container">
+          <h2 id={id} class="pdx-h2 pdx-htabs-title">{s.heading}</h2>
+          {s.ps.length > 0 && <div class="pdx-body">{s.ps.map((p) => <p>{p.text}</p>)}</div>}
+          <div class="pdx-tabs" data-pf-tabs>
+            <div class="pdx-tablist" role="tablist" aria-label={s.heading}>
+              {s.cards.map((c, j) => <button type="button" role="tab" class="pdx-tab" id={`pd-ht${i}-${j}`} aria-controls={`pd-hp${i}-${j}`} aria-selected={j === 0 ? 'true' : 'false'} tabindex={j === 0 ? 0 : -1}>{c.name}</button>)}
+            </div>
+            {s.cards.map((c, j) => (
+              <div class="pdx-tabpanel" role="tabpanel" id={`pd-hp${i}-${j}`} aria-labelledby={`pd-ht${i}-${j}`} hidden={j !== 0} tabindex="0">
+                <h3 class="pdx-tabpanel-title">{c.name}</h3>
+                {c.ps.map((p) => <p>{p.text}</p>)}
+                {c.list && c.list.length > 0 && <ul role="list" class="sv-list">{c.list.map((t) => <li>{t}</li>)}</ul>}
+                {c.btns.length > 0 && <div class="btn-row">{c.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant={dark ? "on-dark" : "secondary"} />)}</div>}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
     ) : s.kind === 'cards' && TECH ? (
       /* pagine principali dei prodotti: elenco dei prodotti a righe come le «Funzionalità» della pagina IBM Db2 (LU3G 14/12) */
       <section class:list={["pdx-sec", "pdx-feat", dark ? "pdx-blue" : "pdx-white"]} data-hdr-light={dark ? undefined : ""} aria-labelledby={id}>

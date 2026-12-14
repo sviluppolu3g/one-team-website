@@ -85,3 +85,11 @@
 .pf-row-body .btn-row { margin-top: auto; padding-top: 0.5rem; }
 @media (max-width: 1100px) { .pf-rows { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .pf-rows { grid-template-columns: 1fr; } }
+/* carosello di card della stessa dimensione (LU3G 14/12) */
+.pf-car .pf-track { --card-w: clamp(260px, 21vw, 320px); }
+.pf-car .pf-row { scroll-snap-align: start; height: 100%; user-select: none; }
+.pf-blue .pf-car .hcar-count { color: rgba(255, 255, 255, 0.75); }
+.pf-blue .pf-car .hcar-arrow { background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.45); }
+.pf-blue .pf-car .hcar-arrow:hover:not(:disabled) { background: rgba(255, 255, 255, 0.12); border-color: #fff; }
+.tpl-family .pf-car.hneeds { margin: 0 calc(-1 * var(--gutter) - max(0px, (100vw - var(--container)) / 2)) 0 0; }
+@media (max-width: 960px) { .tpl-family .pf-car.hneeds { margin-right: calc(-1 * var(--gutter)); } }

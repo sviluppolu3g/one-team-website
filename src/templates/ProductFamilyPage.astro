@@ -57,7 +57,30 @@ const closing = sections.filter((s) => !groupByH3(s.blocks).some((g) => g.headin
           <h2 class="pf-title">{f.heading}</h2>
           {f.lead.length > 0 && <div class="pf-lead">{f.lead.map((p) => <p>{p.text}</p>)}</div>}
         </div>
-        {/* prodotti a righe sul modello della pagina IBM Db2 (LU3G 14/12): nome e logo a sinistra, testo e link a destra */}
+        {i === 1 || i === 2 ? (
+          /* card tutte della stessa dimensione in carosello (LU3G 14/12) */
+          <div class="hneeds pf-car" data-carousel role="region" aria-roledescription="carosello" aria-label={f.heading}>
+            <ul role="list" class="hcar-track pf-track" data-car-track tabindex="0" aria-label={f.heading}>
+              {f.items.map((it, j) => (
+                <li class="pf-row" role="group" aria-roledescription="scheda" aria-label={`${j + 1} di ${f.items.length}`}>
+              <div class="pf-row-head">
+                <h3 class="pf-row-name">{it.name}</h3>
+              </div>
+              <div class="pf-row-body">
+                {it.text.map((t) => <p>{t}</p>)}
+                {it.href && <div class="btn-row"><Button href={it.href} label={it.label ?? it.name} linkType="internal" context={ctx} variant={blue ? 'on-dark' : 'secondary'} /></div>}
+              </div>
+                </li>
+              ))}
+            </ul>
+            <div class="hcar-nav">
+              <button type="button" class="hcar-arrow" data-car-prev aria-label="Precedente"><Icon name="back" size={20} /></button>
+              <button type="button" class="hcar-arrow" data-car-next aria-label="Successiva"><Icon name="arrow" size={20} /></button>
+              <span class="hcar-count tnum" data-car-count aria-live="polite">1 / {f.items.length}</span>
+            </div>
+          </div>
+        ) : (
+          /* prodotti in card affiancate (LU3G 14/12) */
         <ul role="list" class="pf-rows">
           {f.items.map((it) => (
             <li class="pf-row">
@@ -71,6 +94,7 @@ const closing = sections.filter((s) => !groupByH3(s.blocks).some((g) => g.headin
             </li>
           ))}
         </ul>
+        )}
       </div>
     </section>
   ); })}
