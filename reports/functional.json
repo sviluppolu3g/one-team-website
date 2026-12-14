@@ -21,13 +21,13 @@
  },
  {
   "name": "Configuratore: percorso completo e contesto nel modulo contatti",
-  "ok": true,
-  "detail": "/servizi/asset-management/consulenza-e-integrazione-dei-sistemi | /servizi/asset-management/gestione-della-manutenzione-degli-asset-cmms-eam | /servizi/system-integration-sviluppo | /servizi/asset-management"
+  "ok": false,
+  "detail": "page.check: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('input[name=needs][value=maintenance]')\u001b[22m\n"
  },
  {
   "name": "Contatti: contesto di provenienza, validazione, nessun invio simulato",
-  "ok": true,
-  "detail": "contesto \"Scan to BIM — Confrontati con un esperto di Scan to BIM\""
+  "ok": false,
+  "detail": "page.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.phero-ctas a.btn-primary')\u001b[22m\n"
  },
  {
   "name": "Menu mobile: apertura, livelli, navigazione",
@@ -36,8 +36,8 @@
  },
  {
   "name": "Home: tab esigenze da tastiera",
-  "ok": true,
-  "detail": "ok"
+  "ok": false,
+  "detail": "page.focus: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#need-0')\u001b[22m\n"
  },
  {
   "name": "Diagramma System Integration: selezione nodo",
@@ -51,7 +51,7 @@
  },
  {
   "name": "Filtri archivio news",
-  "ok": true,
-  "detail": "10 articoli GIS"
+  "ok": false,
+  "detail": "page.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-filter=\"GIS\"]')\u001b[22m\n"
  }
 ]
