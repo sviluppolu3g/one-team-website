@@ -8,6 +8,11 @@ const SCENES: Record<string, () => Promise<{ default: (canvas: HTMLCanvasElement
   it: () => import('./scenes/it'),
   training: () => import('./scenes/training'),
   certification: () => import('./scenes/certification'),
+  // grafiche dedicate ad alcuni prodotti One Team (LU3G 14/12: header tutti diversi)
+  planmaster: () => import('./scenes/planmaster'),
+  vault: () => import('./scenes/vault'),
+  encoder: () => import('./scenes/encoder'),
+  transmittal: () => import('./scenes/transmittal'),
 };
 
 export function mountAreaGraphics() {

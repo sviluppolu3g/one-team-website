@@ -139,3 +139,22 @@
 .tpl-prod .pdx-tabsec .pf-panel .sv-list li { position: relative; padding: 0.75rem 0 0.75rem 1.3rem; border: 0; border-top: 1px solid rgba(255, 255, 255, 0.16); border-radius: 0; font-size: 1.05rem; line-height: 1.55; }
 .tpl-prod .pdx-tabsec .pf-panel .sv-list li:first-child { border-top: 0; }
 .tpl-prod .pdx-tabsec .pf-panel .sv-list li::before { content: ''; position: absolute; left: 0; top: 1.4rem; width: 6px; height: 6px; border-radius: 50%; background: #7fb6f8; }
+
+/* Pagine prodotto, revisione LU3G 14/12 */
+/* sezioni più compatte */
+.tpl-prod .pdx-sec, .tpl-prod .pt-sec.ab-white { padding-block: clamp(2.25rem, 1.8rem + 1.5vw, 3.5rem); }
+.tpl-prod .pdx-head { margin-bottom: clamp(1.5rem, 1.2rem + 1vw, 2.25rem); }
+.tpl-prod .pdx-row { padding-block: clamp(1.75rem, 1.4rem + 1.2vw, 2.75rem); }
+/* titoli delle righe su bianco con lo stesso stile degli altri titoli */
+.tpl-prod .pdx-h2.pdx-h2-sm { font-size: clamp(2.07rem, 1.08rem + 4.14vw, 4.5rem); line-height: 1.02; font-weight: 300; font-stretch: 105%; letter-spacing: -0.035em; }
+.tpl-prod .pdx-split > .pdx-h2.pdx-h2-sm { grid-column: 1 / span 6; }
+/* linee di divisione fino ai bordi della pagina */
+.tpl-prod :is(.pdx-sec, .pt-sec) { overflow-x: clip; }
+.tpl-prod .pdx-row { position: relative; border-top: 0; }
+.tpl-prod .pdx-row + .pdx-row::before { content: ''; position: absolute; top: 0; left: 50%; width: 100vw; margin-left: -50vw; border-top: 1px solid #e0e0e0; }
+.tpl-prod .pdx-blue .pdx-row + .pdx-row::before { border-top-color: rgba(255, 255, 255, 0.24); }
+.tpl-prod .sv-rel-head { position: relative; border-bottom: 0; }
+.tpl-prod .sv-rel-head::after { content: ''; position: absolute; bottom: 0; left: 50%; width: 100vw; margin-left: -50vw; border-bottom: 1px solid #d5dde8; }
+/* card sul blu: numero in azzurro */
+.tpl-prod .sv-blue .pd-grid .pt-card .pd-idx { color: #7fb6f8; }
+.tpl-prod .pdx-features .pdx-head > .pdx-body p { color: rgba(255, 255, 255, 0.82); }

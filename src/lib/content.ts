@@ -101,7 +101,8 @@ export function areaOf(p: Page): string {
   };
   if (m[p.route]) return m[p.route];
   if (p.template === 'product') {
-    const map: Record<string, string> = { bip: 'bim', geomaster: 'gis', 'forma-reflect': 'bim', autodoks: 'manufacturing', bomer: 'manufacturing', planmaster: 'manufacturing', 'vault-catalog': 'manufacturing', encoder: 'manufacturing', transmittal: 'asset' };
+    // una grafica diversa per ogni prodotto (LU3G 14/12)
+    const map: Record<string, string> = { bip: 'bim', geomaster: 'gis', 'forma-reflect': 'it', autodoks: 'manufacturing', bomer: 'integration', planmaster: 'planmaster', 'vault-catalog': 'vault', encoder: 'encoder', transmittal: 'transmittal' };
     return map[p.slug] ?? 'integration';
   }
   return 'integration';
