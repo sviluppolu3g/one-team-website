@@ -29,7 +29,7 @@ function autodesk(S, p, t) {
   const kr = seg(p, 0, 0.2);
   // strada / infrastruttura in primo piano
   S.box(-180, 0, 170, 480 * kr + 1, 8, 70, { alpha: kr });
-  for (let i = 0; i < 5; i++) S.plate(-160 + i * 95, 8.5, 200, 50, 10, { alpha: kr, fill: 'rgba(234,242,252,0.7)', stroke: 'rgba(234,242,252,0)' });
+  for (let i = 0; i < 5; i++) S.plate(-160 + i * 95, 8.5, 200, 50, 10, { alpha: kr, fill: 'rgba(188,216,251,0.5)', stroke: 'rgba(234,242,252,0)' });
   // edificio: piani e pilastri
   const floors = 7;
   for (let f = 0; f < floors; f++) {
@@ -52,7 +52,7 @@ function esri(S, p, t) {
   const N = 6, T = 80;
   for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) {
     const k = seg(p, 0 + (r + c) * 0.02, 0.15 + (r + c) * 0.02);
-    S.box(-240 + c * T, 0, -240 + r * T, T - 4, 6, T - 4, { alpha: k, pal: (r + c) % 2 ? undefined : { ...PAL, top: ['#4a5ee6', '#7d8df5'] } });
+    S.box(-240 + c * T, 0, -240 + r * T, T - 4, 6, T - 4, { alpha: k, hi: (r + c) % 2 === 0 });
   }
   const blocks = [[1, 1, 70], [1, 2, 120], [2, 1, 90], [2, 2, 170], [3, 2, 110], [2, 3, 80], [3, 3, 140], [4, 3, 60], [3, 4, 95], [1, 4, 50]];
   blocks.forEach(([r, c, h], i) => { const k = seg(p, 0.2 + i * 0.04, 0.38 + i * 0.04); S.box(-240 + c * T + 14, 6, -240 + r * T + 14, T - 32, h * k + 0.6, T - 32, { alpha: k, slots: h > 100 ? 3 : 0 }); });
@@ -77,7 +77,7 @@ function accruent(S, p, t) {
   const kp = seg(p, 0.45, 0.65);
   S.box(-95, 90, -120, 120 * kp + 1, 12, 12, { alpha: kp }); S.box(30, 70, -140, 40 * kp + 1, 12, 12, { alpha: kp });
   // documenti e ordini di lavoro sospesi
-  [[120, 60], [170, 100], [220, 140]].forEach(([x, z], i) => { const k = seg(p, 0.6 + i * 0.08, 0.78 + i * 0.08); const fl = t != null ? Math.sin(t + i) * 5 : 0; S.plate(x, 150 + i * 30 + drop(k, -80) + fl, z, 90, 120, { alpha: k, fill: 'rgba(234,242,252,0.88)', stroke: 'rgba(164,140,245,0.9)', lines: 4 }); });
+  [[120, 60], [170, 100], [220, 140]].forEach(([x, z], i) => { const k = seg(p, 0.6 + i * 0.08, 0.78 + i * 0.08); const fl = t != null ? Math.sin(t + i) * 5 : 0; S.plate(x, 150 + i * 30 + drop(k, -80) + fl, z, 90, 120, { alpha: k, fill: 'rgba(188,216,251,0.14)', stroke: '#bcd8fb', lines: 4 }); });
   S.wire([[-260, 0, 260], [-60, 0, 260], [-60, 0, 180], [100, 0, 180]], seg(p, 0.8, 1), t);
   S.cloud(-280, 280, -200, 46, { alpha: seg(p, 0.7, 0.95) });
 }

@@ -26,3 +26,6 @@
   .ih-visual { position: relative; width: auto; height: clamp(300px, 80vw, 460px); grid-row: auto; }
   .ih-stage { grid-template-rows: auto auto auto; }
 }
+/* stile delle grafiche d'area: linee luminose con alone (LU3G 14/12) */
+.ih-visual canvas { filter: drop-shadow(0 0 10px rgba(80, 160, 255, 0.5)) brightness(1.15); }
+.ih-visual { width: 50%; }

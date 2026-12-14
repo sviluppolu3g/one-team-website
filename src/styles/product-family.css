@@ -74,3 +74,14 @@
 [data-theme='dark'] .pf-white .pf-row-body .btn-secondary, .pf-white .pf-row-body .btn-secondary { background: transparent; color: #041e42; border: 1px solid #041e42; }
 [data-theme='dark'] .pf-white .pf-row-body .btn-secondary:hover, .pf-white .pf-row-body .btn-secondary:hover { background: #041e42; color: #fff; }
 @media (max-width: 960px) { .pf-row-head, .pf-row-body { grid-column: 1 / -1; } .pf-row-body { margin-top: 0.75rem; } }
+/* prodotti in card affiancate, 4 per riga (LU3G 14/12) */
+.pf-rows { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.pf-row { display: flex; flex-direction: column; gap: 0.9rem; padding: 1.5rem 1.25rem 1.25rem; border: 1px solid #c6c6c6; background: #fff; }
+.pf-row::before { content: none; }
+.pf-blue .pf-row { background: rgba(255, 255, 255, 0.04); border-color: rgba(127, 182, 248, 0.28); }
+.pf-row-name { font-size: 1.25rem; line-height: 1.3; font-weight: 600; }
+.pf-row-body { flex: 1; margin-top: 0; }
+.pf-row-body p { font-size: 0.95rem; line-height: 1.55; }
+.pf-row-body .btn-row { margin-top: auto; padding-top: 0.5rem; }
+@media (max-width: 1100px) { .pf-rows { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .pf-rows { grid-template-columns: 1fr; } }

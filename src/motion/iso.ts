@@ -36,16 +36,20 @@ export class Iso {
     this.add(o.depth ?? x + w / 2 + z + d / 2, (ctx) => {
       ctx.globalAlpha = a; ctx.lineJoin = 'round';
       const y1 = y + h;
-      this.poly(ctx, [[x + w, y, z], [x + w, y, z + d], [x + w, y1, z + d], [x + w, y1, z]]); ctx.fillStyle = this.grad(ctx, [x + w, y, z], [x + w, y1, z], pal.right); ctx.fill();
-      this.poly(ctx, [[x, y, z + d], [x + w, y, z + d], [x + w, y1, z + d], [x, y1, z + d]]); ctx.fillStyle = this.grad(ctx, [x, y, z + d], [x, y1, z + d], pal.left); ctx.fill();
-      this.poly(ctx, [[x, y1, z], [x + w, y1, z], [x + w, y1, z + d], [x, y1, z + d]]); ctx.fillStyle = this.grad(ctx, [x, y1, z], [x + w, y1, z + d], pal.top); ctx.fill();
+      // stile delle grafiche d'area: volumi trasparenti con spigoli luminosi
+      this.poly(ctx, [[x + w, y, z], [x + w, y, z + d], [x + w, y1, z + d], [x + w, y1, z]]); ctx.fillStyle = 'rgba(54, 142, 245, 0.10)'; ctx.fill();
+      this.poly(ctx, [[x, y, z + d], [x + w, y, z + d], [x + w, y1, z + d], [x, y1, z + d]]); ctx.fillStyle = 'rgba(4, 30, 66, 0.55)'; ctx.fill();
+      this.poly(ctx, [[x, y1, z], [x + w, y1, z], [x + w, y1, z + d], [x, y1, z + d]]); ctx.fillStyle = o.hi ? 'rgba(127, 182, 248, 0.32)' : 'rgba(188, 216, 251, 0.12)'; ctx.fill();
+      ctx.lineWidth = 1;
       if (o.slots) {
-        ctx.strokeStyle = pal.slot ?? PAL.slot; ctx.lineWidth = 1;
+        ctx.strokeStyle = 'rgba(127, 182, 248, 0.45)';
         for (let i = 1; i < o.slots; i++) { const yy = y + (h * i) / o.slots; ctx.beginPath(); let A = this.P(x + w, yy, z + 4), B = this.P(x + w, yy, z + d - 4); ctx.moveTo(...A); ctx.lineTo(...B); A = this.P(x + 4, yy, z + d); B = this.P(x + w - 4, yy, z + d); ctx.moveTo(...A); ctx.lineTo(...B); ctx.stroke(); }
       }
-      ctx.strokeStyle = o.edge ?? PAL.edge; ctx.lineWidth = 1;
-      this.poly(ctx, [[x, y1, z], [x + w, y1, z], [x + w, y1, z + d], [x, y1, z + d]]); ctx.stroke();
+      ctx.strokeStyle = '#7fb6f8'; ctx.lineWidth = 1.1;
+      this.poly(ctx, [[x, y, z + d], [x + w, y, z + d], [x + w, y, z]]); ctx.stroke();
       ctx.beginPath(); let A = this.P(x + w, y, z), B = this.P(x + w, y1, z); ctx.moveTo(...A); ctx.lineTo(...B); A = this.P(x + w, y, z + d); B = this.P(x + w, y1, z + d); ctx.moveTo(...A); ctx.lineTo(...B); A = this.P(x, y, z + d); B = this.P(x, y1, z + d); ctx.moveTo(...A); ctx.lineTo(...B); ctx.stroke();
+      ctx.strokeStyle = '#bcd8fb'; ctx.lineWidth = 1.3;
+      this.poly(ctx, [[x, y1, z], [x + w, y1, z], [x + w, y1, z + d], [x, y1, z + d]]); ctx.stroke();
     }, o.layer ?? y);
   }
   // cilindro verticale pieno (serbatoi, nodi dei connettori, perni)
@@ -63,9 +67,11 @@ export class Iso {
       const fb = front(bottom).map((q) => this.P(...q)).sort((m, n) => m[0] - n[0]);
       const ft = front(top).map((q) => this.P(...q)).sort((m, n) => n[0] - m[0]);
       [...fb, ...ft].forEach(([X, Y], i) => (i ? ctx.lineTo(X, Y) : ctx.moveTo(X, Y))); ctx.closePath();
-      const g = ctx.createLinearGradient(L[0], 0, R[0], 0); g.addColorStop(0, pal.left[1]); g.addColorStop(0.55, pal.right[1]); g.addColorStop(1, pal.right[0]); ctx.fillStyle = g; ctx.fill();
-      this.poly(ctx, top); ctx.fillStyle = this.grad(ctx, [cx - r, y + h, cz], [cx + r, y + h, cz], pal.top); ctx.fill();
-      ctx.strokeStyle = o.edge ?? PAL.edge; ctx.lineWidth = 1; this.poly(ctx, top); ctx.stroke();
+      ctx.fillStyle = 'rgba(4, 30, 66, 0.55)'; ctx.fill(); ctx.fillStyle = 'rgba(54, 142, 245, 0.10)'; ctx.fill();
+      ctx.strokeStyle = '#7fb6f8'; ctx.lineWidth = 1.1; ctx.beginPath(); fb.forEach(([X, Y], i) => (i ? ctx.lineTo(X, Y) : ctx.moveTo(X, Y))); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(...fb[0]); ctx.lineTo(...ft[ft.length - 1]); ctx.moveTo(...fb[fb.length - 1]); ctx.lineTo(...ft[0]); ctx.stroke();
+      this.poly(ctx, top); ctx.fillStyle = 'rgba(188, 216, 251, 0.12)'; ctx.fill();
+      ctx.strokeStyle = '#bcd8fb'; ctx.lineWidth = 1.3; this.poly(ctx, top); ctx.stroke();
     }, o.layer ?? y);
   }
   // lastra sottile semitrasparente (livelli cartografici, schede, documenti)
@@ -86,23 +92,23 @@ export class Iso {
     const puffs = [[0, 0, 0, 1], [-0.9, -0.15, 0.4, 0.75], [0.95, -0.2, -0.3, 0.8], [0.3, 0.45, 0.2, 0.7], [-0.3, -0.2, -0.8, 0.65]];
     this.add(o.depth ?? x + z, (ctx) => {
       ctx.globalAlpha = a;
-      puffs.forEach(([dx, dy, dz, r]) => {
-        const [X, Y] = this.P(x + dx * s, y + dy * s, z + dz * s); const R = r * s * this.u;
-        const g = ctx.createRadialGradient(X - R * 0.35, Y - R * 0.4, R * 0.1, X, Y, R); g.addColorStop(0, PAL.ice[0]); g.addColorStop(1, PAL.ice[1]);
-        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(X, Y, R, 0, Math.PI * 2); ctx.fill();
-      });
+      // contorno luminoso: prima i bordi, poi il riempimento copre le linee interne
+      const C = puffs.map(([dx, dy, dz, r]) => { const [X, Y] = this.P(x + dx * s, y + dy * s, z + dz * s); return [X, Y, r * s * this.u]; });
+      ctx.strokeStyle = '#bcd8fb'; ctx.lineWidth = 2.6; C.forEach(([X, Y, R]) => { ctx.beginPath(); ctx.arc(X, Y, R, 0, Math.PI * 2); ctx.stroke(); });
+      ctx.fillStyle = '#0a2f66'; C.forEach(([X, Y, R]) => { ctx.beginPath(); ctx.arc(X, Y, R - 0.6, 0, Math.PI * 2); ctx.fill(); });
+      ctx.fillStyle = 'rgba(127, 182, 248, 0.08)'; C.forEach(([X, Y, R]) => { ctx.beginPath(); ctx.arc(X, Y, R, 0, Math.PI * 2); ctx.fill(); });
     }, o.layer ?? 4000);
   }
   // connettore a terra con nodi e impulso che lo percorre
   wire(pts, k, t, o = {}) {
     if (k <= 0) return;
     this.add(o.depth ?? 0, (ctx) => {
-      ctx.globalAlpha = o.alpha ?? 1; ctx.strokeStyle = o.color ?? PAL.line; ctx.lineWidth = 1.6;
+      ctx.globalAlpha = o.alpha ?? 1; ctx.strokeStyle = o.color ?? '#7fb6f8'; ctx.lineWidth = 1.2; ctx.setLineDash([4, 4]);
       const L = pts.slice(1).reduce((s, q, i) => s + Math.hypot(q[0] - pts[i][0], q[2] - pts[i][2]), 0); let left = L * k;
       ctx.beginPath(); const S = this.P(...pts[0]); ctx.moveTo(...S);
       for (let i = 1; i < pts.length && left > 0; i++) { const a = pts[i - 1], b = pts[i]; const l = Math.hypot(b[0] - a[0], b[2] - a[2]); const f = Math.min(1, left / l); const E = this.P(a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f, a[2] + (b[2] - a[2]) * f); ctx.lineTo(...E); left -= l; }
-      ctx.stroke();
-      pts.forEach((q, i) => { if (i / (pts.length - 1) > k + 0.001) return; const [X, Y] = this.P(...q); ctx.fillStyle = PAL.node; ctx.beginPath(); ctx.ellipse(X, Y, 6 * this.u * 1.4, 3.5 * this.u * 1.4, 0, 0, Math.PI * 2); ctx.fill(); });
+      ctx.stroke(); ctx.setLineDash([]);
+      pts.forEach((q, i) => { if (i / (pts.length - 1) > k + 0.001) return; const [X, Y] = this.P(...q); ctx.fillStyle = '#368ef5'; ctx.beginPath(); ctx.ellipse(X, Y, 6 * this.u * 1.4, 3.5 * this.u * 1.4, 0, 0, Math.PI * 2); ctx.fill(); });
       if (k >= 1 && t != null) { const u = (t * 0.25 + (o.phase ?? 0)) % 1; let d = L * u; for (let i = 1; i < pts.length; i++) { const a = pts[i - 1], b = pts[i]; const l = Math.hypot(b[0] - a[0], b[2] - a[2]); if (d <= l) { const f = d / l; const [X, Y] = this.P(a[0] + (b[0] - a[0]) * f, a[1], a[2] + (b[2] - a[2]) * f); ctx.fillStyle = '#ffffff'; ctx.shadowColor = '#c4b5fd'; ctx.shadowBlur = 10; ctx.beginPath(); ctx.arc(X, Y, 3, 0, Math.PI * 2); ctx.fill(); break; } d -= l; } }
     }, -40);
   }

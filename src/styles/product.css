@@ -185,3 +185,14 @@
 .tpl-prod .pdx-feat.pdx-blue .pdx-head .pdx-body p { color: rgba(255, 255, 255, 0.82); }
 .tpl-prod .pdx-feat.pdx-white .pdx-head .pdx-body p { color: #152334; }
 @media (max-width: 960px) { .tpl-prod .pdx-fname, .tpl-prod .pdx-fbody { grid-column: 1 / -1; } .tpl-prod .pdx-fbody { margin-top: 0.75rem; } }
+/* prodotti in card affiancate, 4 per riga (LU3G 14/12) */
+.tpl-prod .pdx-flist { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.tpl-prod .pdx-fitem { display: flex; flex-direction: column; gap: 0.9rem; padding: 1.5rem 1.25rem 1.25rem; border: 1px solid #c6c6c6; background: #fff; }
+.tpl-prod .pdx-fitem::before { content: none; }
+.tpl-prod .pdx-blue .pdx-fitem { background: rgba(255, 255, 255, 0.04); border-color: rgba(127, 182, 248, 0.28); }
+.tpl-prod .pdx-fname { font-size: 1.25rem; line-height: 1.3; font-weight: 600; }
+.tpl-prod .pdx-fbody { flex: 1; margin-top: 0; }
+.tpl-prod .pdx-fbody p { font-size: 0.95rem; line-height: 1.55; }
+.tpl-prod .pdx-fbody .btn-row { margin-top: auto; padding-top: 0.5rem; }
+@media (max-width: 1100px) { .tpl-prod .pdx-flist { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .tpl-prod .pdx-flist { grid-template-columns: 1fr; } }

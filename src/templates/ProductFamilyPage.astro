@@ -62,7 +62,6 @@ const closing = sections.filter((s) => !groupByH3(s.blocks).some((g) => g.headin
           {f.items.map((it) => (
             <li class="pf-row">
               <div class="pf-row-head">
-                {it.logo && <span class="pf-logo pf-row-logo"><img src={it.logo.src} alt="" width={it.logo.width} height={it.logo.height} loading="lazy" /></span>}
                 <h3 class="pf-row-name">{it.name}</h3>
               </div>
               <div class="pf-row-body">
