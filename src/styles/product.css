@@ -167,3 +167,6 @@
 .tpl-prod .pd-olist li::before { content: counter(pdol, decimal-leading-zero); position: absolute; left: 0; top: 0.1rem; font-family: var(--font-mono); font-size: 0.85rem; color: #005bc4; }
 .tpl-prod .sv-blue .pd-olist li { color: rgba(255, 255, 255, 0.82); }
 .tpl-prod .sv-blue .pd-olist li::before { color: #7fb6f8; }
+/* sezioni a card anche su bianco (pagine tecnologie, LU3G 14/12) */
+.tpl-prod .pdx-white.pdx-features .pdx-h2 { color: #041e42; }
+.tpl-prod .pdx-white.pdx-features .pdx-head > .pdx-body p { color: #152334; }

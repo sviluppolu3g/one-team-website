@@ -118,7 +118,7 @@ const others = ((family?.children ?? []) as string[]).filter((r) => r !== page.r
       </section>
     ) : s.kind === 'cards' ? (
       /* Funzionalità: card sul blu (LU3G 14/12) */
-      <section class="pdx-sec pdx-blue pdx-features sv-blue" aria-labelledby={id}>
+      <section class:list={["pdx-sec", "pdx-features", dark ? "pdx-blue sv-blue" : "pdx-white"]} data-hdr-light={dark ? undefined : ""} aria-labelledby={id}>
         <div class="container">
           <div class="pdx-head">
             <h2 id={id} class="pdx-h2">{s.heading}</h2>
