@@ -8,6 +8,7 @@ import '../styles/home.css';
 import '../styles/servizi-hub.css';
 import '../styles/service-area.css';
 import '../styles/product-family.css';
+import '../styles/htabs.css';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import Flow from '../components/Flow.astro';
 import Button from '../components/Button.astro';
@@ -80,20 +81,19 @@ const closing = sections.filter((s) => !groupByH3(s.blocks).some((g) => g.headin
             </div>
           </div>
         ) : (
-          /* prodotti in card affiancate (LU3G 14/12) */
-        <ul role="list" class="pf-rows">
-          {f.items.map((it) => (
-            <li class="pf-row">
-              <div class="pf-row-head">
-                <h3 class="pf-row-name">{it.name}</h3>
-              </div>
-              <div class="pf-row-body">
+          /* prodotti a schede orizzontali come i casi d'uso IBM (LU3G 14/12) */
+          <div class="pdx-tabs" data-pf-tabs>
+            <div class="pdx-tablist" role="tablist" aria-label={f.heading}>
+              {f.items.map((it, j) => <button type="button" role="tab" class="pdx-tab" id={`pf-ht${i}-${j}`} aria-controls={`pf-hp${i}-${j}`} aria-selected={j === 0 ? 'true' : 'false'} tabindex={j === 0 ? 0 : -1}>{it.name}</button>)}
+            </div>
+            {f.items.map((it, j) => (
+              <div class="pdx-tabpanel" role="tabpanel" id={`pf-hp${i}-${j}`} aria-labelledby={`pf-ht${i}-${j}`} hidden={j !== 0} tabindex="0">
+                <h3 class="pdx-tabpanel-title">{it.name}</h3>
                 {it.text.map((t) => <p>{t}</p>)}
                 {it.href && <div class="btn-row"><Button href={it.href} label={it.label ?? it.name} linkType="internal" context={ctx} variant={blue ? 'on-dark' : 'secondary'} /></div>}
               </div>
-            </li>
-          ))}
-        </ul>
+            ))}
+          </div>
         )}
       </div>
     </section>

@@ -218,3 +218,8 @@
 .tpl-prod .pdx-blue .pdx-tab[aria-selected='true']::after { background: #7fb6f8; }
 .tpl-prod .pdx-blue .pdx-tabpanel-title { color: #fff; }
 .tpl-prod .pdx-blue .pdx-tabpanel p { color: rgba(255, 255, 255, 0.85); }
+/* Tecnologie IT: elenco numerato senza bordi (LU3G 14/12) */
+.tpl-prod .pd-olist-plain { margin: 0.25rem 0 0.5rem; }
+.tpl-prod .pd-olist-plain li { color: #152334; }
+.tpl-prod .pdx-blue .pd-olist-plain li { color: rgba(255, 255, 255, 0.85); }
+.tpl-prod .pdx-blue .pd-olist-plain li::before { color: #7fb6f8; }

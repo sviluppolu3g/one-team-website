@@ -122,12 +122,12 @@ const others = ((family?.children ?? []) as string[]).filter((r) => r !== page.r
           <h2 id={id} class="pdx-h2">{s.heading}</h2>
           <div class="pdx-body">
             {s.ps.map((p, k) => <p class:list={{ 'pdx-lead': k === 0 }}>{p.text}</p>)}
-            {s.list.length > 0 && <ul role="list" class="sv-list">{s.list.map((t) => <li>{t}</li>)}</ul>}
+            {s.list.length > 0 && (page.slug === 'tecnologie-it' ? <ol class="pd-olist pd-olist-plain">{s.list.map((t) => <li>{t}</li>)}</ol> : <ul role="list" class="sv-list">{s.list.map((t) => <li>{t}</li>)}</ul>)}
             {s.btns.length > 0 && <div class="btn-row">{s.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant={dark ? "on-dark" : "secondary"} />)}</div>}
           </div>
         </div>
       </section>
-    ) : s.kind === 'cards' && TECH && page.slug === 'autodesk' && i <= 1 ? (
+    ) : s.kind === 'cards' && TECH && ((page.slug === 'autodesk' && i <= 2) || (page.slug === 'esri' && i === 0)) ? (
       /* Autodesk, Building e BIM / Infrastrutture: schede orizzontali come i casi d'uso IBM (LU3G 14/12) */
       <section class:list={["pdx-sec", "pdx-htabs", dark ? "pdx-blue" : "pdx-white"]} data-hdr-light={dark ? undefined : ""} aria-labelledby={id}>
         <div class="container">
