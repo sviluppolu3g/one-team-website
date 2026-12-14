@@ -223,3 +223,11 @@
 .tpl-prod .pd-olist-plain li { color: #152334; }
 .tpl-prod .pdx-blue .pd-olist-plain li { color: rgba(255, 255, 255, 0.85); }
 .tpl-prod .pdx-blue .pd-olist-plain li::before { color: #7fb6f8; }
+/* sezioni blu a colonne nelle pagine principali dei prodotti (LU3G 14/12) */
+.tpl-prod .pdx-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(2rem, 1.5rem + 1.5vw, 3rem) var(--col-gap); margin: 0; padding: 0; list-style: none; }
+.tpl-prod .pdx-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.tpl-prod .pdx-col { display: flex; flex-direction: column; gap: 1rem; padding-top: 1.5rem; border-top: 1px solid rgba(255, 255, 255, 0.24); }
+.tpl-prod .pdx-col-title { margin: 0 0 0.25rem; color: #fff; font-size: clamp(1.5rem, 1.15rem + 1.1vw, 2.1rem); line-height: 1.15; font-weight: 300; font-stretch: 105%; letter-spacing: -0.03em; text-wrap: balance; }
+.tpl-prod .pdx-col p { margin: 0; font-size: 1rem; line-height: 1.62; color: rgba(255, 255, 255, 0.82); }
+.tpl-prod .pdx-col .btn-row { margin-top: auto; padding-top: 0.5rem; }
+@media (max-width: 960px) { .tpl-prod .pdx-cols, .tpl-prod .pdx-cols-2 { grid-template-columns: 1fr; } }
