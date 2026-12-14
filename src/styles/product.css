@@ -158,3 +158,12 @@
 /* card sul blu: numero in azzurro */
 .tpl-prod .sv-blue .pd-grid .pt-card .pd-idx { color: #7fb6f8; }
 .tpl-prod .pdx-features .pdx-head > .pdx-body p { color: rgba(255, 255, 255, 0.82); }
+/* LU3G 14/12: niente linee sotto «Servizi», sopra «Industrie» e sotto le card Industrie */
+.tpl-prod .pd-services .sv-rel-head::after { content: none; }
+.tpl-prod .pt-sec.pd-ind, .tpl-prod .pt-sec.pd-others { border-top: 0; }
+/* elenco numerato nelle card (Transmittal) */
+.tpl-prod .pd-olist { margin: 0.75rem 0 0; padding: 0; list-style: none; counter-reset: pdol; display: flex; flex-direction: column; gap: 0.6rem; }
+.tpl-prod .pd-olist li { counter-increment: pdol; position: relative; padding-left: 2.1rem; font-size: 1rem; line-height: 1.55; color: #44566d; }
+.tpl-prod .pd-olist li::before { content: counter(pdol, decimal-leading-zero); position: absolute; left: 0; top: 0.1rem; font-family: var(--font-mono); font-size: 0.85rem; color: #005bc4; }
+.tpl-prod .sv-blue .pd-olist li { color: rgba(255, 255, 255, 0.82); }
+.tpl-prod .sv-blue .pd-olist li::before { color: #7fb6f8; }
