@@ -56,3 +56,21 @@
 @media (max-width: 960px) { .pf-tablist, .pf-panels { grid-column: 1 / -1; } .pf-tablist { margin-bottom: 1.5rem; } }
 [data-theme='dark'] .pf-white .pf-panel-btn .btn-secondary, .pf-white .pf-panel-btn .btn-secondary { background: transparent; color: #041e42; border: 1px solid #041e42; }
 [data-theme='dark'] .pf-white .pf-panel-btn .btn-secondary:hover, .pf-white .pf-panel-btn .btn-secondary:hover { background: #041e42; color: #fff; }
+/* famiglie di prodotti a righe sul modello IBM Db2 (LU3G 14/12) */
+.pf-rows { margin: 0; padding: 0; list-style: none; }
+.pf-row { position: relative; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--col-gap); padding-block: clamp(1.5rem, 1.2rem + 1vw, 2.25rem); }
+.pf-row::before { content: ''; position: absolute; top: 0; left: 50%; width: 100vw; margin-left: -50vw; border-top: 1px solid #e0e0e0; }
+.pf-blue .pf-row::before { border-top-color: rgba(255, 255, 255, 0.2); }
+.pf-sec { overflow-x: clip; }
+.pf-row-head { grid-column: 1 / span 5; display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; }
+.pf-row-logo { display: inline-flex; padding: 0.5rem 0.75rem; background: #fff; }
+.pf-row-logo img { display: block; max-height: 40px; max-width: 130px; width: auto; height: auto; object-fit: contain; }
+.pf-row-name { margin: 0; font-size: clamp(1.25rem, 1rem + 0.85vw, 1.59rem); line-height: 1.22; font-weight: 620; letter-spacing: -0.015em; color: #041e42; }
+.pf-blue .pf-row-name { color: #fff; }
+.pf-row-body { grid-column: 7 / -1; display: flex; flex-direction: column; gap: 0.75rem; }
+.pf-row-body p { margin: 0; max-width: 62ch; font-size: 1rem; line-height: 1.62; color: #152334; }
+.pf-blue .pf-row-body p { color: rgba(255, 255, 255, 0.82); }
+.pf-row-body .btn-row { margin-top: 0.25rem; }
+[data-theme='dark'] .pf-white .pf-row-body .btn-secondary, .pf-white .pf-row-body .btn-secondary { background: transparent; color: #041e42; border: 1px solid #041e42; }
+[data-theme='dark'] .pf-white .pf-row-body .btn-secondary:hover, .pf-white .pf-row-body .btn-secondary:hover { background: #041e42; color: #fff; }
+@media (max-width: 960px) { .pf-row-head, .pf-row-body { grid-column: 1 / -1; } .pf-row-body { margin-top: 0.75rem; } }

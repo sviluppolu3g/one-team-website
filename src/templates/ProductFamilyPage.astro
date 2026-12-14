@@ -13,6 +13,7 @@ import Flow from '../components/Flow.astro';
 import Button from '../components/Button.astro';
 import Icon from '../components/Icon.astro';
 import AnchorNav from '../components/AnchorNav.astro';
+import IsoHero from '../components/IsoHero.astro';
 import { splitSections, groupByH3, byRoute, asset, type Page, type Block } from '../lib/content';
 import { anchorRows } from '../lib/anchors';
 interface Props { page: Page }
@@ -46,27 +47,7 @@ const families = sections.filter((s) => groupByH3(s.blocks).some((g) => g.headin
 const closing = sections.filter((s) => !groupByH3(s.blocks).some((g) => g.heading)).at(-1);
 ---
 <Base page={page} bodyClass={`tpl-${page.template} tpl-servizi tpl-area tpl-family`}>
-  <section class="sa-hero pf-hero" aria-labelledby="pf-h1">
-    <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
-    <div class="container sa-hero-inner">
-      <Breadcrumb page={page} />
-      <div class="sa-hero-grid">
-        <h1 id="pf-h1" class="sa-h1">{page.h1}</h1>
-        <div class="sa-hero-copy">
-          <Flow blocks={heroP} context={ctx} lead />
-          {heroB.length > 0 && <div class="btn-row sa-ctas">{heroB.map((b, i) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant={i === 0 ? 'primary' : 'secondary'} />)}</div>}
-        </div>
-      </div>
-    </div>
-    {children.length > 0 && (
-      <nav class="hhero-areas sa-band" aria-label={page.navLabel}>
-        <div class="hhero-marquee" data-marquee>
-          <ul role="list" class="hhero-track">{children.map((c) => <li><a href={c.href}>{c.name}</a></li>)}{fill.map((c) => <li aria-hidden="true"><a href={c.href} tabindex="-1">{c.name}</a></li>)}</ul>
-          <ul role="list" class="hhero-track" aria-hidden="true">{[...children, ...fill].map((c) => <li><a href={c.href} tabindex="-1">{c.name}</a></li>)}</ul>
-        </div>
-      </nav>
-    )}
-  </section>
+  <IsoHero page={page} text={heroP} buttons={heroB} scene="one-team" items={children} label={page.navLabel} />
   <AnchorNav route={page.route} />
 
   {families.map((f, i) => { const blue = i % 2 === 1; return (
@@ -76,38 +57,21 @@ const closing = sections.filter((s) => !groupByH3(s.blocks).some((g) => g.headin
           <h2 class="pf-title">{f.heading}</h2>
           {f.lead.length > 0 && <div class="pf-lead">{f.lead.map((p) => <p>{p.text}</p>)}</div>}
         </div>
-        {i === 0 ? (
-          <ul role="list" class:list={['pf-grid', `pf-n${Math.min(f.items.length, 4)}`]}>
-            {f.items.map((it) => {
-              const body = (<>
-                <h3 class="pf-name">{it.name}</h3>
-                {it.text.map((t) => <p class="pf-text">{t}</p>)}
-                <span class="pf-foot">
-                  {it.logo ? <span class="pf-logo"><img src={it.logo.src} alt="" width={it.logo.width} height={it.logo.height} loading="lazy" /></span> : <span />}
-                  {it.href && <span class="pf-go"><Icon name="arrow" size={22} /></span>}
-                </span>
-              </>);
-              return <li>{it.href ? <a class="pf-card pf-link" href={it.href}>{body}</a> : <div class="pf-card">{body}</div>}</li>;
-            })}
-          </ul>
-        ) : (
-          /* famiglie successive a schede come i casi d'uso delle pagine IBM (LU3G 11/12) */
-          <div class="pf-tabs" data-pf-tabs>
-            <div class="pf-tablist" role="tablist" aria-orientation="vertical" aria-label={f.heading}>
-              {f.items.map((it, j) => <button type="button" role="tab" class="pf-tab" id={`pf-t${i}-${j}`} aria-controls={`pf-p${i}-${j}`} aria-selected={j === 0 ? 'true' : 'false'} tabindex={j === 0 ? 0 : -1}>{it.name}</button>)}
-            </div>
-            <div class="pf-panels">
-              {f.items.map((it, j) => (
-                <div class="pf-panel" role="tabpanel" id={`pf-p${i}-${j}`} aria-labelledby={`pf-t${i}-${j}`} hidden={j !== 0} tabindex="0">
-                  {it.logo && <span class="pf-logo pf-panel-logo"><img src={it.logo.src} alt="" width={it.logo.width} height={it.logo.height} loading="lazy" /></span>}
-                  <h3 class="pf-panel-name">{it.name}</h3>
-                  {it.text.map((t) => <p class="pf-panel-text">{t}</p>)}
-                  {it.href && <div class="btn-row pf-panel-btn"><Button href={it.href} label={it.label ?? it.name} linkType="internal" context={ctx} variant={blue ? 'on-dark' : 'secondary'} /></div>}
-                </div>
-              ))}
-            </div>
-          </div>
-        )}
+        {/* prodotti a righe sul modello della pagina IBM Db2 (LU3G 14/12): nome e logo a sinistra, testo e link a destra */}
+        <ul role="list" class="pf-rows">
+          {f.items.map((it) => (
+            <li class="pf-row">
+              <div class="pf-row-head">
+                {it.logo && <span class="pf-logo pf-row-logo"><img src={it.logo.src} alt="" width={it.logo.width} height={it.logo.height} loading="lazy" /></span>}
+                <h3 class="pf-row-name">{it.name}</h3>
+              </div>
+              <div class="pf-row-body">
+                {it.text.map((t) => <p>{t}</p>)}
+                {it.href && <div class="btn-row"><Button href={it.href} label={it.label ?? it.name} linkType="internal" context={ctx} variant={blue ? 'on-dark' : 'secondary'} /></div>}
+              </div>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   ); })}

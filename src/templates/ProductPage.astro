@@ -18,6 +18,8 @@ import Button from '../components/Button.astro';
 import Icon from '../components/Icon.astro';
 import Img from '../components/Img.astro';
 import AreaGraphic from '../components/AreaGraphic.astro';
+import IsoHero from '../components/IsoHero.astro';
+import { anchorRows } from '../lib/anchors';
 import { splitSections, groupByH3, byRoute, asset, areaOf, type Page, type Block } from '../lib/content';
 import { HERO_IMAGE } from '../lib/visuals';
 interface Props { page: Page }
@@ -36,6 +38,13 @@ const LOGO: Record<string, string> = {
 const logoOf = (slug: string) => (LOGO[slug] ? asset(LOGO[slug]) : undefined);
 const logo = logoOf(page.slug);
 const area = areaOf(page);
+// pagine principali dei prodotti (Autodesk, Esri, Accruent, Tecnologie IT): header isometrico guidato dallo scroll,
+// banda con i nomi dei prodotti, sezioni sul modello della pagina IBM Db2 (LU3G 14/12)
+const TECH = page.template === 'technology';
+const SCENE: Record<string, string> = { autodesk: 'autodesk', esri: 'esri', accruent: 'accruent', 'tecnologie-it': 'it' };
+const nrm = (t: string) => t.replace(/[’‘]/g, "'").replace(/\s+/g, ' ').trim().toLowerCase();
+const secId = (h: string) => anchorRows(page.route).find((r) => nrm(r.title) === nrm(h))?.id;
+const bandItems = TECH ? sections.flatMap((sec) => groupByH3(sec.blocks).filter((g) => g.heading).map((g) => ({ name: g.heading!, href: secId(sec.heading) ? `#${secId(sec.heading)}` : undefined }))) : [];
 
 type Card = { name: string; ps: { text: string }[]; btns: any[]; list?: string[] };
 type Sec = { kind: 'center' | 'cards' | 'row'; heading: string; ps: { text: string }[]; list: string[]; btns: any[]; cards: Card[] };
@@ -84,23 +93,25 @@ const family = page.parent ? byRoute[page.parent] : undefined;
 const others = ((family?.children ?? []) as string[]).filter((r) => r !== page.route).map((r) => byRoute[r]).filter(Boolean).map((p) => ({ href: p.route, name: p.navLabel, desc: desc(p), logo: logoOf(p.slug) }));
 ---
 <Base page={page} bodyClass={`tpl-servizi tpl-about tpl-partner tpl-eu tpl-svc tpl-prod prod-${page.slug}`}>
+  {TECH ? <IsoHero page={page} text={heroP} buttons={heroB} scene={SCENE[page.slug] ?? 'it'} items={bandItems} label={page.navLabel} /> : (
   <section class="pd-hero" aria-labelledby="pd-h1">
-    <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
-    <div class="container pd-hero-inner">
-      <Breadcrumb page={page} />
-      <div class="pd-hero-grid">
-        <div class="pd-hero-copy">
-          <h1 id="pd-h1" class="pd-h1">{page.h1}</h1>
-          <div class="pd-intro"><Flow blocks={heroP} context={ctx} lead /></div>
-          {heroB.length > 0 && <div class="btn-row pd-ctas">{heroB.map((b, i) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant={i === 0 ? 'primary' : 'on-dark'} />)}</div>}
-        </div>
-        <div class="pd-visual">
-          <div class="pd-glow" aria-hidden="true"></div>
-          <AreaGraphic area={area} level="expressive" />
+      <canvas class="hrays" aria-hidden="true" data-hero-rays></canvas>
+      <div class="container pd-hero-inner">
+        <Breadcrumb page={page} />
+        <div class="pd-hero-grid">
+          <div class="pd-hero-copy">
+            <h1 id="pd-h1" class="pd-h1">{page.h1}</h1>
+            <div class="pd-intro"><Flow blocks={heroP} context={ctx} lead /></div>
+            {heroB.length > 0 && <div class="btn-row pd-ctas">{heroB.map((b, i) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant={i === 0 ? 'primary' : 'on-dark'} />)}</div>}
+          </div>
+          <div class="pd-visual">
+            <div class="pd-glow" aria-hidden="true"></div>
+            <AreaGraphic area={area} level="expressive" />
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  )}
   <AnchorNav route={page.route} />
 
   {IBM && PAIR_FIX.map((s, i) => { const id = `pd-s${i}`; const dark = i % 2 === 1; /* sfondi alternati bianco/blu */ return (
@@ -114,6 +125,32 @@ const others = ((family?.children ?? []) as string[]).filter((r) => r !== page.r
             {s.list.length > 0 && <ul role="list" class="sv-list">{s.list.map((t) => <li>{t}</li>)}</ul>}
             {s.btns.length > 0 && <div class="btn-row">{s.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant={dark ? "on-dark" : "secondary"} />)}</div>}
           </div>
+        </div>
+      </section>
+    ) : s.kind === 'cards' && TECH ? (
+      /* pagine principali dei prodotti: elenco dei prodotti a righe come le «Funzionalità» della pagina IBM Db2 (LU3G 14/12) */
+      <section class:list={["pdx-sec", "pdx-feat", dark ? "pdx-blue" : "pdx-white"]} data-hdr-light={dark ? undefined : ""} aria-labelledby={id}>
+        <div class="container">
+          <div class="pdx-head">
+            <h2 id={id} class="pdx-h2">{s.heading}</h2>
+            {(s.ps.length > 0 || s.list.length > 0 || s.btns.length > 0) && <div class="pdx-body">
+              {s.ps.map((p) => <p>{p.text}</p>)}
+              {s.list.length > 0 && <ul role="list" class="sv-list">{s.list.map((t) => <li>{t}</li>)}</ul>}
+              {s.btns.length > 0 && <div class="btn-row">{s.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant={dark ? "on-dark" : "secondary"} />)}</div>}
+            </div>}
+          </div>
+          <ul role="list" class="pdx-flist">
+            {s.cards.map((c) => (
+              <li class="pdx-fitem">
+                <h3 class="pdx-fname">{c.name}</h3>
+                <div class="pdx-fbody">
+                  {c.ps.map((p) => <p>{p.text}</p>)}
+                  {c.list && c.list.length > 0 && <ul role="list" class="sv-list">{c.list.map((t) => <li>{t}</li>)}</ul>}
+                  {c.btns.length > 0 && <div class="btn-row">{c.btns.map((b) => <Button href={b.href} label={b.text} linkType={b.linkType} context={ctx} variant={dark ? "on-dark" : "secondary"} />)}</div>}
+                </div>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
     ) : s.kind === 'cards' ? (
@@ -140,7 +177,7 @@ const others = ((family?.children ?? []) as string[]).filter((r) => r !== page.r
           </ul>
         </div>
       </section>
-    ) : ROWCARDS || dark ? (
+    ) : ROWCARDS || (dark && !TECH) ? (
       /* approfondimenti come 3 card affiancate su bianco (LU3G 11/12: Forma Reflect, AutoDoks, PlanMaster) */
       <section class:list={["pdx-sec", "pdx-rowcards", dark ? "pdx-blue sv-blue" : "pdx-white"]} data-hdr-light={dark ? undefined : ""} aria-label={s.cards.map((c) => c.name).join(', ')}>
         <div class="container">
@@ -263,7 +300,7 @@ const others = ((family?.children ?? []) as string[]).filter((r) => r !== page.r
   {services.length > 0 && (
     <section class="ab-white pt-sec pd-services" data-hdr-light aria-labelledby="pd-svc-h">
       <div class="container">
-        <div class="sv-rel-head"><h2 id="pd-svc-h" class="sv-rel-title">{byRoute['/servizi']?.navLabel ?? 'Servizi'}</h2><a class="sv-rel-all" href="/servizi">{byRoute['/servizi']?.navLabel ?? 'Servizi'}<Icon name="arrow" size={18} /></a></div>
+        <div class="sv-rel-head"><h2 id="pd-svc-h" class="sv-rel-title">{byRoute['/servizi']?.navLabel ?? 'Servizi'}{TECH && ' correlati'}</h2><a class="sv-rel-all" href="/servizi">{byRoute['/servizi']?.navLabel ?? 'Servizi'}<Icon name="arrow" size={18} /></a></div>
         <ol role="list" class="hservices-list sv-area-list" data-sv-index>
           {services.map((p, j) => (
             <li class="hsvc" data-idx={j}>
@@ -300,7 +337,7 @@ const others = ((family?.children ?? []) as string[]).filter((r) => r !== page.r
   {family && others.length > 0 && (
     <section class="ab-white pt-sec pd-others" data-hdr-light aria-labelledby="pd-oth-h">
       <div class="container">
-        <div class="sv-rel-head"><h2 id="pd-oth-h" class="sv-rel-title">{family.navLabel}</h2><a class="sv-rel-all" href={family.route}>{family.navLabel}<Icon name="arrow" size={18} /></a></div>
+        <div class="sv-rel-head"><h2 id="pd-oth-h" class="sv-rel-title">{family.navLabel}{TECH && ' correlati'}</h2><a class="sv-rel-all" href={family.route}>{family.navLabel}<Icon name="arrow" size={18} /></a></div>
         {/* griglia di card come nelle pagine IBM (LU3G 11/12): nome e testo in alto, logo in basso a sinistra, freccia in basso a destra */}
         <ul role="list" class="pd-oth-grid">
           {others.map((o) => (

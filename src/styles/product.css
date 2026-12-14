@@ -170,3 +170,18 @@
 /* sezioni a card anche su bianco (pagine tecnologie, LU3G 14/12) */
 .tpl-prod .pdx-white.pdx-features .pdx-h2 { color: #041e42; }
 .tpl-prod .pdx-white.pdx-features .pdx-head > .pdx-body p { color: #152334; }
+/* pagine principali dei prodotti: elenco a righe sul modello IBM Db2 (LU3G 14/12) */
+.tpl-prod .pdx-flist { margin: 0; padding: 0; list-style: none; }
+.tpl-prod .pdx-fitem { position: relative; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--col-gap); padding-block: clamp(1.5rem, 1.2rem + 1vw, 2.25rem); }
+.tpl-prod .pdx-fitem::before { content: ''; position: absolute; top: 0; left: 50%; width: 100vw; margin-left: -50vw; border-top: 1px solid #e0e0e0; }
+.tpl-prod .pdx-blue .pdx-fitem::before { border-top-color: rgba(255, 255, 255, 0.2); }
+.tpl-prod .pdx-fname { grid-column: 1 / span 5; margin: 0; font-size: clamp(1.25rem, 1rem + 0.85vw, 1.59rem); line-height: 1.22; font-weight: 620; letter-spacing: -0.015em; color: #041e42; }
+.tpl-prod .pdx-blue .pdx-fname { color: #fff; }
+.tpl-prod .pdx-fbody { grid-column: 7 / -1; display: flex; flex-direction: column; gap: 0.75rem; }
+.tpl-prod .pdx-fbody p { margin: 0; max-width: 62ch; font-size: 1rem; line-height: 1.62; color: #152334; }
+.tpl-prod .pdx-blue .pdx-fbody p { color: rgba(255, 255, 255, 0.82); }
+.tpl-prod .pdx-fbody .btn-row { margin-top: 0.25rem; }
+.tpl-prod .pdx-feat.pdx-white .pdx-h2 { color: #041e42; }
+.tpl-prod .pdx-feat.pdx-blue .pdx-head .pdx-body p { color: rgba(255, 255, 255, 0.82); }
+.tpl-prod .pdx-feat.pdx-white .pdx-head .pdx-body p { color: #152334; }
+@media (max-width: 960px) { .tpl-prod .pdx-fname, .tpl-prod .pdx-fbody { grid-column: 1 / -1; } .tpl-prod .pdx-fbody { margin-top: 0.75rem; } }
