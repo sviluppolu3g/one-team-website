@@ -231,3 +231,9 @@
 .tpl-prod .pdx-col p { margin: 0; font-size: 1rem; line-height: 1.62; color: rgba(255, 255, 255, 0.82); }
 .tpl-prod .pdx-col .btn-row { margin-top: auto; padding-top: 0.5rem; }
 @media (max-width: 960px) { .tpl-prod .pdx-cols, .tpl-prod .pdx-cols-2 { grid-template-columns: 1fr; } }
+/* sezioni blu a colonne: un'unica linea continua da bordo a bordo, titoli più grandi (LU3G 14/12) */
+.tpl-prod .pdx-cols { position: relative; padding-top: clamp(2rem, 1.5rem + 1.5vw, 3rem); }
+.tpl-prod .pdx-cols::before { content: ''; position: absolute; top: 0; left: 50%; width: 100vw; margin-left: -50vw; border-top: 1px solid rgba(255, 255, 255, 0.24); }
+.tpl-prod .pdx-col { padding-top: 0; border-top: 0; }
+.tpl-prod .pdx-col-title { font-size: clamp(1.9rem, 1.2rem + 2.2vw, 3.2rem); line-height: 1.06; letter-spacing: -0.035em; margin-bottom: 0.5rem; }
+@media (max-width: 960px) { .tpl-prod .pdx-col + .pdx-col { padding-top: 2rem; border-top: 1px solid rgba(255, 255, 255, 0.24); } }
