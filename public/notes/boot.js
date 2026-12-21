@@ -52,6 +52,10 @@
 	document.head.appendChild( link );
 
 	function start( auth ) {
+		var pill = document.getElementById( 'ot-notes-open' );
+		if ( pill ) {
+			pill.remove(); // dopo l'accesso c'è il pulsante «Note» dello strumento
+		}
 		window.LU3G_PAGE_NOTES = {
 			rest: dir + 'api.php?r=',
 			token: auth.token,
@@ -88,6 +92,9 @@
 	}
 
 	function login() {
+		if ( document.querySelector( '.lu3g-pn-login' ) ) {
+			return;
+		}
 		var wrap = el( 'div', { class: 'lu3g-pn-ui lu3g-pn-login', role: 'dialog', 'aria-modal': 'true', 'aria-labelledby': 'lu3g-pn-login-title' } );
 		var form = el( 'form', { class: 'lu3g-pn-login__box' } );
 		var name = el( 'input', { class: 'lu3g-pn-input', type: 'text', name: 'name', autocomplete: 'name', maxlength: '60', required: '' } );
@@ -158,6 +165,8 @@
 			} );
 		} );
 	}
+
+	window.OT_NOTES_LOGIN = login; // il bottone fisso riapre l'accesso dopo «Annulla»
 
 	function boot() {
 		var auth = get();
