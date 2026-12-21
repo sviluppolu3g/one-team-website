@@ -6,8 +6,8 @@
  },
  {
   "name": "Ricerca: acronimo \"PDM\" e stato senza risultati",
-  "ok": true,
-  "detail": "ok"
+  "ok": false,
+  "detail": "page.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.hdr-search')\u001b[22m\n"
  },
  {
   "name": "Mega menu Servizi: hover apre, cambio macroarea aggiorna il pannello",

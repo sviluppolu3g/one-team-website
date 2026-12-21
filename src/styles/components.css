@@ -57,11 +57,17 @@
 .hdr-lang { margin-right: 0.25rem; letter-spacing: 0.02em; cursor: pointer; }
 .hdr-trigger { white-space: nowrap; }
 .hdr-trigger .icon { flex: none; }
-/* tra 1101 e 1360 px il menu resta su una riga: Cerca solo icona, voci più strette (con ENG, LU3G 21/12) */
+.hdr-icon { width: 40px; padding: 0; justify-content: center; cursor: pointer; }
+.hdr-icon .icon { opacity: 1; }
+.hdr-icon::after { left: 0.6rem; right: 0.6rem; }
+/* tra 1101 e 1360 px il menu resta su una riga: voci più strette (con ENG, login e carrello, LU3G 21/12) */
 @media (min-width: 1101px) and (max-width: 1360px) {
-  .hdr-trigger { padding: 0 0.35rem; font-size: 0.92rem; }
-  .hdr-search-label, .hdr-kbd { display: none; }
-  .hdr-search { width: 40px; padding: 0; justify-content: center; }
+  .hdr-trigger:not(.hdr-icon) { padding: 0 0.35rem; font-size: 0.92rem; }
+}
+@media (min-width: 1101px) and (max-width: 1240px) {
+  .hdr-trigger:not(.hdr-icon) { padding: 0 0.22rem; font-size: 0.87rem; }
+  .hdr-actions { gap: 0.25rem; }
+  .hdr-icon { width: 34px; }
 }
 .hdr-search { display: inline-flex; align-items: center; gap: 0.5rem; height: 40px; padding: 0 0.7rem; border: 1px solid var(--line); border-radius: var(--radius-s); background: rgba(255,255,255,0.7); color: var(--navy-900); font-size: 0.9rem; font-weight: 520; }
 .hdr-search:hover { border-color: var(--blue-600); }

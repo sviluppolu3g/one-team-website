@@ -51,9 +51,9 @@ const prodAll = prodPage ? (prodPage.blocks.find((b: any) => b.type === 'button'
     <div class="hdr-actions">
       {/* cambio lingua (richiesta LU3G 21/12): solo il bottone, la versione inglese non è ancora prevista */}
       <button class="hdr-trigger hdr-lang" type="button" lang="en" title="English version" data-lang-switch>ENG</button>
-      <button class="hdr-search" type="button" data-search-open aria-label="Cerca nel sito" aria-haspopup="dialog">
-        <Icon name="search" size={20} /><span class="hdr-search-label">Cerca</span><kbd class="hdr-kbd" aria-hidden="true">/</kbd>
-      </button>
+      {/* area riservata e carrello (richiesta LU3G 21/12): per ora solo le icone, l'acquisto verrà definito più avanti; Cerca rimosso dall'header */}
+      <button class="hdr-trigger hdr-icon" type="button" aria-label="Accedi" title="Accedi" data-login><Icon name="user" size={22} /></button>
+      <button class="hdr-trigger hdr-icon" type="button" aria-label="Carrello" title="Carrello" data-cart><Icon name="cart" size={22} /></button>
       <a class="btn btn-primary btn-compact hdr-cta" href="/contatti">Contatti</a>
       <button class="hdr-burger" type="button" aria-expanded="false" aria-controls="mobile-nav" data-burger aria-label="Apri il menu">
         <Icon name="menu" size={24} />
@@ -152,7 +152,7 @@ const prodAll = prodPage ? (prodPage.blocks.find((b: any) => b.type === 'button'
         ))}
         <li><a class="mnav-row" href="/contatti">Contatti<Icon name="arrow" size={18} /></a></li>
       </ul>
-      <button class="mnav-search" type="button" data-search-open><Icon name="search" size={20} />Cerca nel sito</button>
+      {/* Cerca rimosso anche dal menu mobile (LU3G 21/12) */}
     </div>
     {nav.map((g, gi) => (
       <div class="mnav-level" data-level={`l-${gi}`} hidden>
