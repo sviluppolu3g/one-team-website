@@ -17,6 +17,8 @@ const description = Astro.props.description ?? page?.seo.description ?? '';
 const route = Astro.props.route ?? page?.route ?? '/';
 const site = Astro.site!.origin;
 const canonical = site + (route === '/' ? '/' : route);
+// note sulle pagine (LU3G 21/12): versione dei file per evitare la cache dopo ogni rilascio
+const notesV = Date.now().toString(36);
 // Ambiente di revisione: non indicizzabile finché LU3G e One Team non approvano la pubblicazione.
 const STAGING = import.meta.env.PUBLIC_STAGING !== 'false';
 const noindex = STAGING || Astro.props.noindex;
@@ -72,6 +74,11 @@ const structured = [route === '/' ? org : null, route === '/' ? website : null, 
   </main>
   <Footer />
   <SearchOverlay />
+  {/* Note sulle pagine (porting di LU3G Page Notes, 21/12): ai visitatori non arriva nessun file; lo strumento si carica
+      solo con ?note nell'indirizzo o per chi ha già inserito il codice d'accesso (vedi public/notes/). */}
+  <script is:inline define:vars={{ notesV }}>
+    (function () { var t = null; try { t = localStorage.getItem('ot-notes'); } catch (e) {} var q = location.search; if (!t && !/[?&](note|lu3g-note)(=|&|$)/.test(q)) return; var s = document.createElement('script'); s.src = '/notes/boot.js?v=' + notesV; document.head.appendChild(s); })();
+  </script>
   <script>
     import { initReveal } from '../motion/reveal';
     initReveal();
