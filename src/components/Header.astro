@@ -49,6 +49,8 @@ const prodAll = prodPage ? (prodPage.blocks.find((b: any) => b.type === 'button'
     </nav>
 
     <div class="hdr-actions">
+      {/* cambio lingua (richiesta LU3G 21/12): solo il bottone, la versione inglese non è ancora prevista */}
+      <button class="hdr-trigger hdr-lang" type="button" lang="en" title="English version" data-lang-switch>ENG</button>
       <button class="hdr-search" type="button" data-search-open aria-label="Cerca nel sito" aria-haspopup="dialog">
         <Icon name="search" size={20} /><span class="hdr-search-label">Cerca</span><kbd class="hdr-kbd" aria-hidden="true">/</kbd>
       </button>

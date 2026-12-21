@@ -54,6 +54,15 @@
 .hdr-trigger:hover::after, .hdr-trigger[aria-expanded='true']::after, .hdr-trigger.is-current::after { transform: scaleX(1); }
 .hdr-trigger.is-current:not([aria-expanded='true'])::after { background: var(--line-strong); }
 .hdr-actions { display: flex; align-items: center; gap: 0.5rem; flex: none; }
+.hdr-lang { margin-right: 0.25rem; letter-spacing: 0.02em; cursor: pointer; }
+.hdr-trigger { white-space: nowrap; }
+.hdr-trigger .icon { flex: none; }
+/* tra 1101 e 1360 px il menu resta su una riga: Cerca solo icona, voci più strette (con ENG, LU3G 21/12) */
+@media (min-width: 1101px) and (max-width: 1360px) {
+  .hdr-trigger { padding: 0 0.35rem; font-size: 0.92rem; }
+  .hdr-search-label, .hdr-kbd { display: none; }
+  .hdr-search { width: 40px; padding: 0; justify-content: center; }
+}
 .hdr-search { display: inline-flex; align-items: center; gap: 0.5rem; height: 40px; padding: 0 0.7rem; border: 1px solid var(--line); border-radius: var(--radius-s); background: rgba(255,255,255,0.7); color: var(--navy-900); font-size: 0.9rem; font-weight: 520; }
 .hdr-search:hover { border-color: var(--blue-600); }
 .hdr-kbd { font: 500 0.75rem var(--font-mono); padding: 0.05rem 0.35rem; border: 1px solid var(--line-strong); border-radius: 3px; color: var(--grey-600); }
